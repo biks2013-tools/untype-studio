@@ -1,0 +1,126 @@
+{
+  "base-delay-half-four-attempts": {
+    "body": "d",
+    "delays": 3,
+    "result": "response",
+    "status": 500,
+    "requests": 4
+  },
+  "cancelled-in-flight": {
+    "code": -999,
+    "delays": 0,
+    "errorType": "NSURLError",
+    "localizedDescription": "cancelled",
+    "result": "error",
+    "requests": 1
+  },
+  "connection-dropped": {
+    "code": -1005,
+    "delays": 2,
+    "errorType": "NSURLError",
+    "localizedDescription": "The network connection was lost.",
+    "result": "error",
+    "requests": 3
+  },
+  "connection-dropped-then-ok": {
+    "body": "back",
+    "delays": 1,
+    "result": "response",
+    "status": 200,
+    "requests": 2
+  },
+  "connection-refused": {
+    "code": -1004,
+    "delays": 2,
+    "errorType": "NSURLError",
+    "localizedDescription": "Could not connect to the server.",
+    "result": "error",
+    "requests": 0
+  },
+  "connection-refused-one-attempt": {
+    "code": -1004,
+    "delays": 0,
+    "errorType": "NSURLError",
+    "localizedDescription": "Could not connect to the server.",
+    "result": "error",
+    "requests": 0
+  },
+  "not-retryable-404": {
+    "body": "nope",
+    "delays": 0,
+    "result": "response",
+    "status": 404,
+    "requests": 1
+  },
+  "ok": {
+    "body": "fine",
+    "delays": 0,
+    "result": "response",
+    "status": 200,
+    "requests": 1
+  },
+  "one-attempt": {
+    "body": "only",
+    "delays": 0,
+    "result": "response",
+    "status": 503,
+    "requests": 1
+  },
+  "retry-after-capped": {
+    "body": "c",
+    "delays": 2,
+    "result": "response",
+    "status": 200,
+    "requests": 3
+  },
+  "retry-after-honoured": {
+    "body": "c",
+    "delays": 2,
+    "result": "response",
+    "status": 200,
+    "requests": 3
+  },
+  "retry-after-ignored": {
+    "body": "b",
+    "delays": 1,
+    "result": "response",
+    "status": 200,
+    "requests": 2
+  },
+  "retry-after-unusable": {
+    "body": "c",
+    "delays": 2,
+    "result": "response",
+    "status": 200,
+    "requests": 3
+  },
+  "retry-exhausted": {
+    "body": "last",
+    "delays": 2,
+    "result": "response",
+    "status": 429,
+    "requests": 3
+  },
+  "retry-until-ok": {
+    "body": "c",
+    "delays": 2,
+    "result": "response",
+    "status": 200,
+    "requests": 3
+  },
+  "timed-out": {
+    "code": -1001,
+    "delays": 1,
+    "errorType": "NSURLError",
+    "localizedDescription": "The request timed out.",
+    "result": "error",
+    "requests": 2
+  },
+  "timed-out-then-ok": {
+    "body": "late",
+    "delays": 1,
+    "result": "response",
+    "status": 200,
+    "requests": 2
+  }
+}

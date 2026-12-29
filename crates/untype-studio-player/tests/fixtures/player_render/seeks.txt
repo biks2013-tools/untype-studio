@@ -1,0 +1,69 @@
+open rate=16000 channels=1 length=100000 echo=true
+start 0
+block 0 gen=1 frames=8192 channels=1 last=false sha256=59817925487c0bb5f1c01ebb52e10469af3e0f655ef1e7bea70187f10a79b60c
+block 1 gen=1 frames=8192 channels=1 last=false sha256=915f926d0c06b092e037741aea265cb3bee76d1b8ecc410a2c67a849baec7582
+block 2 gen=1 frames=8192 channels=1 last=false sha256=6821133d6a0f3755ab7b83ee386b38244d34f061b1ff8441491557aa63516b7b
+block 3 gen=1 frames=8192 channels=1 last=false sha256=0f92c601d20ab736cded782115b4e3e74805e218f995ea9b3c1b515c6260655a
+block 4 gen=1 frames=8192 channels=1 last=false sha256=3a9de3bb796d6af8963c7d7f239f56f10a2f641b5dffd2819b1a33a3d2149873
+consumed block=0 gen=1 -> true
+block 5 gen=1 frames=8192 channels=1 last=false sha256=6d98ca85c66e04794eac781a9f07b8658faeb4b3a520d23b6abec5216f9fccbf
+consumed block=1 gen=1 -> true
+cancel
+running false
+dropped block=2 gen=1 -> false
+dropped block=3 gen=1 -> false
+dropped block=4 gen=1 -> false
+dropped block=5 gen=1 -> false
+stale gen=1 -> false
+start 40000
+block 6 gen=3 frames=8192 channels=1 last=false sha256=fab272ed562d74789d482778c4ab2863690b30b6a4a04438abc74045d21bd51b
+block 7 gen=3 frames=8192 channels=1 last=false sha256=a654ad0e1524e7142317140f2874104315f695a506ad7b609be2759d8c462aec
+block 8 gen=3 frames=8192 channels=1 last=false sha256=89f43c1ff1333e01c4940306732dfe1cd8200cabd8ee78ba5ffe24d8d1cc5d88
+block 9 gen=3 frames=8192 channels=1 last=false sha256=1350dfccfacdf80228919232e51cb44a19dd4e4b56a9bfd296a82bb218171188
+stale gen=1 -> false
+stale gen=2 -> false
+block 10 gen=3 frames=8192 channels=1 last=false sha256=e822444873df8c165e79282e6f562c200570f94ef3083c286699cc818871d900
+consumed block=6 gen=3 -> true
+cancel
+dropped block=7 gen=3 -> false
+dropped block=8 gen=3 -> false
+dropped block=9 gen=3 -> false
+dropped block=10 gen=3 -> false
+start 99990
+block 11 gen=5 frames=10 channels=1 last=true sha256=a730f04f059d3b95435fe8bee19ab52c6ea107f11337c576ecf42d077117d2e6
+running true
+consumed block=11 gen=5 -> true
+running true
+start 200000
+running true
+start -5
+block 12 gen=7 frames=8192 channels=1 last=false sha256=226db70ab394f3904d3e8cbbd0bb992cef97b0fbab2842183643324ffdaf8071
+block 13 gen=7 frames=8192 channels=1 last=false sha256=0a1cf20b9549d1b7d74755705061357c7ac9965fb68ca6c80c5c87ba9918c680
+block 14 gen=7 frames=8192 channels=1 last=false sha256=1cead5fc141c357f5e248e7761560d481c22d72f2fc841b0ce9d5241997ab53a
+block 15 gen=7 frames=8192 channels=1 last=false sha256=4737556e2f02777ab0ee181aee5a99e23e5b7932c40e4cd796c910a8437bbd61
+block 16 gen=7 frames=8192 channels=1 last=false sha256=d523928c50347876efb4895fb7301e83502f2e45ffa22ec8e06a77a7eedb37a6
+consumed block=12 gen=7 -> true
+start 12345
+block 17 gen=8 frames=8192 channels=1 last=false sha256=2128cd382c86cfbb12e365e3a0a990d09108bfb2ab382ffdb1437a5abfa8a3e0
+block 18 gen=8 frames=8192 channels=1 last=false sha256=6a4394e5234e9ae4227b80c76ab9bd75ae9d7ec6754c57003e180431281df849
+block 19 gen=8 frames=8192 channels=1 last=false sha256=e781d79af5bf1cfaa2ca76601919f56687928b4baa60dd0e605904aef28f6529
+block 20 gen=8 frames=8192 channels=1 last=false sha256=17075bb5bf1ca6b0266c4139d5dbbc8aa44794397480703e80be40fd3568509f
+consumed block=13 gen=7 -> false
+consumed block=14 gen=7 -> false
+consumed block=15 gen=7 -> false
+consumed block=16 gen=7 -> false
+block 21 gen=8 frames=8192 channels=1 last=false sha256=354caeabc664dbcc2c271ed76863d6482939d18eab8d086bcf1b3b4914e5b4ef
+consumed block=17 gen=8 -> true
+block 22 gen=8 frames=8192 channels=1 last=false sha256=c5a6c42dfbd959b0a406fb2dcb76a63bfa4f9555b7c8aa72d7e04b37b9e737e4
+consumed block=18 gen=8 -> true
+cancel
+consumed block=19 gen=8 -> false
+consumed block=20 gen=8 -> false
+running false
+start 91808
+block 23 gen=10 frames=8192 channels=1 last=true sha256=2c479f681da02ebe6a7b750c48886c4c650686f5a3c827fb734a4071fe8bb4a3
+consumed block=21 gen=8 -> false
+consumed block=22 gen=8 -> false
+consumed block=23 gen=10 -> true
+stale gen=9 -> false
+stale gen=10 -> true

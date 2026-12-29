@@ -1,0 +1,25 @@
+{
+  "zones": ["Europe/Athens", "UTC", "America/New_York", "Asia/Kolkata", "Australia/Lord_Howe", "Pacific/Kiritimati", "America/St_Johns", "Asia/Kathmandu", "Pacific/Apia", "Africa/Casablanca", "GMT+0530", "Europe/London"],
+  "dates": [
+    1794582120, 1794582179.999, 0, -1, 1, 978307200, 1774745999, 1774746000, 1774746001, 1792889999, 1792890000, 1792890001,
+    1773554399, 1773554400, 1793512799, 1793512800, 1798761599, 1798761600, 1798761600.5, 1325239200, 1325325600, 1325239199,
+    -2208988800, -62135596800, 253402207200, 4102444800, 1790000000.123, 1767225599.9999, 951782400, 1709164800, 1727740800, 1743292800, 1761440400
+  ],
+  "calendars": ["gregorian", "buddhist", "japanese", "hebrew", "islamicUmmAlQura", "iso8601", "persian"],
+  "names": [
+    {"title": "Partner sync", "current": "sync-with-partner-recording-2026-11-13-17-02", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": "Weekly", "current": "x-recording-2026-11-13-17-02-clean-2026-11-21-23-40-10", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": "Weekly", "current": "x-recording-2026-11-13-17-02.part01", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": "Northwind steerco", "current": "northwind-2026-06-19-15-01", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": "Budget review", "current": "my meeting", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": "Budget review", "current": "my meeting", "zone": "America/New_York", "start": 1794582120},
+    {"title": "Budget review", "current": "my meeting", "zone": "Pacific/Kiritimati", "start": 1794582120},
+    {"title": "Budget", "current": "recording-2026-11-13-17-02", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": " /: ", "current": "x-recording-2026-11-13-17-02", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": "FW: Q3/Q4 plan", "current": "", "zone": "UTC", "start": 0},
+    {"title": "Συνάντηση: έργο", "current": "έργο-2026-06-19-15-01.part02", "zone": "Europe/Athens", "start": 1794582120},
+    {"title": "x-", "current": "a", "zone": "Asia/Kolkata", "start": 1794582179.999}
+  ],
+  "templates": ["  ", "", "cal --from {from}", "cal --to {to}", "  cal export --from {from} --to {to}\n", "{from}{to}", "{FROM} {TO}", "{to} {from} {from}", "{ from } {to}", "\u00a0{from} {to}\u2028"],
+  "configured": [{}, {"NTAKKER_CALENDAR_COMMAND": ""}, {"NTAKKER_CALENDAR_COMMAND": "  "}, {"NTAKKER_CALENDAR_COMMAND": "x {from}"}, {"NTAKKER_CALENDAR_COMMAND": " x {from} {to} "}, {"OTHER": "x {from} {to}"}]
+}

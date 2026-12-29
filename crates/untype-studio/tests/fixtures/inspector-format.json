@@ -1,0 +1,308 @@
+{
+  "dates" : [
+    {
+      "audioStarted" : "1 Jan 2001 at 2:00:00 AM",
+      "joinStart" : "1 Jan 2001 at 2:00 AM",
+      "partStart" : "2:00:00 AM",
+      "t" : 0,
+      "timeRange" : "Mon, 1 Jan at 2:00 AM–2:30 AM"
+    },
+    {
+      "audioStarted" : "21 Dec 2026 at 12:00:00 PM",
+      "joinStart" : "21 Dec 2026 at 12:00 PM",
+      "partStart" : "12:00:00 PM",
+      "t" : 819540000,
+      "timeRange" : "Mon, 21 Dec at 12:00 PM–12:30 PM"
+    },
+    {
+      "audioStarted" : "21 Dec 2026 at 1:59:59 PM",
+      "joinStart" : "21 Dec 2026 at 1:59 PM",
+      "partStart" : "1:59:59 PM",
+      "t" : 819547199.5,
+      "timeRange" : "Mon, 21 Dec at 1:59 PM–2:29 PM"
+    },
+    {
+      "audioStarted" : "26 Jun 2027 at 9:00:00 PM",
+      "joinStart" : "26 Jun 2027 at 9:00 PM",
+      "partStart" : "9:00:00 PM",
+      "t" : 835725600,
+      "timeRange" : "Sat, 26 Jun at 9:00 PM–9:30 PM"
+    },
+    {
+      "audioStarted" : "24 Jun 2026 at 11:00:00 AM",
+      "joinStart" : "24 Jun 2026 at 11:00 AM",
+      "partStart" : "11:00:00 AM",
+      "t" : 803980800.25,
+      "timeRange" : "Wed, 24 Jun at 11:00 AM–11:30 AM"
+    },
+    {
+      "audioStarted" : "1 Jan 2027 at 2:00:00 AM",
+      "joinStart" : "1 Jan 2027 at 2:00 AM",
+      "partStart" : "2:00:00 AM",
+      "t" : 820454400,
+      "timeRange" : "Fri, 1 Jan at 2:00 AM–2:30 AM"
+    },
+    {
+      "audioStarted" : "1 Jan 2026 at 2:00:00 AM",
+      "joinStart" : "1 Jan 2026 at 2:00 AM",
+      "partStart" : "2:00:00 AM",
+      "t" : 788918400,
+      "timeRange" : "Thu, 1 Jan at 2:00 AM–2:30 AM"
+    },
+    {
+      "audioStarted" : "30 Oct 2027 at 2:59:00 AM",
+      "joinStart" : "30 Oct 2027 at 2:59 AM",
+      "partStart" : "2:59:00 AM",
+      "t" : 846547140,
+      "timeRange" : "Sat, 30 Oct at 2:59 AM–3:29 AM"
+    }
+  ],
+  "exports" : [
+    {
+      "in" : {
+
+      },
+      "out" : ""
+    },
+    {
+      "in" : {
+        "droppedLines" : 2,
+        "removedSeconds" : 61.5
+      },
+      "out" : "Removed 00:01:01 and 2 transcript lines."
+    },
+    {
+      "in" : {
+        "droppedLines" : 7,
+        "isExtract" : true,
+        "onlyRole" : "microphone",
+        "removedSeconds" : 5
+      },
+      "out" : "Holds the microphone track only. A new recording from the selected range; 7 transcript lines outside it left out."
+    },
+    {
+      "in" : {
+        "onlyRole" : "system"
+      },
+      "out" : "Holds the system track only."
+    },
+    {
+      "in" : {
+        "droppedLines" : 0,
+        "echoDelay" : 0.042900000000000001,
+        "removedSeconds" : 3700
+      },
+      "out" : "Removed 01:01:40 and 0 transcript lines. Echo removed from the microphone (echo delay 42 ms)."
+    },
+    {
+      "in" : {
+        "echoDelay" : -0.0015,
+        "silencedMicrophone" : 1.8999999999999999,
+        "silencedSystem" : 3605
+      },
+      "out" : "Echo removed from the microphone (echo delay -1 ms). Silenced 00:00:01 of the microphone. Silenced 01:00:05 of the system audio."
+    },
+    {
+      "in" : {
+        "silencedSystem" : 0
+      },
+      "out" : "Silenced 00:00:00 of the system audio."
+    }
+  ],
+  "locale" : "en_US@rg=grzzzz",
+  "numbers" : [
+    {
+      "offset" : "+0.00 s",
+      "pause" : "no pause",
+      "percent" : "0 %",
+      "progress" : "0%",
+      "seconds" : "(0.0 s)",
+      "x" : 0
+    },
+    {
+      "offset" : "+0.04 s",
+      "pause" : "no pause",
+      "percent" : "4 %",
+      "progress" : "4%",
+      "seconds" : "(0.0 s)",
+      "x" : 0.040000000000000001
+    },
+    {
+      "offset" : "+0.05 s",
+      "pause" : "no pause",
+      "percent" : "5 %",
+      "progress" : "5%",
+      "seconds" : "(0.1 s)",
+      "x" : 0.050000000000000003
+    },
+    {
+      "offset" : "+0.25 s",
+      "pause" : "no pause",
+      "percent" : "25 %",
+      "progress" : "25%",
+      "seconds" : "(0.2 s)",
+      "x" : 0.25
+    },
+    {
+      "offset" : "+0.35 s",
+      "pause" : "no pause",
+      "percent" : "35 %",
+      "progress" : "35%",
+      "seconds" : "(0.3 s)",
+      "x" : 0.34999999999999998
+    },
+    {
+      "offset" : "+0.45 s",
+      "pause" : "no pause",
+      "percent" : "45 %",
+      "progress" : "45%",
+      "seconds" : "(0.5 s)",
+      "x" : 0.45000000000000001
+    },
+    {
+      "offset" : "+0.99 s",
+      "pause" : "no pause",
+      "percent" : "99 %",
+      "progress" : "99%",
+      "seconds" : "(1.0 s)",
+      "x" : 0.99399999999999999
+    },
+    {
+      "offset" : "+0.99 s",
+      "pause" : "no pause",
+      "percent" : "100 %",
+      "progress" : "99%",
+      "seconds" : "(1.0 s)",
+      "x" : 0.995
+    },
+    {
+      "offset" : "+1.00 s",
+      "pause" : "no pause",
+      "percent" : "100 %",
+      "progress" : "99%",
+      "seconds" : "(1.0 s)",
+      "x" : 0.999
+    },
+    {
+      "offset" : "+1.00 s",
+      "pause" : "paused 00:01 (left out)",
+      "percent" : "100 %",
+      "progress" : "100%",
+      "seconds" : "(1.0 s)",
+      "x" : 1
+    },
+    {
+      "offset" : "+1.25 s",
+      "pause" : "paused 00:01 (left out)",
+      "percent" : "125 %",
+      "progress" : "125%",
+      "seconds" : "(1.2 s)",
+      "x" : 1.25
+    },
+    {
+      "offset" : "+2.50 s",
+      "pause" : "paused 00:02 (left out)",
+      "percent" : "250 %",
+      "progress" : "250%",
+      "seconds" : "(2.5 s)",
+      "x" : 2.5
+    },
+    {
+      "offset" : "-0.25 s",
+      "pause" : "no pause",
+      "percent" : "-25 %",
+      "progress" : "-25%",
+      "seconds" : "(-0.2 s)",
+      "x" : -0.25
+    },
+    {
+      "offset" : "-1.00 s",
+      "pause" : "no pause",
+      "percent" : "-100 %",
+      "progress" : "-100%",
+      "seconds" : "(-1.0 s)",
+      "x" : -1
+    },
+    {
+      "offset" : "-1.01 s",
+      "pause" : "starts 00:01 before the previous part ends — are these parts of the same session?",
+      "percent" : "-101 %",
+      "progress" : "-101%",
+      "seconds" : "(-1.0 s)",
+      "x" : -1.01
+    },
+    {
+      "offset" : "-65.00 s",
+      "pause" : "starts 01:05 before the previous part ends — are these parts of the same session?",
+      "percent" : "-6500 %",
+      "progress" : "-6500%",
+      "seconds" : "(-65.0 s)",
+      "x" : -65
+    },
+    {
+      "offset" : "-30.00 s",
+      "pause" : "starts 00:30 before the previous part ends — are these parts of the same session?",
+      "percent" : "-3000 %",
+      "progress" : "-3000%",
+      "seconds" : "(-30.0 s)",
+      "x" : -30
+    },
+    {
+      "offset" : "+30.00 s",
+      "pause" : "paused 00:30 (left out)",
+      "percent" : "3000 %",
+      "progress" : "3000%",
+      "seconds" : "(30.0 s)",
+      "x" : 30
+    },
+    {
+      "offset" : "+59.96 s",
+      "pause" : "paused 00:59 (left out)",
+      "percent" : "5996 %",
+      "progress" : "5996%",
+      "seconds" : "(60.0 s)",
+      "x" : 59.960000000000001
+    },
+    {
+      "offset" : "+75.00 s",
+      "pause" : "paused 01:15 (left out)",
+      "percent" : "7500 %",
+      "progress" : "7500%",
+      "seconds" : "(75.0 s)",
+      "x" : 75
+    },
+    {
+      "offset" : "+3599.40 s",
+      "pause" : "paused 59:59 (left out)",
+      "percent" : "359940 %",
+      "progress" : "359940%",
+      "seconds" : "(3599.4 s)",
+      "x" : 3599.4000000000001
+    },
+    {
+      "offset" : "+3600.00 s",
+      "pause" : "paused 01:00:00 (left out)",
+      "percent" : "360000 %",
+      "progress" : "360000%",
+      "seconds" : "(3600.0 s)",
+      "x" : 3600
+    },
+    {
+      "offset" : "+3700.00 s",
+      "pause" : "paused 01:01:40 (left out)",
+      "percent" : "370000 %",
+      "progress" : "370000%",
+      "seconds" : "(3700.0 s)",
+      "x" : 3700
+    },
+    {
+      "offset" : "+12.35 s",
+      "pause" : "paused 00:12 (left out)",
+      "percent" : "1235 %",
+      "progress" : "1234%",
+      "seconds" : "(12.3 s)",
+      "x" : 12.345000000000001
+    }
+  ],
+  "zone" : "Europe/Athens"
+}

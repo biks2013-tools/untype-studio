@@ -1,0 +1,140 @@
+{
+  "asks" : [
+
+  ],
+  "constants" : {
+    "history_limit" : 6,
+    "merge_gap_seconds" : "4008000000000000",
+    "minutes_system_prompt" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+    "qa_system_prompt" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help."
+  },
+  "env" : {
+
+  },
+  "headers" : [
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "405e000000000000",
+      "explicit_date" : "الجمعة، ٧ شعبان، ١٤٤٨ هـ، ١١:٠٠ ص",
+      "name" : "recording-20270115-100000",
+      "out" : "Recording: recording-20270115-100000\nRecorded: الجمعة، ٧ شعبان، ١٤٤٨ هـ، ١١:٠٠ ص\nLength: 00:02:00"
+    },
+    {
+      "at" : "41c87d04c0600000",
+      "duration" : "40ac200000000000",
+      "explicit_date" : "الجمعة، ٧ شعبان، ١٤٤٨ هـ، ١١:٠٠ ص",
+      "name" : "Weekly sync — Q1 “plans”",
+      "out" : "Recording: Weekly sync — Q1 “plans”\nRecorded: الجمعة، ٧ شعبان، ١٤٤٨ هـ، ١١:٠٠ ص\nLength: 01:00:00"
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "0",
+      "explicit_date" : "الخميس، ٢٢ شوال، ١٣٨٩ هـ، ٣:٠٠ ص",
+      "name" : "",
+      "out" : "Recording: \nRecorded: الخميس، ٢٢ شوال، ١٣٨٩ هـ، ٣:٠٠ ص\nLength: 00:00:00"
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40f5fcdb33333333",
+      "explicit_date" : "الجمعة، ١٨ محرم، ١٤٤٨ هـ، ١٠:٠٠ ص",
+      "name" : "Συνάντηση ομάδας · part 2",
+      "out" : "Recording: Συνάντηση ομάδας · part 2\nRecorded: الجمعة، ١٨ محرم، ١٤٤٨ هـ، ١٠:٠٠ ص\nLength: 25:01:01"
+    },
+    {
+      "at" : "c1794bc800000000",
+      "duration" : "404dc00000000000",
+      "explicit_date" : "الثلاثاء، ٢٣ ذو القعدة، ١٤٢٠ هـ، ٣:٠٠ ص",
+      "name" : "leap day",
+      "out" : "Recording: leap day\nRecorded: الثلاثاء، ٢٣ ذو القعدة، ١٤٢٠ هـ، ٣:٠٠ ص\nLength: 00:00:59"
+    },
+    {
+      "at" : "41e746d1d0000000",
+      "duration" : "40ac1fff7ced9168",
+      "explicit_date" : "الجمعة، ٢٠ شوال، ١٥٢٣ هـ، ٣:٠٠ ص",
+      "name" : "far future",
+      "out" : "Recording: far future\nRecorded: الجمعة، ٢٠ شوال، ١٥٢٣ هـ، ٣:٠٠ ص\nLength: 00:59:59"
+    },
+    {
+      "at" : "41c7bc5887800000",
+      "duration" : "3ff0000000000000",
+      "explicit_date" : "الأحد، ١٠ شوال، ١٤٤٧ هـ، ٣:٥٩ ص",
+      "name" : "before a clock change",
+      "out" : "Recording: before a clock change\nRecorded: الأحد، ١٠ شوال، ١٤٤٧ هـ، ٣:٥٩ ص\nLength: 00:00:01"
+    },
+    {
+      "at" : "41c7bc5888000000",
+      "duration" : "3ff0000000000000",
+      "explicit_date" : "الأحد، ١٠ شوال، ١٤٤٧ هـ، ٤:٠٠ ص",
+      "name" : "after a clock change",
+      "out" : "Recording: after a clock change\nRecorded: الأحد، ١٠ شوال، ١٤٤٧ هـ، ٤:٠٠ ص\nLength: 00:00:01"
+    },
+    {
+      "at" : "41c8739200000000",
+      "duration" : "4014000000000000",
+      "explicit_date" : "الجمعة، ٢٣ رجب، ١٤٤٨ هـ، ٣:٠٠ ص",
+      "name" : "r",
+      "out" : "Recording: r\nRecorded: الجمعة، ٢٣ رجب، ١٤٤٨ هـ، ٣:٠٠ ص\nLength: 00:00:05"
+    },
+    {
+      "at" : "41c87391ff800000",
+      "duration" : "4014000000000000",
+      "explicit_date" : "الجمعة، ٢٣ رجب، ١٤٤٨ هـ، ٢:٥٩ ص",
+      "name" : "r",
+      "out" : "Recording: r\nRecorded: الجمعة، ٢٣ رجب، ١٤٤٨ هـ، ٢:٥٩ ص\nLength: 00:00:05"
+    },
+    {
+      "at" : "41c8ae393c000000",
+      "duration" : "4014000000000000",
+      "explicit_date" : "الأربعاء، ٢٣ شوال، ١٤٤٨ هـ، ٢:٣٠ ص",
+      "name" : "r",
+      "out" : "Recording: r\nRecorded: الأربعاء، ٢٣ شوال، ١٤٤٨ هـ، ٢:٣٠ ص\nLength: 00:00:05"
+    },
+    {
+      "at" : "41c9642bc0000000",
+      "duration" : "4014000000000000",
+      "explicit_date" : "السبت، ٤ شعبان، ١٤٤٩ هـ، ٣:٠٠ ص",
+      "name" : "r",
+      "out" : "Recording: r\nRecorded: السبت، ٤ شعبان، ١٤٤٩ هـ، ٣:٠٠ ص\nLength: 00:00:05"
+    },
+    {
+      "at" : "c1e7bf48e0000000",
+      "duration" : "4014000000000000",
+      "explicit_date" : "الاثنين، ٢٩ شعبان، ١٣١٧ هـ، ٣:٠٦ ص",
+      "name" : "r",
+      "out" : "Recording: r\nRecorded: الاثنين، ٢٩ شعبان، ١٣١٧ هـ، ٣:٠٦ ص\nLength: 00:00:05"
+    },
+    {
+      "at" : "4174b01808000000",
+      "duration" : "4014000000000000",
+      "explicit_date" : "الأحد، ٢١ جمادى الآخرة، ١٤٢٢ هـ، ٤:٤٦ ص",
+      "name" : "r",
+      "out" : "Recording: r\nRecorded: الأحد، ٢١ جمادى الآخرة، ١٤٢٢ هـ، ٤:٤٦ ص\nLength: 00:00:05"
+    }
+  ],
+  "history" : [
+
+  ],
+  "instructions" : [
+
+  ],
+  "locale" : "ar_SA",
+  "minutes" : [
+
+  ],
+  "missing_config" : {
+    "case" : "missingRequiredConfig",
+    "code" : 0,
+    "description" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "domain" : "NtakkerCore.NtakkerError",
+    "localizedDescription" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "shown" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "type" : "NtakkerCore.NtakkerError"
+  },
+  "time_zone" : "Asia/Riyadh",
+  "timecodes" : [
+
+  ],
+  "transcripts" : [
+
+  ]
+}

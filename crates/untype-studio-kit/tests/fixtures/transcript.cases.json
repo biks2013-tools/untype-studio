@@ -1,0 +1,143 @@
+{
+  "placements": [
+    {"segment": {"id": "00000000-0000-0000-0000-000000000001", "ts": 1790000010.5, "text": "a", "model": "soniox", "duration": 2.25}, "audio_start": 1790000000, "exact": false, "sync": 0},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000002", "ts": 1790000010.5, "text": "a", "model": "whisper-1", "duration": 2.25}, "audio_start": 1790000000, "exact": false, "sync": 0},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000003", "ts": 1790000010.5, "text": "a", "model": "whisper-1", "duration": 2.25}, "audio_start": 1790000000, "exact": true, "sync": 1.5},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000004", "ts": 1790000010.5, "text": "a", "model": "apple", "duration": 2.25}, "audio_start": 1790000000, "exact": false, "sync": -1.5},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000005", "ts": 1790000010.5, "text": "a", "duration": 2.25}, "audio_start": 1790000000, "exact": false, "sync": 0.1},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000006", "ts": 1790000001, "text": "a", "model": "gpt-4o-transcribe", "duration": 30}, "audio_start": 1790000000, "exact": false, "sync": 0},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000007", "ts": 1789999990, "text": "a", "model": "gemini-live", "duration": 3}, "audio_start": 1790000000, "exact": false, "sync": 0},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000008", "ts": 1790000010.5, "text": "a", "model": "apple-cloud", "duration": -4}, "audio_start": 1790000000, "exact": false, "sync": 0},
+    {"segment": {"id": "00000000-0000-0000-0000-000000000009", "ts": 1790000010.5, "text": "a", "model": "azure-openai-realtime"}, "audio_start": 1790000000, "exact": false, "sync": 0.3},
+    {"segment": {"id": "00000000-0000-0000-0000-00000000000a", "ts": 1790000010.123, "text": "a", "model": "Soniox", "duration": 0.777}, "audio_start": 1790000000.456, "exact": false, "sync": 0.3},
+    {"segment": {"id": "00000000-0000-0000-0000-00000000000b", "ts": 1790000010.123, "text": "a", "model": "", "duration": 0.777}, "audio_start": 1790000000.456, "exact": false, "sync": -20},
+    {"segment": {"id": "00000000-0000-0000-0000-00000000000c", "ts": 1790003610.123, "text": "a", "model": "soniox", "duration": 0.1}, "audio_start": 1790000000.456, "exact": true, "sync": 0}
+  ],
+  "entries": [
+    {"audio_start": 1790000000, "exact": false, "sync": 0.25, "segments": [
+      {"id": "10000000-0000-0000-0000-000000000001", "ts": 1790000020, "text": "third", "model": "soniox", "duration": 1},
+      {"id": "10000000-0000-0000-0000-000000000002", "ts": 1790000005, "text": "first", "model": "soniox", "duration": 1},
+      {"id": "10000000-0000-0000-0000-000000000003", "ts": 1790000010, "text": "   ", "model": "soniox", "duration": 1},
+      {"id": "10000000-0000-0000-0000-000000000004", "ts": 1790000011, "text": "", "model": "soniox", "duration": 1},
+      {"id": "10000000-0000-0000-0000-000000000005", "ts": 1790000012, "text": "\n\t\u00a0\u2028", "model": "soniox"},
+      {"id": "10000000-0000-0000-0000-000000000006", "ts": 1790000012, "text": " second ", "model": "whisper-1", "duration": 2, "source": "system", "speaker": "1", "language": "en"},
+      {"id": "10000000-0000-0000-0000-000000000007", "ts": 1790000020, "text": "tie a", "model": "soniox", "duration": 1},
+      {"id": "10000000-0000-0000-0000-000000000008", "ts": 1790000020, "text": "tie b", "model": "soniox", "duration": 3},
+      {"id": "10000000-0000-0000-0000-000000000009", "ts": 1789999000, "text": "before start a", "model": "soniox"},
+      {"id": "10000000-0000-0000-0000-00000000000a", "ts": 1789999500, "text": "before start b", "model": "soniox"},
+      {"id": "10000000-0000-0000-0000-00000000000b", "ts": 1790000012, "text": "\u200b", "model": "soniox"},
+      {"id": "10000000-0000-0000-0000-00000000000c", "ts": 1790000013, "text": "\ufeff", "model": "soniox"},
+      {"id": "10000000-0000-0000-0000-00000000000d", "ts": 1790000014, "text": "\u0085\u000b\u000c", "model": "soniox"}
+    ]},
+    {"audio_start": 1790000000, "exact": true, "sync": 9, "segments": []}
+  ],
+  "plans": [
+    {"ranges": [], "duration": 100, "probes": [-1, 0, 50, 100, 101]},
+    {"ranges": [[10, 20]], "duration": 100, "probes": [0, 9.999, 10, 10.001, 15, 19.999, 20, 20.001, 100]},
+    {"ranges": [[30, 40], [10, 20], [15, 25], [40, 45], [90, 200], [-5, 2], [60, 60], [70, 65]], "duration": 100, "probes": [0, 1, 2, 5, 10, 12, 25, 27, 30, 45, 50, 65, 67.5, 70, 90, 95, 100, 150]},
+    {"ranges": [[0, 100]], "duration": 100, "probes": [0, 50, 100]},
+    {"ranges": [[0, 10], [90, 100]], "duration": 100, "probes": [0, 5, 10, 50, 90, 95, 100]},
+    {"ranges": [[10, 20]], "duration": -5, "probes": [0, 15]},
+    {"ranges": [[10, 20]], "duration": 0, "probes": [0, 15]},
+    {"ranges": [[0.1, 0.2], [0.2, 0.3], [0.30000000000000004, 0.4], [0.7, 0.5]], "duration": 1, "probes": [0.1, 0.15, 0.2, 0.25, 0.3, 0.35, 0.4, 0.45, 0.6, 0.7, 1]},
+    {"ranges": [[1e-9, 2e-9], [1234.5678, 2345.6789], [3600.25, 3600.75]], "duration": 7200.123, "probes": [0, 1.5e-9, 1500, 3600.5, 7200.123]},
+    {"ranges": [[5, 6], [5, 6], [5, 7], [4, 5]], "duration": 10, "probes": [4, 4.5, 5, 6, 7, 8]},
+    {"ranges": [[1, 2], [3, 4], [5, 6], [7, 8]], "duration": 7.5, "probes": [0.5, 1.5, 2.5, 3.5, 4.5, 5.5, 6.5, 7.25, 7.5]}
+  ],
+  "retime": [
+    {"plan": {"ranges": [[10, 20], [40, 50]], "duration": 100}, "audio_start": 1790000000, "entries": [
+      {"segment": {"id": "20000000-0000-0000-0000-000000000001", "ts": 1790000001, "text": "kept before", "duration": 2}, "start": 1, "end": 3},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000002", "ts": 1790000001, "text": "half in", "duration": 4, "model": "soniox", "speaker": "2", "language": "el", "source": "system"}, "start": 8, "end": 12},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000003", "ts": 1790000001, "text": "mostly in", "duration": 4}, "start": 9, "end": 13},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000004", "ts": 1790000001, "text": "inside", "duration": 2}, "start": 12, "end": 14},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000005", "ts": 1790000001, "text": "zero inside"}, "start": 15, "end": 15},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000006", "ts": 1790000001, "text": "zero at edge"}, "start": 10, "end": 10},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000007", "ts": 1790000001, "text": "zero at end edge", "duration": 0}, "start": 20, "end": 20},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000008", "ts": 1790000001, "text": "spans both", "duration": 45}, "start": 5, "end": 55},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000009", "ts": 1790000001, "text": "spans both short", "duration": 45}, "start": 9, "end": 51},
+      {"segment": {"id": "20000000-0000-0000-0000-00000000000a", "ts": 1790000001, "text": "after", "duration": 3.5}, "start": 60.25, "end": 63.75},
+      {"segment": {"id": "20000000-0000-0000-0000-00000000000b", "ts": 1790000001, "text": "negative length"}, "start": 30, "end": 25},
+      {"segment": {"id": "20000000-0000-0000-0000-00000000000c", "ts": 1790000001, "text": "negative length inside", "duration": 1}, "start": 45, "end": 44},
+      {"segment": {"id": "20000000-0000-0000-0000-00000000000d", "ts": 1790000001, "text": "exactly half", "duration": 1}, "start": 38, "end": 42},
+      {"segment": {"id": "20000000-0000-0000-0000-00000000000e", "ts": 1790000001, "text": "just under half", "duration": 1}, "start": 38.001, "end": 42},
+      {"segment": {"id": "20000000-0000-0000-0000-00000000000f", "ts": 1790000001, "text": "no duration half"}, "start": 48, "end": 52}
+    ]},
+    {"plan": {"ranges": [], "duration": 10}, "audio_start": 1790000000.123, "entries": [
+      {"segment": {"id": "20000000-0000-0000-0000-000000000011", "ts": 1790000001, "text": "untouched", "duration": 2}, "start": 1.1, "end": 3.3},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000012", "ts": 1790000001, "text": "beyond"}, "start": 11, "end": 12.5}
+    ]},
+    {"plan": {"ranges": [[0, 0.3], [0.7, 1.1], [2.2, 3.3]], "duration": 5}, "audio_start": 1790000000.5, "entries": [
+      {"segment": {"id": "20000000-0000-0000-0000-000000000021", "ts": 1790000001, "text": "a", "duration": 0.6}, "start": 0.1, "end": 0.7},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000022", "ts": 1790000001, "text": "b", "duration": 0.6}, "start": 0.3, "end": 0.9},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000023", "ts": 1790000001, "text": "c", "duration": 2.4}, "start": 1.0, "end": 3.4},
+      {"segment": {"id": "20000000-0000-0000-0000-000000000024", "ts": 1790000001, "text": "d", "duration": 0.2}, "start": 4.8, "end": 5.0}
+    ]}
+  ],
+  "gain": [
+    {"ranges": [[1, 2]], "rate": 48000, "frames": [0, 47999, 48000, 48001, 48100, 48239, 48240, 48479, 48480, 48481, 72000, 95519, 95520, 95521, 95760, 95999, 96000, 96001]},
+    {"ranges": [[1, 1.005]], "rate": 48000, "frames": [47999, 48000, 48001, 48060, 48119, 48120, 48121, 48200, 48239, 48240]},
+    {"ranges": [[1, 1.00001]], "rate": 48000, "frames": [47999, 48000, 48001]},
+    {"ranges": [[0, 0.5], [0.5, 1], [2, 3]], "rate": 16000, "frames": [0, 1, 79, 80, 159, 160, 161, 7839, 7840, 7999, 8000, 8001, 8160, 15999, 16000, 31999, 32000, 32080, 32160, 40000, 47840, 47999, 48000]},
+    {"ranges": [[0.1234, 0.5678]], "rate": 44100, "frames": [5441, 5442, 5443, 5600, 5882, 5883, 5884, 15000, 24598, 24599, 25039, 25040, 25041]},
+    {"ranges": [[1, 2]], "rate": 22050.5, "frames": [22050, 22051, 22100, 22271, 22272, 33000, 43880, 43881, 44100, 44101]},
+    {"ranges": [[3, 4], [1, 2], [1.5, 1.6]], "rate": 8000, "frames": [8000, 8040, 12000, 12400, 12799, 12800, 24000, 24040]},
+    {"ranges": [], "rate": 48000, "frames": [0, 1]},
+    {"ranges": [[1, 2]], "rate": 10, "frames": [9, 10, 11, 14, 15, 16, 19, 20]},
+    {"ranges": [[0, 10]], "rate": 48000, "frames": [-1, 0, 1, 2, 3, 100, 479, 480, 481]}
+  ],
+  "apply": [
+    {"ranges": [[0.001, 0.004]], "rate": 48000, "start_frame": 0, "count": 300, "channels": 2},
+    {"ranges": [[0.001, 0.004], [0.005, 0.0055]], "rate": 48000, "start_frame": 100, "count": 257, "channels": 1},
+    {"ranges": [[0.0100001, 0.0199999]], "rate": 44100, "start_frame": 400, "count": 600, "channels": 1},
+    {"ranges": [[1, 2]], "rate": 48000, "start_frame": 0, "count": 64, "channels": 1},
+    {"ranges": [[0, 1]], "rate": 48000, "start_frame": 47990, "count": 20, "channels": 3},
+    {"ranges": [], "rate": 48000, "start_frame": 0, "count": 16, "channels": 1},
+    {"ranges": [[0, 1]], "rate": 48000, "start_frame": 0, "count": 0, "channels": 1},
+    {"ranges": [[0, 0.002], [0.001, 0.003]], "rate": 16000, "start_frame": 0, "count": 80, "channels": 1}
+  ],
+  "silence": [
+    {"duration": 100, "ops": [
+      ["add", "microphone", 10, 20], ["add", "microphone", 15, 30], ["add", "system", 5, 6], ["add", "microphone", 50, 40],
+      ["remove", "microphone", 10, 20], ["remove", "microphone", 10, 30], ["add", "mixed", 90, 200], ["add", "system", -5, 0],
+      ["add", "system", 6, 7], ["remove", "system", 5, 7], ["remove", "mixed", 90, 100], ["remove", "microphone", 50, 40],
+      ["add", "microphone", 1, 2], ["clear"], ["add", "system", 0.1, 0.2], ["remove", "mixed", 0, 1]
+    ]},
+    {"duration": 0, "ops": [["add", "microphone", 1, 2], ["remove", "microphone", 1, 2]]}
+  ],
+  "documents": [
+    {"steps": [
+      {"op": "write", "segments": [
+        {"id": "30000000-0000-0000-0000-000000000001", "ts": 1790000001.25, "text": "Hello there", "model": "soniox", "duration": 1.5, "speaker": "1", "language": "en"},
+        {"id": "30000000-0000-0000-0000-000000000002", "ts": 1790000003, "text": "Γεια σου / \"quoted\" \\ back\nline", "source": "system"},
+        {"id": "30000000-0000-0000-0000-000000000003", "ts": 1790000005, "text": ""}
+      ]},
+      {"op": "load"},
+      {"op": "update", "id": "30000000-0000-0000-0000-000000000001", "text": "Hello there"},
+      {"op": "update", "id": "30000000-0000-0000-0000-0000000000ff", "text": "nobody"},
+      {"op": "update", "id": "30000000-0000-0000-0000-000000000001", "text": "Hello world"},
+      {"op": "save"},
+      {"op": "update", "id": "30000000-0000-0000-0000-000000000002", "text": "second edit"},
+      {"op": "save"},
+      {"op": "load"},
+      {"op": "write", "segments": [], "keeping_backup": true},
+      {"op": "load"},
+      {"op": "save"}
+    ]},
+    {"steps": [
+      {"op": "load"},
+      {"op": "save"},
+      {"op": "write", "segments": [{"id": "30000000-0000-0000-0000-000000000011", "ts": 1790000001, "text": "one"}], "keeping_backup": true},
+      {"op": "write", "segments": [{"id": "30000000-0000-0000-0000-000000000012", "ts": 1790000002, "text": "two"}], "keeping_backup": false},
+      {"op": "write", "segments": [{"id": "30000000-0000-0000-0000-000000000013", "ts": 1790000003, "text": "three"}], "keeping_backup": true},
+      {"op": "write", "segments": [{"id": "30000000-0000-0000-0000-000000000014", "ts": 1790000004, "text": "four"}], "keeping_backup": true},
+      {"op": "load"}
+    ]},
+    {"steps": [
+      {"op": "raw", "text": "{\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"text\":\"from elsewhere\",\"source\":\"microphone\"}\nnot json\n\n{\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"text\":\"second\",\"source\":\"system\",\"extra\":1}\n"},
+      {"op": "load"},
+      {"op": "update", "id": "30000000-0000-0000-0000-000000000022", "text": "second, edited"},
+      {"op": "save"},
+      {"op": "load"}
+    ]}
+  ]
+}

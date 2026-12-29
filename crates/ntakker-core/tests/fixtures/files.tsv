@@ -1,0 +1,34 @@
+# Produced by the Swift reference program (scratchpad core-ref/src/Golden.swift, `coreref golden <dir>`),
+# which compiles the unchanged Swift sources of Sources/NtakkerCore and calls them.
+# Fields are tab-separated; \\ \t \n \r and \u{hex} are escapes.
+# <scenario> <result>...   ($TMP = the scenario's temporary folder, $TMPNAME = its name). The scenarios are spelled out in tests/golden.rs (files).
+parse-missing	OK
+parse-not-utf8	ERR	I/O error: failed to read .env at $TMP/bad.env: The file couldn\u{2019}t be opened because it isn\u{2019}t in the correct format.
+parse-directory	ERR	I/O error: failed to read .env at $TMP/adir.env: The file \u{201c}adir.env\u{201d} couldn\u{2019}t be opened.
+parse-bom	OK	A	1	B	2
+parse-no-permission	ERR	I/O error: failed to read .env at $TMP/noperm.env: The file \u{201c}noperm.env\u{201d} couldn\u{2019}t be opened because you don\u{2019}t have permission to view it.
+parse-bad-line	ERR	failed to parse .env at $TMP/badline.env:2: missing '=' separator
+store-parse-bad-line	ERR	failed to parse .env at $TMP/badline.env:2: missing '=' separator
+ensure-under-a-file	ERR	I/O error: failed to create $TMP/rootfile/.tool-agents/t: The file \u{201c}rootfile\u{201d} couldn\u{2019}t be saved in the folder \u{201c}$TMPNAME\u{201d}.
+ensure-tool-folder-is-a-file	ERR	I/O error: path exists but is not a directory: $TMP/r2/.tool-agents/t
+ensure-read-only-root	ERR	I/O error: failed to create $TMP/r3/.tool-agents/t: You don\u{2019}t have permission to save the file \u{201c}t\u{201d} in the folder \u{201c}.tool-agents\u{201d}.
+ensure-seed-cannot-be-created	OK	$TMP/r4/.tool-agents/t	700	600	700	# ntakker-cli environment overrides\n# Format: KEY=value
+ensure-fresh	OK	$TMP/r5/.tool-agents/t	700	600	700	# ntakker-cli environment overrides\n# Format: KEY=value
+ensure-again-repairs-modes	OK	$TMP/r5/.tool-agents/t	700	600	700	A=1\n
+write-new-file	644	\nK="v # x"\n
+write-keeps-mode-600	600	\nK="v # x"\n\nK2=v\n
+write-empty-removes	600	\nK2=v\n
+write-quoting	\nK2=v\n\nK3=" lead"\n\nK4=it"s\n\nK5='"q'\n	K2	v	K3	 lead	K4	it"s	K5	"q
+write-unquotable	invalid value for (.env value): '<redacted>' (expected: a value without both single and double quotes (it needs quoting))	\nK2=v\n\nK3=" lead"\n\nK4=it"s\n\nK5='"q'\n
+write-missing-folder	The folder \u{201c}x.env\u{201d} doesn\u{2019}t exist.
+write-over-not-utf8	\nK=v\n
+adopt	0,B,C,E	A=1\nB=b\nC="c # c"\n\n0=zero\n\nE=e\n
+adopt-bad-file	failed to parse .env at $TMP/badline.env:2: missing '=' separator
+migrate-no-old-file		false
+migrate-empty-old-file		true	false
+migrate	B	A=mine\n\nB=2\n	false	B=2\nA=1\n
+migrate-bad-old-file	failed to parse .env at $TMP/legacy/.env:2: missing '=' separator	true
+writer-missing-folder	The file \u{201c}x.jsonl\u{201d} doesn\u{2019}t exist.
+writer-on-a-directory	The file \u{201c}adir.env\u{201d} couldn\u{2019}t be saved in the folder \u{201c}$TMPNAME\u{201d}.
+writer-read-only-file	You don\u{2019}t have permission to save the file \u{201c}ro.jsonl\u{201d} in the folder \u{201c}$TMPNAME\u{201d}.	
+paths	$HOME/.tool-agents/ntakker/.env	$HOME/.tool-agents/ntakker-cli/ntakker-cli.pid	$HOME/.tool-agents/ntakker-cli/ntakker-cli.log	$HOME/.tool-agents/x y/.env	$CWD/.env	ntakker	ntakker-cli	35.0

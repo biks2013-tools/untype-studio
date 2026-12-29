@@ -1,0 +1,80 @@
+# Produced by the Swift reference program (scratchpad core-ref/src/Golden.swift, `coreref golden <dir>`),
+# which compiles the unchanged Swift sources of Sources/NtakkerCore and calls them.
+# Fields are tab-separated; \\ \t \n \r and \u{hex} are escapes.
+# parse <contents> => OK <key> <value>... (keys in scalar order) | ERR <description>
+# Swift call: DotEnvParser.parse(contents, path: "/p")
+parse	A=1\r\n\u{301}B=2	OK	A	1\r\n\u{301}B=2
+parse	A=1\r\r\nB=2	OK	A	1\r\nB=2
+parse	A=1\r\nB=2\r\n	OK	A	1	B	2
+parse	A\u{301}=1	OK	A\u{301}	1
+parse	A=\u{301}1	ERR	failed to parse .env at /p:1: missing '=' separator
+parse	A= \u{301}x	OK	A	\u{301}x
+parse	A="\u{301}x"	OK	A	"\u{301}x"
+parse	A=x #\u{301}c	OK	A	x #\u{301}c
+parse	A=x \u{301}#c	OK	A	x \u{301}#c
+parse	#\u{301}=1	OK	#\u{301}	1
+parse	\u{e9}=1\ne\u{301}=2	OK	\u{e9}	2
+parse	A=1\u{2028}B=2	OK	A	1\u{2028}B=2
+parse	A=1\u{85}B=2	OK	A	1\u{85}B=2
+parse	A=1\u{b}B=2	OK	A	1\u{b}B=2
+parse	\u{a0}A\u{a0}=\u{a0}v\u{a0}	OK	A	v
+parse	\u{200b}A=1	OK	A	1
+parse	A==1	OK	A	=1
+parse	=1	ERR	failed to parse .env at /p:1: empty key
+parse	A	ERR	failed to parse .env at /p:1: missing '=' separator
+parse	A="x	ERR	failed to parse .env at /p:1: unterminated double quote
+parse	A='x	ERR	failed to parse .env at /p:1: unterminated single quote
+parse	A="x"y	OK	A	x
+parse	A=x#y	OK	A	x#y
+parse	A=#y	OK	A	
+parse	A= #y	OK	A	
+parse	A=x\t#y	OK	A	x
+parse	A=x #y	OK	A	x
+parse	A=x  # y # z	OK	A	x
+parse	export A=1	OK	export A	1
+parse	A="a\\"b"	OK	A	a\\
+parse	A='a'b'	OK	A	a
+parse	A=""	OK	A	
+parse	A=''	OK	A	
+parse	A=	OK	A	
+parse	A= 	OK	A	
+parse	  A  =  v v  	OK	A	v v
+parse	A=v\r	OK	A	v\r
+parse	\u{feff}A=1	OK	\u{feff}A	1
+parse	A=1\n\nB=2\n# c\n   \nC=3	OK	A	1	B	2	C	3
+parse	A=1\nA=2	OK	A	2
+parse		OK
+parse	\n\n	OK
+parse	# only	OK
+parse	   # indented comment\nA=1	OK	A	1
+parse	A="x # y"	OK	A	x # y
+parse	A='x # y'	OK	A	x # y
+parse	A="x" # c	OK	A	x
+parse	A="	ERR	failed to parse .env at /p:1: unterminated double quote
+parse	A='	ERR	failed to parse .env at /p:1: unterminated single quote
+parse	A="a'b"	OK	A	a'b
+parse	A='a"b'	OK	A	a"b
+parse	A=a"b"	OK	A	a"b"
+parse	A B=1	OK	A B	1
+parse	A=1\nB	ERR	failed to parse .env at /p:2: missing '=' separator
+parse	A=1\n=2	ERR	failed to parse .env at /p:2: empty key
+parse	A=\u{1f600} smile	OK	A	\u{1f600} smile
+parse	A="\u{1f1ec}\u{1f1f7}"	OK	A	\u{1f1ec}\u{1f1f7}
+parse	\tA\t=\tv\t	OK	A	v
+parse	A=1\u{3000}	OK	A	1
+parse	A=x\u{a0}#y	OK	A	x\u{a0}#y
+parse	A=x\u{2003}#y	OK	A	x\u{2003}#y
+parse	A=x \u{2003}#y	OK	A	x \u{2003}#y
+parse	A="x"\u{301}	ERR	failed to parse .env at /p:1: unterminated double quote
+parse	A='x'\u{301}	ERR	failed to parse .env at /p:1: unterminated single quote
+parse	A="x\u{301}"	OK	A	x\u{301}
+parse	A=x\n\rB=2	OK	\rB	2	A	x
+parse	a=1\nA=2	OK	A	2	a	1
+parse	A=1\r	OK	A	1\r
+parse	A="x\ny"	ERR	failed to parse .env at /p:1: unterminated double quote
+parse	KEY=va=lue	OK	KEY	va=lue
+parse	A=#	OK	A	
+parse	A="#"	OK	A	#
+parse	A= "x" 	OK	A	x
+parse	A="x"  	OK	A	x
+parse	A=' x '	OK	A	 x 

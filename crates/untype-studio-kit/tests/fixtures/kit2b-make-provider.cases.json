@@ -1,0 +1,302 @@
+[
+ {
+  "name": "gemini",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": []
+ },
+ {
+  "name": "gemini-no-key",
+  "provider_id": "gemini",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "gemini-languages",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": [
+   "el-GR",
+   "en-US"
+  ]
+ },
+ {
+  "name": "gemini-one-language",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": [
+   "el"
+  ]
+ },
+ {
+  "name": "gemini-languages-from-settings",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K",
+   "NTAKKER_TRANSCRIBE_LANGUAGE": "fr-FR,de-DE",
+   "NTAKKER_TRANSCRIBE_MODEL": "gemini-2.5-flash"
+  },
+  "languages": []
+ },
+ {
+  "name": "gemini-languages-override-settings",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K",
+   "NTAKKER_TRANSCRIBE_LANGUAGE": "fr-FR"
+  },
+  "languages": [
+   "el-GR"
+  ]
+ },
+ {
+  "name": "gemini-blank-language",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": [
+   ""
+  ]
+ },
+ {
+  "name": "gemini-bad-language",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": [
+   "not a language!"
+  ]
+ },
+ {
+  "name": "gemini-settings-name-another-provider",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K",
+   "NTAKKER_TRANSCRIBE": "soniox",
+   "OUTPUT_PATH": "/nowhere/else.m4a"
+  },
+  "languages": []
+ },
+ {
+  "name": "gemini-key-in-user-file",
+  "provider_id": "gemini",
+  "env": {},
+  "languages": [],
+  "user_file": "GOOGLE_API_KEY=FROM_USER_FILE\nNTAKKER_TRANSCRIBE_KEY_EXPIRES_AT=2027-06-30\n"
+ },
+ {
+  "name": "gemini-key-in-local-file",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "FROM_SHELL"
+  },
+  "languages": [],
+  "user_file": "GOOGLE_API_KEY=FROM_USER_FILE\n",
+  "local_file": "GOOGLE_API_KEY=FROM_LOCAL_FILE\n"
+ },
+ {
+  "name": "gemini-user-file-over-shell",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "FROM_SHELL",
+   "NTAKKER_TRANSCRIBE_MODEL": "gemini-2.5-pro"
+  },
+  "languages": [],
+  "user_file": "GOOGLE_API_KEY=FROM_USER_FILE\n"
+ },
+ {
+  "name": "gemini-broken-user-file",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": [],
+  "user_file": "this line is not an assignment\n"
+ },
+ {
+  "name": "gemini-bad-setting",
+  "provider_id": "gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K",
+   "NTAKKER_SAMPLE_RATE": "12345"
+  },
+  "languages": []
+ },
+ {
+  "name": "azure",
+  "provider_id": "azure",
+  "env": {
+   "AZURE_OPENAI_API_KEY": "K",
+   "AZURE_OPENAI_ENDPOINT": "https://my-resource.openai.azure.com",
+   "AZURE_OPENAI_DEPLOYMENT": "dep"
+  },
+  "languages": []
+ },
+ {
+  "name": "azure-no-endpoint",
+  "provider_id": "azure",
+  "env": {
+   "AZURE_OPENAI_API_KEY": "K",
+   "AZURE_OPENAI_DEPLOYMENT": "dep"
+  },
+  "languages": []
+ },
+ {
+  "name": "azure-no-key",
+  "provider_id": "azure",
+  "env": {
+   "AZURE_OPENAI_ENDPOINT": "https://my-resource.openai.azure.com",
+   "AZURE_OPENAI_DEPLOYMENT": "dep"
+  },
+  "languages": []
+ },
+ {
+  "name": "azure-expiry",
+  "provider_id": "azure",
+  "env": {
+   "AZURE_OPENAI_API_KEY": "K",
+   "AZURE_OPENAI_ENDPOINT": "https://my-resource.openai.azure.com",
+   "AZURE_OPENAI_DEPLOYMENT": "dep",
+   "AZURE_OPENAI_API_KEY_EXPIRES_AT": "2027-03-01",
+   "NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT": "2027-02-01"
+  },
+  "languages": [
+   "el"
+  ]
+ },
+ {
+  "name": "elevenlabs",
+  "provider_id": "elevenlabs",
+  "env": {
+   "ELEVENLABS_API_KEY": "K"
+  },
+  "languages": []
+ },
+ {
+  "name": "elevenlabs-no-key",
+  "provider_id": "elevenlabs",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "elevenlabs-languages",
+  "provider_id": "elevenlabs",
+  "env": {
+   "ELEVENLABS_API_KEY": "K",
+   "ELEVENLABS_MODEL_ID": "scribe_v1"
+  },
+  "languages": [
+   "el",
+   "en"
+  ]
+ },
+ {
+  "name": "whisperkit",
+  "provider_id": "whisperkit",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "whisperkit-tuned",
+  "provider_id": "whisperkit",
+  "env": {
+   "NTAKKER_WHISPERKIT_MODEL": "openai_whisper-small",
+   "NTAKKER_WHISPERKIT_LANGUAGE": "el"
+  },
+  "languages": [
+   "el"
+  ]
+ },
+ {
+  "name": "parakeet",
+  "provider_id": "parakeet",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "parakeet-model",
+  "provider_id": "parakeet",
+  "env": {
+   "NTAKKER_TRANSCRIBE_MODEL": "shared-model"
+  },
+  "languages": []
+ },
+ {
+  "name": "soniox",
+  "provider_id": "soniox",
+  "env": {
+   "SONIOX_API_KEY": "K"
+  },
+  "languages": []
+ },
+ {
+  "name": "apple",
+  "provider_id": "apple",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "apple-cloud",
+  "provider_id": "apple-cloud",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "azure-openai-realtime",
+  "provider_id": "azure-openai-realtime",
+  "env": {
+   "AZURE_OPENAI_API_KEY": "K",
+   "AZURE_OPENAI_ENDPOINT": "https://my-resource.openai.azure.com",
+   "AZURE_OPENAI_DEPLOYMENT": "dep"
+  },
+  "languages": []
+ },
+ {
+  "name": "gemini-live",
+  "provider_id": "gemini-live",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": []
+ },
+ {
+  "name": "none",
+  "provider_id": "none",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "empty",
+  "provider_id": "",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "uppercase",
+  "provider_id": "Gemini",
+  "env": {
+   "GOOGLE_API_KEY": "K"
+  },
+  "languages": []
+ },
+ {
+  "name": "unknown",
+  "provider_id": "bogus",
+  "env": {},
+  "languages": []
+ },
+ {
+  "name": "fake",
+  "provider_id": "fake",
+  "env": {},
+  "languages": []
+ }
+]

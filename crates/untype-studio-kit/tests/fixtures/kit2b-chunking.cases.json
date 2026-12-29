@@ -1,0 +1,2209 @@
+{
+ "cuts": [
+  {
+   "name": "all-loud",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "all-loud-quieter-frame",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 20000,
+      "to": 20800,
+      "kind": "noise",
+      "amp": 0.05,
+      "seed": 2
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "all-loud-two-equal-quiet-frames",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 17600,
+      "to": 18400,
+      "kind": "const",
+      "amp": 0.05
+     },
+     {
+      "from": 20800,
+      "to": 21600,
+      "kind": "const",
+      "amp": 0.05
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "all-silent",
+   "samples": {
+    "frames": 30000,
+    "parts": []
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-at-target",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 16000,
+      "to": 16800,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-one-sample-before-target-frame",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 15999,
+      "to": 16799,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-just-before-target",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 15000,
+      "to": 16000,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-last-frame-before-max",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 23200,
+      "to": 24000,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-straddling-max",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 23600,
+      "to": 24400,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-after-max",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 24000,
+      "to": 24800,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-off-the-frame-grid",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 18000,
+      "to": 19000,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "silence-two-frames-off-grid",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 18000,
+      "to": 20000,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "level-just-under-threshold",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 17600,
+      "to": 18400,
+      "kind": "const",
+      "amp": 0.0099999
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "level-at-threshold",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 17600,
+      "to": 18400,
+      "kind": "const",
+      "amp": 0.01
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "level-just-over-threshold",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 17600,
+      "to": 18400,
+      "kind": "const",
+      "amp": 0.0100001
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "quiet-noise",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     },
+     {
+      "from": 19200,
+      "to": 20000,
+      "kind": "noise",
+      "amp": 0.017,
+      "seed": 5
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "shorter-than-target",
+   "samples": {
+    "frames": 900,
+    "parts": [
+     {
+      "from": 0,
+      "to": 900,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "empty",
+   "samples": {
+    "frames": 0,
+    "parts": []
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "exactly-target",
+   "samples": {
+    "frames": 16000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 16000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "target-plus-one-frame-loud",
+   "samples": {
+    "frames": 16800,
+    "parts": [
+     {
+      "from": 0,
+      "to": 16800,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "target-plus-one-frame-quiet",
+   "samples": {
+    "frames": 16800,
+    "parts": [
+     {
+      "from": 0,
+      "to": 16000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "target-plus-799",
+   "samples": {
+    "frames": 16799,
+    "parts": [
+     {
+      "from": 0,
+      "to": 16000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "exactly-max-loud",
+   "samples": {
+    "frames": 24000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 24000,
+      "kind": "tone",
+      "amp": 0.5
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 24000
+  },
+  {
+   "name": "max-not-on-grid",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 23999
+  },
+  {
+   "name": "target-zero",
+   "samples": {
+    "frames": 4000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 4000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 0,
+   "max_n": 1600
+  },
+  {
+   "name": "target-equals-max",
+   "samples": {
+    "frames": 30000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 30000,
+      "kind": "noise",
+      "amp": 0.3,
+      "seed": 1
+     }
+    ]
+   },
+   "target_n": 16000,
+   "max_n": 16000
+  },
+  {
+   "name": "cloud-sizes-loud",
+   "samples": {
+    "frames": 500000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 500000,
+      "kind": "tone",
+      "amp": 0.5
+     }
+    ]
+   },
+   "target_n": 320000,
+   "max_n": 480000
+  },
+  {
+   "name": "cloud-sizes-pause",
+   "samples": {
+    "frames": 500000,
+    "parts": [
+     {
+      "from": 0,
+      "to": 500000,
+      "kind": "tone",
+      "amp": 0.5
+     },
+     {
+      "from": 400000,
+      "to": 408000,
+      "kind": "zero",
+      "amp": 0
+     }
+    ]
+   },
+   "target_n": 320000,
+   "max_n": 480000
+  }
+ ],
+ "files": [
+  {
+   "name": "mono-16k-bursts",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 160000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 48000,
+        "kind": "tone",
+        "amp": 0.5
+       },
+       {
+        "from": 64000,
+        "to": 112000,
+        "kind": "tone",
+        "amp": 0.5
+       },
+       {
+        "from": 128000,
+        "to": 160000,
+        "kind": "tone",
+        "amp": 0.5
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    2,
+    3.5
+   ]
+  },
+  {
+   "name": "mono-16k-loud",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 100000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 100000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    1.5
+   ]
+  },
+  {
+   "name": "mono-16k-silent",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 100000,
+      "parts": []
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    1.5
+   ]
+  },
+  {
+   "name": "mono-16k-float32",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 100000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 100000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       },
+       {
+        "from": 30000,
+        "to": 34000,
+        "kind": "zero",
+        "amp": 0
+       },
+       {
+        "from": 60000,
+        "to": 64000,
+        "kind": "noise",
+        "amp": 0.004,
+        "seed": 9
+       }
+      ]
+     }
+    ],
+    "format": "float32"
+   },
+   "policy": [
+    1,
+    1.5
+   ]
+  },
+  {
+   "name": "mono-44k",
+   "track": {
+    "file": "a.wav",
+    "rate": 44100,
+    "channels": [
+     {
+      "frames": 220500,
+      "parts": [
+       {
+        "from": 0,
+        "to": 220500,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       },
+       {
+        "from": 66150,
+        "to": 77175,
+        "kind": "zero",
+        "amp": 0
+       },
+       {
+        "from": 150000,
+        "to": 160000,
+        "kind": "zero",
+        "amp": 0
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "mono-48k",
+   "track": {
+    "file": "a.wav",
+    "rate": 48000,
+    "channels": [
+     {
+      "frames": 240000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 240000,
+        "kind": "tone",
+        "amp": 0.5
+       },
+       {
+        "from": 72000,
+        "to": 84000,
+        "kind": "zero",
+        "amp": 0
+       },
+       {
+        "from": 160000,
+        "to": 170000,
+        "kind": "zero",
+        "amp": 0
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "mono-8k",
+   "track": {
+    "file": "a.wav",
+    "rate": 8000,
+    "channels": [
+     {
+      "frames": 40000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 40000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       },
+       {
+        "from": 12000,
+        "to": 14000,
+        "kind": "zero",
+        "amp": 0
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "stereo-48k-other-side-loud",
+   "track": {
+    "file": "a.wav",
+    "rate": 48000,
+    "channels": [
+     {
+      "frames": 240000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 240000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 3
+       },
+       {
+        "from": 72000,
+        "to": 96000,
+        "kind": "zero",
+        "amp": 0
+       }
+      ]
+     },
+     {
+      "frames": 240000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 240000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 4
+       },
+       {
+        "from": 80000,
+        "to": 110000,
+        "kind": "zero",
+        "amp": 0
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "stereo-44k-opposite-signs",
+   "track": {
+    "file": "a.wav",
+    "rate": 44100,
+    "channels": [
+     {
+      "frames": 132300,
+      "parts": [
+       {
+        "from": 0,
+        "to": 132300,
+        "kind": "const",
+        "amp": 0.4
+       }
+      ]
+     },
+     {
+      "frames": 132300,
+      "parts": [
+       {
+        "from": 0,
+        "to": 132300,
+        "kind": "const",
+        "amp": -0.4
+       },
+       {
+        "from": 88200,
+        "to": 132300,
+        "kind": "noise",
+        "amp": 0.2,
+        "seed": 6
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "stereo-16k-one-side-silent",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 80000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 80000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 7
+       },
+       {
+        "from": 20000,
+        "to": 24000,
+        "kind": "zero",
+        "amp": 0
+       }
+      ]
+     },
+     {
+      "frames": 80000,
+      "parts": []
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "three-channels",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 48000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 48000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     },
+     {
+      "frames": 48000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 48000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 2
+       }
+      ]
+     },
+     {
+      "frames": 48000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 48000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 3
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "cloud-policy",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 1000000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 1000000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       },
+       {
+        "from": 330000,
+        "to": 340000,
+        "kind": "zero",
+        "amp": 0
+       },
+       {
+        "from": 700000,
+        "to": 700400,
+        "kind": "zero",
+        "amp": 0
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": "drainAll"
+  },
+  {
+   "name": "very-short",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 799,
+      "parts": [
+       {
+        "from": 0,
+        "to": 799,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "one-frame",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 800,
+      "parts": [
+       {
+        "from": 0,
+        "to": 800,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "short-48k-tail",
+   "track": {
+    "file": "a.wav",
+    "rate": 48000,
+    "channels": [
+     {
+      "frames": 2400,
+      "parts": [
+       {
+        "from": 0,
+        "to": 2400,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "short-48k-under-a-frame",
+   "track": {
+    "file": "a.wav",
+    "rate": 48000,
+    "channels": [
+     {
+      "frames": 2300,
+      "parts": [
+       {
+        "from": 0,
+        "to": 2300,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "no-frames",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 0,
+      "parts": []
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "exactly-max",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 32000,
+      "parts": [
+       {
+        "from": 0,
+        "to": 32000,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "tail-after-cut",
+   "track": {
+    "file": "a.wav",
+    "rate": 16000,
+    "channels": [
+     {
+      "frames": 32400,
+      "parts": [
+       {
+        "from": 0,
+        "to": 32400,
+        "kind": "noise",
+        "amp": 0.3,
+        "seed": 1
+       }
+      ]
+     }
+    ],
+    "format": "int16"
+   },
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "missing-file",
+   "missing": "nothing.wav",
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "not-audio",
+   "not_audio": "this is not audio",
+   "policy": [
+    1,
+    2
+   ]
+  },
+  {
+   "name": "aac",
+   "fixture": "kit2b-bursts.m4a",
+   "policy": [
+    2,
+    3.5
+   ]
+  }
+ ],
+ "runs": [
+  {
+   "name": "mono",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "first part",
+     "second part",
+     "third part"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1800000900
+  },
+  {
+   "name": "mono-cloud-policy",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 1000000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 1000000,
+         "kind": "noise",
+         "amp": 0.3,
+         "seed": 1
+        },
+        {
+         "from": 330000,
+         "to": 340000,
+         "kind": "zero",
+         "amp": 0
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     " - Hello there. ",
+     "",
+     "   ",
+     "second"
+    ],
+    "policy": "drainAll"
+   },
+   "options": {
+    "provider_id": "gemini",
+    "language_hints": [
+     "el",
+     "en"
+    ]
+   },
+   "audio_start": 1800000000.25,
+   "now": 1814688000.9
+  },
+  {
+   "name": "split",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.mic.wav",
+     "rate": 48000,
+     "channels": [
+      {
+       "frames": 240000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 240000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 72000,
+         "to": 84000,
+         "kind": "zero",
+         "amp": 0
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    },
+    {
+     "file": "rec.system.wav",
+     "rate": 44100,
+     "channels": [
+      {
+       "frames": 132300,
+       "parts": [
+        {
+         "from": 0,
+         "to": 132300,
+         "kind": "noise",
+         "amp": 0.3,
+         "seed": 1
+        },
+        {
+         "from": 44100,
+         "to": 50000,
+         "kind": "zero",
+         "amp": 0
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "whisperkit",
+    "script": [
+     "mic one",
+     "mic two",
+     "sys one",
+     "sys two",
+     "more"
+    ],
+    "policy": [
+     1,
+     2
+    ]
+   },
+   "options": {
+    "provider_id": "whisperkit",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1783062000
+  },
+  {
+   "name": "stereo-mixed",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 48000,
+     "channels": [
+      {
+       "frames": 144000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 144000,
+         "kind": "noise",
+         "amp": 0.3,
+         "seed": 3
+        }
+       ]
+      },
+      {
+       "frames": 144000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 144000,
+         "kind": "noise",
+         "amp": 0.3,
+         "seed": 4
+        },
+        {
+         "from": 60000,
+         "to": 70000,
+         "kind": "zero",
+         "amp": 0
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "a",
+     "b"
+    ],
+    "policy": [
+     1,
+     2
+    ]
+   },
+   "options": {
+    "provider_id": "azure",
+    "language_hints": [
+     "el"
+    ]
+   },
+   "audio_start": 1000000000.123,
+   "now": 1800000000
+  },
+  {
+   "name": "silent-chunks-and-sanitizer",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 96000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 16000,
+         "kind": "noise",
+         "amp": 0.3,
+         "seed": 1
+        },
+        {
+         "from": 32000,
+         "to": 48000,
+         "kind": "noise",
+         "amp": 0.02,
+         "seed": 2
+        },
+        {
+         "from": 64000,
+         "to": 80000,
+         "kind": "noise",
+         "amp": 0.3,
+         "seed": 3
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "Thank you.",
+     "Thank you.",
+     "Thank you.",
+     "...real words",
+     "Thanks for watching!",
+     "(music)"
+    ],
+    "policy": [
+     1,
+     1.5
+    ]
+   },
+   "options": {
+    "provider_id": "parakeet",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "all-empty-answers",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "elevenlabs",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "existing-metadata",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "texts": {
+    "rec.studio.json": "{\"version\":1,\"audioStart\":\"2027-01-15T07:59:00.000Z\",\"speakerNames\":{\"1\":\"Maria\"},\"syncOffsetSec\":1.5,\"exactTimingTranscripts\":[\"rec.old.transcript.jsonl\"]}"
+   },
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "x"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000060
+  },
+  {
+   "name": "metadata-without-start",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "texts": {
+    "rec.studio.json": "{\"version\":1,\"speakerNames\":{},\"syncOffsetSec\":0,\"exactTimingTranscripts\":[]}"
+   },
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "x"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000.0625,
+   "now": 1800000060
+  },
+  {
+   "name": "corrupt-metadata",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "texts": {
+    "rec.studio.json": "{not json"
+   },
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "x"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000060
+  },
+  {
+   "name": "same-minute-twice",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "texts": {
+    "rec.fake-20270115-1001.transcript.jsonl": "{\"text\":\"earlier run\",\"durationSec\":1.5,\"timestamp\":\"2027-01-15T08:00:00.000Z\",\"source\":\"system\",\"model\":\"fake\",\"id\":\"2BE9187B-0AD3-4A90-AC77-861C89957052\"}\n",
+    "rec.studio.json": "{\"version\":1,\"speakerNames\":{},\"syncOffsetSec\":0,\"exactTimingTranscripts\":[\"rec.fake-20270115-1001.transcript.jsonl\"]}"
+   },
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "again"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000060
+  },
+  {
+   "name": "cancel-during-first-track",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "one",
+     "two",
+     "three"
+    ],
+    "policy": [
+     2,
+     3.5
+    ],
+    "cancel_at": 1
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "cancel-during-second-track",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.mic.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    },
+    {
+     "file": "rec.system.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "one",
+     "two",
+     "three",
+     "four",
+     "five",
+     "six"
+    ],
+    "policy": [
+     2,
+     3.5
+    ],
+    "cancel_at": 3
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "cancel-at-last-chunk",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "one",
+     "two",
+     "three"
+    ],
+    "policy": [
+     2,
+     3.5
+    ],
+    "cancel_at": 2
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "provider-fails",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "one",
+     "two",
+     "three"
+    ],
+    "policy": [
+     2,
+     3.5
+    ],
+    "fail_at": 1
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "prepare-fails",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "one"
+    ],
+    "policy": [
+     2,
+     3.5
+    ],
+    "prepare_fails": true
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "short-track",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 400,
+       "parts": [
+        {
+         "from": 0,
+         "to": 400,
+         "kind": "noise",
+         "amp": 0.3,
+         "seed": 1
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "never asked"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": []
+   },
+   "audio_start": 1800000000,
+   "now": 1800000000
+  },
+  {
+   "name": "part-of-a-split-recording",
+   "stem": "rec.part02",
+   "tracks": [
+    {
+     "file": "rec.part02.mic.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    },
+    {
+     "file": "rec.part02.system.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "m"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "gemini",
+    "language_hints": [
+     "el-GR"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1800054000
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+[package]
+name = "untype-studio-kit"
+description = "Port of untype studio's UntypeStudioKit: the recordings library, transcripts, cut plans, calendar matching, search and the updater."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "untype_studio_kit"
+
+[dependencies]
+ntakker-core = { workspace = true }
+ntakker-asking = { workspace = true }
+ntakker-providers = { workspace = true }
+ntakker-aec = { workspace = true }
+apple-av = { workspace = true }
+objc2 = { workspace = true }
+objc2-foundation = { workspace = true }
+jiff = { workspace = true }
+log = { workspace = true }
+sha2 = { workspace = true }
+ureq = { workspace = true, features = ["platform-verifier"] }
+unicode-normalization = { workspace = true }
+unicode-segmentation = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }
+
+[features]
+# `untype_studio_kit::test_support` (the port of the Swift tests'
+# `StudioFixtures`) for other crates' tests.
+test-support = []

@@ -1,0 +1,16 @@
+[package]
+name = "ntakker-aec"
+description = "The NLMS echo canceller of ntakker (sample-aligned path), ported from Swift."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "ntakker_aec"
+
+[dependencies]
+log = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

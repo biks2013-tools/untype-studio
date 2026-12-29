@@ -1,0 +1,649 @@
+[
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-new",
+    "steps" : [
+      {
+        "answer" : "A1",
+        "at" : "41c87d04c0000000",
+        "content" : "# Questions\n\n## Q1\n\n_2027-01-15T08:00:00Z · p · m_\n\nA1\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q1"
+      },
+      {
+        "answer" : "A2",
+        "at" : "41c87d04c0000000",
+        "content" : "# Questions\n\n## Q1\n\n_2027-01-15T08:00:00Z · p · m_\n\nA1\n\n---\n\n## Q2\n\n_2027-01-15T08:00:00Z · p · m_\n\nA2\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q2"
+      }
+    ]
+  },
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-texts",
+    "steps" : [
+      {
+        "answer" : "- ένα [00:05]\n- δύο\n\n",
+        "at" : "41c87d04c07fdf3c",
+        "content" : "# Questions\n\n## Τι αποφασίστηκε;\nδεύτερη γραμμή\n\n_2027-01-15T08:00:00Z · azure-openai · gpt-4o · mini_\n\n- ένα [00:05]\n- δύο\n\n\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "gpt-4o · mini",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "azure-openai",
+        "question" : "Τι αποφασίστηκε;\nδεύτερη γραμμή"
+      },
+      {
+        "answer" : "",
+        "at" : "c1cd27e440000000",
+        "content" : "# Questions\n\n## Τι αποφασίστηκε;\nδεύτερη γραμμή\n\n_2027-01-15T08:00:00Z · azure-openai · gpt-4o · mini_\n\n- ένα [00:05]\n- δύο\n\n\n\n---\n\n## \n\n_1970-01-01T00:00:00Z ·  · _\n\n\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "",
+        "question" : ""
+      },
+      {
+        "answer" : "---",
+        "at" : "c1794bc7f8000000",
+        "content" : "# Questions\n\n## Τι αποφασίστηκε;\nδεύτερη γραμμή\n\n_2027-01-15T08:00:00Z · azure-openai · gpt-4o · mini_\n\n- ένα [00:05]\n- δύο\n\n\n\n---\n\n## \n\n_1970-01-01T00:00:00Z ·  · _\n\n\n\n---\n\n## ## already a heading\n\n_2000-02-29T00:00:00Z · anthropic · claude_\n\n---\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "claude",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "anthropic",
+        "question" : "## already a heading"
+      },
+      {
+        "answer" : "x",
+        "at" : "c1cd27e440c00000",
+        "content" : "# Questions\n\n## Τι αποφασίστηκε;\nδεύτερη γραμμή\n\n_2027-01-15T08:00:00Z · azure-openai · gpt-4o · mini_\n\n- ένα [00:05]\n- δύο\n\n\n\n---\n\n## \n\n_1970-01-01T00:00:00Z ·  · _\n\n\n\n---\n\n## ## already a heading\n\n_2000-02-29T00:00:00Z · anthropic · claude_\n\n---\n\n---\n\n## before 1970\n\n_1969-12-31T23:59:58Z · p · m_\n\nx\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "before 1970"
+      },
+      {
+        "answer" : "x",
+        "at" : "421d5c3c0e010000",
+        "content" : "# Questions\n\n## Τι αποφασίστηκε;\nδεύτερη γραμμή\n\n_2027-01-15T08:00:00Z · azure-openai · gpt-4o · mini_\n\n- ένα [00:05]\n- δύο\n\n\n\n---\n\n## \n\n_1970-01-01T00:00:00Z ·  · _\n\n\n\n---\n\n## ## already a heading\n\n_2000-02-29T00:00:00Z · anthropic · claude_\n\n---\n\n---\n\n## before 1970\n\n_1969-12-31T23:59:58Z · p · m_\n\nx\n\n---\n\n## far\n\n_3000-01-01T00:00:00Z · p · m_\n\nx\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "far"
+      }
+    ]
+  },
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-existing",
+    "setup" : {
+      "mode" : "600",
+      "text" : "my own notes, no line break at the end"
+    },
+    "steps" : [
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : "my own notes, no line break at the end## Q\n\n_2027-01-15T08:00:00Z · p · m_\n\nA\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "600",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q"
+      }
+    ]
+  },
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-existing-empty",
+    "setup" : {
+      "text" : ""
+    },
+    "steps" : [
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : "## Q\n\n_2027-01-15T08:00:00Z · p · m_\n\nA\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q"
+      }
+    ]
+  },
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-through-link",
+    "setup" : {
+      "link_to" : "elsewhere.md",
+      "text" : "linked\n"
+    },
+    "steps" : [
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : "linked\n## Q\n\n_2027-01-15T08:00:00Z · p · m_\n\nA\n\n---\n\n",
+        "error" : null,
+        "is_link" : true,
+        "mode" : "755",
+        "model" : "m",
+        "names" : [
+          "elsewhere.md",
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q"
+      }
+    ]
+  },
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-dangling-link",
+    "setup" : {
+      "link_to" : "missing/elsewhere.md"
+    },
+    "steps" : [
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : "# Questions\n\n## Q\n\n_2027-01-15T08:00:00Z · p · m_\n\nA\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "755",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q"
+      }
+    ]
+  },
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-is-a-folder",
+    "setup" : {
+      "directory" : true
+    },
+    "steps" : [
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : null,
+        "error" : {
+          "code" : 512,
+          "domain" : "NSCocoaErrorDomain",
+          "localizedDescription" : "The file “r.studio-qa.md” couldn’t be saved in the folder “qa-is-a-folder”.",
+          "shown" : "The file “r.studio-qa.md” couldn’t be saved in the folder “qa-is-a-folder”.",
+          "type" : "NSError"
+        },
+        "is_link" : false,
+        "mode" : "755",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q"
+      }
+    ]
+  },
+  {
+    "file" : "r.studio-qa.md",
+    "name" : "qa-read-only",
+    "setup" : {
+      "mode" : "444",
+      "text" : "locked\n"
+    },
+    "steps" : [
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : "locked\n",
+        "error" : {
+          "code" : 513,
+          "domain" : "NSCocoaErrorDomain",
+          "localizedDescription" : "You don’t have permission to save the file “r.studio-qa.md” in the folder “qa-read-only”.",
+          "shown" : "You don’t have permission to save the file “r.studio-qa.md” in the folder “qa-read-only”.",
+          "type" : "NSError"
+        },
+        "is_link" : false,
+        "mode" : "444",
+        "model" : "m",
+        "names" : [
+          "r.studio-qa.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q"
+      }
+    ]
+  },
+  {
+    "file" : "missing/r.studio-qa.md",
+    "name" : "qa-no-folder",
+    "steps" : [
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : null,
+        "error" : {
+          "code" : 4,
+          "domain" : "NSCocoaErrorDomain",
+          "localizedDescription" : "The folder “r.studio-qa.md” doesn’t exist.",
+          "shown" : "The folder “r.studio-qa.md” doesn’t exist.",
+          "type" : "NSError"
+        },
+        "is_link" : false,
+        "mode" : null,
+        "model" : "m",
+        "names" : [
+
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q"
+      }
+    ]
+  },
+  {
+    "file" : "r.minutes.md",
+    "name" : "minutes-new",
+    "steps" : [
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# One\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "# One",
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      },
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# Two\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "# Two",
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  },
+  {
+    "file" : "r.minutes.md",
+    "name" : "minutes-texts",
+    "steps" : [
+      {
+        "at" : "41c87d04c0400000",
+        "content" : "# Τίτλος\n\n**Date:** … · **Length:** …\n\n## Summary\ntext\n\n---\n_Generated by untype studio · google · gemini-2.5-flash · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "\n\n  # Τίτλος\n\n**Date:** … · **Length:** …\n\n## Summary\ntext  \n\n\n",
+        "mode" : "644",
+        "model" : "gemini-2.5-flash",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "google"
+      },
+      {
+        "at" : "c1cd27e440000000",
+        "content" : "\n\n---\n_Generated by untype studio ·  ·  · 1970-01-01T00:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "",
+        "mode" : "644",
+        "model" : "",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : ""
+      },
+      {
+        "at" : "c1cd27e440200000",
+        "content" : "\n\n---\n_Generated by untype studio · p · m · 1969-12-31T23:59:59Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : " \n\t ",
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      },
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# nbsp and zero width\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : " # nbsp and zero width​",
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      },
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "a\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "a\r\n",
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  },
+  {
+    "file" : "r.minutes.md",
+    "name" : "minutes-existing-600",
+    "setup" : {
+      "mode" : "600",
+      "text" : "old minutes"
+    },
+    "steps" : [
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# New\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "# New",
+        "mode" : "600",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  },
+  {
+    "file" : "r.minutes.md",
+    "name" : "minutes-existing-read-only",
+    "setup" : {
+      "mode" : "444",
+      "text" : "old minutes"
+    },
+    "steps" : [
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# New\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "# New",
+        "mode" : "444",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  },
+  {
+    "file" : "r.minutes.md",
+    "name" : "minutes-through-link",
+    "setup" : {
+      "link_to" : "elsewhere.md",
+      "text" : "linked\n"
+    },
+    "steps" : [
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# New\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "# New",
+        "mode" : "755",
+        "model" : "m",
+        "names" : [
+          "elsewhere.md",
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  },
+  {
+    "file" : "r.minutes.md",
+    "name" : "minutes-is-a-folder",
+    "setup" : {
+      "directory" : true
+    },
+    "steps" : [
+      {
+        "at" : "41c87d04c0000000",
+        "content" : null,
+        "error" : {
+          "code" : 512,
+          "domain" : "NSCocoaErrorDomain",
+          "localizedDescription" : "The file “r.minutes.md” couldn’t be saved in the folder “minutes-is-a-folder”.",
+          "shown" : "The file “r.minutes.md” couldn’t be saved in the folder “minutes-is-a-folder”.",
+          "type" : "NSError"
+        },
+        "is_link" : false,
+        "markdown" : "# New",
+        "mode" : "755",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  },
+  {
+    "file" : "missing/r.minutes.md",
+    "name" : "minutes-no-folder",
+    "steps" : [
+      {
+        "at" : "41c87d04c0000000",
+        "content" : null,
+        "error" : {
+          "code" : 4,
+          "domain" : "NSCocoaErrorDomain",
+          "localizedDescription" : "The folder “r.minutes.md” doesn’t exist.",
+          "shown" : "The folder “r.minutes.md” doesn’t exist.",
+          "type" : "NSError"
+        },
+        "is_link" : false,
+        "markdown" : "# New",
+        "mode" : null,
+        "model" : "m",
+        "names" : [
+
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  },
+  {
+    "file" : "notes.md",
+    "name" : "append-raw",
+    "steps" : [
+      {
+        "content" : "first",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "names" : [
+          "notes.md"
+        ],
+        "op" : "append",
+        "text" : "first"
+      },
+      {
+        "content" : "first",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "names" : [
+          "notes.md"
+        ],
+        "op" : "append",
+        "text" : ""
+      },
+      {
+        "content" : "first δεύτερο\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "names" : [
+          "notes.md"
+        ],
+        "op" : "append",
+        "text" : " δεύτερο\n"
+      }
+    ]
+  },
+  {
+    "file" : "notes.md",
+    "name" : "append-new-empty",
+    "steps" : [
+      {
+        "content" : "",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "names" : [
+          "notes.md"
+        ],
+        "op" : "append",
+        "text" : ""
+      }
+    ]
+  },
+  {
+    "file" : "r.minutes.md",
+    "name" : "mixed",
+    "steps" : [
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# M\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "# M",
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      },
+      {
+        "answer" : "A",
+        "at" : "41c87d04c0000000",
+        "content" : "# M\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n## Q after minutes\n\n_2027-01-15T08:00:00Z · p · m_\n\nA\n\n---\n\n",
+        "error" : null,
+        "is_link" : false,
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "exchange",
+        "provider" : "p",
+        "question" : "Q after minutes"
+      },
+      {
+        "at" : "41c87d04c0000000",
+        "content" : "# M2\n\n---\n_Generated by untype studio · p · m · 2027-01-15T08:00:00Z_\n",
+        "error" : null,
+        "is_link" : false,
+        "markdown" : "# M2",
+        "mode" : "644",
+        "model" : "m",
+        "names" : [
+          "r.minutes.md"
+        ],
+        "op" : "minutes",
+        "provider" : "p"
+      }
+    ]
+  }
+]

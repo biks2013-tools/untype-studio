@@ -1,0 +1,254 @@
+{
+  "releases": [
+    "{\"tag_name\":\"v0.9.3\",\"html_url\":\"https://github.com/biks2013-tools/untype-studio/releases/tag/v0.9.3\",\"body\":\"## Changes in 0.9.3\\n\\n- One\\n- Two\\n\\n## Install\\n\\nbrew ...\",\"draft\":false,\"prerelease\":false,\"assets\":[{\"name\":\"untype-studio-0.9.3.zip\",\"browser_download_url\":\"https://github.com/biks2013-tools/untype-studio/releases/download/v0.9.3/untype-studio-0.9.3.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://github.com/biks2013-tools/untype-studio/releases/download/v0.9.3/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"draft\":true,\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"prerelease\":true,\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"draft\":1,\"prerelease\":\"true\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"draft\":0,\"prerelease\":null,\"html_url\":\"https://example.com/r\",\"body\":5,\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"not a url with spaces\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a b.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"relative/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\"},{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/second.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/first.zip\"},{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/second.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[\"x\",{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":{}}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\"}",
+    "{\"tag_name\":\"v01.002.0003\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.2.3.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"vv1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+    "{\"tag_name\":\"v1.0-beta\",\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+    "{\"tag_name\":5,\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+    "{\"tag_name\":\"v2\",\"html_url\":\"https://example.com/r?q=1#f\",\"body\":\"\",\"assets\":[{\"name\":\"untype-studio-2.zip\",\"browser_download_url\":\"https://example.com/dir/\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\",\"size\":1},{\"name\":5}]}",
+    "{\"tag_name\":\"v1.0\\n\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/b.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v3.٤\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-3.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v99999999999999999999.1\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+    "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/Συνάντηση\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a%20b.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"HTTPS://EXAMPLE.com:443/SHA256SUMS\"}]}",
+    "[]",
+    "not json",
+    "",
+    "null"
+  ],
+  "notes": [
+    "",
+    "Just text, no heading.",
+    "  \n leading and trailing space \n\n",
+    "## Changes in 0.9.3\n\n- One\n- Two\n\n## Install\n\nbrew install",
+    "Intro\n\n## Changes in 0.9.3\n- One\n",
+    "## Changes in 0.9.3",
+    "## Changes in \n- empty version\n## Next\nmore",
+    "## Changes in0.9.3\n- no space\n## Next",
+    " ## Changes in 0.9.3\n- indented heading\n## Next",
+    "## changes in 0.9.3\n- lower case\n## Next",
+    "## Changes in 0.9.3\r\n\r\n- CRLF one\r\n- CRLF two\r\n\r\n## Install\r\n\r\nbrew",
+    "## Changes in 0.9.3\r- CR only\r## Install\rbrew",
+    "## Changes in 0.9.3 - line separator ## Install brew",
+    "## Changes in 0.9.3- NEL## Install",
+    "## Changes in 0.9.3\n- a\n### Sub heading\n- b\n## Install\nx",
+    "## Changes in 0.9.3\n- a\n##No space heading\n- b\n## \n- c",
+    "## Changes in 0.9.2\n- old\n## Changes in 0.9.3\n- new\n## End",
+    "text ## Changes in 0.9.3\n- inline heading is not one\n",
+    "## Changes in 0.9.3 🎉 emoji and Ελληνικά\n- unicode ✓\n## Τέλος\nx",
+    "## Changes in 0.9.3\n\n\n",
+    "## Install\nfirst\n## Changes in 1\nsecond\n",
+    "Intro\r\n## Changes in 2\r\n- a\r\n## Next\r\nb",
+    "## Changes in 2\u000b- vt\n## N",
+    "## Changes in 2\f- ff\n## N",
+    "## Changes in 2\n- a\r\n\r\n## CRLF heading\r\nx",
+    "x\r## Changes in 2\n- after CR\n## N",
+    "## Changes in 2 - ps ## N",
+    "## Changes in 2\n- é combining\n#́# not a heading\n## N",
+    "## Changes in \r",
+    "## Changes in 2\r\n- a\r## CR heading\r\n## N",
+    "## Changes in 2\n- a\n ## after LS\n## N",
+    "## Changes in 2\n- a## after NEL\n## N",
+    "## Changes in 2\n- only ascii\n## N"
+  ],
+  "policy": [
+    {
+      "now": 1790000000,
+      "current": "0.9.2",
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "last_check": 1789978400,
+      "current": "0.9.3",
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "last_check": 1789978401,
+      "current": "0.9.4",
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "last_check": 1789978399.5,
+      "current": "0.9",
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "last_check": 1790000001,
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "current": "0.9.2",
+      "release": 0,
+      "busy": true
+    },
+    {
+      "now": 1790000000,
+      "current": "0.9.2",
+      "release": 0,
+      "skipped": "0.9.3"
+    },
+    {
+      "now": 1790000000,
+      "current": "0.9.2",
+      "release": 0,
+      "offered": "0.9.3"
+    },
+    {
+      "now": 1790000000,
+      "current": "0.9.2",
+      "release": 0,
+      "skipped": "v0.9.3",
+      "offered": "0.9.2"
+    },
+    {
+      "now": 1790000000,
+      "current": "not a version",
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "current": "v0.9.2.9",
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "current": "0.10",
+      "release": 0
+    },
+    {
+      "now": 1790000000,
+      "current": "1.0.0",
+      "release": 1
+    },
+    {
+      "now": 1790000000,
+      "current": "1",
+      "release": 1
+    },
+    {
+      "now": 1790000000,
+      "current": "0.99",
+      "release": 1,
+      "skipped": "1.0.0"
+    },
+    {
+      "now": 1790000000,
+      "current": "1.2.2",
+      "release": 17,
+      "skipped": "01.002.0003"
+    },
+    {
+      "now": 1790000000,
+      "current": "1.2.2",
+      "release": 17,
+      "skipped": "1.2.3"
+    }
+  ],
+  "swap_scripts": [
+    {
+      "pid": 4242,
+      "new": "/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/unpacked/untype studio.app",
+      "installed": "/Applications/untype studio.app",
+      "backup": "/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/previous.app",
+      "log": "/Users/someone/Library/Logs/untype-studio/update.log"
+    },
+    {
+      "pid": 1,
+      "new": "/tmp/it's new/a.app",
+      "installed": "/Applications/O'Brien's 'apps'/untype studio.app",
+      "backup": "/tmp/b''.app",
+      "log": "/tmp/l o g/'"
+    },
+    {
+      "pid": 0,
+      "new": "/a/Εφαρμογή.app",
+      "installed": "/a/$HOME `x` \"q\" \\ n.app",
+      "backup": "/a/b.app/",
+      "log": "/a/log with 'quote'.txt"
+    },
+    {
+      "pid": -7,
+      "new": "/a/../b/./c.app",
+      "installed": "/a//b.app",
+      "backup": "/",
+      "log": "/a/log"
+    }
+  ],
+  "sha256": [
+    {
+      "text": ""
+    },
+    {
+      "text": "abc"
+    },
+    {
+      "text": "The quick brown fox jumps over the lazy dog"
+    },
+    {
+      "text": "0123456789abcdef",
+      "repeat": 65536
+    },
+    {
+      "text": "0123456789abcdef",
+      "repeat": 65537
+    },
+    {
+      "text": "Γειά",
+      "repeat": 300000
+    }
+  ],
+  "verify": [
+    {
+      "app": "/System/Applications/Calculator.app",
+      "requirement": "anchor apple"
+    },
+    {
+      "app": "/System/Applications/Calculator.app",
+      "requirement": "identifier \"com.apple.calculator\" and anchor apple"
+    },
+    {
+      "app": "/System/Applications/Calculator.app",
+      "requirement": "identifier \"com.example.other\""
+    },
+    {
+      "app": "/System/Applications/Calculator.app",
+      "requirement": "anchor apple generic and certificate leaf[subject.OU] = \"ABCDE12345\""
+    },
+    {
+      "app": "/nonexistent/Nothing.app",
+      "requirement": "anchor apple"
+    },
+    {
+      "app": "/usr/bin/true",
+      "requirement": "anchor apple"
+    },
+    {
+      "app": "/etc/hosts",
+      "requirement": "anchor apple"
+    },
+    {
+      "app": "/private/tmp",
+      "requirement": "anchor apple"
+    }
+  ]
+}

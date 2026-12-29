@@ -1,0 +1,5526 @@
+{
+  "results": [
+    {
+      "duration": "400a666666666666",
+      "peaks": [
+        "3eff9d38",
+        "3efffc9e",
+        "3efff8a6",
+        "3effd1a2",
+        "3eff7122",
+        "3efe9faa",
+        "3efff850",
+        "3effd1f8",
+        "3effdf04",
+        "3effdc1a",
+        "3effe096",
+        "3efff57a",
+        "3effe514",
+        "3efea3ae",
+        "3effed5c",
+        "3efe1362",
+        "3efff2c0",
+        "3eff8efe",
+        "3efed34c",
+        "3effc214",
+        "3effa014",
+        "3effddfe",
+        "3efff088",
+        "3effcfaa",
+        "3eff8a9e",
+        "3effd2fe",
+        "3effc466",
+        "3eff9d08",
+        "3effdde2",
+        "3eff82c2",
+        "3eff923a",
+        "3effc9b6",
+        "3efffa40",
+        "3efffc54",
+        "3eff5362",
+        "3effe270",
+        "3eff8a74",
+        "3effcb78",
+        "3efefa74",
+        "3eff99ac",
+        "3efff5c8",
+        "3effc8b6",
+        "3efffb86",
+        "3effe51a",
+        "3efff40a",
+        "3efff260",
+        "3eff930a",
+        "3effdcf2",
+        "3efffea6",
+        "3efee69e"
+      ]
+    },
+    {
+      "duration": "4014000000000000",
+      "peaks": [
+        "3f1992fc",
+        "3f1988ec",
+        "3f198a9e",
+        "3f199460",
+        "3f19976a",
+        "3f199970",
+        "3f1993c8",
+        "3f198470",
+        "3f1997aa",
+        "3f199544",
+        "3f199552",
+        "3f198f1e",
+        "3f198ac4",
+        "3f198b1a",
+        "3f198b0e",
+        "3f199976",
+        "3efffc54",
+        "3effe270",
+        "3effcb78",
+        "3efff5c8",
+        "3efffb86",
+        "3efff40a",
+        "3efff260",
+        "3efffea6",
+        "3efee69e",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "duration": "4024000000000000",
+      "peaks": [
+        "3f056064",
+        "3f00dce7",
+        "3f00c282",
+        "3f00738c",
+        "3f0087ed",
+        "3f00d280",
+        "3f009565",
+        "3f005fd5",
+        "3f008cf1",
+        "3f00e96e",
+        "3f0077e1",
+        "3f00c8fd",
+        "0",
+        "0",
+        "0",
+        "3eff7fa2",
+        "3f012bf6",
+        "3f006adc",
+        "3f0096f0",
+        "3f00724a",
+        "3f00ceab",
+        "3f0069c0",
+        "3f005fc0",
+        "3f007c8a",
+        "3f009051",
+        "3f00bbdd",
+        "3f00a8b0",
+        "3f012df4",
+        "0",
+        "0",
+        "0",
+        "39b0bfe9",
+        "3f00fb8c",
+        "3f00ac07",
+        "3f00f25d",
+        "3f00b414",
+        "3f009eda",
+        "3f00cb68",
+        "3f009273",
+        "3f00c781"
+      ]
+    },
+    {
+      "error": "The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 2003334207.)",
+      "type": "NSError"
+    },
+    {
+      "duration": "0",
+      "peaks": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "duration": "4000000000000000",
+      "peaks": [
+        "3ecccc00"
+      ]
+    },
+    {
+      "tracks": {
+        "microphone": {
+          "duration": "4028000000000000",
+          "peaks": [
+            "3eb2b000",
+            "3eb2e400",
+            "3eb29800",
+            "3e199800",
+            "3e199000",
+            "3e194000",
+            "3e199800",
+            "3e199000",
+            "3e192000",
+            "3e199800",
+            "3e199800",
+            "3e196800",
+            "3e199800",
+            "3e199000",
+            "3e195000",
+            "3e196800",
+            "3eb29c00",
+            "3eb1d400",
+            "3eb27000",
+            "3eb21800",
+            "3e197800",
+            "3e198800",
+            "3e198800",
+            "3e194800",
+            "3e199800",
+            "3e198000",
+            "3e192800",
+            "3e198800",
+            "3e199800",
+            "3e199800",
+            "3e198000",
+            "3e199000",
+            "3e198000",
+            "3eb2f800",
+            "3eb2ac00",
+            "3eb00800",
+            "3e4cd000",
+            "3e198800",
+            "3e195000",
+            "3e199800",
+            "3e198000",
+            "3e198800",
+            "3e198000",
+            "3e199800",
+            "3e197000",
+            "3e197800",
+            "3e199000",
+            "3e197800",
+            "3e198800",
+            "3eb0ac00",
+            "3eacc400",
+            "3eb1d000",
+            "3eb20000",
+            "3e198800",
+            "3e198000",
+            "3e198800",
+            "3e186000",
+            "3e195000",
+            "3e198800",
+            "3e198800",
+            "3e199000",
+            "3e199800",
+            "3e197800",
+            "3e198800"
+          ]
+        },
+        "system": {
+          "duration": "4028000000000000",
+          "peaks": [
+            "3e999800",
+            "3e999400",
+            "3e995800",
+            "3e999400",
+            "3e999400",
+            "3e999800",
+            "3e998400",
+            "3e999000",
+            "3e998400",
+            "3e999800",
+            "3e999800",
+            "3e995800",
+            "3e999800",
+            "3e998000",
+            "3e982000",
+            "3e999000",
+            "3e997000",
+            "3e995800",
+            "3e999800",
+            "3e999800",
+            "3e998c00",
+            "3e998c00",
+            "3e998800",
+            "3e999800",
+            "3e998000",
+            "3e998400",
+            "3e998800",
+            "3e999800",
+            "3e999800",
+            "3e976c00",
+            "3e997c00",
+            "3e998c00",
+            "3e98dc00",
+            "3e999400",
+            "3e996c00",
+            "3e995800",
+            "3e999800",
+            "3e998800",
+            "3e997000",
+            "3e999400",
+            "3e998c00",
+            "3e998000",
+            "3e999800",
+            "3e998c00",
+            "3e98fc00",
+            "3e999000",
+            "3e997800",
+            "3e998c00",
+            "3e998800",
+            "3e998c00",
+            "3e998c00",
+            "3e999400",
+            "3e998800",
+            "3e997c00",
+            "3e997c00",
+            "3e998800",
+            "3e761800",
+            "3e998800",
+            "3e998800",
+            "3e994c00",
+            "3e999800",
+            "3e999400",
+            "3e998400",
+            "3e999400"
+          ]
+        }
+      }
+    },
+    {
+      "tracks": {
+        "mixed": {
+          "duration": "4010000000000000",
+          "peaks": [
+            "3e999400",
+            "3e999400",
+            "3e998c00",
+            "3e999800",
+            "3e999800",
+            "3e998c00",
+            "3e999800",
+            "3e997c00",
+            "3e999400",
+            "3e999400",
+            "3e999000",
+            "3e999800",
+            "3e998800",
+            "3e999800",
+            "3e999800",
+            "3e997c00",
+            "3e999800",
+            "3e999000",
+            "3e999800",
+            "3e999800",
+            "3e999000",
+            "3e999400",
+            "3e999800",
+            "3e999400",
+            "3e999800",
+            "3e998c00",
+            "3e998800",
+            "3e998800",
+            "3e999800",
+            "3e998c00",
+            "3e997000",
+            "3e999000",
+            "3e999400"
+          ]
+        }
+      }
+    },
+    {
+      "envelope": {
+        "count": 4999,
+        "probe": [
+          "3da8c4da",
+          "0",
+          "0",
+          "3dadf665",
+          "3d8dde93",
+          "3db24aae",
+          "3d9a11dc",
+          "3d9f352f",
+          "0",
+          "0",
+          "3db49140",
+          "3db17135",
+          "3dbc1297",
+          "3da5e5af",
+          "3dbae08c",
+          "0",
+          "0",
+          "3d98dd0f",
+          "3dc26fb4",
+          "3d9f4d49",
+          "3db7fe44",
+          "3dd89fd1",
+          "0",
+          "0",
+          "0",
+          "3da25a21",
+          "3dc7aaa7",
+          "3d93a09e",
+          "3e2663d7",
+          "3e18691c",
+          "3e1e8614",
+          "3e19e7c6",
+          "3e1ce75d",
+          "3e43b846",
+          "3df543a3",
+          "3d9d8843",
+          "3da67331",
+          "0",
+          "0",
+          "3db5a60e",
+          "3da10bdc",
+          "3dbafba2",
+          "3dc87344",
+          "3dba2926",
+          "0",
+          "0",
+          "3dcf54a3",
+          "3dad1de9",
+          "3dcb59fc",
+          "3dc5d08a",
+          "3db62180",
+          "0",
+          "0",
+          "3dcb8229",
+          "3db83178",
+          "3db836ed",
+          "3db2d41c",
+          "3dcc228b",
+          "0",
+          "0",
+          "0",
+          "3db814e9",
+          "3d997d9a",
+          "3dc1f70e",
+          "3db85129"
+        ],
+        "sha256": "9f39ac7e3b97ae930eb94a45c02614c00188b5d946f00b34574c26df927fa632"
+      }
+    },
+    {
+      "envelope": {
+        "count": 1499,
+        "probe": [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3e0736a8",
+          "3e334e98",
+          "3e40ac98",
+          "3e1dd5dd",
+          "3e3662ff",
+          "3e3f1797",
+          "3e4ab3cb",
+          "3e3d8335",
+          "3e322af7",
+          "3e7666e6",
+          "3e101cbe",
+          "3e3aeed1",
+          "3e2dfd93",
+          "3e48920d",
+          "3e2219d7",
+          "3e33c1d7",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3e4043b8",
+          "3e2e09d5",
+          "3e4e8653",
+          "3e1e8eaf",
+          "3e4c2561",
+          "3e147d56",
+          "3e1aad9f",
+          "3e358be6",
+          "3e2947d0",
+          "3e472ad1",
+          "3e4865a6",
+          "3e300baf",
+          "3e3fcf24",
+          "3e20fc3d",
+          "3e258596",
+          "3e369410",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "3e467b96",
+          "3e40725e",
+          "3e38d686",
+          "3e39a43f",
+          "3e408276",
+          "3e379043",
+          "3e1dcf96",
+          "3e342e2d"
+        ],
+        "sha256": "fabe244a2d0fdf6d5da1543aee3be256210da2575f0c60e2692860f2f4c4e7c9"
+      }
+    },
+    {
+      "envelope": {
+        "count": 1499,
+        "probe": [
+          "3eb42a80",
+          "3ecbe4eb",
+          "3ebb2837",
+          "3eaf7e4e",
+          "3eab3240",
+          "3ebb8d3d",
+          "3eb491a3",
+          "3eb281b8",
+          "3eabcc85",
+          "3ebbd892",
+          "3eb93bf8",
+          "3eb71711",
+          "3eb9d2c3",
+          "3ec6d9cf",
+          "3eb2bbc0",
+          "3ebe0163",
+          "3eb723e3",
+          "3eb767aa",
+          "3eb959ee",
+          "3e9e9b56",
+          "3eb9c0c5",
+          "3ea22325",
+          "3ebc8a70",
+          "3ec32252",
+          "3ea6c1f0",
+          "3eb46111",
+          "3eadea73",
+          "3eadc57c",
+          "3eb67d00",
+          "3ebc3361",
+          "3ea91950",
+          "3eb478a8",
+          "3ea13d46",
+          "3eb4108b",
+          "3ec22131",
+          "3eb094b7",
+          "3ec28b17",
+          "3ebf4c4b",
+          "3eb18613",
+          "3eb6048f",
+          "3eba9372",
+          "3eae81dd",
+          "3eb818e2",
+          "3e982ea1",
+          "3ea32741",
+          "3ebe87ea",
+          "3eae2f2f",
+          "3e9bb711",
+          "3eb760a4",
+          "3ebf99cf",
+          "3e9d5c16",
+          "3ea31c8f",
+          "3e9b45f6",
+          "3ea81bfa",
+          "3ea6b29c",
+          "3eadb614",
+          "3eb5695f",
+          "3eb5842e",
+          "3ebc6e87",
+          "3ea21651",
+          "3eb023b0",
+          "3ec72ecd",
+          "3eb9cec2",
+          "3ec15686",
+          "3eb0bf07",
+          "3ea6a9cb"
+        ],
+        "sha256": "1a49b6e2e19a14e07302273ee1ea4bb90822a64b7c2c1dc05c1d5da9e38e3955"
+      }
+    },
+    {
+      "error": "The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 2003334207.)",
+      "type": "NSError"
+    },
+    {
+      "lag": "3fb1eb851eb851ec"
+    },
+    {
+      "lag": null
+    },
+    {
+      "lag": null
+    },
+    {
+      "progress": [
+        "3fc9191919191919",
+        "3fe29f6c3905d29f",
+        "3fe2d2d2d2d2d2d3",
+        "3fef8c5925f2bf8c",
+        "3ff0000000000000"
+      ],
+      "sourceDuration": "400a666666666666"
+    },
+    {
+      "progress": [
+        "3fefb3f65f17ec9e",
+        "3ff0000000000000"
+      ],
+      "sourceDuration": "4000000000000000"
+    },
+    {
+      "progress": [
+        "3fe249080a17ede9",
+        "3ff0000000000000"
+      ],
+      "sourceDuration": "4000aaaaaaaaaaab"
+    },
+    {
+      "progress": [
+        "3fc0000000000000",
+        "3fe4624dd2f1a9fc",
+        "3ff0000000000000"
+      ],
+      "sourceDuration": "4024000000000000"
+    },
+    {
+      "progress": [
+        "3fefa6a1fa6a1fa7",
+        "3ff0000000000000"
+      ],
+      "sourceDuration": "400a666666666666"
+    },
+    {
+      "progress": [
+        "40df000000000000",
+        "40df400000000000"
+      ],
+      "sourceDuration": "400a666666666666"
+    },
+    {
+      "progress": [],
+      "sourceDuration": "400a666666666666"
+    },
+    {
+      "error": "Could not read missing.wav: The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 2003334207.)",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "progress": [
+        "400a1cac083126e9",
+        "400a666666666666",
+        "4015333333333333",
+        "402120c49ba5e354",
+        "4021333333333333",
+        "402299999999999a",
+        "402499999999999a"
+      ]
+    },
+    {
+      "progress": [
+        "3ff5d867c3ece2a5",
+        "4000aaaaaaaaaaab",
+        "4004000000000000",
+        "400eec33e1f67152",
+        "4014ec33e1f67152",
+        "4017333333333333"
+      ]
+    },
+    {
+      "progress": [
+        "4010624dd2f1a9fc",
+        "4020624dd2f1a9fc",
+        "4024000000000000",
+        "402a872b020c49ba",
+        "402a99999999999a"
+      ]
+    },
+    {
+      "error": "Could not read missing.wav: The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 2003334207.)",
+      "type": "UntypeStudioKit.RecordingJoinError"
+    },
+    {
+      "lag": "3fb1eb851eb851ec",
+      "progress": [
+        "3f95d867c3ece2a5",
+        "3fa5d867c3ece2a5",
+        "3fb0624dd2f1a9fc",
+        "3fb5d867c3ece2a5",
+        "3fbb4e81b4e81b4f",
+        "3fc0624dd2f1a9fc",
+        "3fc31d5acb6f4651",
+        "3fc5d867c3ece2a5",
+        "3fc89374bc6a7efa",
+        "3fcb4e81b4e81b4f",
+        "3fce098ead65b7a3",
+        "3fd0624dd2f1a9fc",
+        "3fd1bfd44f307826",
+        "3fd31d5acb6f4651",
+        "3fd47ae147ae147b",
+        "3fd5d867c3ece2a5",
+        "3fd735ee402bb0d0",
+        "3fd89374bc6a7efa",
+        "3fd9f0fb38a94d24",
+        "3fdb4e81b4e81b4f",
+        "3fdcac083126e979",
+        "3fde098ead65b7a3",
+        "3fdf671529a485cd",
+        "3fe0000000000000",
+        "3fe0aec33e1f6715",
+        "3fe15d867c3ece2a",
+        "3fe20c49ba5e353f",
+        "3fe2bb0cf87d9c55",
+        "3fe369d0369d036a",
+        "3fe4189374bc6a7f",
+        "3fe4c756b2dbd194",
+        "3fe57619f0fb38a9",
+        "3fe624dd2f1a9fbe",
+        "3fe6d3a06d3a06d4",
+        "3fe78263ab596de9",
+        "3fe83126e978d4fe",
+        "3fe8dfea27983c13",
+        "3fe98ead65b7a328",
+        "3fea3d70a3d70a3d",
+        "3feaec33e1f67153",
+        "3feb9af72015d868",
+        "3fec49ba5e353f7d",
+        "3fecf87d9c54a692",
+        "3feda740da740da7",
+        "3fee5604189374bc",
+        "3fef04c756b2dbd2",
+        "3fefb38a94d242e7",
+        "3ff0000000000000"
+      ]
+    },
+    {
+      "lag": "3fa999999999999a",
+      "progress": [
+        "3f95d867c3ece2a5",
+        "3fa5d867c3ece2a5",
+        "3fb0624dd2f1a9fc",
+        "3fb5d867c3ece2a5",
+        "3fbb4e81b4e81b4f",
+        "3fc0624dd2f1a9fc",
+        "3fc31d5acb6f4651",
+        "3fc5d867c3ece2a5",
+        "3fc89374bc6a7efa",
+        "3fcb4e81b4e81b4f",
+        "3fce098ead65b7a3",
+        "3fd0624dd2f1a9fc",
+        "3fd1bfd44f307826",
+        "3fd31d5acb6f4651",
+        "3fd47ae147ae147b",
+        "3fd5d867c3ece2a5",
+        "3fd735ee402bb0d0",
+        "3fd89374bc6a7efa",
+        "3fd9f0fb38a94d24",
+        "3fdb4e81b4e81b4f",
+        "3fdcac083126e979",
+        "3fde098ead65b7a3",
+        "3fdf671529a485cd",
+        "3fe0000000000000",
+        "3fe0aec33e1f6715",
+        "3fe15d867c3ece2a",
+        "3fe20c49ba5e353f",
+        "3fe2bb0cf87d9c55",
+        "3fe369d0369d036a",
+        "3fe4189374bc6a7f",
+        "3fe4c756b2dbd194",
+        "3fe57619f0fb38a9",
+        "3fe624dd2f1a9fbe",
+        "3fe6d3a06d3a06d4",
+        "3fe78263ab596de9",
+        "3fe83126e978d4fe",
+        "3fe8dfea27983c13",
+        "3fe98ead65b7a328",
+        "3fea3d70a3d70a3d",
+        "3feaec33e1f67153",
+        "3feb9af72015d868",
+        "3fec49ba5e353f7d",
+        "3fecf87d9c54a692",
+        "3feda740da740da7",
+        "3fee5604189374bc",
+        "3fef04c756b2dbd2",
+        "3fefb38a94d242e7",
+        "3ff0000000000000"
+      ]
+    },
+    {
+      "lag": "0",
+      "progress": [
+        "3f95d867c3ece2a5",
+        "3fa5d867c3ece2a5",
+        "3fb0624dd2f1a9fc",
+        "3fb5d867c3ece2a5",
+        "3fbb4e81b4e81b4f",
+        "3fc0624dd2f1a9fc",
+        "3fc31d5acb6f4651",
+        "3fc5d867c3ece2a5",
+        "3fc89374bc6a7efa",
+        "3fcb4e81b4e81b4f",
+        "3fce098ead65b7a3",
+        "3fd0624dd2f1a9fc",
+        "3fd1bfd44f307826",
+        "3fd31d5acb6f4651",
+        "3fd47ae147ae147b",
+        "3fd5d867c3ece2a5",
+        "3fd735ee402bb0d0",
+        "3fd89374bc6a7efa",
+        "3fd9f0fb38a94d24",
+        "3fdb4e81b4e81b4f",
+        "3fdcac083126e979",
+        "3fde098ead65b7a3",
+        "3fdf671529a485cd",
+        "3fe0000000000000",
+        "3fe0aec33e1f6715",
+        "3fe15d867c3ece2a",
+        "3fe20c49ba5e353f",
+        "3fe2bb0cf87d9c55",
+        "3fe369d0369d036a",
+        "3fe4189374bc6a7f",
+        "3fe4c756b2dbd194",
+        "3fe57619f0fb38a9",
+        "3fe624dd2f1a9fbe",
+        "3fe6d3a06d3a06d4",
+        "3fe78263ab596de9",
+        "3fe83126e978d4fe",
+        "3fe8dfea27983c13",
+        "3fe98ead65b7a328",
+        "3fea3d70a3d70a3d",
+        "3feaec33e1f67153",
+        "3feb9af72015d868",
+        "3fec49ba5e353f7d",
+        "3fecf87d9c54a692",
+        "3feda740da740da7",
+        "3fee5604189374bc",
+        "3fef04c756b2dbd2",
+        "3fefb38a94d242e7",
+        "3ff0000000000000"
+      ]
+    },
+    {
+      "error": "The microphone and system tracks have different sample rates.",
+      "type": "UntypeStudioKit.EchoCleanerError"
+    },
+    {
+      "droppedLines": 4,
+      "echoDelay": null,
+      "folder": "<root>/split/session-cut-silenced-<now 1>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3fbc9c9c9c9c9c9c",
+        "3fd5cd5aaa89c529",
+        "3fd9090909090908",
+        "3fde666666666666",
+        "3fe2c6c6c6c6c6c7",
+        "3fea19e0887815c8",
+        "3febb7b7b7b7b7b7",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "400c000000000000",
+      "silencedSeconds": {
+        "microphone": "3ff0000000000000",
+        "system": "4000000000000000"
+      }
+    },
+    {
+      "droppedLines": 3,
+      "echoDelay": "3fb1eb851eb851ec",
+      "folder": "<root>/split/session-cut-clean-<now 2>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3f8e955e124ba3b3",
+        "3f9e955e124ba3b3",
+        "3fa6f0068db8bac7",
+        "3fae955e124ba3b3",
+        "3fb31d5acb6f4651",
+        "3fb6f0068db8bac7",
+        "3fbac2b250022f3e",
+        "3fbe955e124ba3b3",
+        "3fc13404ea4a8c15",
+        "3fc31d5acb6f4651",
+        "3fc506b0ac94008b",
+        "3fc6f0068db8bac7",
+        "3fc8d95c6edd7502",
+        "3fcac2b250022f3e",
+        "3fccac083126e978",
+        "3fce955e124ba3b3",
+        "3fd03f59f9b82ef8",
+        "3fd13404ea4a8c15",
+        "3fd228afdadce932",
+        "3fd31d5acb6f4651",
+        "3fd41205bc01a36e",
+        "3fd506b0ac94008b",
+        "3fd5fb5b9d265da9",
+        "3fd6666666666666",
+        "3fd75b1156f8c383",
+        "3fd84fbc478b20a1",
+        "3fd94467381d7dbe",
+        "3fda391228afdadd",
+        "3fdb2dbd194237fa",
+        "3fdc226809d49518",
+        "3fdd1712fa66f235",
+        "3fde0bbdeaf94f52",
+        "3fdf0068db8bac70",
+        "3fdff513cc1e098f",
+        "3fe074df5e583356",
+        "3fe0ef34d6a161e5",
+        "3fe1698a4eea9073",
+        "3fe1e3dfc733bf02",
+        "3fe25e353f7ced91",
+        "3fe2d88ab7c61c20",
+        "3fe352e0300f4aaf",
+        "3fe3cd35a858793e",
+        "3fe4478b20a1a7cc",
+        "3fe4c1e098ead65b",
+        "3fe53c36113404ea",
+        "3fe5b68b897d3379",
+        "3fe630e101c66208",
+        "3fe6666666666666",
+        "3fe7999999999999",
+        "3fe93d07c84b5dcc",
+        "3fea666666666666",
+        "3feb999999999999",
+        "3fed3d07c84b5dcc",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "4000000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": "3fb1eb851eb851ec",
+      "folder": "<root>/split/session-clean-<now 3>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3f8e955e124ba3b3",
+        "3f9e955e124ba3b3",
+        "3fa6f0068db8bac7",
+        "3fae955e124ba3b3",
+        "3fb31d5acb6f4651",
+        "3fb6f0068db8bac7",
+        "3fbac2b250022f3e",
+        "3fbe955e124ba3b3",
+        "3fc13404ea4a8c15",
+        "3fc31d5acb6f4651",
+        "3fc506b0ac94008b",
+        "3fc6f0068db8bac7",
+        "3fc8d95c6edd7502",
+        "3fcac2b250022f3e",
+        "3fccac083126e978",
+        "3fce955e124ba3b3",
+        "3fd03f59f9b82ef8",
+        "3fd13404ea4a8c15",
+        "3fd228afdadce932",
+        "3fd31d5acb6f4651",
+        "3fd41205bc01a36e",
+        "3fd506b0ac94008b",
+        "3fd5fb5b9d265da9",
+        "3fd6666666666666",
+        "3fd75b1156f8c383",
+        "3fd84fbc478b20a1",
+        "3fd94467381d7dbe",
+        "3fda391228afdadd",
+        "3fdb2dbd194237fa",
+        "3fdc226809d49518",
+        "3fdd1712fa66f235",
+        "3fde0bbdeaf94f52",
+        "3fdf0068db8bac70",
+        "3fdff513cc1e098f",
+        "3fe074df5e583356",
+        "3fe0ef34d6a161e5",
+        "3fe1698a4eea9073",
+        "3fe1e3dfc733bf02",
+        "3fe25e353f7ced91",
+        "3fe2d88ab7c61c20",
+        "3fe352e0300f4aaf",
+        "3fe3cd35a858793e",
+        "3fe4478b20a1a7cc",
+        "3fe4c1e098ead65b",
+        "3fe53c36113404ea",
+        "3fe5b68b897d3379",
+        "3fe630e101c66208",
+        "3fe6666666666666",
+        "3fe7c3ece2a53490",
+        "3fe921735ee402bb",
+        "3fea666666666666",
+        "3febc3ece2a53490",
+        "3fed21735ee402ba",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "0",
+      "silencedSeconds": {}
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": null,
+      "folder": "<root>/split/session-cut-system-<now 4>",
+      "isExtract": false,
+      "onlyRole": "system",
+      "progress": [
+        "3fb61bed61bed61c",
+        "3fdc2abf52081e16",
+        "3fe96741a5d04352",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "3ff0000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": null,
+      "folder": "<root>/split/given",
+      "isExtract": true,
+      "onlyRole": null,
+      "progress": [
+        "3fc6a3c3f998688f",
+        "3fd6a3c3f998688f",
+        "3fde666666666666",
+        "3fe4dc2431994d57",
+        "3fea85152fff677a",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "3ff0000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "error": "Add a cut or a silence, or choose to remove the echo.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": null,
+      "folder": "<root>/split/session-cut-<now 6>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3fc6a3c3f998688f",
+        "3fd094f2094f2094",
+        "3fdbe6d4061b54dd",
+        "3fde666666666666",
+        "3fe4dc2431994d57",
+        "3fe77dac37dac37d",
+        "3fed269d3640dda1",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "3ff0000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": null,
+      "folder": "<root>/split/session-silenced-<now 7>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3fc4c0c8fa210a83",
+        "3fd4c0c8fa210a83",
+        "3fde666666666666",
+        "3fe4636571bb75d3",
+        "3fe99397b043b874",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "0",
+      "silencedSeconds": {
+        "system": "4028000000000000"
+      }
+    },
+    {
+      "droppedLines": 2,
+      "echoDelay": null,
+      "folder": "<root>/split/session-cut-<now 1>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3fb851eb851eb852",
+        "3fd28826aa8eb463",
+        "3fde666666666666",
+        "3fe23d70a3d70a3d",
+        "3fe87746887a8d64",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "4000000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "error": "This recording has no separate mixed track.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": "3fb1eb851eb851ec",
+      "folder": "<root>/split/session-cut-mic-clean-<now 9>",
+      "isExtract": false,
+      "onlyRole": "microphone",
+      "progress": [
+        "3f8e955e124ba3b3",
+        "3f9e955e124ba3b3",
+        "3fa6f0068db8bac7",
+        "3fae955e124ba3b3",
+        "3fb31d5acb6f4651",
+        "3fb6f0068db8bac7",
+        "3fbac2b250022f3e",
+        "3fbe955e124ba3b3",
+        "3fc13404ea4a8c15",
+        "3fc31d5acb6f4651",
+        "3fc506b0ac94008b",
+        "3fc6f0068db8bac7",
+        "3fc8d95c6edd7502",
+        "3fcac2b250022f3e",
+        "3fccac083126e978",
+        "3fce955e124ba3b3",
+        "3fd03f59f9b82ef8",
+        "3fd13404ea4a8c15",
+        "3fd228afdadce932",
+        "3fd31d5acb6f4651",
+        "3fd41205bc01a36e",
+        "3fd506b0ac94008b",
+        "3fd5fb5b9d265da9",
+        "3fd6666666666666",
+        "3fd75b1156f8c383",
+        "3fd84fbc478b20a1",
+        "3fd94467381d7dbe",
+        "3fda391228afdadd",
+        "3fdb2dbd194237fa",
+        "3fdc226809d49518",
+        "3fdd1712fa66f235",
+        "3fde0bbdeaf94f52",
+        "3fdf0068db8bac70",
+        "3fdff513cc1e098f",
+        "3fe074df5e583356",
+        "3fe0ef34d6a161e5",
+        "3fe1698a4eea9073",
+        "3fe1e3dfc733bf02",
+        "3fe25e353f7ced91",
+        "3fe2d88ab7c61c20",
+        "3fe352e0300f4aaf",
+        "3fe3cd35a858793e",
+        "3fe4478b20a1a7cc",
+        "3fe4c1e098ead65b",
+        "3fe53c36113404ea",
+        "3fe5b68b897d3379",
+        "3fe630e101c66208",
+        "3fe6666666666666",
+        "3fe72094f2094f20",
+        "3fea1b2ebb4c854e",
+        "3fed15c8848fbb7c",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "3ff0000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "error": "The cut removes the whole recording.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "droppedLines": 1,
+      "echoDelay": null,
+      "folder": "<root>/mixed/rec-cut-<now 1>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3fd4444444444444",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "3ff0000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "error": "Removing echo needs a recording with separate microphone and system tracks.",
+      "type": "UntypeStudioKit.EchoCleanerError"
+    },
+    {
+      "droppedLines": 8,
+      "echoDelay": null,
+      "folder": "<root>/split/session-part-<now 11>",
+      "isExtract": true,
+      "onlyRole": null,
+      "progress": [
+        "3fd8e757928e0c9e",
+        "3fde666666666666",
+        "3feba6defc7a3981",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "401c000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": null,
+      "folder": "<root>/split/session-mic-<now 12>",
+      "isExtract": false,
+      "onlyRole": "microphone",
+      "progress": [
+        "3fd4c0c8fa210a83",
+        "3fe4c0c8fa210a83",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "0",
+      "silencedSeconds": {}
+    },
+    {
+      "droppedLines": 4,
+      "echoDelay": null,
+      "folder": "<root>/split/session-part-system-silenced-<now 13>",
+      "isExtract": true,
+      "onlyRole": "system",
+      "progress": [
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "4021000000000000",
+      "silencedSeconds": {
+        "microphone": "3ff0000000000000",
+        "system": "3ff0000000000000"
+      }
+    },
+    {
+      "error": "Add a cut or a silence, or choose to remove the echo.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "droppedLines": 1,
+      "echoDelay": null,
+      "folder": "<root>/mixed/rec-part-<now 15>",
+      "isExtract": true,
+      "onlyRole": null,
+      "progress": [
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "4000000000000000",
+      "silencedSeconds": {}
+    },
+    {
+      "error": "This recording has no separate microphone track.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "error": "Add a cut or a silence, or choose to remove the echo.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "droppedLines": 0,
+      "echoDelay": "3fb1eb851eb851ec",
+      "folder": "<root>/split/session-clean-<now 18>",
+      "isExtract": false,
+      "onlyRole": null,
+      "progress": [
+        "3f8e955e124ba3b3",
+        "3f9e955e124ba3b3",
+        "3fa6f0068db8bac7",
+        "3fae955e124ba3b3",
+        "3fb31d5acb6f4651",
+        "3fb6f0068db8bac7",
+        "3fbac2b250022f3e",
+        "3fbe955e124ba3b3",
+        "3fc13404ea4a8c15",
+        "3fc31d5acb6f4651",
+        "3fc506b0ac94008b",
+        "3fc6f0068db8bac7",
+        "3fc8d95c6edd7502",
+        "3fcac2b250022f3e",
+        "3fccac083126e978",
+        "3fce955e124ba3b3",
+        "3fd03f59f9b82ef8",
+        "3fd13404ea4a8c15",
+        "3fd228afdadce932",
+        "3fd31d5acb6f4651",
+        "3fd41205bc01a36e",
+        "3fd506b0ac94008b",
+        "3fd5fb5b9d265da9",
+        "3fd6666666666666",
+        "3fd75b1156f8c383",
+        "3fd84fbc478b20a1",
+        "3fd94467381d7dbe",
+        "3fda391228afdadd",
+        "3fdb2dbd194237fa",
+        "3fdc226809d49518",
+        "3fdd1712fa66f235",
+        "3fde0bbdeaf94f52",
+        "3fdf0068db8bac70",
+        "3fdff513cc1e098f",
+        "3fe074df5e583356",
+        "3fe0ef34d6a161e5",
+        "3fe1698a4eea9073",
+        "3fe1e3dfc733bf02",
+        "3fe25e353f7ced91",
+        "3fe2d88ab7c61c20",
+        "3fe352e0300f4aaf",
+        "3fe3cd35a858793e",
+        "3fe4478b20a1a7cc",
+        "3fe4c1e098ead65b",
+        "3fe53c36113404ea",
+        "3fe5b68b897d3379",
+        "3fe630e101c66208",
+        "3fe6666666666666",
+        "3fe7c3ece2a53490",
+        "3fe921735ee402bb",
+        "3fea666666666666",
+        "3febc3ece2a53490",
+        "3fed21735ee402ba",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "recordingStem": "rec",
+      "removedSeconds": "0",
+      "silencedSeconds": {}
+    },
+    {
+      "error": "Removing echo needs a recording with separate microphone and system tracks.",
+      "type": "UntypeStudioKit.EchoCleanerError"
+    },
+    {
+      "error": "Add a cut or a silence, or choose to remove the echo.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "error": "Could not read rec.transcript.jsonl: its lines are not loaded",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "error": "“session” is not inside the library folder.",
+      "type": "UntypeStudioKit.RecordingFileOpsError"
+    },
+    {
+      "error": "The cut removes the whole recording.",
+      "type": "UntypeStudioKit.AudioCutError"
+    },
+    {
+      "droppedLines": 4,
+      "progress": [
+        "3fbb2e6194c7fb2d",
+        "3fd4b649553614e7",
+        "3fdb2e6194c7fb2d",
+        "3fdce147ae147ae1",
+        "3fe1d67009a33cd6",
+        "3fe8cbc881a547e4",
+        "3fec07d4a16e3b07",
+        "3fece147ae147ae1",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "removedSeconds": "400c000000000000",
+      "trashed": [
+        {
+          "extension": "json",
+          "size": 224,
+          "sha256": "57a34101def3dbd1c606d7130cf3e21b0828f617e8f468353c413bf39975e0a6"
+        },
+        {
+          "extension": "orig",
+          "size": 3,
+          "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+        },
+        {
+          "extension": "wav",
+          "size": 388096,
+          "sha256": "0d3c7830181fce7565b42c9c32b2665c8dac5077002fd65c7b40aa0716a7914e"
+        },
+        {
+          "extension": "wav",
+          "size": 388096,
+          "sha256": "cc1a4bdc3fde55c4ed46a83f5a223fc36e0c8cba15ecfc6984a35eca2faee9e2"
+        },
+        {
+          "jsonl": [
+            {
+              "length": 169,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000004",
+                "timestamp": "2027-01-15T08:00:02.500Z",
+                "source": "system",
+                "text": "theirs",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff0000000000000"
+                },
+                "speaker": "spk:1"
+              }
+            },
+            {
+              "length": 159,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000005",
+                "timestamp": "2027-01-15T08:00:06.000Z",
+                "source": "system",
+                "text": "theirs later",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "4004000000000000"
+                }
+              }
+            },
+            {
+              "length": 162,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000006",
+                "timestamp": "2027-01-15T08:00:10.750Z",
+                "source": "system",
+                "text": "theirs at the end",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff0000000000000"
+                }
+              }
+            }
+          ],
+          "size": 493,
+          "endsWithNewline": true
+        },
+        {
+          "jsonl": [
+            {
+              "length": 175,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000001",
+                "timestamp": "2027-01-15T08:00:01.000Z",
+                "source": "microphone",
+                "text": "mine early",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff8000000000000"
+                },
+                "speaker": "1"
+              }
+            },
+            {
+              "length": 169,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000004",
+                "timestamp": "2027-01-15T08:00:02.500Z",
+                "source": "system",
+                "text": "theirs",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff0000000000000"
+                },
+                "speaker": "spk:1"
+              }
+            },
+            {
+              "length": 182,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000002",
+                "timestamp": "2027-01-15T08:00:03.500Z",
+                "source": "microphone",
+                "text": "mine across the cut",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "4000000000000000"
+                },
+                "speaker": "1"
+              }
+            },
+            {
+              "length": 159,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000005",
+                "timestamp": "2027-01-15T08:00:06.000Z",
+                "source": "system",
+                "text": "theirs later",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "4004000000000000"
+                }
+              }
+            },
+            {
+              "length": 190,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000003",
+                "timestamp": "2027-01-15T08:00:08.250Z",
+                "source": "microphone",
+                "text": "mine late — τέλος",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff4000000000000"
+                },
+                "speaker": "2"
+              }
+            },
+            {
+              "length": 162,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000006",
+                "timestamp": "2027-01-15T08:00:10.750Z",
+                "source": "system",
+                "text": "theirs at the end",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff0000000000000"
+                }
+              }
+            }
+          ],
+          "size": 1043,
+          "endsWithNewline": true
+        },
+        {
+          "jsonl": [
+            {
+              "length": 175,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000001",
+                "timestamp": "2027-01-15T08:00:01.000Z",
+                "source": "microphone",
+                "text": "mine early",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff8000000000000"
+                },
+                "speaker": "1"
+              }
+            },
+            {
+              "length": 182,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000002",
+                "timestamp": "2027-01-15T08:00:03.500Z",
+                "source": "microphone",
+                "text": "mine across the cut",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "4000000000000000"
+                },
+                "speaker": "1"
+              }
+            },
+            {
+              "length": 190,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000003",
+                "timestamp": "2027-01-15T08:00:08.250Z",
+                "source": "microphone",
+                "text": "mine late — τέλος",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff4000000000000"
+                },
+                "speaker": "2"
+              }
+            }
+          ],
+          "size": 550,
+          "endsWithNewline": true
+        }
+      ]
+    },
+    {
+      "droppedLines": 0,
+      "progress": [
+        "3fcf8b6eecd60ffa",
+        "3fdce147ae147ae1",
+        "3fe6537f923fc16f",
+        "3fece147ae147ae1",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "removedSeconds": "3ff0000000000000",
+      "trashed": [
+        {
+          "extension": "json",
+          "size": 288,
+          "sha256": "e635546b22d872a71a54d1da3eb447b3dd202815c6dbf205b78339ca3d21eb05"
+        },
+        {
+          "extension": "wav",
+          "size": 276096,
+          "sha256": "6123b2e6ebc69fea519a9d45b6ecc80958e6474e7516c88c104b8df2a63891fb"
+        },
+        {
+          "extension": "wav",
+          "size": 276096,
+          "sha256": "8db547f7df549569e5440c2e210fd4e3d9b24869980c13867ca92aa87ec4377c"
+        },
+        {
+          "jsonl": [
+            {
+              "length": 159,
+              "object": {
+                "durationSec": {
+                  "number": "4004000000000000"
+                },
+                "model": "soniox",
+                "timestamp": "2027-01-15T08:00:03.000Z",
+                "id": "00000000-0000-4000-8000-000000000005",
+                "source": "system",
+                "text": "theirs later"
+              }
+            },
+            {
+              "length": 164,
+              "object": {
+                "durationSec": {
+                  "number": "3fe0000000000000"
+                },
+                "model": "soniox",
+                "timestamp": "2027-01-15T08:00:07.750Z",
+                "id": "00000000-0000-4000-8000-000000000006",
+                "source": "system",
+                "text": "theirs at the end"
+              }
+            }
+          ],
+          "size": 325,
+          "endsWithNewline": true
+        },
+        {
+          "jsonl": [
+            {
+              "length": 176,
+              "object": {
+                "text": "mine early",
+                "speaker": "1",
+                "id": "00000000-0000-4000-8000-000000000001",
+                "source": "microphone",
+                "timestamp": "2027-01-15T08:00:01.250Z",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3fe8000000000000"
+                }
+              }
+            },
+            {
+              "length": 159,
+              "object": {
+                "durationSec": {
+                  "number": "4004000000000000"
+                },
+                "model": "soniox",
+                "id": "00000000-0000-4000-8000-000000000005",
+                "timestamp": "2027-01-15T08:00:03.250Z",
+                "source": "system",
+                "text": "theirs later"
+              }
+            },
+            {
+              "length": 190,
+              "object": {
+                "text": "mine late — τέλος",
+                "speaker": "2",
+                "id": "00000000-0000-4000-8000-000000000003",
+                "source": "microphone",
+                "timestamp": "2027-01-15T08:00:05.500Z",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff4000000000000"
+                }
+              }
+            },
+            {
+              "length": 164,
+              "object": {
+                "durationSec": {
+                  "number": "3fe0000000000000"
+                },
+                "model": "soniox",
+                "id": "00000000-0000-4000-8000-000000000006",
+                "timestamp": "2027-01-15T08:00:08.000Z",
+                "source": "system",
+                "text": "theirs at the end"
+              }
+            }
+          ],
+          "size": 693,
+          "endsWithNewline": true
+        },
+        {
+          "jsonl": [
+            {
+              "length": 176,
+              "object": {
+                "text": "mine early",
+                "speaker": "1",
+                "id": "00000000-0000-4000-8000-000000000001",
+                "source": "microphone",
+                "timestamp": "2027-01-15T08:00:01.250Z",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3fe8000000000000"
+                }
+              }
+            },
+            {
+              "length": 190,
+              "object": {
+                "text": "mine late — τέλος",
+                "speaker": "2",
+                "id": "00000000-0000-4000-8000-000000000003",
+                "source": "microphone",
+                "timestamp": "2027-01-15T08:00:05.500Z",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3ff4000000000000"
+                }
+              }
+            }
+          ],
+          "size": 368,
+          "endsWithNewline": true
+        }
+      ]
+    },
+    {
+      "droppedLines": 0,
+      "progress": [
+        "3fe88646d082993c",
+        "3fece147ae147ae1",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "removedSeconds": "3fe0000000000000",
+      "trashed": [
+        {
+          "extension": "wav",
+          "size": 356896,
+          "sha256": "5f166f51be2d3adf1e093062b957529de8bc6e02d67e966bfb5187d91af37276"
+        },
+        {
+          "jsonl": [
+            {
+              "length": 154,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000028",
+                "timestamp": "2026-09-21T14:13:20.500Z",
+                "source": "microphone",
+                "text": "one",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3fe0000000000000"
+                }
+              }
+            },
+            {
+              "length": 150,
+              "object": {
+                "id": "00000000-0000-4000-8000-000000000029",
+                "timestamp": "2026-09-21T14:13:21.250Z",
+                "source": "system",
+                "text": "two",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3fe0000000000000"
+                }
+              }
+            },
+            {
+              "length": 157,
+              "object": {
+                "id": "00000000-0000-4000-8000-00000000002A",
+                "timestamp": "2026-09-21T14:13:23.000Z",
+                "source": "microphone",
+                "text": "three",
+                "model": "soniox",
+                "durationSec": {
+                  "number": "3fe8000000000000"
+                }
+              }
+            }
+          ],
+          "size": 464,
+          "endsWithNewline": true
+        }
+      ]
+    },
+    {
+      "error": "No range is silenced on a track this recording has.",
+      "type": "UntypeStudioKit.RecordingFileOpsError"
+    },
+    {
+      "error": "No range is silenced on a track this recording has.",
+      "type": "UntypeStudioKit.RecordingFileOpsError"
+    },
+    {
+      "error": "“session” is not inside the library folder.",
+      "type": "UntypeStudioKit.RecordingFileOpsError"
+    },
+    {
+      "progress": [
+        "3fc5d867c3ece2a5",
+        "3fd5d867c3ece2a5",
+        "3fe0000000000000",
+        "3fe57619f0fb38a9",
+        "3feaec33e1f67152",
+        "3ff0000000000000",
+        "3ff0000000000000"
+      ],
+      "trashed": [
+        {
+          "extension": "wav",
+          "size": 388096,
+          "sha256": "24bec36c97ee9f4f72b817e8d65d4a19314ff770cd5217a8bf460b6ea85cd75b"
+        },
+        {
+          "extension": "wav",
+          "size": 388096,
+          "sha256": "7c8201f94c7ef52fcae42043ae39b8a731b59971bfd6b4870f2a47fb973a050f"
+        }
+      ]
+    },
+    {
+      "plan": {
+        "audioStart": "41c87d04c0000000",
+        "duration": "401a000000000000",
+        "items": [
+          {
+            "duration": "4000000000000000",
+            "offset": "0",
+            "pause": null,
+            "stem": "recording-x.part01"
+          },
+          {
+            "duration": "4008000000000000",
+            "offset": "4000000000000000",
+            "pause": "404d000000000000",
+            "stem": "recording-x.part02"
+          },
+          {
+            "duration": "3ff8000000000000",
+            "offset": "4014000000000000",
+            "pause": "4061200000000000",
+            "stem": "recording-x.part03"
+          }
+        ],
+        "labels": [
+          "microphone"
+        ],
+        "roles": [
+          "microphone",
+          "system"
+        ],
+        "stem": "recording-x"
+      },
+      "progress": [
+        "3fc2b52b52b52b52",
+        "3fd7627627627627",
+        "3fde666666666666",
+        "3fe3e07e07e07e07",
+        "3feae46e46e46e46",
+        "3fed3b13b13b13b1",
+        "3fee666666666666",
+        "3ff0000000000000"
+      ],
+      "result": {
+        "duration": "401a000000000000",
+        "folder": "<root>/parts/Daily-joined-<now 20>",
+        "lines": 5,
+        "parts": 3,
+        "stem": "recording-x"
+      }
+    },
+    {
+      "plan": {
+        "audioStart": "41c87d04c0000000",
+        "duration": "4002000000000000",
+        "items": [
+          {
+            "duration": "3ff0000000000000",
+            "offset": "0",
+            "pause": null,
+            "stem": "recording-x.part01"
+          },
+          {
+            "duration": "3ff4000000000000",
+            "offset": "3ff0000000000000",
+            "pause": "3ff0000000000000",
+            "stem": "recording-x.part02"
+          }
+        ],
+        "labels": [
+          "microphone"
+        ],
+        "roles": [
+          "microphone",
+          "system"
+        ],
+        "stem": "recording-x"
+      },
+      "progress": [
+        "3fcb05b05b05b05b",
+        "3fdb05b05b05b05b",
+        "3fde666666666665",
+        "3fe5f49f49f49f4a",
+        "3fee666666666665",
+        "3ff0000000000000"
+      ],
+      "result": {
+        "duration": "4002000000000000",
+        "folder": "<root>/shared/recording-x-joined-<now 21>",
+        "lines": 2,
+        "parts": 2,
+        "stem": "recording-x"
+      }
+    },
+    {
+      "error": "bad · part 2 has only a system-audio track but bad · part 1 has mic + system tracks: only recordings with the same tracks can be joined. If a track's file was moved, put it back next to the others.",
+      "type": "UntypeStudioKit.RecordingJoinError"
+    },
+    {
+      "error": "Choose at least two recordings to join.",
+      "type": "UntypeStudioKit.RecordingJoinError"
+    },
+    {
+      "error": "Choose at least two recordings to join.",
+      "type": "UntypeStudioKit.RecordingJoinError"
+    },
+    {
+      "plan": {
+        "audioStart": "41c830b980000000",
+        "duration": "4008000000000000",
+        "items": [
+          {
+            "duration": "3ff8000000000000",
+            "offset": "0",
+            "pause": null,
+            "stem": "m.part01"
+          },
+          {
+            "duration": "3ff0000000000000",
+            "offset": "3ff8000000000000",
+            "pause": "4058a00000000000",
+            "stem": "m.part02"
+          },
+          {
+            "duration": "3fe0000000000000",
+            "offset": "4004000000000000",
+            "pause": "4062a00000000000",
+            "stem": "m.part03"
+          }
+        ],
+        "labels": [
+          ""
+        ],
+        "roles": [
+          "mixed"
+        ],
+        "stem": "m"
+      },
+      "progress": [
+        "3fde666666666665",
+        "3fe9555555555555",
+        "3fee666666666665",
+        "3ff0000000000000"
+      ],
+      "result": {
+        "duration": "4008000000000000",
+        "folder": "<root>/mparts-joined-<now 23>",
+        "lines": 1,
+        "parts": 3,
+        "stem": "m"
+      }
+    },
+    {
+      "plan": {
+        "audioStart": "41c830b980000000",
+        "duration": "4012000000000000",
+        "items": [
+          {
+            "duration": "400c000000000000",
+            "offset": "0",
+            "pause": null,
+            "stem": "rec"
+          },
+          {
+            "duration": "3ff0000000000000",
+            "offset": "400c000000000000",
+            "pause": "4047400000000000",
+            "stem": "other"
+          }
+        ],
+        "labels": [
+          ""
+        ],
+        "roles": [
+          "mixed"
+        ],
+        "stem": "rec"
+      },
+      "progress": [
+        "3fe4141c09069e64",
+        "3fe7a4fa4fa4fa4f",
+        "3fee666666666665",
+        "3ff0000000000000"
+      ],
+      "result": {
+        "duration": "4012000000000000",
+        "folder": "<root>/mixed-joined-<now 24>",
+        "lines": 3,
+        "parts": 2,
+        "stem": "rec"
+      }
+    }
+  ],
+  "tree": {
+    "bad": "folder",
+    "bad/recording-x.part01.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "3dd91f8c1b925e3e1a2b36cb79812401c54887b0c6c52ae6eb0d051f6e7acd34"
+    },
+    "bad/recording-x.part01.microphone.transcript.jsonl": {
+      "jsonl": [],
+      "size": 0,
+      "endsWithNewline": false
+    },
+    "bad/recording-x.part01.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "bad/recording-x.part01.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "21c1b479590998765e912f4059f6796c2c77bb6e6e8ed426a7245af9800a67a0"
+    },
+    "bad/recording-x.part02.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "6a9ca5d6fe6e9db5dfd9f350a7a931c8c6755f60bd9012f08b7534be207d6844"
+    },
+    "files": "folder",
+    "files/aac.m4a": {
+      "created": "41c830b980000000",
+      "frames": 160000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Other",
+      "aacLevels": [
+        0.3528033989053676,
+        0.35243418865131043,
+        0.3550022126528701,
+        0.3524251863819931,
+        0.3542857103578949,
+        0.3532957428443351,
+        0.3523574226867381,
+        0.3551726533442782,
+        0.35211469017730135,
+        0.35467370163536016,
+        0.3535814371119191,
+        0.3526680922392586,
+        0.3544908346066466,
+        0.35214210087838843,
+        0.35419625210936817,
+        0.3527680378863699,
+        0.35284109890531545,
+        0.3544241684143606,
+        0.3518008579677099,
+        0.35502633566397007,
+        0.35243483784855284,
+        0.35346743064904224,
+        0.35525011334877954,
+        0.23275268089169857,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.30495464967425695,
+        0.35452344646711464,
+        0.35196644871254595,
+        0.3553228876296718,
+        0.3522851398193389,
+        0.35371762190823297,
+        0.35360082376500607,
+        0.3521579188491335,
+        0.35468983114979297,
+        0.3520821748223862,
+        0.35457751482328753,
+        0.3535783787530746,
+        0.35203197038974854,
+        0.3550775545475389,
+        0.35206688626238064,
+        0.3545315524092446,
+        0.3538180741081947,
+        0.35226755337202614,
+        0.3554430128911162,
+        0.3518710982543455,
+        0.3549862533175579,
+        0.3535922822804205,
+        0.35265537516192336,
+        0.29478310156030135,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.25073596009070903,
+        0.35363699245164615,
+        0.3546438962653445,
+        0.3520542306790122,
+        0.3549857951286888,
+        0.35243336674617504,
+        0.35370961543724844,
+        0.35450516373167557,
+        0.3517156591009021,
+        0.35533243468353026,
+        0.3524326413821491,
+        0.3537526888041102,
+        0.3551022672884387,
+        0.3520479524994455,
+        0.3551800703929661,
+        0.3521898342998814,
+        0.35582459407313033
+      ]
+    },
+    "files/f32.wav": {
+      "created": "41c830b980000000",
+      "frames": 52800,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Float32",
+      "size": 215296,
+      "sha256": "4261b633dd7a3188e78e0ccf8320239ff5315427f6dd5cb92ae1316cb89d3609"
+    },
+    "files/i16s.wav": {
+      "created": "41c830b980000000",
+      "frames": 88200,
+      "rate": 44100.0,
+      "channels": 2,
+      "settings": "Int16",
+      "size": 356896,
+      "sha256": "b77db3173cd1c81f5e88274f5298b1fc1edbc1847dbbdd275268bc78a82e4ad4"
+    },
+    "files/out": "folder",
+    "files/out/aac-cut.m4a": {
+      "aacLevels": [
+        0.35379638973114647,
+        0.3490075450331158,
+        0.3531259860391738,
+        0.34699674370296896,
+        0.35051951716412855,
+        0.35230957881554986,
+        0.3486588339429141,
+        0.31776439477787494,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.2139787024276821,
+        0.3486137442502833,
+        0.35039888505836425,
+        0.35103858805113974,
+        0.3490249605902036,
+        0.34941472539855606,
+        0.34713123911917737,
+        0.3499661410842465,
+        0.2372233030883693,
+        0.00005698207696110404,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.30717706330671585,
+        0.3507006044197271,
+        0.3487268612698465,
+        0.34949098447940896,
+        0.3516968056744038,
+        0.34845848447947597,
+        0.35176293503334494,
+        0.35001315519758663,
+        0.08970088763406396,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1234847284346918,
+        0.35095748020469386,
+        0.3479535491614549,
+        0.3498893849600358,
+        0.35012917085963624,
+        0.3491944473328087,
+        0.35399936997392556,
+        0.3501386217003697,
+        0.3506542122014505,
+        0.35198856721118976,
+        0.3498191180958148,
+        0.35085324168368703,
+        0.3513515731022609,
+        0.3510438544912514,
+        0.3498202274053815,
+        0.34965561392338784,
+        0.3484293096288821
+      ],
+      "frames": 128000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Other"
+    },
+    "files/out/clean-given.wav": {
+      "sha256": "98278545db5f9bf9c5f0590c8de28757704be068bb91508c19547c66abf7808d",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096
+    },
+    "files/out/clean-off.wav": {
+      "sha256": "5776c810b4e5cae134dc4c5701af5ea6c6690dfee662b006468b99c83ebba038",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096
+    },
+    "files/out/clean.wav": {
+      "sha256": "4a862f609f781d647a5ed2bf6ca04831df8790c0efe8911d7791ff080ab3e806",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096
+    },
+    "files/out/f32-cut.wav": {
+      "sha256": "9d8bf2796e47265d4a9fc9e626bad248989a9837d39112c77f9c5ed38a7d216f",
+      "frames": 40800,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Float32",
+      "size": 167296
+    },
+    "files/out/f32-long.wav": {
+      "sha256": "9e62fc9eab0a8b648146128f622fd1ca6f1672ddaaa2ba1916f52658d255c09a",
+      "frames": 32000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Float32",
+      "size": 132096
+    },
+    "files/out/f32-silenced.wav": {
+      "sha256": "8e0fb75aac0613facfb47dbd197a0d6a1a2cfbcf4e001a8e524589745c2252f6",
+      "frames": 52800,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Float32",
+      "size": 215296
+    },
+    "files/out/i16s-cut.wav": {
+      "sha256": "23bdbd766cd2f8b4dfccb159ee4aba24c754dcaaa0bff92da99c63129e162f49",
+      "frames": 66150,
+      "rate": 44100.0,
+      "channels": 2,
+      "settings": "Int16",
+      "size": 268696
+    },
+    "files/out/joined-missing.wav": {
+      "sha256": "4261b633dd7a3188e78e0ccf8320239ff5315427f6dd5cb92ae1316cb89d3609",
+      "frames": 52800,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Float32",
+      "size": 215296
+    },
+    "files/out/joined.caf": {
+      "sha256": "065179c9b9469e20d3ccd0cde39851c8b7b6c77fdc2c678d595b990807131431",
+      "frames": 278400,
+      "rate": 48000.0,
+      "channels": 2,
+      "settings": "Other",
+      "size": 1674496
+    },
+    "files/out/joined.m4a": {
+      "aacLevels": [
+        0.35379638973114647,
+        0.3490075450331158,
+        0.3531259860391738,
+        0.34699674370296896,
+        0.35051951716412855,
+        0.35230957881554986,
+        0.3486583210152761,
+        0.3526692614782027,
+        0.3486071850432186,
+        0.3496957680275234,
+        0.3503897076649301,
+        0.34883392975654237,
+        0.35192985126433657,
+        0.34863542975934103,
+        0.3487450422480292,
+        0.34827814787776795,
+        0.3491499909382916,
+        0.3502861663352718,
+        0.34808484632212644,
+        0.35124311612424963,
+        0.348331369498767,
+        0.3482663677996296,
+        0.3503560901850512,
+        0.22974053646528977,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3005522703376032,
+        0.34963185825880944,
+        0.3480113516722357,
+        0.350599878971723,
+        0.34855780038833173,
+        0.3506405564401074,
+        0.3514317960681162,
+        0.34846243769518187,
+        0.3522560497467466,
+        0.3489073245305493,
+        0.3507796951635041,
+        0.3493856414611069,
+        0.3484406367831622,
+        0.35227012701621013,
+        0.3485759959970536,
+        0.35125181824925905,
+        0.35042755778843926,
+        0.34837149649961496,
+        0.35181874743582364,
+        0.3479575826901005,
+        0.35105952550042013,
+        0.35083523441391934,
+        0.34987707107504223,
+        0.2909955450263327,
+        6.06589528824725e-7,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24745301402715353,
+        0.35237578707860245,
+        0.3531502252545995,
+        0.34823869965575305,
+        0.35212613835110657,
+        0.34862781405619575,
+        0.3501027162183985,
+        0.3493614955153077,
+        0.3490393109083194,
+        0.35308986348557925,
+        0.34919868634213624,
+        0.35071121538524,
+        0.35303211829404096,
+        0.3483151362238892,
+        0.35214745565686156,
+        0.34626361721477683,
+        0.27223833946337295,
+        0.25709452314648196,
+        0.25766405221225547,
+        0.25448334736255157,
+        0.2548716498401016,
+        0.25748662663498456,
+        0.25212349119495125,
+        0.25751359202906127,
+        0.2512397832876808,
+        0.2599420231602235,
+        0.2555256403476593,
+        0.2543266419318021,
+        0.2548593932779611,
+        0.2579050156210779,
+        0.2658392933719867,
+        0.2603692869251887,
+        0.25884697637288556,
+        0.25986060774401387,
+        0.25537588162381164,
+        0.25668557573887485,
+        0.2615887831114925,
+        0.2551204589387428,
+        0.2592209016898206,
+        0.26142930819831794,
+        0.25412545142852366,
+        0.2619920217829455
+      ],
+      "frames": 212800,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Other"
+    },
+    "files/out/joined.wav": {
+      "sha256": "9d1476bfba074cb5d997fd056d1eeb94e3b9ad586f87fcaa7fed110598336f7e",
+      "frames": 164800,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Float32",
+      "size": 663296
+    },
+    "files/out/nothing.wav": {
+      "sha256": "48554c67511db3f02e624f5e5666c7eba8d772db064eadbe3405299cd50d26af",
+      "frames": 0,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Float32",
+      "size": 4096
+    },
+    "files/out/pcm-cut.caf": {
+      "sha256": "c78bdd20b7d4d08f0c9a3f74fec262145be9277ba3198e1a2302c87f68c0414f",
+      "frames": 84002,
+      "rate": 48000.0,
+      "channels": 2,
+      "settings": "Other",
+      "size": 508108
+    },
+    "files/pcm.caf": {
+      "created": "41c830b980000000",
+      "frames": 100000,
+      "rate": 48000.0,
+      "channels": 2,
+      "settings": "Other",
+      "size": 604096,
+      "sha256": "1017c02ffe2ca9369c030a2c701f28d88280e761be4001bdd748a403e9f86694"
+    },
+    "inplace": "folder",
+    "inplace/session": "folder",
+    "inplace/session/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 120000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 244096,
+      "sha256": "95dab6b50718140ba3ddd5c60ca7679202544fa57aa68e3dc1d552263478ecb7"
+    },
+    "inplace/session/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:00.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:04.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 368,
+      "endsWithNewline": true
+    },
+    "inplace/session/rec.minutes.md": {
+      "text": "# Title\n\nAt [00:03] something.\n"
+    },
+    "inplace/session/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "inplace/session/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 159,
+          "object": {
+            "text": "theirs later",
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:02.000Z",
+            "source": "system",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "durationSec": {
+              "number": "4004000000000000"
+            }
+          }
+        },
+        {
+          "length": 164,
+          "object": {
+            "text": "theirs at the end",
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:06.750Z",
+            "source": "system",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 325,
+      "endsWithNewline": true
+    },
+    "inplace/session/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 120000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 244096,
+      "sha256": "be369793e490e6efa04acbfb9fffe7813b5a1db23858013048e6361d362aa946"
+    },
+    "inplace/session/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:00.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "text": "theirs later",
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:02.250Z",
+            "source": "system",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "durationSec": {
+              "number": "4004000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:04.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        },
+        {
+          "length": 164,
+          "object": {
+            "text": "theirs at the end",
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:07.000Z",
+            "source": "system",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 693,
+      "endsWithNewline": true
+    },
+    "mixed": "folder",
+    "mixed/other.wav": {
+      "created": "41c830b999000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "97a67b84120006013ca7c1cc38a21f85492c4ad90d585fcba0ae1cf3639bcf7b"
+    },
+    "mixed/rec-cut-<now 1>": "folder",
+    "mixed/rec-cut-<now 1>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2026-09-21T14:13:20.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "mixed/rec-cut-<now 1>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 154,
+          "object": {
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2026-09-21T14:13:20.500Z",
+            "id": "00000000-0000-4000-8000-000000000028",
+            "source": "microphone",
+            "text": "one"
+          }
+        },
+        {
+          "length": 157,
+          "object": {
+            "durationSec": {
+              "number": "3fe8000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2026-09-21T14:13:22.000Z",
+            "id": "00000000-0000-4000-8000-00000000002A",
+            "source": "microphone",
+            "text": "three"
+          }
+        }
+      ],
+      "size": 313,
+      "endsWithNewline": true
+    },
+    "mixed/rec-cut-<now 1>/rec.wav": {
+      "created": "41c830b980000000",
+      "frames": 66150,
+      "rate": 22050.0,
+      "channels": 2,
+      "settings": "Int16",
+      "size": 268696,
+      "sha256": "cbe3ff44b6c9865c16c20c3aa1c0c51fe4f6f416d61fa1d02e15be764c3aa243"
+    },
+    "mixed/rec-part-<now 15>": "folder",
+    "mixed/rec-part-<now 15>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2026-09-21T14:13:20.500Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "mixed/rec-part-<now 15>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 154,
+          "object": {
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2026-09-21T14:13:20.500Z",
+            "id": "00000000-0000-4000-8000-000000000028",
+            "source": "microphone",
+            "text": "one"
+          }
+        },
+        {
+          "length": 150,
+          "object": {
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2026-09-21T14:13:21.250Z",
+            "id": "00000000-0000-4000-8000-000000000029",
+            "source": "system",
+            "text": "two"
+          }
+        }
+      ],
+      "size": 306,
+      "endsWithNewline": true
+    },
+    "mixed/rec-part-<now 15>/rec.wav": {
+      "created": "41c830b980400000",
+      "frames": 44100,
+      "rate": 22050.0,
+      "channels": 2,
+      "settings": "Int16",
+      "size": 180496,
+      "sha256": "40b8af7a066b92f312e33140fc8fb65daa133aef819ace7fa158b9ed98517b16"
+    },
+    "mixed/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2026-09-21T14:13:20.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "mixed/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 154,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000028",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "source": "microphone",
+            "text": "one",
+            "timestamp": "2026-09-21T14:13:20.500Z"
+          }
+        },
+        {
+          "length": 150,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000029",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "source": "system",
+            "text": "two",
+            "timestamp": "2026-09-21T14:13:21.250Z"
+          }
+        },
+        {
+          "length": 156,
+          "object": {
+            "id": "00000000-0000-4000-8000-00000000002A",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "source": "microphone",
+            "text": "three",
+            "timestamp": "2026-09-21T14:13:23.000Z"
+          }
+        }
+      ],
+      "size": 463,
+      "endsWithNewline": true
+    },
+    "mixed/rec.wav": {
+      "created": "41c830b980000000",
+      "frames": 77175,
+      "rate": 22050.0,
+      "channels": 2,
+      "settings": "Int16",
+      "size": 312796,
+      "sha256": "5b0b343af2899875959c0b4118948d9d85a3556c17fc2cacc2a5eaa55b733125"
+    },
+    "mixed-joined-<now 24>": "folder",
+    "mixed-joined-<now 24>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2026-09-21T14:13:20.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "mixed-joined-<now 24>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 154,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000028",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "source": "microphone",
+            "text": "one",
+            "timestamp": "2026-09-21T14:13:20.500Z"
+          }
+        },
+        {
+          "length": 150,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000029",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "source": "system",
+            "text": "two",
+            "timestamp": "2026-09-21T14:13:21.250Z"
+          }
+        },
+        {
+          "length": 156,
+          "object": {
+            "id": "00000000-0000-4000-8000-00000000002A",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "source": "microphone",
+            "text": "three",
+            "timestamp": "2026-09-21T14:13:23.000Z"
+          }
+        }
+      ],
+      "size": 463,
+      "endsWithNewline": true
+    },
+    "mixed-joined-<now 24>/rec.wav": {
+      "created": "41c830b980000000",
+      "frames": 99225,
+      "rate": 22050.0,
+      "channels": 2,
+      "settings": "Int16",
+      "size": 400996,
+      "sha256": "508e0bcc8960f80f54ef122318e0a6717ad3a9bb4a84136c99757efcd3719870"
+    },
+    "mparts": "folder",
+    "mparts/m.part01.wav": {
+      "created": "41c830b980000000",
+      "frames": 24000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 52096,
+      "sha256": "7504b3c157873066bc4b2fa6be059779dd85eb2fe4adf79a758de1e1d551ccb5"
+    },
+    "mparts/m.part02.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 162,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000050",
+            "timestamp": "2026-09-21T14:15:00.400Z",
+            "source": "microphone",
+            "text": "in part two",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 163,
+      "endsWithNewline": true
+    },
+    "mparts/m.part02.wav": {
+      "created": "41c830b9b2000000",
+      "frames": 44100,
+      "rate": 44100.0,
+      "channels": 2,
+      "settings": "Float32",
+      "size": 356896,
+      "sha256": "2a8c9ae9aa7fb82df059fe40e689f213eb24d46288afdcde1008cb7fbf8776d9"
+    },
+    "mparts/m.part03.wav": {
+      "created": "41c830b9fd000000",
+      "frames": 8000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 20096,
+      "sha256": "812dd0078196edccce0719285aef1102c49f27e74d82fac4798119e8887364d2"
+    },
+    "mparts-joined-<now 23>": "folder",
+    "mparts-joined-<now 23>/m.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2026-09-21T14:13:20.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"m.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "mparts-joined-<now 23>/m.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 162,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000050",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "source": "microphone",
+            "text": "in part two",
+            "timestamp": "2026-09-21T14:13:21.900Z"
+          }
+        }
+      ],
+      "size": 163,
+      "endsWithNewline": true
+    },
+    "mparts-joined-<now 23>/m.wav": {
+      "created": "41c830b980000000",
+      "frames": 48000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 100096,
+      "sha256": "52e14c45e899813d878889aca406a600fa1aee317e6dd0dc7e9116def3820281"
+    },
+    "parts": "folder",
+    "parts/Daily": "folder",
+    "parts/Daily/recording-x.part01.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 32000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 68096,
+      "sha256": "2acac67669018c22e303ffb894aa8fa400f7499d897f0378a972a4172ae2de09"
+    },
+    "parts/Daily/recording-x.part01.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 170,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000064",
+            "timestamp": "2027-01-15T08:00:00.200Z",
+            "source": "microphone",
+            "text": "first",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 170,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000065",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "source": "microphone",
+            "text": "again",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "speaker": "1"
+          }
+        }
+      ],
+      "size": 342,
+      "endsWithNewline": true
+    },
+    "parts/Daily/recording-x.part01.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "parts/Daily/recording-x.part01.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 32000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 68096,
+      "sha256": "1658c2495b372ad0fdcf44b8956eb7ac9e8f0abf41c026fe5cb212231554fd8e"
+    },
+    "parts/Daily/recording-x.part02.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 24000,
+      "rate": 8000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 52096,
+      "sha256": "bd995b04eb1219dcea61af41da7aa603118e0519c7a04163b5587f4383d0a069"
+    },
+    "parts/Daily/recording-x.part02.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 171,
+          "object": {
+            "id": "00000000-0000-4000-8000-0000000000C8",
+            "timestamp": "2027-01-15T08:01:00.500Z",
+            "source": "microphone",
+            "text": "second",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "speaker": "1"
+          }
+        }
+      ],
+      "size": 172,
+      "endsWithNewline": true
+    },
+    "parts/Daily/recording-x.part02.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:01:00.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Bob\",\n    \"2\" : \"Carol\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "parts/Daily/recording-x.part02.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 24000,
+      "rate": 8000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 52096,
+      "sha256": "c6c551ac2de195edbc710fb649de58df32ed43739d7a5e8c95f7c33405315a80"
+    },
+    "parts/Daily/recording-x.part03.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 24000,
+      "rate": 16000.0,
+      "channels": 2,
+      "settings": "Int16",
+      "size": 100096,
+      "sha256": "c3e10dfdf4492e399c34b6251601df92d4ba8339594353ab80d55b9f67a579fe"
+    },
+    "parts/Daily/recording-x.part03.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 170,
+          "object": {
+            "id": "00000000-0000-4000-8000-00000000012C",
+            "timestamp": "2027-01-15T08:03:20.250Z",
+            "source": "microphone",
+            "text": "third",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 171,
+          "object": {
+            "id": "00000000-0000-4000-8000-00000000012D",
+            "timestamp": "2027-01-15T08:03:21.000Z",
+            "source": "microphone",
+            "text": "fourth",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "speaker": "1"
+          }
+        }
+      ],
+      "size": 343,
+      "endsWithNewline": true
+    },
+    "parts/Daily/recording-x.part03.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:03:20.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"3\" : \"Dan\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "parts/Daily/recording-x.part03.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "6c2fc3366f11eb471cdef96e8274eee9dccfbe6a90e94671e4320614ef90df79"
+    },
+    "parts/Daily-joined-<now 20>": "folder",
+    "parts/Daily-joined-<now 20>/recording-x.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 104000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 212096,
+      "sha256": "5dea77a241f51b7127dad9d7489c005eac12a5c5d8309954e48aef8194ec9a43"
+    },
+    "parts/Daily-joined-<now 20>/recording-x.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 170,
+          "object": {
+            "text": "first",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000064",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:00.200Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        },
+        {
+          "length": 170,
+          "object": {
+            "text": "again",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000065",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        },
+        {
+          "length": 171,
+          "object": {
+            "text": "second",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-0000000000C8",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        },
+        {
+          "length": 170,
+          "object": {
+            "text": "third",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-00000000012C",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:05.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        },
+        {
+          "length": 171,
+          "object": {
+            "text": "fourth",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-00000000012D",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 857,
+      "endsWithNewline": true
+    },
+    "parts/Daily-joined-<now 20>/recording-x.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"recording-x.microphone.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"2\" : \"Carol\",\n    \"3\" : \"Dan\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "parts/Daily-joined-<now 20>/recording-x.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 104000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 212096,
+      "sha256": "503941eb9c63a4b10b3fdb8d278cc0ecabb31add740e47477fd981ab921001a3"
+    },
+    "shared": "folder",
+    "shared/other.wav": {
+      "created": "41c830b999000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "51df5ef294bf019bce3af72452dfa3ac05bdaf5a6cc49f421c031392034dab13"
+    },
+    "shared/recording-x-joined-<now 21>": "folder",
+    "shared/recording-x-joined-<now 21>/recording-x.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 36000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 76096,
+      "sha256": "643dbbe498f5862536294e9bb9809b7ca06330a93f7180da1c3af03a8b00098d"
+    },
+    "shared/recording-x-joined-<now 21>/recording-x.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 166,
+          "object": {
+            "text": "a",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000064",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:00.100Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        },
+        {
+          "length": 166,
+          "object": {
+            "text": "b",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-0000000000C8",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.100Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 334,
+      "endsWithNewline": true
+    },
+    "shared/recording-x-joined-<now 21>/recording-x.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"recording-x.microphone.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "shared/recording-x-joined-<now 21>/recording-x.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 36000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 76096,
+      "sha256": "e7c7156f6bee040ecf8f6ea2a68e4d1e46972a8492f48c84a17cc6b9947372e3"
+    },
+    "shared/recording-x.part01.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "3dd91f8c1b925e3e1a2b36cb79812401c54887b0c6c52ae6eb0d051f6e7acd34"
+    },
+    "shared/recording-x.part01.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 166,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000064",
+            "timestamp": "2027-01-15T08:00:00.100Z",
+            "source": "microphone",
+            "text": "a",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "speaker": "1"
+          }
+        }
+      ],
+      "size": 167,
+      "endsWithNewline": true
+    },
+    "shared/recording-x.part01.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "shared/recording-x.part01.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "21c1b479590998765e912f4059f6796c2c77bb6e6e8ed426a7245af9800a67a0"
+    },
+    "shared/recording-x.part02.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 16000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 36096,
+      "sha256": "cddd68412f0516547e21073c6397c389b5377f0accfcbbb10564aad6740ce38a"
+    },
+    "shared/recording-x.part02.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 166,
+          "object": {
+            "id": "00000000-0000-4000-8000-0000000000C8",
+            "timestamp": "2027-01-15T08:00:02.100Z",
+            "source": "microphone",
+            "text": "b",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            },
+            "speaker": "1"
+          }
+        }
+      ],
+      "size": 167,
+      "endsWithNewline": true
+    },
+    "shared/recording-x.part02.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:02.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "shared/recording-x.part02.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 20000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 44096,
+      "sha256": "95b873954dbc529812ebcf00349c1b1c1e362f7f5e4d307e723b67168577c3d9"
+    },
+    "silence": "folder",
+    "silence/session": "folder",
+    "silence/session/rec.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "62c8410342b4a221f917da2db8718f6a761781e034c979eec794a8e40002e666"
+    },
+    "silence/session/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000001",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "source": "microphone",
+            "text": "mine early",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "timestamp": "2027-01-15T08:00:03.500Z",
+            "source": "microphone",
+            "text": "mine across the cut",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000003",
+            "timestamp": "2027-01-15T08:00:08.250Z",
+            "source": "microphone",
+            "text": "mine late — τέλος",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            },
+            "speaker": "2"
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "silence/session/rec.microphone.transcript.jsonl.orig": {
+      "text": "{}\n"
+    },
+    "silence/session/rec.minutes.md": {
+      "text": "# Title\n\nAt [00:03] something.\n"
+    },
+    "silence/session/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0.25,\n  \"version\" : 1\n}"
+    },
+    "silence/session/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000004",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "source": "system",
+            "text": "theirs",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "speaker": "spk:1"
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4004000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.750Z",
+            "source": "system",
+            "text": "theirs at the end",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "silence/session/rec.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "5991fe7df5bd7812a44d24c7fef5425b1d78159fa27dc21625b06e0f33f77460"
+    },
+    "silence/session/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000001",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "source": "microphone",
+            "text": "mine early",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 169,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000004",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "source": "system",
+            "text": "theirs",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "speaker": "spk:1"
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "timestamp": "2027-01-15T08:00:03.500Z",
+            "source": "microphone",
+            "text": "mine across the cut",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4004000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000003",
+            "timestamp": "2027-01-15T08:00:08.250Z",
+            "source": "microphone",
+            "text": "mine late — τέλος",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            },
+            "speaker": "2"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.750Z",
+            "source": "system",
+            "text": "theirs at the end",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 1043,
+      "endsWithNewline": true
+    },
+    "split": "folder",
+    "split/given": "folder",
+    "split/given/rec.mic.wav": {
+      "created": "41c87d04f2400000",
+      "frames": 176000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 356096,
+      "sha256": "99459761e3fd75c9b343a1fec4713a6fc1366562ffb89aef7b649b1853668cf9"
+    },
+    "split/given/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:01:40.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:01:43.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:01:48.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "split/given/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:01:40.500Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/given/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:01:42.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:01:45.500Z",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:01:50.250Z",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "split/given/rec.system.wav": {
+      "created": "41c87d04f2400000",
+      "frames": 176000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 356096,
+      "sha256": "277dd1a7b9ebf8ba21fbfc469627ac6cb5067cb365c730f1ec0081db6d2209c9"
+    },
+    "split/given/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:01:40.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:01:42.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:01:43.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:01:45.750Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:01:48.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:01:50.500Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 1043,
+      "endsWithNewline": true
+    },
+    "split/session": "folder",
+    "split/session/rec.mic.wav": {
+      "created": "41c830b980000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "fc00857d91133ef70cfb06d7cd52eade04cb6454a756468c0e5ebfb430d06319"
+    },
+    "split/session/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000001",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "source": "microphone",
+            "text": "mine early",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "timestamp": "2027-01-15T08:00:03.500Z",
+            "source": "microphone",
+            "text": "mine across the cut",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000003",
+            "timestamp": "2027-01-15T08:00:08.250Z",
+            "source": "microphone",
+            "text": "mine late — τέλος",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            },
+            "speaker": "2"
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "split/session/rec.microphone.transcript.jsonl.orig": {
+      "text": "{}\n"
+    },
+    "split/session/rec.minutes.md": {
+      "text": "# Title\n\nAt [00:03] something.\n"
+    },
+    "split/session/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0.25,\n  \"version\" : 1\n}"
+    },
+    "split/session/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000004",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "source": "system",
+            "text": "theirs",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "speaker": "spk:1"
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4004000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.750Z",
+            "source": "system",
+            "text": "theirs at the end",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "split/session/rec.system.wav": {
+      "created": "41c830b980000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "6b2ce41a4b32d6d51714e226855141eec76eab32ff4c962055927ed13acbf4c5"
+    },
+    "split/session/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000001",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "source": "microphone",
+            "text": "mine early",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 169,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000004",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "source": "system",
+            "text": "theirs",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "speaker": "spk:1"
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000002",
+            "timestamp": "2027-01-15T08:00:03.500Z",
+            "source": "microphone",
+            "text": "mine across the cut",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            },
+            "speaker": "1"
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4004000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000003",
+            "timestamp": "2027-01-15T08:00:08.250Z",
+            "source": "microphone",
+            "text": "mine late — τέλος",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            },
+            "speaker": "2"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.750Z",
+            "source": "system",
+            "text": "theirs at the end",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        }
+      ],
+      "size": 1043,
+      "endsWithNewline": true
+    },
+    "split/session-clean-<now 3>": "folder",
+    "split/session-clean-<now 3>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "4a862f609f781d647a5ed2bf6ca04831df8790c0efe8911d7791ff080ab3e806"
+    },
+    "split/session-clean-<now 3>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "split/session-clean-<now 3>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-clean-<now 3>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.750Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "split/session-clean-<now 3>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "6b2ce41a4b32d6d51714e226855141eec76eab32ff4c962055927ed13acbf4c5"
+    },
+    "split/session-clean-<now 3>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:02.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:11.000Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 1043,
+      "endsWithNewline": true
+    },
+    "split/session-clean-<now 18>": "folder",
+    "split/session-clean-<now 18>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "f833c5ac85fb03f839a766b036a00dcbab850f1c6f2751c4e3092c45ade8cc11"
+    },
+    "split/session-clean-<now 18>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "split/session-clean-<now 18>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-clean-<now 18>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.750Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "split/session-clean-<now 18>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "6b2ce41a4b32d6d51714e226855141eec76eab32ff4c962055927ed13acbf4c5"
+    },
+    "split/session-clean-<now 18>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:02.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:11.000Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 1043,
+      "endsWithNewline": true
+    },
+    "split/session-cut-<now 1>": "folder",
+    "split/session-cut-<now 1>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 160000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 324096,
+      "sha256": "98b4ef6b55a23b24bc5dc588ba08019e17f31990b952e8f58c6c4fac54247dfa"
+    },
+    "split/session-cut-<now 1>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 185,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:02.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ffc000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:06.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 554,
+      "endsWithNewline": true
+    },
+    "split/session-cut-<now 1>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-cut-<now 1>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:04.000Z",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:08.750Z",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 323,
+      "endsWithNewline": true
+    },
+    "split/session-cut-<now 1>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 160000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 324096,
+      "sha256": "d8599f99ba74bc6198abedf18f702addb79e1537f360c780c7935fa38d21bc44"
+    },
+    "split/session-cut-<now 1>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 185,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:02.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ffc000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:04.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:06.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:09.000Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 877,
+      "endsWithNewline": true
+    },
+    "split/session-cut-<now 6>": "folder",
+    "split/session-cut-<now 6>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 176000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 356096,
+      "sha256": "7abf1d95a7452886ccbae0df3eb20b294aa525f14f74d1f7a11b6a269ba95b10"
+    },
+    "split/session-cut-<now 6>/rec.microphone.transcript.jsonl": {
+      "jsonl": [],
+      "size": 0,
+      "endsWithNewline": false
+    },
+    "split/session-cut-<now 6>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-cut-<now 6>/rec.system.transcript.jsonl": {
+      "jsonl": [],
+      "size": 0,
+      "endsWithNewline": false
+    },
+    "split/session-cut-<now 6>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 176000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 356096,
+      "sha256": "666961f184656d65441549c2574b9fd621d9a5394c52f43cc8c3cfc6a78ba49a"
+    },
+    "split/session-cut-<now 6>/rec.transcript.jsonl": {
+      "jsonl": [],
+      "size": 0,
+      "endsWithNewline": false
+    },
+    "split/session-cut-clean-<now 2>": "folder",
+    "split/session-cut-clean-<now 2>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 160000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 324096,
+      "sha256": "bbf986b51058b77452c015631e091853894119d125aa50c56831212c83d2bcf6"
+    },
+    "split/session-cut-clean-<now 2>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:06.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 367,
+      "endsWithNewline": true
+    },
+    "split/session-cut-clean-<now 2>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-cut-clean-<now 2>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 171,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe0000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:04.000Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:08.750Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 495,
+      "endsWithNewline": true
+    },
+    "split/session-cut-clean-<now 2>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 160000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 324096,
+      "sha256": "41bfe931ddebd671acebea3328f8ac2e160179b16c50e30539ba9da906fa7710"
+    },
+    "split/session-cut-clean-<now 2>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:04.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:06.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:09.000Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 690,
+      "endsWithNewline": true
+    },
+    "split/session-cut-mic-clean-<now 9>": "folder",
+    "split/session-cut-mic-clean-<now 9>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 176000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 356096,
+      "sha256": "6ee2f6e3b3d8f84d8146bf6e64303219c78871aa5cfab51f4d7a60ec8d4daf33"
+    },
+    "split/session-cut-mic-clean-<now 9>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:02.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:07.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 551,
+      "endsWithNewline": true
+    },
+    "split/session-cut-mic-clean-<now 9>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-cut-mic-clean-<now 9>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:02.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:07.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 551,
+      "endsWithNewline": true
+    },
+    "split/session-cut-silenced-<now 1>": "folder",
+    "split/session-cut-silenced-<now 1>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 136000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 276096,
+      "sha256": "cfb7d8a0872c1b98f39ecb97e4503da0046e9aad09a39b3fa26a2207b3ab565a"
+    },
+    "split/session-cut-silenced-<now 1>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 185,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:02.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ffc000000000000"
+            }
+          }
+        }
+      ],
+      "size": 363,
+      "endsWithNewline": true
+    },
+    "split/session-cut-silenced-<now 1>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-cut-silenced-<now 1>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:04.000Z",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:07.250Z",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 323,
+      "endsWithNewline": true
+    },
+    "split/session-cut-silenced-<now 1>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 136000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 276096,
+      "sha256": "e928d28e722cf39cc882741dd2bba0a12f29a649ee5c0043823c0e58ab4ca0bc"
+    },
+    "split/session-cut-silenced-<now 1>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 176,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3fe8000000000000"
+            }
+          }
+        },
+        {
+          "length": 185,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:02.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ffc000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:04.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:07.500Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 686,
+      "endsWithNewline": true
+    },
+    "split/session-cut-system-<now 4>": "folder",
+    "split/session-cut-system-<now 4>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-cut-system-<now 4>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:01.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:05.000Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:09.750Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "split/session-cut-system-<now 4>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 176000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 356096,
+      "sha256": "4e4230b6a2bd14ff0e9776957489594f66f6a2b4efe24a2b091bbcabf097b2c1"
+    },
+    "split/session-cut-system-<now 4>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:01.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:05.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.000Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "split/session-mic-<now 12>": "folder",
+    "split/session-mic-<now 12>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "fc00857d91133ef70cfb06d7cd52eade04cb6454a756468c0e5ebfb430d06319"
+    },
+    "split/session-mic-<now 12>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "split/session-mic-<now 12>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-mic-<now 12>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "split/session-part-<now 11>": "folder",
+    "split/session-part-<now 11>/rec.mic.wav": {
+      "created": "41c87d04c2000000",
+      "frames": 80000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 164096,
+      "sha256": "8db76ed5364990f0fc72484731be487afdaafdcc5728db89b4233cc380883bf3"
+    },
+    "split/session-part-<now 11>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 185,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:04.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ffc000000000000"
+            }
+          }
+        }
+      ],
+      "size": 186,
+      "endsWithNewline": true
+    },
+    "split/session-part-<now 11>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:04.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-part-<now 11>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        }
+      ],
+      "size": 160,
+      "endsWithNewline": true
+    },
+    "split/session-part-<now 11>/rec.system.wav": {
+      "created": "41c87d04c2000000",
+      "frames": 80000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 164096,
+      "sha256": "63b440d6bca9d27d7961556c7c13ce5bf36a75d94bc4b7776eb35df6c0aeb881"
+    },
+    "split/session-part-<now 11>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 185,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:04.000Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ffc000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "timestamp": "2027-01-15T08:00:06.250Z",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "source": "system",
+            "text": "theirs later"
+          }
+        }
+      ],
+      "size": 346,
+      "endsWithNewline": true
+    },
+    "split/session-part-system-silenced-<now 13>": "folder",
+    "split/session-part-system-silenced-<now 13>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:04.500Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-part-system-silenced-<now 13>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 157,
+          "object": {
+            "durationSec": {
+              "number": "4000000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        }
+      ],
+      "size": 158,
+      "endsWithNewline": true
+    },
+    "split/session-part-system-silenced-<now 13>/rec.system.wav": {
+      "created": "41c87d04c2400000",
+      "frames": 56000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 116096,
+      "sha256": "ba7719207740d6e6567e2977c061b945cc3b81278b8c0f1b7b07640a10faadf8"
+    },
+    "split/session-part-system-silenced-<now 13>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 160,
+          "object": {
+            "durationSec": {
+              "number": "3ffc000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        }
+      ],
+      "size": 161,
+      "endsWithNewline": true
+    },
+    "split/session-silenced-<now 7>": "folder",
+    "split/session-silenced-<now 7>/rec.mic.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "fc00857d91133ef70cfb06d7cd52eade04cb6454a756468c0e5ebfb430d06319"
+    },
+    "split/session-silenced-<now 7>/rec.microphone.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        }
+      ],
+      "size": 550,
+      "endsWithNewline": true
+    },
+    "split/session-silenced-<now 7>/rec.studio.json": {
+      "text": "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.transcript.jsonl\",\n    \"rec.microphone.transcript.jsonl\",\n    \"rec.system.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Anna\",\n    \"spk:1\" : \"Bob\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    "split/session-silenced-<now 7>/rec.system.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:02.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.000Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:10.750Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 493,
+      "endsWithNewline": true
+    },
+    "split/session-silenced-<now 7>/rec.system.wav": {
+      "created": "41c87d04c0000000",
+      "frames": 192000,
+      "rate": 16000.0,
+      "channels": 1,
+      "settings": "Int16",
+      "size": 388096,
+      "sha256": "86ecc70f0fc9c80a174328f6294a1e27192c7f04252ce65dc386368713b276fb"
+    },
+    "split/session-silenced-<now 7>/rec.transcript.jsonl": {
+      "jsonl": [
+        {
+          "length": 175,
+          "object": {
+            "text": "mine early",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000001",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:01.250Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff8000000000000"
+            }
+          }
+        },
+        {
+          "length": 169,
+          "object": {
+            "text": "theirs",
+            "speaker": "spk:1",
+            "id": "00000000-0000-4000-8000-000000000004",
+            "source": "system",
+            "timestamp": "2027-01-15T08:00:02.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff0000000000000"
+            }
+          }
+        },
+        {
+          "length": 182,
+          "object": {
+            "text": "mine across the cut",
+            "speaker": "1",
+            "id": "00000000-0000-4000-8000-000000000002",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:03.750Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "4000000000000000"
+            }
+          }
+        },
+        {
+          "length": 159,
+          "object": {
+            "durationSec": {
+              "number": "4004000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000005",
+            "timestamp": "2027-01-15T08:00:06.250Z",
+            "source": "system",
+            "text": "theirs later"
+          }
+        },
+        {
+          "length": 190,
+          "object": {
+            "text": "mine late — τέλος",
+            "speaker": "2",
+            "id": "00000000-0000-4000-8000-000000000003",
+            "source": "microphone",
+            "timestamp": "2027-01-15T08:00:08.500Z",
+            "model": "soniox",
+            "durationSec": {
+              "number": "3ff4000000000000"
+            }
+          }
+        },
+        {
+          "length": 162,
+          "object": {
+            "durationSec": {
+              "number": "3ff0000000000000"
+            },
+            "model": "soniox",
+            "id": "00000000-0000-4000-8000-000000000006",
+            "timestamp": "2027-01-15T08:00:11.000Z",
+            "source": "system",
+            "text": "theirs at the end"
+          }
+        }
+      ],
+      "size": 1043,
+      "endsWithNewline": true
+    }
+  }
+}

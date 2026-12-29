@@ -1,0 +1,8 @@
+open rate=16000 channels=1 length=20000 echo=false
+start 0
+block 0 gen=1 frames=8192 channels=1 last=false sha256=7fa6ed626ca9b8e7d18a8405b1ae1e0ae04f89c064ae138443b9af7a0ab923e1
+block 1 gen=1 frames=8192 channels=1 last=false sha256=4773e5d3f9ce287075570f4f4bc2d0520eab10468fbe936f34886e084c36e3d5
+block 2 gen=1 frames=3616 channels=1 last=true sha256=8ce24a59ce1edddcc5fc6697879d2b413490622bebf4ca8e43a2e829bbf2e264
+consumed block=0 gen=1 -> true
+consumed block=1 gen=1 -> true
+consumed block=2 gen=1 -> true

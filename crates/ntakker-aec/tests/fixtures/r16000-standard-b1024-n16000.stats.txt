@@ -1,0 +1,1 @@
+samplesProcessed=16000 updatesSkippedRefSilence=877 updatesSkippedDoubleTalk=6061 divergenceResets=2

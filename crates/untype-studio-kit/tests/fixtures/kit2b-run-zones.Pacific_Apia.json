@@ -1,0 +1,1092 @@
+{
+  "constants" : {
+    "batch_provider_ids" : [
+      "parakeet",
+      "whisperkit",
+      "gemini",
+      "azure",
+      "elevenlabs"
+    ],
+    "cloud_chunking" : "silenceCut:20.0:30.0",
+    "frame_samples" : 800,
+    "sample_rate" : "40cf400000000000",
+    "silence_threshold" : "3c23d70a"
+  },
+  "cuts" : [
+
+  ],
+  "files" : [
+
+  ],
+  "runs" : [
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "zone-0",
+      "names" : [
+        "rec.fake-20270115-2115.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d0682000000",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "first part",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "second part",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "third part",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "first part",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "first part",
+          "second part",
+          "third part"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270115-2115.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20270115-2115.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270115-2115.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "en",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "second part",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "third part",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "en",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "zone-1",
+      "names" : [
+        "rec.fake-20270101-1259.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87391ff800000",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "first part",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "second part",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "third part",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "first part",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "first part",
+          "second part",
+          "third part"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270101-1259.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20270101-1259.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270101-1259.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "en",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "second part",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "third part",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "en",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "zone-2",
+      "names" : [
+        "rec.fake-20270101-1300.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c8739200000000",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "first part",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "second part",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "third part",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "first part",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "first part",
+          "second part",
+          "third part"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270101-1300.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20270101-1300.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270101-1300.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "en",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "second part",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "third part",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "en",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "zone-3",
+      "names" : [
+        "rec.fake-20260329-1359.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c7bc5887800000",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "first part",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "second part",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "third part",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "first part",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "first part",
+          "second part",
+          "third part"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20260329-1359.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20260329-1359.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20260329-1359.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "en",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "second part",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "third part",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "en",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "zone-4",
+      "names" : [
+        "rec.fake-20260329-1400.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c7bc5888000000",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "first part",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "second part",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "third part",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "first part",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "first part",
+          "second part",
+          "third part"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20260329-1400.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20260329-1400.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20260329-1400.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "en",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "second part",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "third part",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "en",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "zone-5",
+      "names" : [
+        "rec.fake-20260703-2000.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c7fbcab87fdf3c",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "first part",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "second part",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "third part",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "first part",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "first part",
+          "second part",
+          "third part"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20260703-2000.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20260703-2000.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20260703-2000.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "en",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "second part",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "third part",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "en",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    }
+  ],
+  "time_zone" : "Pacific/Apia"
+}

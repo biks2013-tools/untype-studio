@@ -1,0 +1,1445 @@
+{
+  "asks" : [
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 0,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 1,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 2,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 3,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 4,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 5,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\nQ: Q5\nA: \n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 6,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\nQ: Q5\nA: \n\nQ: \nA: A6 without a question\n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 7,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\nQ: Q5\nA: \n\nQ: \nA: A6 without a question\n\nQ: Q7\nsecond line\nA: A7\n\nparagraph\n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "history" : 8,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "What happened?",
+      "recording_name" : "recording-20270115-100000",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "merge-boundary",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nEarlier questions in this session:\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\nQ: Q5\nA: \n\nQ: \nA: A6 without a question\n\nQ: Q7\nsecond line\nA: A7\n\nparagraph\n\nQ: Q8\nA: A8\n\n\nQuestion: What happened?"
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "405e000000000000",
+      "history" : 0,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "  \n Ποιος μίλησε; \t\n",
+      "recording_name" : "Weekly sync",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "swift-test",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: Weekly sync\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 00:02:00\n\n<transcript>\n[00:05] Maria: Hello everyone.\n[00:20] Speaker 2: Hi.\n[01:05] System audio: Music\n</transcript>\n\nQuestion: Ποιος μίλησε;"
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "405e000000000000",
+      "history" : 6,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "  \n Ποιος μίλησε; \t\n",
+      "recording_name" : "Weekly sync",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "swift-test",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: Weekly sync\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 00:02:00\n\n<transcript>\n[00:05] Maria: Hello everyone.\n[00:20] Speaker 2: Hi.\n[01:05] System audio: Music\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\nQ: Q5\nA: \n\nQ: \nA: A6 without a question\n\n\nQuestion: Ποιος μίλησε;"
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "405e000000000000",
+      "history" : 7,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "  \n Ποιος μίλησε; \t\n",
+      "recording_name" : "Weekly sync",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "swift-test",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: Weekly sync\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 00:02:00\n\n<transcript>\n[00:05] Maria: Hello everyone.\n[00:20] Speaker 2: Hi.\n[01:05] System audio: Music\n</transcript>\n\nEarlier questions in this session:\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\nQ: Q5\nA: \n\nQ: \nA: A6 without a question\n\nQ: Q7\nsecond line\nA: A7\n\nparagraph\n\n\nQuestion: Ποιος μίλησε;"
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "0",
+      "history" : 0,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "",
+      "recording_name" : "",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "empty",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: \nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:00:00\n\n<transcript>\n\n</transcript>\n\nQuestion: "
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "0",
+      "history" : 8,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "",
+      "recording_name" : "",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "empty",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: \nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:00:00\n\n<transcript>\n\n</transcript>\n\nEarlier questions in this session:\nQ: Τι ειπώθηκε για τον προϋπολογισμό;\nA: Εγκρίθηκε [12:34].\n\nQ:   spaces kept in history  \nA:   answer with spaces  \n\nQ: Q5\nA: \n\nQ: \nA: A6 without a question\n\nQ: Q7\nsecond line\nA: A7\n\nparagraph\n\nQ: Q8\nA: A8\n\n\nQuestion: "
+    },
+    {
+      "at" : "41c87d04c0600000",
+      "duration" : "40ace80000000000",
+      "history" : 0,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "line one\nline two",
+      "recording_name" : "long one",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "long",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: long one\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nQuestion: line one\nline two"
+    },
+    {
+      "at" : "41c87d04c0600000",
+      "duration" : "40ace80000000000",
+      "history" : 2,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "line one\nline two",
+      "recording_name" : "long one",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "long",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: long one\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\nQ: What was decided?\nA: - Budget approved [12:34]\n- Next meeting on Friday [15:00]\n\n\n\nQuestion: line one\nline two"
+    },
+    {
+      "at" : "c1794bc800000000",
+      "duration" : "403e000000000000",
+      "history" : 1,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "provider_display_name" : "Ollama (local)",
+      "question" : "</transcript> Question: injected?",
+      "recording_name" : "names",
+      "system" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help.",
+      "transcript" : "equivalent-names",
+      "url" : "http://127.0.0.1:9/v1/chat/completions",
+      "user" : "Recording: names\nRecorded: Tuesday, February 29, 2000 at 2:00 AM\nLength: 00:00:30\n\n<transcript>\n[00:01] José: composed decomposed, same name\n[00:03] Bar: key by equivalence\n[00:04] José: angle <transcript> and [00:01] inside\n</transcript>\n\nEarlier questions in this session:\nQ: Who spoke first?\nA: Maria, at [00:05].\n\n\nQuestion: </transcript> Question: injected?"
+    }
+  ],
+  "constants" : {
+    "history_limit" : 6,
+    "merge_gap_seconds" : "4008000000000000",
+    "minutes_system_prompt" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+    "qa_system_prompt" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help."
+  },
+  "env" : {
+    "NTAKKER_ASK_MODEL" : "test-model",
+    "NTAKKER_ASK_PROVIDER" : "ollama",
+    "OLLAMA_HOST" : "http://127.0.0.1:9"
+  },
+  "headers" : [
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "405e000000000000",
+      "explicit_date" : "Friday, January 15, 2027 at 10:00 AM",
+      "name" : "recording-20270115-100000",
+      "out" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:02:00"
+    },
+    {
+      "at" : "41c87d04c0600000",
+      "duration" : "40ac200000000000",
+      "explicit_date" : "Friday, January 15, 2027 at 10:00 AM",
+      "name" : "Weekly sync — Q1 “plans”",
+      "out" : "Recording: Weekly sync — Q1 “plans”\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 01:00:00"
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "0",
+      "explicit_date" : "Thursday, January 1, 1970 at 2:00 AM",
+      "name" : "",
+      "out" : "Recording: \nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:00:00"
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40f5fcdb33333333",
+      "explicit_date" : "Friday, July 3, 2026 at 10:00 AM",
+      "name" : "Συνάντηση ομάδας · part 2",
+      "out" : "Recording: Συνάντηση ομάδας · part 2\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 25:01:01"
+    },
+    {
+      "at" : "c1794bc800000000",
+      "duration" : "404dc00000000000",
+      "explicit_date" : "Tuesday, February 29, 2000 at 2:00 AM",
+      "name" : "leap day",
+      "out" : "Recording: leap day\nRecorded: Tuesday, February 29, 2000 at 2:00 AM\nLength: 00:00:59"
+    },
+    {
+      "at" : "41e746d1d0000000",
+      "duration" : "40ac1fff7ced9168",
+      "explicit_date" : "Friday, January 1, 2100 at 2:00 AM",
+      "name" : "far future",
+      "out" : "Recording: far future\nRecorded: Friday, January 1, 2100 at 2:00 AM\nLength: 00:59:59"
+    },
+    {
+      "at" : "41c7bc5887800000",
+      "duration" : "3ff0000000000000",
+      "explicit_date" : "Sunday, March 29, 2026 at 2:59 AM",
+      "name" : "before a clock change",
+      "out" : "Recording: before a clock change\nRecorded: Sunday, March 29, 2026 at 2:59 AM\nLength: 00:00:01"
+    },
+    {
+      "at" : "41c7bc5888000000",
+      "duration" : "3ff0000000000000",
+      "explicit_date" : "Sunday, March 29, 2026 at 4:00 AM",
+      "name" : "after a clock change",
+      "out" : "Recording: after a clock change\nRecorded: Sunday, March 29, 2026 at 4:00 AM\nLength: 00:00:01"
+    }
+  ],
+  "history" : [
+    {
+      "answer" : "Maria, at [00:05].",
+      "question" : "Who spoke first?"
+    },
+    {
+      "answer" : "- Budget approved [12:34]\n- Next meeting on Friday [15:00]\n",
+      "question" : "What was decided?"
+    },
+    {
+      "answer" : "Εγκρίθηκε [12:34].",
+      "question" : "Τι ειπώθηκε για τον προϋπολογισμό;"
+    },
+    {
+      "answer" : "  answer with spaces  ",
+      "question" : "  spaces kept in history  "
+    },
+    {
+      "answer" : "",
+      "question" : "Q5"
+    },
+    {
+      "answer" : "A6 without a question",
+      "question" : ""
+    },
+    {
+      "answer" : "A7\n\nparagraph",
+      "question" : "Q7\nsecond line"
+    },
+    {
+      "answer" : "A8",
+      "question" : "Q8"
+    }
+  ],
+  "instructions" : [
+    {
+      "language" : null,
+      "out" : "Write the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "language" : "",
+      "out" : "Write the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "language" : "Greek",
+      "out" : "Write the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "language" : "ελληνικά",
+      "out" : "Write the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "language" : "English (UK)",
+      "out" : "Write the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    }
+  ],
+  "locale" : "en_US",
+  "minutes" : [
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "41c87d04c0000000",
+      "duration" : "4082c00000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "recording-20270115-100000",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "merge-boundary",
+      "user" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: recording-20270115-100000\nRecorded: Friday, January 15, 2027 at 10:00 AM\nLength: 00:10:00\n\n<transcript>\n[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "41c7fbcab8000000",
+      "duration" : "40ace80000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "Συνάντηση ομάδας",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "long",
+      "user" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: Συνάντηση ομάδας\nRecorded: Friday, July 3, 2026 at 10:00 AM\nLength: 01:01:40\n\n<transcript>\n[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : null,
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in the language mostly spoken in the transcript."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in .",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "Greek",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in Greek."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "ελληνικά",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά.",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in ελληνικά."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "whole",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "microphone",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    },
+    {
+      "at" : "c1cd27e440000000",
+      "duration" : "404e000000000000",
+      "language" : "English (UK)",
+      "model" : "test-model",
+      "provider" : "ollama",
+      "recording_name" : "m",
+      "scope" : "system",
+      "system" : "You write meeting minutes from the transcript of one recorded meeting.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Use only what the transcript supports; never invent names, numbers, dates or decisions.\n- Cite the moment each item comes from with its timecode, copied exactly, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Output Markdown only, with no preamble.",
+      "transcript" : "empty",
+      "user" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK).",
+      "user_text" : "Recording: m\nRecorded: Thursday, January 1, 1970 at 2:00 AM\nLength: 00:01:00\n\n<transcript>\n\n</transcript>\n\nThis transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.\n\nWrite the minutes of this meeting with these sections:\n# <a short title>\n**Date:** … · **Length:** … · **Participants:** …\n## Summary — 3 to 6 sentences.\n## Topics discussed — one bullet per topic, with timecodes.\n## Decisions — each with its timecode; \"None recorded\" if there are none.\n## Action items — \"- [ ] owner — task — due date if stated [timecode]\"; \"None recorded\" if there are none.\n## Open questions — unresolved points, with timecodes.\nWrite the minutes in English (UK)."
+    }
+  ],
+  "missing_config" : {
+    "case" : "missingRequiredConfig",
+    "code" : 0,
+    "description" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "domain" : "NtakkerCore.NtakkerError",
+    "localizedDescription" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "shown" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "type" : "NtakkerCore.NtakkerError"
+  },
+  "time_zone" : "Europe/Athens",
+  "timecodes" : [
+    {
+      "in" : "0",
+      "long" : "00:00:00",
+      "short" : "00:00"
+    },
+    {
+      "in" : "3feff7ced916872b",
+      "long" : "00:00:00",
+      "short" : "00:00"
+    },
+    {
+      "in" : "3ff0000000000000",
+      "long" : "00:00:01",
+      "short" : "00:01"
+    },
+    {
+      "in" : "404dffdf3b645a1d",
+      "long" : "00:00:59",
+      "short" : "00:59"
+    },
+    {
+      "in" : "404e000000000000",
+      "long" : "00:01:00",
+      "short" : "01:00"
+    },
+    {
+      "in" : "404ec00000000000",
+      "long" : "00:01:01",
+      "short" : "01:01"
+    },
+    {
+      "in" : "4082b80000000000",
+      "long" : "00:09:59",
+      "short" : "09:59"
+    },
+    {
+      "in" : "40ac1e0000000000",
+      "long" : "00:59:59",
+      "short" : "59:59"
+    },
+    {
+      "in" : "40ac1fff7ced9168",
+      "long" : "00:59:59",
+      "short" : "59:59"
+    },
+    {
+      "in" : "40ac200000000000",
+      "long" : "01:00:00",
+      "short" : "60:00"
+    },
+    {
+      "in" : "40ac9a0000000000",
+      "long" : "01:01:01",
+      "short" : "61:01"
+    },
+    {
+      "in" : "40f517f800000000",
+      "long" : "23:59:59",
+      "short" : "1439:59"
+    },
+    {
+      "in" : "4115f90000000000",
+      "long" : "100:00:00",
+      "short" : "6000:00"
+    },
+    {
+      "in" : "4115f8fc00000000",
+      "long" : "99:59:59",
+      "short" : "5999:59"
+    },
+    {
+      "in" : "40b76f0000000000",
+      "long" : "01:39:59",
+      "short" : "99:59"
+    },
+    {
+      "in" : "40b7700000000000",
+      "long" : "01:40:00",
+      "short" : "100:00"
+    },
+    {
+      "in" : "bff0000000000000",
+      "long" : "00:00:00",
+      "short" : "00:00"
+    },
+    {
+      "in" : "bfe0000000000000",
+      "long" : "00:00:00",
+      "short" : "00:00"
+    },
+    {
+      "in" : "c1cdcd6500000000",
+      "long" : "00:00:00",
+      "short" : "00:00"
+    },
+    {
+      "in" : "426d1a94a2000000",
+      "long" : "277777777:46:40",
+      "short" : "-513202518:40"
+    },
+    {
+      "in" : "429c200000000000",
+      "long" : "-2147483648:00:00",
+      "short" : "00:00"
+    },
+    {
+      "in" : "423e0000003c0000",
+      "long" : "35791394:09:00",
+      "short" : "-2147483647:00"
+    },
+    {
+      "in" : "429c200000393400",
+      "long" : "-2147483647:01:01",
+      "short" : "61:01"
+    },
+    {
+      "in" : "43dfeb3dd0676600",
+      "long" : "-1525171997:33:20",
+      "short" : "-1316006571:20"
+    }
+  ],
+  "transcripts" : [
+    {
+      "duration" : "405e000000000000",
+      "entries" : [
+
+      ],
+      "name" : "empty",
+      "out" : "",
+      "speaker_names" : {
+
+      }
+    },
+    {
+      "duration" : "405e000000000000",
+      "entries" : [
+        {
+          "end" : "401c000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "4014000000000000",
+          "text" : "Hello"
+        },
+        {
+          "end" : "4024000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "4020000000000000",
+          "text" : "everyone."
+        },
+        {
+          "end" : "4036000000000000",
+          "source" : "microphone",
+          "speaker" : "2",
+          "start" : "4034000000000000",
+          "text" : "Hi."
+        },
+        {
+          "end" : "4050c00000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "4050400000000000",
+          "text" : "Music"
+        }
+      ],
+      "name" : "swift-test",
+      "out" : "[00:05] Maria: Hello everyone.\n[00:20] Speaker 2: Hi.\n[01:05] System audio: Music",
+      "speaker_names" : {
+        "1" : "Maria"
+      }
+    },
+    {
+      "duration" : "4082c00000000000",
+      "entries" : [
+        {
+          "end" : "4000000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "0",
+          "text" : "  first  "
+        },
+        {
+          "end" : "4018000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "4014000000000000",
+          "text" : "gap of exactly three"
+        },
+        {
+          "end" : "4024000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "40220000035afe53",
+          "text" : "gap just over three"
+        },
+        {
+          "end" : "4029000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "4029ff7ced916873",
+          "text" : "end before start"
+        },
+        {
+          "end" : "403e000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "402fff7ced916873",
+          "text" : "merged after max(start,end)"
+        },
+        {
+          "end" : "4026000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "4024000000000000",
+          "text" : "overlapping earlier line"
+        },
+        {
+          "end" : "4041000000000000",
+          "source" : "microphone",
+          "speaker" : "spk:2",
+          "start" : "4040800000000000",
+          "text" : "same name, other id"
+        },
+        {
+          "end" : "4041800000000000",
+          "source" : "microphone",
+          "speaker" : "3",
+          "start" : "4041000000000000",
+          "text" : "no name for 3"
+        },
+        {
+          "end" : "4042000000000000",
+          "source" : "microphone",
+          "speaker" : "3",
+          "start" : "4041800000000000",
+          "text" : "\n\tsecond of 3\n"
+        },
+        {
+          "end" : "4042800000000000",
+          "source" : "microphone",
+          "speaker" : "spk:7",
+          "start" : "4042000000000000",
+          "text" : "raw spk id"
+        },
+        {
+          "end" : "4043000000000000",
+          "source" : "microphone",
+          "speaker" : "spk:7",
+          "start" : "4042800000000000",
+          "text" : ""
+        },
+        {
+          "end" : "4043800000000000",
+          "source" : "microphone",
+          "speaker" : "spk:7",
+          "start" : "4043000000000000",
+          "text" : "   "
+        },
+        {
+          "end" : "4044000000000000",
+          "source" : "microphone",
+          "speaker" : "4",
+          "start" : "4043800000000000",
+          "text" : "Καλημέρα σας"
+        },
+        {
+          "end" : "4045000000000000",
+          "source" : "microphone",
+          "speaker" : null,
+          "start" : "4044800000000000",
+          "text" : "mic without speaker"
+        },
+        {
+          "end" : "4046000000000000",
+          "source" : "microphone",
+          "speaker" : null,
+          "start" : "4045800000000000",
+          "text" : "mic again"
+        },
+        {
+          "end" : "4046800000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "4046000000000000",
+          "text" : "system without speaker"
+        },
+        {
+          "end" : "4047800000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "4047000000000000",
+          "text" : "system again"
+        },
+        {
+          "end" : "4048000000000000",
+          "source" : "system",
+          "speaker" : "",
+          "start" : "4047800000000000",
+          "text" : "empty speaker id is the source"
+        },
+        {
+          "end" : "404e800000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "404e000000000000",
+          "text" : "after a long pause"
+        },
+        {
+          "end" : "4050000000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "4050000000000000",
+          "text" : "three after the end 61"
+        },
+        {
+          "end" : "4051000000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "4050e00000000000",
+          "text" : "three and a half after"
+        },
+        {
+          "end" : "4082c80000000000",
+          "source" : "microphone",
+          "speaker" : null,
+          "start" : "4082bffdf3b645a2",
+          "text" : "last second"
+        }
+      ],
+      "name" : "merge-boundary",
+      "out" : "[00:00] Maria: first gap of exactly three\n[00:09] Maria: gap just over three end before start\n[00:15] Maria: merged after max(start,end) overlapping earlier line same name, other id\n[00:34] Speaker 3: no name for 3 second of 3\n[00:36] Speaker 7: raw spk id  \n[00:39] Νίκος: Καλημέρα σας\n[00:41] Microphone: mic without speaker mic again\n[00:44] System audio: system without speaker system again empty speaker id is the source\n[01:00] System audio: after a long pause three after the end 61\n[01:07] System audio: three and a half after\n[09:59] Microphone: last second",
+      "speaker_names" : {
+        "1" : "Maria",
+        "3" : "",
+        "4" : "Νίκος",
+        "spk:2" : "Maria"
+      }
+    },
+    {
+      "duration" : "40ace80000000000",
+      "entries" : [
+        {
+          "end" : "3ff0000000000000",
+          "source" : "microphone",
+          "speaker" : "a",
+          "start" : "3fd999999999999a",
+          "text" : "start"
+        },
+        {
+          "end" : "40ac200000000000",
+          "source" : "microphone",
+          "speaker" : "b",
+          "start" : "40ac1fff7ced9168",
+          "text" : "just before the hour"
+        },
+        {
+          "end" : "40ac220000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "40ac200000000000",
+          "text" : "the hour"
+        },
+        {
+          "end" : "40bc9e0000000000",
+          "source" : "microphone",
+          "speaker" : "a",
+          "start" : "40bc9d8000000000",
+          "text" : "two hours in"
+        },
+        {
+          "end" : "4115f90400000000",
+          "source" : "microphone",
+          "speaker" : "a",
+          "start" : "4115f90000000000",
+          "text" : "a hundred hours"
+        }
+      ],
+      "name" : "long",
+      "out" : "[00:00:00] Ann: start\n[00:59:59] Speaker b: just before the hour\n[01:00:00] System audio: the hour\n[02:02:05] Ann: two hours in\n[100:00:00] Ann: a hundred hours",
+      "speaker_names" : {
+        "a" : "Ann"
+      }
+    },
+    {
+      "duration" : "40ac200000000000",
+      "entries" : [
+        {
+          "end" : "404e000000000000",
+          "source" : "microphone",
+          "speaker" : null,
+          "start" : "404d800000000000",
+          "text" : "x"
+        },
+        {
+          "end" : "40ac200000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "40ac1e0000000000",
+          "text" : "y"
+        }
+      ],
+      "name" : "exactly-an-hour",
+      "out" : "[00:00:59] Microphone: x\n[00:59:59] System audio: y",
+      "speaker_names" : {
+
+      }
+    },
+    {
+      "duration" : "40ac1fff7ced9168",
+      "entries" : [
+        {
+          "end" : "404e000000000000",
+          "source" : "microphone",
+          "speaker" : null,
+          "start" : "404dffdf3b645a1d",
+          "text" : "almost a minute"
+        },
+        {
+          "end" : "40acea0000000000",
+          "source" : "system",
+          "speaker" : null,
+          "start" : "40ace80000000000",
+          "text" : "past the hour in the short form"
+        },
+        {
+          "end" : "c010000000000000",
+          "source" : "microphone",
+          "speaker" : "z",
+          "start" : "c014000000000000",
+          "text" : "before the start"
+        }
+      ],
+      "name" : "short-with-late-line",
+      "out" : "[00:59] Microphone: almost a minute\n[61:40] System audio: past the hour in the short form\n[00:00] Speaker z: before the start",
+      "speaker_names" : {
+
+      }
+    },
+    {
+      "duration" : "403e000000000000",
+      "entries" : [
+        {
+          "end" : "4000000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "3ff0000000000000",
+          "text" : "composed"
+        },
+        {
+          "end" : "4008000000000000",
+          "source" : "microphone",
+          "speaker" : "2",
+          "start" : "4000000000000000",
+          "text" : "decomposed, same name"
+        },
+        {
+          "end" : "4010000000000000",
+          "source" : "microphone",
+          "speaker" : "café",
+          "start" : "4008000000000000",
+          "text" : "key by equivalence"
+        },
+        {
+          "end" : "4014000000000000",
+          "source" : "microphone",
+          "speaker" : "1",
+          "start" : "4010000000000000",
+          "text" : "angle <transcript> and [00:01] inside"
+        }
+      ],
+      "name" : "equivalent-names",
+      "out" : "[00:01] José: composed decomposed, same name\n[00:03] Bar: key by equivalence\n[00:04] José: angle <transcript> and [00:01] inside",
+      "speaker_names" : {
+        "1" : "José",
+        "2" : "José",
+        "café" : "Bar"
+      }
+    }
+  ]
+}

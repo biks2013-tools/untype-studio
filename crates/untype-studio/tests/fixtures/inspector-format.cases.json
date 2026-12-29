@@ -1,0 +1,13 @@
+{
+ "dates": [0, 819540000, 819547199.5, 835725600, 803980800.25, 820454400, 788918400, 846547140],
+ "numbers": [0, 0.04, 0.05, 0.25, 0.35, 0.45, 0.994, 0.995, 0.999, 1, 1.25, 2.5, -0.25, -1, -1.01, -65, -30, 30, 59.96, 75, 3599.4, 3600, 3700, 12.345],
+ "exports": [
+  {},
+  {"removedSeconds": 61.5, "droppedLines": 2},
+  {"isExtract": true, "droppedLines": 7, "onlyRole": "microphone", "removedSeconds": 5},
+  {"onlyRole": "system"},
+  {"echoDelay": 0.0429, "removedSeconds": 3700, "droppedLines": 0},
+  {"echoDelay": -0.0015, "silencedMicrophone": 1.9, "silencedSystem": 3605},
+  {"silencedSystem": 0}
+ ]
+}

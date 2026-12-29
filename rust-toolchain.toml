@@ -1,0 +1,4 @@
+# gpui-macros 0.3.0 uses `str::trim_prefix`, which stable 1.98.1 refuses
+# (E0658). The same pin as gpui-lib and Untype-2.
+[toolchain]
+channel = "1.100.1"

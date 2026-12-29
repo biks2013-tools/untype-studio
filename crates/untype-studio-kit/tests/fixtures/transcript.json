@@ -1,0 +1,3598 @@
+{
+  "apply" : [
+    {
+      "in" : [
+        "bde7f290 be9e5c48 bf0125e0 3e2ac030 3f5cc440 be0e7968 3e4a0318 bf00ce42 3e858b10 3f12ed18 bedd1550 be06edb8 bf629544 3f03020c 3ec82830 beff1210 be4e8858 be8c04c8 bf4d80e2 3ee5349c bc347380 3f203c0a bed180f4 bf102bdc 3e140fb8 3ea48f24 bf2422ce bf668b80 3f4dc27e bed2ca00 3e31a410 bf362e70 bf3e0fdc 3f4fde3a bf666694 bf61fae8 3decffb0 3f51161e bf0e885c 3f4cd534 3f51f21e bf42d16c 3eada478 bf23e486 bf0ff23c 3f58d832 bf4b44fa 3da55be0 bf257672 3f0b20c4 3f406b14 bf68e560 3ef7bbc0 3e6a4228 be4f4c58 bd6bb480 3e907098 bf3a4e94 3f67a048 bf05f288 be9fd43c 3f1733e4 bd999ca0 3f6c5478 bf23a4da beed27e8 be0d75e0 be8d1e28 be9b9578 bf70b386 3f5b87bc beca4b50 3f20418c 3f438bb4 3f26c264 bed17178 3f33a6cc be8393f4 3ef1bdf4 3ef494ec 3eb3e6b0 3f772b70 be39e4d0 3e8704c4 be996a40 bf69877e bea867e8 3daf8990 3d8696e0 3ebb18b4 3e89264c 3f68cb86 bf6dbba4 bebe96c8 3f3870a6 3ebed72c 3e3823d8 bf7a00e4 3f7b0dda 3e35aa30 bf051bf2 3f4650f0 3f73c0a6 3f5a0656 3e9d48f8 3d3a3bc0 3eea1f00 bf0ef376 3e1645f0 bf005ee8 bdce2270 3ea05488 bd97c8c0 3ed8cc5c bf136f70 bf13d1bc bf590348 bd1d5f40 bf24864a bf526f64 be22a0d8 bf61ec78 bed6cea0 bf2f05d8 bed1d348 bea278b8 3ef174c4 3e91dbc0 3f5d421a 3f450b88 bf1a5634 bdd20950 be8e4ba4 bdfa46d0 beb20864 3c1e1980 3e35ab10 3e9a3ec0 3f194c22 bf78bc2c 3e3304d0 bf310e80 bf0e3f22 bf1934e8 3ee2b3a0 3f0a12d2 3f77490a 3ebfe110 3f04c9d4 bda40e90 be46c270 bd5f9180 bf5b4f88 3e6e8878 3f3bd2ec 3e89ee4c bebe68cc be6d9f18 3f62b24c 3e8dbee4 3f037930 3e85aecc bf2be4de bf743b0a 3f40d8c2 bf253c5a be568420 3f17d496 bf7aa3b2 3eac1f40 3e5dd2a8 3f615bf2 3e4e73d8 3f19e3f8 3f3968d6 be508f38 3da037b0 3d861da0 3e6899f8 3efd6564 bf68efb4 bf764880 bf18a30a bf70f0ec bf192b54 bf295026 be887734 bd138ba0 3cda2380 beb35890 becfcac4 bf2a52e0 3f7ac730 bdee2160 bd816d10 bf03045c bf795e62 3f3547f8 bf158f96 3f0c5f90 bf64b83c be817744 be365e68 bf28e8b6 3f17b8a0 3ed47544 3e416108 bf2557cc bf497704 bcdea5c0 bec6e8dc 3ee55918 bebe2d80 3f2cbbe0 bf0ef562 3f00cab2 3e82c800 bf70322c be8d6f3c 3eb144fc 3e8aedd0 3f537a3c 3f7eb416 3ee8a7a0 be859db4 bd9d4c40 bf032cd2 3f648828 3e4d4750 3db09240 3f4c89cc bdc75ee0 3ef53800 3e472ea8 3e336070 bef8c59c bf64af84 bf1e5234 bf7e4c68 3f5b919a be6edd98 3f24d1f8 be8a82b8 bef22d38 bf622436 3f2d2244 3f64afe6 be0a00c0 3e840900 3e7c5220 3efe7db4 bd9d7a40 befa6a90 bf5cf464 3f435f50 3f08dc5e bf26d38a 3f4cbc7a 3f36cae0 bf716ff0 3f576e58 3e872318 bf79095a bf7ec432 bf25dede 3e869568 bf383946 3d7f8460 bf0d13c2 bedf2530 3ee22f38 3e752160 bea0d820 bed7a680 bf0ea15e 3e795220 3eba291c bed614c8 bec02630 bea16378 bf59247e 3f1ef406 3dd24a30 bdfa8050 bedb871c bf51c24c 3ee28f30 bf57eade be9552f8 3e8a7fcc be991a34 bf4b1944 3ecfcf70 3f05cf5a bf297476 bdfb67b0 3ee8ccd8 bf6c9e7e bf47c696 bf276538",
+        "bcfe3780 3ea2e8b8 3f1221b8 bf4d1e68 bf5ccc22 3f3af596 3f349272 3f170612 bf51591a 3f658db2 bf782d4c 3ea64abc 3f0bf5c4 3f7ed754 bf4b8ada bf0ac2d8 3e3cc610 be729bf8 bf483be6 3f43f224 3ea7a9cc 3e236218 bf0a439e 3f6d0798 3f13d9f4 bed93f90 be13f438 3f238294 bf0c0628 be8e6b88 bf47cc12 bdaff060 3e6150f0 bef7229c 3f02f54a befb0adc 3f0c544a beedf2a0 bf7c501e bf11f71c be208d68 be894184 3e719f60 bf1d3d10 3f3af3ba bf6973fc bf5dce9a bf4c07b0 3f752c0c 3f66b88c bd9f1c20 bddc1890 bc6b3c80 3e838254 bf083e44 bef053a4 bec16520 3d56b8a0 bf5a1348 3f25768e bf6601a0 be9d356c bf3e61ce 3d111660 3cddc540 3f697384 bdbea960 3f108f94 bf090b9c 3f6b5fe8 3c92e440 be7eb420 3f421970 becdb824 3ec32c2c befff67c bf0130ea bf282100 3de35bf0 bf1582aa 3e2aabc8 3ee8dc60 bef24428 3edf79ec 3f2a1264 3eb6b4d0 be501310 bf63e31c bf324200 3f2a6c0c 3d27d4a0 bd623820 bee793e4 bd98e790 bea79f88 3f743f78 bdd97a40 3d753ca0 3e6c5868 3e52c088 bf326c1e bf7ef568 be4e00d0 3d628e20 3f5656b8 3f603b8e bf5af1c0 bf17aa98 3e881d24 bebf4108 3f6e3162 3ec75478 bf3d9844 3e831850 3f4eed96 beb4fc90 bf2dfe18 3f7ce3ce bf6f4c4a bf62bc78 bf7a52fa 3d3c9e80 3ebe12e8 3f4cd12c bf41eb4a 3f2e3c5c 3f320166 3f432ba8 bf7d7812 bf4e4108 3f0dd028 beb68d8c 3ec6a474 3f730c5c 3f16746c bd8ad310 3f35bd4e 3ef14e84 3f0b2f4a 3f077d78 bf0bc316 3ee37254 bf194ac8 3e6eafb0 3ca2ec80 beaed614 bed1f524 bf2b8894 bf74adbe bf49638c bf34c5c2 bf37c95a 3e540ee0 3eadde9c bde420e0 beedf114 3e3bc1c8 bf1b5568 bf17282e 3e856fe8 be4bc300 bede0334 be8a1b78 3e887d78 3e8c69b0 bf2cc62c bf5dc66a bdb30320 bbcf3a00 3eceffa0 bf50828a 3f51a21a 3f61f812 bf24696a 3e2c3f68 be7cd638 3f2452dc 3f391296 3f64c88c 3f6e6f58 3eb6f6a8 bd0a3e00 be14c860 3f58f884 bec6eb28 bf790758 3e8522a8 beda1e1c be843640 3f415092 3f28d536 3f643e48 bdd36090 3e662258 beed226c bf19b30e 3e372510 becb8b74 be9e44d0 bd15bee0 3d1a7180 bee17010 bef09298 bf0345f8 3e82db68 3f067cb2 bf7260d6 bea86464 bef466dc be44a7d8 bee9c868 befb7658 be0b5ef0 be95947c bf723f78 bf1c2afa bf78c5e2 3d0a1660 3e18a168 beec9d20 bf6581f8 3f33450c 3f039dee be441468 bedaf260 3f5e2d3c bf608b14 bedfa980 bf0f27b6 be39caf8 bee2a4dc beef7cec bf6faeba bedc082c bf24eed6 3e8483d8 bf706632 3f53909c 3f5b5d24 bed95788 bf1b884e bf5e1fcc 3e4fbfc8 3e848fb4 bf500108 be5f2e60 bf023276 3eab625c bf6f5316 3d68e4c0 becd1c38 bf111988 bf203ff8 becfa008 3eb32ea8 3eb6899c bf591d9e bf2be4d6 3e473198 bee76e2c 3e86be38 3e2b8cb8 3ea99a70 3f535ab8 bf213aec 3f493eb6 3f01b0e4 bf5d86ee 3f711ca4 be591db0 3f1a0cba 3eabe5f4 bf0c39a6 3f6c74fc 3f082a28 3df4b270 3dadc0e0 beaa78a8 3e4c8720 3cedf000 bc635200 bf57699c bf09b0a4 bf19347a 3f2da07a be2f5250 3e8ab4e0 be90a5a0 3f0b0a46 bf137f00 3f2f961a bec60600 3f148368 bf456638 3f072e14 3d2ba8a0 3e85036c bef4f218 bf5d1e4e bf4d106c"
+      ],
+      "out" : [
+        "bde7f290 be9e5c48 bf0125e0 3e2ac030 3f5cc440 be0e7968 3e4a0318 bf00ce42 3e858b10 3f12ed18 bedd1550 be06edb8 bf629544 3f03020c 3ec82830 beff1210 be4e8858 be8c04c8 bf4d80e2 3ee5349c bc347380 3f203c0a bed180f4 bf102bdc 3e140fb8 3ea48f24 bf2422ce bf668b80 3f4dc27e bed2ca00 3e31a410 bf362e70 bf3e0fdc 3f4fde3a bf666694 bf61fae8 3decffb0 3f51161e bf0e885c 3f4cd534 3f51f21e bf42d16c 3eada478 bf23e486 bf0ff23c 3f58d832 bf4b44fa 3da55be0 bf257672 3f093217 3f3b12c5 bf5f3126 3ee9f86e 3e59fd90 be3e05fc bd54ca10 3e806415 bf2304c2 3f4774b0 bee2f766 be8530dc 3ef7cdee bd777c58 3f3b1835 befe8ea9 beb52927 bdd430d0 be4fc1bb be60bb74 bf2a7f29 3f187398 be89ac25 3ed5acbb 3eff4bba 3ed514d5 be82e6eb 3edb92f9 be1d299c 3e8d0423 3e8b4694 3e47e3e1 3f05e232 bdc438a3 3e0ac4e6 be196a40 bee30ad7 be1f0ccd 3d20e8c4 3cef451d 3e211c62 3de49529 3ebb8782 beb8e747 be0ef116 3e8534ea 3e048734 3d758520 be9fb975 3e996c05 3d53f138 be13e62a 3e51556f 3e73c0a6 3e4de98a 3d8bcf15 3c1b31ca 3db6181d bdce7c1c 3cc85d40 bd9ce5c6 bc6509d2 3d205488 bc06eb55 3d289ef2 bd449496 bd243e60 bd40e679 bad1d456 bc923e7b bc3b0dae 80000000 bc48d232 bc3ef08e bce95d20 bcba82eb bcb48622 3d20f883 3ce2e40e 3dc4ac89 3dc50b88 bdab7c3a bc805b06 bd3dba30 bcb4c15d bd8a784e 3b03bfea 3d217b9d 3d91ad0a 3e194c22 be8346df 3d46e8e8 be4e90ea be2ddb62 be43c39a 3e17226b 3e3fc4ce 3eb2984e 3e0fe8cc 3e4e8f4a bd04282d bda5a208 bcc08467 bec2f15d 3ddaa7c4 3eb163a6 3e061974 be3e68cc bdf438d9 3eef4a6d 3e198ecd 3e9214e0 3e183ff6 bec88b03 bf11dc26 3eebb398 bece8b70 be090d4d 3ec63919 bf2717cc 3e6a46fb 3e1a0b2d 3f1fa120 3e151ac6 3ee28f9f 3f0b0ea0 be1f50f6 3d793a2f 3d545993 3e3b5f96 3ecfa4dc bf421d16 bf50a817 bf036ff3 bf52d2ce bf082684 bf18da22 be7a2fe0 bd094c99 3cce0515 beabdf8a beca0522 bf27f547 3f7ac730 bdee2160 bd816d10 bf03045c bf795e62 3f3547f8 bf158f96 3f0c5f90 bf64b83c be817744 be365e68 bf28e8b6 3f17b8a0 3ed47544 3e416108 bf2557cc bf497704 bcdea5c0 bec6e8dc 3ee55918 bebe2d80 3f2cbbe0 bf0ef562 3f00cab2 3e82c800 bf70322c be8d6f3c 3eb144fc 3e8aedd0 3f537a3c 3f7eb416 3ee8a7a0 be859db4 bd9d4c40 bf032cd2 3f648828 3e4d4750 3db09240 3f4c89cc bdc75ee0 3ef53800 3e472ea8 3e336070 bef8c59c bf64af84 bf1e5234 bf7e4c68 3f5b919a be6edd98 3f24d1f8 be8a82b8 bef22d38 bf622436 3f2d2244 3f64afe6 be0a00c0 3e840900 3e7c5220 3efe7db4 bd9d7a40 befa6a90 bf5cf464 3f435f50 3f08dc5e bf26d38a 3f4cbc7a 3f36cae0 bf716ff0 3f576e58 3e872318 bf79095a bf7ec432 bf25dede 3e869568 bf383946 3d7f8460 bf0d13c2 bedf2530 3ee22f38 3e752160 bea0d820 bed7a680 bf0ea15e 3e795220 3eba291c bed614c8 bec02630 bea16378 bf59247e 3f1ef406 3dd24a30 bdfa8050 bedb871c bf51c24c 3ee28f30 bf57eade be9552f8 3e8a7fcc be991a34 bf4b1944 3ecfcf70 3f05cf5a bf297476 bdfb67b0 3ee8ccd8 bf6c9e7e bf47c696 bf276538",
+        "bcfe3780 3ea2e8b8 3f1221b8 bf4d1e68 bf5ccc22 3f3af596 3f349272 3f170612 bf51591a 3f658db2 bf782d4c 3ea64abc 3f0bf5c4 3f7ed754 bf4b8ada bf0ac2d8 3e3cc610 be729bf8 bf483be6 3f43f224 3ea7a9cc 3e236218 bf0a439e 3f6d0798 3f13d9f4 bed93f90 be13f438 3f238294 bf0c0628 be8e6b88 bf47cc12 bdaff060 3e6150f0 bef7229c 3f02f54a befb0adc 3f0c544a beedf2a0 bf7c501e bf11f71c be208d68 be894184 3e719f60 bf1d3d10 3f3af3ba bf6973fc bf5dce9a bf4c07b0 3f752c0c 3f638435 bd9ab0ad bdd2ecdf bc5e2aea 3e74c0c7 bef9c77d bed8f62d beabe81d 3d3be18c bf3bc97e 3f0c2f1c bf3fac05 be80d2e3 bf195d03 3ce5b8c3 3cac7cf9 3f3254b0 bd8eff08 3ed4d361 bec5f453 3f26b944 3c4c041f be2d5708 3f01664b be8649fb 3e79631c be9ffa0e be9de673 bec8d215 3d84a04c beaa4696 3dbda26d 3e7c4413 be7fb9b9 3e65af16 3eaa1264 3e31a191 bdc483c8 bed0e585 be9e738e 3e92c098 3c8bdbda bcb63b70 be341db2 bce55b58 bdf21f52 3ea99dda bd10fc2b 3c9cadd8 3d906eea 3d75e09e be463f3e be868fbe bd4e00d0 3c55f801 3e3e85f9 3e3adc4b be2a4a40 bddb12db 3d357c30 bd69c143 3e045453 3d475478 bda88759 3ccbecee 3d89f3ba bcc918a1 bd1aa8f9 3d2897df bcd4b597 bc498b15 80000000 3a27a955 3c28f45d 3d088b73 bd2c5f5e 3d419867 3d6d5733 3d97cc9f bde14e49 bdce4108 3d9d91f4 bd5f1ec7 3d846da3 3e2f88ed 3dea0a6f bc675fc5 3e218bd4 3de3e699 3e0b2f4a 3e0f0471 be1b4a8b 3e04ad5b be3b5b66 3d987e78 3bd93b56 bdf2d3ff be17a2d3 be80a66f bebe4e3f bea23adc be96a4cc be9e42b8 3dbc7f00 3e1f6165 bd577461 be67550c 3dbbc1c8 be9fa600 be9f8df8 3e108e91 bde266e4 be7cd8fa be21200c 3e2307a4 3e2b9d9e bed7f7b7 bf0db08b bd69b5dc bb8a26ab 3e8cdfbf bf10cc6e 3f147d7d 3f233329 bef20cf8 3e012f8e be4123a4 3eff9d57 3f12840c 3f384c38 3f436259 3e987836 bcea3e63 be001e53 3f3dd974 beb0d107 bf60d14c 3e7414df becaf877 be79bbce 3f39428c 3f24249f 3f6112c0 bdd36090 3e662258 beed226c bf19b30e 3e372510 becb8b74 be9e44d0 bd15bee0 3d1a7180 bee17010 bef09298 bf0345f8 3e82db68 3f067cb2 bf7260d6 bea86464 bef466dc be44a7d8 bee9c868 befb7658 be0b5ef0 be95947c bf723f78 bf1c2afa bf78c5e2 3d0a1660 3e18a168 beec9d20 bf6581f8 3f33450c 3f039dee be441468 bedaf260 3f5e2d3c bf608b14 bedfa980 bf0f27b6 be39caf8 bee2a4dc beef7cec bf6faeba bedc082c bf24eed6 3e8483d8 bf706632 3f53909c 3f5b5d24 bed95788 bf1b884e bf5e1fcc 3e4fbfc8 3e848fb4 bf500108 be5f2e60 bf023276 3eab625c bf6f5316 3d68e4c0 becd1c38 bf111988 bf203ff8 becfa008 3eb32ea8 3eb6899c bf591d9e bf2be4d6 3e473198 bee76e2c 3e86be38 3e2b8cb8 3ea99a70 3f535ab8 bf213aec 3f493eb6 3f01b0e4 bf5d86ee 3f711ca4 be591db0 3f1a0cba 3eabe5f4 bf0c39a6 3f6c74fc 3f082a28 3df4b270 3dadc0e0 beaa78a8 3e4c8720 3cedf000 bc635200 bf57699c bf09b0a4 bf19347a 3f2da07a be2f5250 3e8ab4e0 be90a5a0 3f0b0a46 bf137f00 3f2f961a bec60600 3f148368 bf456638 3f072e14 3d2ba8a0 3e85036c bef4f218 bf5d1e4e bf4d106c"
+      ],
+      "ranges" : [
+        [
+          "3f50624dd2f1a9fc",
+          "3f70624dd2f1a9fc"
+        ]
+      ],
+      "rate" : "40e7700000000000",
+      "start_frame" : 0
+    },
+    {
+      "in" : [
+        "3e5de698 3f20b496 be528538 be828378 bf0de7d0 bf72fd42 bf233e92 3ef854c4 bedee938 bdb09d80 bdd43ae0 bf4ce0ec bdca6ba0 bec5b68c bd12d460 3c34e400 bf131476 3eb17e04 bd235ee0 3e893870 3e9c49c0 3f4ddf16 bf5a4598 3e860424 3f07eaa8 befbe454 be39c0a0 be76b450 3eb13e5c 3f7bec34 3f6846b0 3f4d98fe 3edc3258 bf5af3a6 3f29dfca 3e871224 3f6db2c2 bdaa01b0 bedb8ba8 bf1a261c 3ec606dc 3e5ca778 bf061d52 bf3b13c0 bee6d90c befe6314 bf4a57ae 3f6a431a bf6177fa bf260a6a 3cf9dcc0 beda1b60 3f423680 bf6e5ef0 bf78a6a0 3e96be24 3f0f16bc 3f0a7ac0 bf358882 3f2263e4 3e881894 3f1aaf50 bf622312 3cf2e8c0 bf2ac782 be2e6030 3ebd93ec bf654142 bee513a4 3f247300 3f79acc6 3e6052f8 3f1e6c52 3f09989c be473f90 bf33c5ba bf2572c2 be916454 bf2b4e6a 3f28f3be be0f4d38 3f772460 3d966170 bf5ccaa8 3f22f9b2 3f44329e 3f241142 be019a78 3ea92a50 bebff288 bf488190 3c172900 3f585a84 3f653fe0 bd3e1040 3f791ad8 bf345b36 bf4be3d0 bd599880 3f18d570 3f2835da 3ebb326c beb100e4 3f3fe8f0 bf084046 bd866150 be1f3998 3efca818 bf2501d8 bec3f2a8 3f244c92 be077ad0 bf12a472 bf0cda36 3f2054d6 3f57a9c4 3f28080e befa9d40 beeeb00c 3f470ae0 3f6a7162 bebb4a44 3e5778f8 bd9297f0 bee18924 3f747316 3e80f32c 3dbd3fe0 becb3210 bd9d6db0 3f09a8c0 3f385288 3e23e5c8 be94d1b0 bf1314f2 3f5075e8 3f38e086 3f0f10ce bf267f2e bf5676de bea4fa4c bf6829bc bf1728cc 3ed2686c 3f11d876 bf282478 3e8103b4 bdc55760 bf583fca bf2dc05e be3b1dd8 bd2125c0 3eec6738 3e929410 3eb06b3c be1645a0 3f7a8a5a bf4a9db6 bea93968 3f40c3da bec25d20 bf700f42 bf3b6550 bea59b84 bdbb4800 3f675a88 bf7d8d80 3f27b8c8 3f0811ec 3d240c80 3e20f918 3f5c2bc8 be7a8af8 3e1a9228 b8fec000 bf6a5a86 3f127908 bf2e69d0 bee34894 3f635706 bf75bdd8 3f713706 beafb1cc 3e2724f8 be1713a0 be4c6ea8 bdb7b450 bdcfc020 bec9eed0 bd1d59e0 bf79f704 bee5b258 bf5ee79a becd4a24 3f5eb360 3f072da8 bea608ac 3f750b74 bf003846 3f16c9c6 bd7bcc40 3e615cd0 bf61724a 3ebef914 3f29f85a bcbb2200 bee62aa8 3ee3ad70 bebcc8c4 3f0ed63c 3e367a38 be1a6150 bf22015a bf28e9f2 3e7fe3f8 3d6ff700 bf0ee644 3f418140 3e9009bc bf76abe8 bf43d4e2 bf7fa890 3e6819f8 be047930 3d3cda40 bf09535c be139bf0 3f640c1e bf29f3ea 3eb586d8 3e9256fc 3ecf0f24 bf61567e 3e7f6390 bd00de00 bf19af64 3f1791e8 3f2e6a0e bf1cff24 3f537bac bf1c21d6 bf61b4b8 3f4a1a3e bf3a1892 bbfe9700 bf0ea23c bf6d9e62 3f2eb57e 3f3ba9e8 bf10bac2 3edeb2a0 3e756ac8 3d7427e0 3f36d192 3e5271b8 be16b568 3f1118e6"
+      ],
+      "out" : [
+        "3d768e71 3e29a22d bd528538 bd76868d bdfc46c7 be4a7db7 bdfdef8e 3db359aa bd949b7b bc57dcf2 bc6bcfa4 bdcce0ec bc33ede4 bd19c6df bb43c5d6 3a48fd56 bd02bcdb 3c6ca806 ba9137e4 3b73f28e 0 3c36ff30 bcc204f9 3c32b030 3cf1a12b bd0bf0a1 bc77ab80 bcbfe194 3d1d8cc4 3dfbec34 3e010ad4 3dfb4936 3d92cc3b be1e21bf 3e041fd6 3d611e3c 3e534990 bca08fd1 bddb8ba8 be22b673 3ddc07a0 3d80b706 be23eaf2 be6f0b04 be19e608 be30a85c be9222e1 3eafb254 beaf5d51 be85c147 3c5037f5 be3bd076 3eaca239 beda81b2 beead641 3e128e31 3e8f16bc 3e8e537e bebf9e51 3eafec37 3e1737c1 3eb02b37 bf03e9ca 3c91121d bed0baf4 bdd9f83c 3e723d03 bf15a70b be98b7c3 3edfd56b 3f2d62a6 3e1ee56f 3ee4d55a 3eca9274 be156fac bf09537c bf00ae97 be663430 bf09ff2b 3f0a7266 bdeed608 3f51625f 3d817e92 bf413153 3f10ddf4 3f311f79 3f166527 bdf134d2 3e9fc468 beb7f317 bf42efbe 3c150f8b 3f585a84 3f653fe0 bd3e1040 3f791ad8 bf345b36 bf4be3d0 bd599880 3f18d570 3f2835da 3ebb326c beb100e4 3f3fe8f0 bf084046 bd866150 be1f3998 3efca818 bf2501d8 bec3f2a8 3f244c92 be077ad0 bf12a472 bf0cda36 3f2054d6 3f57a9c4 3f28080e befa9d40 beeeb00c 3f470ae0 3f6a7162 bebb4a44 3e5778f8 bd9297f0 bee18924 3f747316 3e80f32c 3dbd3fe0 becb3210 bd9d6db0 3f09a8c0 3f385288 3e23e5c8 be94d1b0 bf1314f2 3f5075e8 3f38e086 3f0f10ce bf267f2e bf5676de bea4fa4c bf54d0ed befbeea9 3e9dce51 3ec275f3 bec42a8c 3e0103b4 bd24737a be902a87 be2dc05e bcf97d20 bb56dd00 0 3cc37016 3d6b39a6 bd1645a0 3ea706e7 bea8d8c2 be293968 3ee0e47e be81936b bf340b72 bf1c29c2 be97ce8f bdbb4800 3f675a88 bf7d8d80 3f27b8c8 3f0811ec 3d240c80 3e20f918 3f5c2bc8 be7a8af8 3e1a9228 b8fec000 bf6a5a86 3f127908 bf2e69d0 bee34894 3f635706 bf75bdd8 3f713706 beafb1cc 3e2724f8 be1713a0 be4c6ea8 bdb7b450 bdcfc020 bec9eed0 bd1d59e0 bf79f704 bee5b258 bf5ee79a becd4a24 3f5eb360 3f072da8 bea608ac 3f750b74 bf003846 3f16c9c6 bd7bcc40 3e615cd0 bf61724a 3ebef914 3f29f85a bcbb2200 bee62aa8 3ee3ad70 bebcc8c4 3f0ed63c 3e367a38 be1a6150 bf22015a bf28e9f2 3e7fe3f8 3d6ff700 bf0ee644 3f418140 3e9009bc bf76abe8 bf43d4e2 bf7fa890 3e6819f8 be047930 3d3cda40 bf09535c be139bf0 3f640c1e bf29f3ea 3eb586d8 3e9256fc 3ecf0f24 bf61567e 3e7f6390 bd00de00 bf19af64 3f1791e8 3f2e6a0e bf1cff24 3f537bac bf1c21d6 bf61b4b8 3f4a1a3e bf3a1892 bbfe9700 bf0ea23c bf6d9e62 3f2eb57e 3f3ba9e8 bf10bac2 3edeb2a0 3e756ac8 3d7427e0 3f36d192 3e5271b8 be16b568 3f1118e6"
+      ],
+      "ranges" : [
+        [
+          "3f50624dd2f1a9fc",
+          "3f70624dd2f1a9fc"
+        ],
+        [
+          "3f747ae147ae147b",
+          "3f76872b020c49ba"
+        ]
+      ],
+      "rate" : "40e7700000000000",
+      "start_frame" : 100
+    },
+    {
+      "in" : [
+        "3f6315f8 3ea1bf30 bf2eceb2 bf584dee bd361a80 beb2401c bf686014 bf56d672 3ed73958 be9e0308 bf743682 3e53db20 3e107190 3eb71a24 3f37a09a 3f553274 3f15e70c 3e434078 bf765646 3df52690 bf16f012 3f6ac48a bf2a0de4 3f4c405e bebabb34 bf27ae98 bf2f9c06 bf42301a 3e6a24e0 bf411886 bf724844 befa6544 be8b02f0 be81d910 3ed90998 3d460700 3e59a8d0 be2597b8 bef2164c 3e8403bc bedf1950 bf487500 3f534daa bef26b94 3f05570e 3e052ef8 3ec7b0a8 3df629a0 bf6b00a0 bf448848 3ef60024 bf63b44c bf483920 3e8c99d0 3e6cf880 bf629cd0 3ee33304 3f56e76e bec98040 3e145f10 bf67184c 3f5e2a1c be4fb8b0 3f253502 3e994c94 be8c5fd8 bf7ccfce 3eef9214 3f7a053c 3f5afe32 3ee8c324 bf39fe92 3eb363bc bf5dbc78 be72c888 be064ea8 3f067cce 3e575d60 beb633cc 3f31c538 bed05764 3ea1543c 3ea32da0 3f5d6c34 bf4901c0 bef7ceac 3e544b48 bf2a74a0 3f76992a 3e8c9ca4 bf2d8ef4 bf1fe76e 3f3e20de bf10db7c 3cc66b00 bf6e90be bf14a160 3ea650c0 be8b2fe8 3e6826f8 bf3b5692 bf6dfa9a beea8748 bde37060 3deff230 bf132bd2 bef433e4 be89ccc0 bec20ae8 3ef7dc74 be57ca50 bd8a1e90 3f410bb2 3f04c230 3f7d72c4 bef77c80 bd1f9160 bf1cc796 3e87f6cc bce53440 bf755ac6 3d90af30 bf091cf0 bf7444e4 3e89ebe0 3ef66260 bdb4fa60 3f0ed57c bf416bc8 bf146b06 3f55b124 befc2fec 3ef5f444 be1ff9f8 3ee3586c 3f14f4e8 bf199b28 bf04e61c 3f7d1226 be3d19a0 bf46a996 3f07f6fa 3f0642ca 3f471760 becae614 bf620044 bed98ca0 3da46270 bdde4b60 be8d3bac 3f340c92 bf5bcbce 3f48472e beedfa78 3f7bbd1e 3e1912c0 3f7f09f2 3f615204 bd93fe90 3f094c92 3eee9a0c bf1591f8 3d9cda30 be91356c 3f78f6e8 3f6b1e08 3eb5e8e8 3f7f4928 3f13339e 3cf655c0 bee08af0 bf1b3046 bda416e0 3ec948dc 3e790118 3e215010 3f753294 3e990864 3ee342b4 bef5fad0 3f6d6d06 bf1eb05a bea18044 3f1c082e 3f0927e0 bd8d0470 3effdcf4 bf6daed4 be7b2760 be1db878 3ed30788 bf305694 3f5d9690 3f114b02 bf7df024 3f6e6924 3e2ac160 3e380050 bf03c114 bc6ec400 bf26bc56 3df9c010 3f0993b4 3e398350 3f7aa2ae bf13bef4 bf7c3422 3df11170 3f664e76 bec6f4b0 3e9e3208 3f4f9eea beb93460 3eb7281c bf35a414 bf5075a8 bf2c3690 3e9fb058 3e99094c 3e3a5768 bf76b3e8 3f5bf5e8 bf669cb4 3ede50fc 3f12c9a0 be87eda4 3ed0430c bf38d4fc 3d373f00 3f755638 3f5821b2 bf132306 bea2965c 3e3c10c0 bf1da1e0 3d095c00 bdbfa7c0 beacdb4c bf7e7362 3e175cd0 bf7459cc 3f22b92e bea24b50 3e3abe70 bec66914 bf2005c0 3ec8cdb8 bf149d68 be616728 be0bf748 bf4a67e8 bd589ba0 3e1769c8 3f0d2f6e bf49bc32 bf356eb2 bf2ff7b6 be5117c8 bd236680 3f5283d2 be6170b0 3e815284 bf0c62ac 3e6e47d8 3f7ca120 3f2ae3dc bf5c6ccc 3f18647a 3f6a9060 bf083a5a beb568e8 bf79f776 3f4d0c26 3f6f757e 3f6f0eb4 3da8a170 bf567ee2 3ee3f8cc 3d31fae0 3f7e76aa 3ee8f3ac bf65d05e bbf1a400 3f6ff3d6 bf30f668 ba80a800 3f6be946 3c83e000 3dbada70 beb18aec bf437f8a 3d868570 3ea7df38 be998204 3d7d0b00 bf0262ce bdb199b0 3f09948c be67ce50 bf69f766 bec1896c 3f1d56e2 3f20fd5e 3f15a83e 3f213a4c bf5e7114 3f1435e8 bf6f7002 3e485eb0 3f1f6616 3f317bb8 be0e70c8 3f27f96c bf5b4ef0 bf5e9d00 bf33fe9a beb3b634 befa83dc 3ec21f28 3d1c6d80 3e714f38 beae981c 3cc3bd00 3f628fec 3e0c8c48 be268080 be8bc180 3ed56b2c be3ca0c0 3f547146 3e876368 3f3b9436 3f61c258 bdecea00 3f657200 3e59ef40 3ed42838 bbc92500 3e21ed38 3f259bb0 bf711c96 bdda71b0 bf205adc 3d8ce9e0 3dddfe90 bf24da98 3ecf2d64 3f2ec3b4 3eafcb74 bde06d20 bf4d3838 bf740a2e 3eaf2cd4 3ef78fb8 3ee3dcb0 be767b98 3f3a3fec bf5d2f52 baf1f400 bda2d140 3f72f62c be7346d8 bf444428 3f6a621e beb77460 3e1d53b8 3c80dac0 bf20b94e bf350bda be7a8158 bcfb3240 3ea93c4c 3eb34e2c bf38cd10 bf618894 bf1a57a2 3f0bb304 bf670660 3eda10bc bf22385c beb7d59c bf348cb4 bf528950 3f5f5e26 3f2734aa 3f5ca7be 3f5269e8 bf1f6ed2 be8dd100 3f03d10a bf359d1a be5e4c48 be9298c0 bf26fb38 3ed53068 3f69b27a 3f441caa 3e8ac730 bd863940 3ed50250 3f6a2a86 bf1f59f8 bf592c24 bf2709e2 3e4d25c8 3f099d40 3e6bdbb8 3ea0df80 3ddd3c90 3f50b8dc 3e8d1cd0 bf5d487c bf2c6666 bf4c84e6 3e6246c0 3f42ede2 3f0c39c6 bf2b268e 3dc3d470 bf47241e bf7be690 bf059002 3f6c56ac bf78de36 be7cdf80 bf4ad03a 3f58fa7a 3e44eb68 bf3ff838 bef26de8 be0e3250 3f76f4c4 3f5d5148 bf2cbf30 3d3a3b00 bf2d427a 3e362968 3ee7f55c bece7ef4 3ee04bac 3f11873e bea5639c 3f2fcadc 3f519814 3e3212a8 beb6bacc be2d2460 3f3b8776 3e889f98 3f7ee980 bea88408 3ef7164c bf6d73a8 be86f118 3f10a17c 3f555354 bf0c7e2c bf3ae506 3f0829b0 befa1aec 3f5aa05e bf36d36c bf6c06ee 3f001756 bf716476 bf1107ae 3eea1484 bd9a8590 3f7f2c3c 3ef9415c 3e13b8d0 bed49f24 be610168 3f7ed8f6 3f32a2d4 be9bd300 bf45c894 3f433410 3e58f688 3e3e5528 3f2ce21c 3f06cc34 3f61b08e beb8c4a0 3f7ae56a 3df97cd0 3e9b27c0 bf21e252 bf203656 bf3cdb38 3f04155a 3f27e46a bf65a964 bf1ed474 be66f4a8 bf13829c bf483b74 be7567b0 3ecee0dc be9fce04 3ebf0e3c 3f3435fc bed52484 beb3d424 bf25c1fa bf6bcb64 bf064b6c 3f3ff03e 3e8c61c0 3f5ec6ba bd723fc0 beb5dd54 3f4ba23c bf76d16c 3f582e10 3ea83b80 bea517e8 3f50fb40 bf3999a2 3e5eb698 bf0eb86a bf16abac beb38094 3ee89e18 be8254cc 3dd39cd0 3f08b38c 3f293d1a 3dee1ca0 3f5d3e08 3de28140 3f1940de be0c1798 bf54a630 bc973100 3f77e560 3edd7a54 be825590 3c065180 3f26fdbc 3f249c5e 3f19d400 bf2c80e4 3efa337c 3cda8200 bf5f87dc bf35ca94 3f1750ee 3f64166e bf2331d6 3f492d8c 3f1b6b84 bf6254a0 bf041b68 3f770a48 3f47dc40 3e288590 3e517c98 3f65fbd4 3bcd6800 bf791652 3f3e991e bf060576 bec1ac88 bf47cfb6 3f1cfd80 bf37350c 3ef82448 3f17aa5a bec9cd1c beb98118 3f0fe908 3efc6960 3ec6eed8 bc037780 3f40ab60 3ecc8cb4 bf254190 3d05c560 3eb5d46c 3f242c1a bebac36c bf70d744 3ec90c08 3f1d9f08 3e980b28 3efae2d4 3f0f390c 3f62445e 3f7f84f8 3ef217e4 be8a5010 3f738e40 3f3b8216 bd8a5dc0 bf3de2a6 be6d4728 3f7d01a2 3f4733dc 3f6a3c82"
+      ],
+      "out" : [
+        "3f6315f8 3ea1bf30 bf2eceb2 bf584dee bd361a80 beb2401c bf686014 bf56d672 3ed73958 be9e0308 bf743682 3e53db20 3e107190 3eb71a24 3f37a09a 3f553274 3f15e70c 3e434078 bf765646 3df52690 bf16f012 3f6ac48a bf2a0de4 3f4c405e bebabb34 bf27ae98 bf2f9c06 bf42301a 3e6a24e0 bf411886 bf724844 befa6544 be8b02f0 be81d910 3ed90998 3d460700 3e59a8d0 be2597b8 bef2164c 3e8403bc bedf1950 bf487500 3f52596b bef039e9 3f03874e 3e02c523 3ec32a75 3def7816 bf638bee bf3d67dd 3eebf6e5 bf5961c5 bf3e3d0e 3e84f3a6 3e5f010d bf543a8c 3ed3bf6f 3f475067 beb9f82f 3e08431a bf532fab 3f4a047e be3bf134 3f14ba0f 3e894fbe be7a3233 bf60271b 3ed3537f 3f5b68fb 3f3f302a 3eca2751 bf20b138 3e9a2c20 bf3d8f83 be4e73d9 bde33335 3ee248fd 3e3434ee be97a1b9 3f13231d beab7ecc 3e8410ce 3e84d6e0 3f334021 bf21cfbc bec65cb9 3e28f8dd bf06e5fc 3f420a0e 3e5c0266 bf06fe1a bef74b4e 3f1227f2 bedd657b 3c96ba8b bf342513 bedf1e59 3e78287c be4e6aee 3e2b1736 bf0936d2 bf2d39e9 bea9a6a5 bda37dbb 3dab64b9 bed0e9f1 beac380d be411c6f be8715a3 3eab6d3a be14445c bd3c8c36 3f02e373 3eb2d23a 3f298b2c bea46ed8 bcd29723 becd7d10 3e30f8fe bc9420c8 bf1d73f3 3d3862d0 bead7e51 bf196ed1 3e2c03a5 3e9886d2 bd5e6e54 3eae4120 beea3715 beb25fde 3efee285 be9541b2 3e9073c1 bdba7627 3e8375fa 3eaaea48 beaedb4f be96144b 3f0dbed9 bdd21d8c bedaf041 3e949bc3 3e918740 3ed5fe5b be583ee1 beeed153 be63e9d2 3d2ab98a bd64da17 be101e48 3eb61819 bedc4c86 3ec6eb6a be6a34a5 3ef576e6 3d93dea0 3ef40e40 3ed592c0 bd0aefb1 3e7f4ced 3e5bab64 be88587b 3d0d8fa7 be01bc4b 3edc2d54 3ecdcc64 3e1d9368 3edad21c 3e79ae29 3c4eae03 be3a5be1 be7ec823 bd053580 3e219421 3dc5a05b 3d7d2178 3ebe2832 3dea95e6 3e2c1faa be3811f5 3eaf83ff be67bda3 bde8eaef 3e5e3319 3e40d49f bcc3b391 3e2f386d bea09d46 bda77070 bd4f6fe7 3e08dc5f be618685 3e8bb051 3e348c93 be9b79b2 3e8fce60 3d4ae5a6 3d574c5a be17c63a bb875b7d be3a0592 3d090dcc 3e147fae 3d44dff3 3e82b833 be176f29 be7deca4 3cee56f6 3e5f859a bdbd7c4b 3d93cba7 3e3e3483 bda64f3a 3da125db be1c84e5 be2fd8d4 be0e25a3 3d80e992 3d718812 3d0faadf be39bae5 3e219b5f be253fca 3d9b458c 3dc7b70b bd340227 3d861f18 bde75be2 3bdeb9b0 3e10a55a 3df70333 bda2d242 bd2e0516 3cc27752 bd9d472d 3b841126 bc315139 bd19a746 bdd8f374 3c7720a1 bdbe9bc6 3d720f7a bce5a535 3c7ab0d2 bcfbf470 bd3f9868 3ce1da05 bd1c5e70 bc5cceac bbfde95c bd28e789 bb2509b3 3bd0c159 3cae29fc bcdb947e bcab268a bc8c752b bb888d9e ba25ff54 3c18c1f5 bac44e3a 3a16255c baa2fd8d 3acf7c92 3c375148 3c2d9b29 bc8ff432 3c7347ab 3cdd4568 bc94473c bc5fc8cb bd2c50e9 3d1c3ad1 3d47d31a 3d58d623 3ba53147 bd61afe0 3d003455 3b55188f 3da19140 3d1c5c5f bda297bb ba33ba2c 3dbb2d75 bd90764b b8db6419 3dd1b3fc 3af404bc 3c33a766 bd3124c4 bdca26df 3c0ffaf2 3d39c44c bd2f70ea 3c153077 bd9e7a10 bc5e4e91 3db13455 bd197d34 be1f29fc bd872bd8 3de17d16 3dec8fa0 3de156b5 3df89c2e be2f8926 3def4ae8 be45a28b 3d2905da 3e095a69 3e1c27fd bcffd114 3e19e261 be4ce40c be540453 be2eb12b bdb1ad80 bdfc396b 3dc6f7bd 3c232ba7 3d800b58 bdbc7463 3bd6d403 3e7cc4b0 3d1f5ac9 bd3fcd50 bda386f2 3dfd9748 bd638e43 3e8211c5 3da83db2 3e6c7fb3 3e905daa bd19a5e5 3e96e2ab 3d914ae9 3e0f5d82 bb09bf7c 3d60b811 3e68d51c beabade7 bd1d854a be6a2c7d 3cd056c7 3d261f1f be79b734 3e1ecac9 3e8788ca 3e09ed8a bd321ea1 bea4bcc6 bec61d04 3e0fcc23 3e4d7696 3e3f2e3d bdd10a1b 3e9fa552 bebf98d9 ba53c824 bd0ffdb5 3ed91274 bddb8f6d beb2e9b7 3ed7c926 be2a8fe6 3d93b29e 3bf445f5 be99cd64 beaee44a bdf442ff bc7736c8 3e28166f 3e33b72e bebae668 bee6240d be9ee530 3e911661 bef207ea 3e666e95 beace423 be45983d bec3b3a2 bee61d5b 3ef62a52 3eb9c9b0 3ef72dc9 3eed9d61 beb57d56 be22b8e9 3e9871a8 bed3ae53 be028efe be2d86ac bec72b80 3e801c01 3f0d7e32 3eef40a3 3e2a90ad bd262f59 3e84d4d8 3f13163d bec9a1e4 bf0a61ea bed663b2 3e0494be 3eb31edd 3e1a915c 3e545019 3d92fe09 3f0b9fc9 3e3e12e2 bf1608b3 beeb582a bf0c85d3 3e1c7f85 3f07b3a6 3ec482ba bef166a3 3d8afe3d bf0e3f19 bf351337 bec13afb 3f2c083d bf3647f8 be3a5c86 bf166371 3f21e043 3e13cde4 bf10f5a4 beb82979 bdd95465 3f3dd73f 3f2b22b3 bf065c80 3d11b183 bf0854ef 3e1029a2 3eb89fa9 bea54b2f 3eb48f1c 3eeb9f37 be86a3a1 3f0fe7d0 3f2c86c5 3e136335 be981213 be10e07c 3f1dc409 3e671e3f 3f58c42e be901015 3ed45a7e bf4d2647 be6a64b2 3efc88f7 3f3b352f bef7dbcb bf25b544 3ef2b08c bee00586 3f44d13b bf256acc bf569f7d 3eea1cc2 bf5db0fd bf05d9ea 3ed9195d bd90034f 3f6ef9e3 3eea908f 3e0baf79 beca04ca be56ce33 3f747351 3f2c288a be96e164 bf4067cf 3f3ec7e3 3e55080c 3e3bbf31 3f2b518d 3f063064 3f61b08e beb8c4a0 3f7ae56a 3df97cd0 3e9b27c0 bf21e252 bf203656 bf3cdb38 3f04155a 3f27e46a bf65a964 bf1ed474 be66f4a8 bf13829c bf483b74 be7567b0 3ecee0dc be9fce04 3ebf0e3c 3f3435fc bed52484 beb3d424 bf25c1fa bf6bcb64 bf064b6c 3f3ff03e 3e8c61c0 3f5ec6ba bd723fc0 beb5dd54 3f4ba23c bf76d16c 3f582e10 3ea83b80 bea517e8 3f50fb40 bf3999a2 3e5eb698 bf0eb86a bf16abac beb38094 3ee89e18 be8254cc 3dd39cd0 3f08b38c 3f293d1a 3dee1ca0 3f5d3e08 3de28140 3f1940de be0c1798 bf54a630 bc973100 3f77e560 3edd7a54 be825590 3c065180 3f26fdbc 3f249c5e 3f19d400 bf2c80e4 3efa337c 3cda8200 bf5f87dc bf35ca94 3f1750ee 3f64166e bf2331d6 3f492d8c 3f1b6b84 bf6254a0 bf041b68 3f770a48 3f47dc40 3e288590 3e517c98 3f65fbd4 3bcd6800 bf791652 3f3e991e bf060576 bec1ac88 bf47cfb6 3f1cfd80 bf37350c 3ef82448 3f17aa5a bec9cd1c beb98118 3f0fe908 3efc6960 3ec6eed8 bc037780 3f40ab60 3ecc8cb4 bf254190 3d05c560 3eb5d46c 3f242c1a bebac36c bf70d744 3ec90c08 3f1d9f08 3e980b28 3efae2d4 3f0f390c 3f62445e 3f7f84f8 3ef217e4 be8a5010 3f738e40 3f3b8216 bd8a5dc0 bf3de2a6 be6d4728 3f7d01a2 3f4733dc 3f6a3c82"
+      ],
+      "ranges" : [
+        [
+          "3f847aeeb3a761d9",
+          "3f947ada91b16dcc"
+        ]
+      ],
+      "rate" : "40e5888000000000",
+      "start_frame" : 400
+    },
+    {
+      "in" : [
+        "bf741886 bf3f6f8e bf514854 3f544b78 3ef6fe28 3eb0c960 3da39420 3f24271e be586948 be9c3a54 3ef8a3bc bf235f86 3e328620 3f4b01e6 3ebf9634 3f5ad26a beae96d0 be87d1b0 be4a0118 3e8131bc bdb6aa80 be270870 3f54dc00 bf18061e 3e300890 3e3b3cc0 3e99fe38 3eb2074c bf52e77e 3f0d1728 3e4df408 3e538a18 bf2204fe bf7d6024 3f10b07a 3f71df5e be9d3f20 befcb108 3f283e1a 3e889080 3f14d422 bf4c090e bf214a98 bf679a5a bf618b76 bef6ea18 3f1f06f6 be8a6448 3ca972c0 be3d8450 bf0e17c8 bf73ce8a beaacac0 3f62d366 3d2fd3c0 3d76a300 be7aedb8 bf7956ec 3ea6fdcc bf0acad6 bf5c6638 3ef55f44 3ebe9574 bf399630"
+      ],
+      "out" : [
+        "bf741886 bf3f6f8e bf514854 3f544b78 3ef6fe28 3eb0c960 3da39420 3f24271e be586948 be9c3a54 3ef8a3bc bf235f86 3e328620 3f4b01e6 3ebf9634 3f5ad26a beae96d0 be87d1b0 be4a0118 3e8131bc bdb6aa80 be270870 3f54dc00 bf18061e 3e300890 3e3b3cc0 3e99fe38 3eb2074c bf52e77e 3f0d1728 3e4df408 3e538a18 bf2204fe bf7d6024 3f10b07a 3f71df5e be9d3f20 befcb108 3f283e1a 3e889080 3f14d422 bf4c090e bf214a98 bf679a5a bf618b76 bef6ea18 3f1f06f6 be8a6448 3ca972c0 be3d8450 bf0e17c8 bf73ce8a beaacac0 3f62d366 3d2fd3c0 3d76a300 be7aedb8 bf7956ec 3ea6fdcc bf0acad6 bf5c6638 3ef55f44 3ebe9574 bf399630"
+      ],
+      "ranges" : [
+        [
+          "3ff0000000000000",
+          "4000000000000000"
+        ]
+      ],
+      "rate" : "40e7700000000000",
+      "start_frame" : 0
+    },
+    {
+      "in" : [
+        "3f2fbb8c bf204c06 bf1acc94 3ee37e74 3e77e2c8 beb02878 3e972dd0 3e579038 3ec1d758 bef02420 3f16c068 3eb44d88 bf026e48 bf0b5d94 bf36b352 3e84e54c bf095548 bf570b20 be81fbfc 3ef96544",
+        "be0cf868 bee44270 bf789a5a bf222a78 3f40d66a 3f330b30 bd872700 be6eb668 3f70c4c0 bf2012c8 3f73b924 3f0c19c0 bf482e5c 3f1b4620 3ecb9d9c bf73a57e 3e958224 bf2b872c be70c1b0 3f019a72",
+        "be108068 3f7e2da8 3f73b460 3f099a88 bf681480 3d4b0a00 be29c590 3ee34914 be012b48 3f779c6a bf186440 3f702006 3f1948aa beb1d824 3ea6e45c 3d45b7a0 3e066530 3f3e29b0 3deec110 bf1d0d34"
+      ],
+      "out" : [
+        "3f2c124f bf1d4a99 bf18381a 3ee02d24 3e74c98c beae52b7 3e95eb4c 3e563751 3ec10894 beefa40c 3f16c068 3eb44d88 bf026e48 bf0b5d94 bf36b352 3e84e54c bf095548 bf570b20 be81fbfc 3ef96544",
+        "be0a0891 bedffacb bf7475a6 bf1fcd0c 3f3e6d56 3f312dbd bd8606ad be6d3877 3f6fc3ee bf1fbd68 3f73b924 3f0c19c0 bf482e5c 3f1b4620 3ecb9d9c bf73a57e 3e958224 bf2b872c be70c1b0 3f019a72",
+        "be0d7dbb 3f796999 3f6fa492 3f0798cf bf652dd8 3d48ec90 be285b62 3ee1dd6c be00a180 3f77185a bf186440 3f702006 3f1948aa beb1d824 3ea6e45c 3d45b7a0 3e066530 3f3e29b0 3deec110 bf1d0d34"
+      ],
+      "ranges" : [
+        [
+          "0",
+          "3ff0000000000000"
+        ]
+      ],
+      "rate" : "40e7700000000000",
+      "start_frame" : 47990
+    },
+    {
+      "in" : [
+        "bd96a0b0 3de5b9a0 bf72efe0 3f175564 3f728f62 3e0e0eb8 3efe4bb4 3f08f53a bef42790 bef7c504 be9f2548 3f7cd5e2 bec799a0 be9acc88 3f245874 be21fb28"
+      ],
+      "out" : [
+        "bd96a0b0 3de5b9a0 bf72efe0 3f175564 3f728f62 3e0e0eb8 3efe4bb4 3f08f53a bef42790 bef7c504 be9f2548 3f7cd5e2 bec799a0 be9acc88 3f245874 be21fb28"
+      ],
+      "ranges" : [
+
+      ],
+      "rate" : "40e7700000000000",
+      "start_frame" : 0
+    },
+    {
+      "in" : [
+        ""
+      ],
+      "out" : [
+        ""
+      ],
+      "ranges" : [
+        [
+          "0",
+          "3ff0000000000000"
+        ]
+      ],
+      "rate" : "40e7700000000000",
+      "start_frame" : 0
+    },
+    {
+      "in" : [
+        "3db13000 3e99070c 3f0f44dc 3e77cb58 beadb760 3ed40a0c bf39c944 bf281d96 bf4a1c80 be7b6d90 3dacf040 3f51e402 be9bc8b4 be336d80 3f739bfa 3f069824 3f522c8c 3f5a522c 3f6a0a88 bec1c9bc be81bb80 bf499f86 3f13efc4 bf42e1a0 bf72d6b0 3f67738e bef32d70 3e47f920 bebfc09c be966d5c bd935280 3f7de5b6 3f032152 3f4b1d94 3e866228 bebb2674 bf637ce2 bd869980 3f7b4f04 bb0fd200 bf4ad30e 3e410090 3e7f3438 3f1223e0 bf309f72 befcd6f0 bf3a9eba beb2463c 3f1e998c 3e9c2868 3f0cecc0 3f0ac370 bf5abbee 3d7d3340 bf498a62 bdf026a0 3e277fc0 be132e08 be128630 bf613e58 be154328 3f054c20 3f73bba8 be5362e0 3f706852 3e4af130 bd470060 3f255270 3eb6d31c bf2835da bee4dab0 3f03bdae 3f762260 bee1b1f0 3ebd40c4 bf3f071c bdd14ab0 bf7feaf0 3f2dead2 3f5a23a4"
+      ],
+      "out" : [
+        "3db13000 3e8f769b 3efab881 3e495538 be824988 3e91c6e8 bee83b95 bebd2149 beca1c80 bddbffde 3d01b430 3e832e81 bd9bc8b4 bd069220 3df39bfa 3d069824 0 3d4cad09 3dccc937 bd6c2ddd bd429940 be2d4518 3e0ab0c8 be3fd61a be72d6b0 3e63d5c0 bde3fa99 3d2bda18 bd8fd075 bd375548 bc00e830 3d6e075b 0 3d4b1d94 3d066228 bd8c5cd7 be637ce2 bca83fe0 3ebc7b43 ba7baf80 becad30e 3dd920a2 3e1f80a3 3ec8f154 bf047796 becd6ea3 bf234ae3 bea721d8 3f1e998c 3e9c2868 3f0cecc0 3f0ac370 bf5abbee 3d7d3340 bf498a62 bdf026a0 3e277fc0 be132e08 be128630 bf613e58 be154328 3f054c20 3f73bba8 be5362e0 3f706852 3e4af130 bd470060 3f255270 3eb6d31c bf2835da bee4dab0 3f03bdae 3f762260 bee1b1f0 3ebd40c4 bf3f071c bdd14ab0 bf7feaf0 3f2dead2 3f5a23a4"
+      ],
+      "ranges" : [
+        [
+          "0",
+          "3f60624dd2f1a9fc"
+        ],
+        [
+          "3f50624dd2f1a9fc",
+          "3f689374bc6a7efa"
+        ]
+      ],
+      "rate" : "40cf400000000000",
+      "start_frame" : 0
+    }
+  ],
+  "documents" : [
+    {
+      "steps" : [
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "keeping_backup" : false,
+            "op" : "write",
+            "segments" : [
+              {
+                "duration" : "3ff8000000000000",
+                "id" : "30000000-0000-0000-0000-000000000001",
+                "language" : "en",
+                "model" : "soniox",
+                "source" : "microphone",
+                "speaker" : "1",
+                "text" : "Hello there",
+                "ts" : "41c830b980a00000"
+              },
+              {
+                "duration" : null,
+                "id" : "30000000-0000-0000-0000-000000000002",
+                "language" : null,
+                "model" : null,
+                "source" : "system",
+                "speaker" : null,
+                "text" : "Γεια σου / \"quoted\" \\ back\nline",
+                "ts" : "41c830b981800000"
+              },
+              {
+                "duration" : null,
+                "id" : "30000000-0000-0000-0000-000000000003",
+                "language" : null,
+                "model" : null,
+                "source" : "microphone",
+                "speaker" : null,
+                "text" : "",
+                "ts" : "41c830b982800000"
+              }
+            ]
+          }
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "op" : "load"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello there",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "Γεια σου / \"quoted\" \\ back\nline",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "id" : "30000000-0000-0000-0000-000000000001",
+            "op" : "update",
+            "result" : true,
+            "text" : "Hello there"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello there",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "Γεια σου / \"quoted\" \\ back\nline",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "id" : "30000000-0000-0000-0000-0000000000FF",
+            "op" : "update",
+            "result" : false,
+            "text" : "nobody"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello there",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "Γεια σου / \"quoted\" \\ back\nline",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : true,
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "id" : "30000000-0000-0000-0000-000000000001",
+            "op" : "update",
+            "result" : true,
+            "text" : "Hello world"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello world",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "Γεια σου / \"quoted\" \\ back\nline",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"durationSec\":1.5,\"language\":\"en\",\"source\":\"microphone\",\"text\":\"Hello world\",\"timestamp\":\"2026-09-21T14:13:21.250Z\",\"speaker\":\"1\",\"model\":\"soniox\"}\n{\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\",\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\"}\n{\"text\":\"\",\"id\":\"30000000-0000-0000-0000-000000000003\",\"timestamp\":\"2026-09-21T14:13:25.000Z\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "save"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello world",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "Γεια σου / \"quoted\" \\ back\nline",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"durationSec\":1.5,\"language\":\"en\",\"source\":\"microphone\",\"text\":\"Hello world\",\"timestamp\":\"2026-09-21T14:13:21.250Z\",\"speaker\":\"1\",\"model\":\"soniox\"}\n{\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\",\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\"}\n{\"text\":\"\",\"id\":\"30000000-0000-0000-0000-000000000003\",\"timestamp\":\"2026-09-21T14:13:25.000Z\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : true,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "id" : "30000000-0000-0000-0000-000000000002",
+            "op" : "update",
+            "result" : true,
+            "text" : "second edit"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello world",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second edit",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\",\"source\":\"microphone\",\"speaker\":\"1\",\"language\":\"en\",\"id\":\"30000000-0000-0000-0000-000000000001\",\"text\":\"Hello world\",\"durationSec\":1.5}\n{\"text\":\"second edit\",\"timestamp\":\"2026-09-21T14:13:23.000Z\",\"id\":\"30000000-0000-0000-0000-000000000002\",\"source\":\"system\"}\n{\"text\":\"\",\"timestamp\":\"2026-09-21T14:13:25.000Z\",\"id\":\"30000000-0000-0000-0000-000000000003\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "save"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello world",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second edit",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\",\"source\":\"microphone\",\"speaker\":\"1\",\"language\":\"en\",\"id\":\"30000000-0000-0000-0000-000000000001\",\"text\":\"Hello world\",\"durationSec\":1.5}\n{\"text\":\"second edit\",\"timestamp\":\"2026-09-21T14:13:23.000Z\",\"id\":\"30000000-0000-0000-0000-000000000002\",\"source\":\"system\"}\n{\"text\":\"\",\"timestamp\":\"2026-09-21T14:13:25.000Z\",\"id\":\"30000000-0000-0000-0000-000000000003\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "load"
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello world",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second edit",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "keeping_backup" : true,
+            "op" : "write",
+            "segments" : [
+
+            ]
+          },
+          "segments" : [
+            {
+              "duration" : "3ff8000000000000",
+              "id" : "30000000-0000-0000-0000-000000000001",
+              "language" : "en",
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Hello world",
+              "ts" : "41c830b980a00000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second edit",
+              "ts" : "41c830b981800000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "",
+              "ts" : "41c830b982800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "load"
+          },
+          "segments" : [
+
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000001\",\"language\":\"en\",\"source\":\"microphone\",\"durationSec\":1.5,\"text\":\"Hello there\",\"speaker\":\"1\",\"model\":\"soniox\",\"timestamp\":\"2026-09-21T14:13:21.250Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000002\",\"text\":\"Γεια σου \\/ \\\"quoted\\\" \\\\ back\\nline\",\"source\":\"system\",\"timestamp\":\"2026-09-21T14:13:23.000Z\"}\n{\"id\":\"30000000-0000-0000-0000-000000000003\",\"text\":\"\",\"source\":\"microphone\",\"timestamp\":\"2026-09-21T14:13:25.000Z\"}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "save"
+          },
+          "segments" : [
+
+          ]
+        }
+      ]
+    },
+    {
+      "steps" : [
+        {
+          "files" : {
+
+          },
+          "is_dirty" : false,
+          "names" : [
+
+          ],
+          "op" : {
+            "op" : "load"
+          },
+          "segments" : [
+
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : ""
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "op" : "save"
+          },
+          "segments" : [
+
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"text\":\"one\",\"timestamp\":\"2026-09-21T14:13:21.000Z\",\"id\":\"30000000-0000-0000-0000-000000000011\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : ""
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "keeping_backup" : true,
+            "op" : "write",
+            "segments" : [
+              {
+                "duration" : null,
+                "id" : "30000000-0000-0000-0000-000000000011",
+                "language" : null,
+                "model" : null,
+                "source" : "microphone",
+                "speaker" : null,
+                "text" : "one",
+                "ts" : "41c830b980800000"
+              }
+            ]
+          },
+          "segments" : [
+
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"text\":\"two\",\"timestamp\":\"2026-09-21T14:13:22.000Z\",\"id\":\"30000000-0000-0000-0000-000000000012\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : ""
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "keeping_backup" : false,
+            "op" : "write",
+            "segments" : [
+              {
+                "duration" : null,
+                "id" : "30000000-0000-0000-0000-000000000012",
+                "language" : null,
+                "model" : null,
+                "source" : "microphone",
+                "speaker" : null,
+                "text" : "two",
+                "ts" : "41c830b981000000"
+              }
+            ]
+          },
+          "segments" : [
+
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"text\":\"three\",\"timestamp\":\"2026-09-21T14:13:23.000Z\",\"id\":\"30000000-0000-0000-0000-000000000013\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : ""
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "keeping_backup" : true,
+            "op" : "write",
+            "segments" : [
+              {
+                "duration" : null,
+                "id" : "30000000-0000-0000-0000-000000000013",
+                "language" : null,
+                "model" : null,
+                "source" : "microphone",
+                "speaker" : null,
+                "text" : "three",
+                "ts" : "41c830b981800000"
+              }
+            ]
+          },
+          "segments" : [
+
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"text\":\"four\",\"timestamp\":\"2026-09-21T14:13:24.000Z\",\"id\":\"30000000-0000-0000-0000-000000000014\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : ""
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "keeping_backup" : true,
+            "op" : "write",
+            "segments" : [
+              {
+                "duration" : null,
+                "id" : "30000000-0000-0000-0000-000000000014",
+                "language" : null,
+                "model" : null,
+                "source" : "microphone",
+                "speaker" : null,
+                "text" : "four",
+                "ts" : "41c830b982000000"
+              }
+            ]
+          },
+          "segments" : [
+
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"text\":\"four\",\"timestamp\":\"2026-09-21T14:13:24.000Z\",\"id\":\"30000000-0000-0000-0000-000000000014\",\"source\":\"microphone\"}\n",
+            "r.transcript.jsonl.orig" : ""
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "load"
+          },
+          "segments" : [
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000014",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "four",
+              "ts" : "41c830b982000000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "steps" : [
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"text\":\"from elsewhere\",\"source\":\"microphone\"}\nnot json\n\n{\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"text\":\"second\",\"source\":\"system\",\"extra\":1}\n"
+          },
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "op" : "raw",
+            "text" : "{\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"text\":\"from elsewhere\",\"source\":\"microphone\"}\nnot json\n\n{\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"text\":\"second\",\"source\":\"system\",\"extra\":1}\n"
+          }
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"text\":\"from elsewhere\",\"source\":\"microphone\"}\nnot json\n\n{\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"text\":\"second\",\"source\":\"system\",\"extra\":1}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "op" : "load"
+          },
+          "segments" : [
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000021",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "from elsewhere",
+              "ts" : "41c8309bd0000000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000022",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second",
+              "ts" : "41c8309bd2800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"text\":\"from elsewhere\",\"source\":\"microphone\"}\nnot json\n\n{\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"text\":\"second\",\"source\":\"system\",\"extra\":1}\n"
+          },
+          "is_dirty" : true,
+          "names" : [
+            "r.transcript.jsonl"
+          ],
+          "op" : {
+            "id" : "30000000-0000-0000-0000-000000000022",
+            "op" : "update",
+            "result" : true,
+            "text" : "second, edited"
+          },
+          "segments" : [
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000021",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "from elsewhere",
+              "ts" : "41c8309bd0000000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000022",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second, edited",
+              "ts" : "41c8309bd2800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"text\":\"from elsewhere\",\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"source\":\"microphone\"}\n{\"text\":\"second, edited\",\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"source\":\"system\"}\n",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"text\":\"from elsewhere\",\"source\":\"microphone\"}\nnot json\n\n{\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"text\":\"second\",\"source\":\"system\",\"extra\":1}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "save"
+          },
+          "segments" : [
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000021",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "from elsewhere",
+              "ts" : "41c8309bd0000000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000022",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second, edited",
+              "ts" : "41c8309bd2800000"
+            }
+          ]
+        },
+        {
+          "files" : {
+            "r.transcript.jsonl" : "{\"text\":\"from elsewhere\",\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"source\":\"microphone\"}\n{\"text\":\"second, edited\",\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"source\":\"system\"}\n",
+            "r.transcript.jsonl.orig" : "{\"id\":\"30000000-0000-0000-0000-000000000021\",\"timestamp\":\"2026-09-21T10:00:00.000Z\",\"text\":\"from elsewhere\",\"source\":\"microphone\"}\nnot json\n\n{\"id\":\"30000000-0000-0000-0000-000000000022\",\"timestamp\":\"2026-09-21T10:00:05.000Z\",\"text\":\"second\",\"source\":\"system\",\"extra\":1}\n"
+          },
+          "is_dirty" : false,
+          "names" : [
+            "r.transcript.jsonl",
+            "r.transcript.jsonl.orig"
+          ],
+          "op" : {
+            "op" : "load"
+          },
+          "segments" : [
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000021",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "from elsewhere",
+              "ts" : "41c8309bd0000000"
+            },
+            {
+              "duration" : null,
+              "id" : "30000000-0000-0000-0000-000000000022",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "second, edited",
+              "ts" : "41c8309bd2800000"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "entries" : [
+    {
+      "audio_start" : "41c830b980000000",
+      "exact" : false,
+      "out" : [
+        {
+          "end" : "0",
+          "id" : "10000000-0000-0000-0000-000000000009",
+          "start" : "0"
+        },
+        {
+          "end" : "0",
+          "id" : "10000000-0000-0000-0000-00000000000A",
+          "start" : "0"
+        },
+        {
+          "end" : "4019000000000000",
+          "id" : "10000000-0000-0000-0000-000000000002",
+          "start" : "4015000000000000"
+        },
+        {
+          "end" : "4028800000000000",
+          "id" : "10000000-0000-0000-0000-000000000006",
+          "start" : "4024800000000000"
+        },
+        {
+          "end" : "4035400000000000",
+          "id" : "10000000-0000-0000-0000-000000000001",
+          "start" : "4034400000000000"
+        },
+        {
+          "end" : "4035400000000000",
+          "id" : "10000000-0000-0000-0000-000000000007",
+          "start" : "4034400000000000"
+        },
+        {
+          "end" : "4037400000000000",
+          "id" : "10000000-0000-0000-0000-000000000008",
+          "start" : "4034400000000000"
+        }
+      ],
+      "segments" : [
+        {
+          "duration" : "3ff0000000000000",
+          "id" : "10000000-0000-0000-0000-000000000001",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "third",
+          "ts" : "41c830b98a000000"
+        },
+        {
+          "duration" : "3ff0000000000000",
+          "id" : "10000000-0000-0000-0000-000000000002",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "first",
+          "ts" : "41c830b982800000"
+        },
+        {
+          "duration" : "3ff0000000000000",
+          "id" : "10000000-0000-0000-0000-000000000003",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "   ",
+          "ts" : "41c830b985000000"
+        },
+        {
+          "duration" : "3ff0000000000000",
+          "id" : "10000000-0000-0000-0000-000000000004",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "",
+          "ts" : "41c830b985800000"
+        },
+        {
+          "duration" : null,
+          "id" : "10000000-0000-0000-0000-000000000005",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "\n\t  ",
+          "ts" : "41c830b986000000"
+        },
+        {
+          "duration" : "4000000000000000",
+          "id" : "10000000-0000-0000-0000-000000000006",
+          "language" : "en",
+          "model" : "whisper-1",
+          "source" : "system",
+          "speaker" : "1",
+          "text" : " second ",
+          "ts" : "41c830b986000000"
+        },
+        {
+          "duration" : "3ff0000000000000",
+          "id" : "10000000-0000-0000-0000-000000000007",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "tie a",
+          "ts" : "41c830b98a000000"
+        },
+        {
+          "duration" : "4008000000000000",
+          "id" : "10000000-0000-0000-0000-000000000008",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "tie b",
+          "ts" : "41c830b98a000000"
+        },
+        {
+          "duration" : null,
+          "id" : "10000000-0000-0000-0000-000000000009",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "before start a",
+          "ts" : "41c830b78c000000"
+        },
+        {
+          "duration" : null,
+          "id" : "10000000-0000-0000-0000-00000000000A",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "before start b",
+          "ts" : "41c830b886000000"
+        },
+        {
+          "duration" : null,
+          "id" : "10000000-0000-0000-0000-00000000000B",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "​",
+          "ts" : "41c830b986000000"
+        },
+        {
+          "duration" : null,
+          "id" : "10000000-0000-0000-0000-00000000000C",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "",
+          "ts" : "41c830b986800000"
+        },
+        {
+          "duration" : null,
+          "id" : "10000000-0000-0000-0000-00000000000D",
+          "language" : null,
+          "model" : "soniox",
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "\u000b\f",
+          "ts" : "41c830b987000000"
+        }
+      ],
+      "sync" : "3fd0000000000000"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "exact" : true,
+      "out" : [
+
+      ],
+      "segments" : [
+
+      ],
+      "sync" : "4022000000000000"
+    }
+  ],
+  "gain" : [
+    {
+      "frames" : [
+        0,
+        47999,
+        48000,
+        48001,
+        48100,
+        48239,
+        48240,
+        48479,
+        48480,
+        48481,
+        72000,
+        95519,
+        95520,
+        95521,
+        95760,
+        95999,
+        96000,
+        96001
+      ],
+      "out" : [
+        "3f800000",
+        "3f800000",
+        "3f800000",
+        "3f7f7777",
+        "3f4aaaab",
+        "3f008889",
+        "3f000000",
+        "3b088889",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3b088889",
+        "3f000000",
+        "3f7f7777",
+        "3f800000",
+        "3f800000"
+      ],
+      "ranges" : [
+        [
+          "3ff0000000000000",
+          "4000000000000000"
+        ]
+      ],
+      "rate" : "40e7700000000000"
+    },
+    {
+      "frames" : [
+        47999,
+        48000,
+        48001,
+        48060,
+        48119,
+        48120,
+        48121,
+        48200,
+        48239,
+        48240
+      ],
+      "out" : [
+        "3f800000",
+        "3f800000",
+        "3f7dddde",
+        "3f000000",
+        "3c088889",
+        "29088000",
+        "3c088889",
+        "3f2aaaab",
+        "3f7dddde",
+        "3f800000"
+      ],
+      "ranges" : [
+        [
+          "3ff0000000000000",
+          "3ff0147ae147ae14"
+        ]
+      ],
+      "rate" : "40e7700000000000"
+    },
+    {
+      "frames" : [
+        47999,
+        48000,
+        48001
+      ],
+      "out" : [
+        "3f800000",
+        "3f800000",
+        "3f800000"
+      ],
+      "ranges" : [
+        [
+          "3ff0000000000000",
+          "3ff0000a7c5ac472"
+        ]
+      ],
+      "rate" : "40e7700000000000"
+    },
+    {
+      "frames" : [
+        0,
+        1,
+        79,
+        80,
+        159,
+        160,
+        161,
+        7839,
+        7840,
+        7999,
+        8000,
+        8001,
+        8160,
+        15999,
+        16000,
+        31999,
+        32000,
+        32080,
+        32160,
+        40000,
+        47840,
+        47999,
+        48000
+      ],
+      "out" : [
+        "3f800000",
+        "3f7e6666",
+        "3f01999a",
+        "3f000000",
+        "3bcccccd",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3f7e6666",
+        "3f800000",
+        "3f7e6666",
+        "0",
+        "3f7e6666",
+        "3f800000",
+        "3f800000",
+        "3f800000",
+        "3f000000",
+        "0",
+        "0",
+        "0",
+        "3f7e6666",
+        "3f800000"
+      ],
+      "ranges" : [
+        [
+          "0",
+          "3fe0000000000000"
+        ],
+        [
+          "3fe0000000000000",
+          "3ff0000000000000"
+        ],
+        [
+          "4000000000000000",
+          "4008000000000000"
+        ]
+      ],
+      "rate" : "40cf400000000000"
+    },
+    {
+      "frames" : [
+        5441,
+        5442,
+        5443,
+        5600,
+        5882,
+        5883,
+        5884,
+        15000,
+        24598,
+        24599,
+        25039,
+        25040,
+        25041
+      ],
+      "out" : [
+        "3f800000",
+        "3f7ff715",
+        "3f7f627a",
+        "3f243f11",
+        "3b0bb0f6",
+        "0",
+        "0",
+        "0",
+        "0",
+        "383e37c6",
+        "3f7f6e5d",
+        "3f800000",
+        "3f800000"
+      ],
+      "ranges" : [
+        [
+          "3fbf972474538ef3",
+          "3fe22b6ae7d566cf"
+        ]
+      ],
+      "rate" : "40e5888000000000"
+    },
+    {
+      "frames" : [
+        22050,
+        22051,
+        22100,
+        22271,
+        22272,
+        33000,
+        43880,
+        43881,
+        44100,
+        44101
+      ],
+      "out" : [
+        "3f800000",
+        "3f7f6b65",
+        "3f46882c",
+        "37be36ac",
+        "0",
+        "0",
+        "0",
+        "3b161723",
+        "3f7ed6cb",
+        "3f800000"
+      ],
+      "ranges" : [
+        [
+          "3ff0000000000000",
+          "4000000000000000"
+        ]
+      ],
+      "rate" : "40d588a000000000"
+    },
+    {
+      "frames" : [
+        8000,
+        8040,
+        12000,
+        12400,
+        12799,
+        12800,
+        24000,
+        24040
+      ],
+      "out" : [
+        "3f800000",
+        "3f000000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3f800000",
+        "3f000000"
+      ],
+      "ranges" : [
+        [
+          "4008000000000000",
+          "4010000000000000"
+        ],
+        [
+          "3ff0000000000000",
+          "4000000000000000"
+        ],
+        [
+          "3ff8000000000000",
+          "3ff999999999999a"
+        ]
+      ],
+      "rate" : "40bf400000000000"
+    },
+    {
+      "frames" : [
+        0,
+        1
+      ],
+      "out" : [
+        "3f800000",
+        "3f800000"
+      ],
+      "ranges" : [
+
+      ],
+      "rate" : "40e7700000000000"
+    },
+    {
+      "frames" : [
+        9,
+        10,
+        11,
+        14,
+        15,
+        16,
+        19,
+        20
+      ],
+      "out" : [
+        "3f800000",
+        "3f800000",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "3f800000"
+      ],
+      "ranges" : [
+        [
+          "3ff0000000000000",
+          "4000000000000000"
+        ]
+      ],
+      "rate" : "4024000000000000"
+    },
+    {
+      "frames" : [
+        -1,
+        0,
+        1,
+        2,
+        3,
+        100,
+        479,
+        480,
+        481
+      ],
+      "out" : [
+        "3f800000",
+        "3f800000",
+        "3f7f7777",
+        "3f7eeeef",
+        "3f7e6666",
+        "3f4aaaab",
+        "3b088889",
+        "0",
+        "0"
+      ],
+      "ranges" : [
+        [
+          "0",
+          "4024000000000000"
+        ]
+      ],
+      "rate" : "40e7700000000000"
+    }
+  ],
+  "placements" : [
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "4029800000000000",
+      "exact" : false,
+      "segment" : {
+        "duration" : "4002000000000000",
+        "id" : "00000000-0000-0000-0000-000000000001",
+        "language" : null,
+        "model" : "soniox",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b985400000"
+      },
+      "start" : "4025000000000000",
+      "sync" : "0"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "4025000000000000",
+      "exact" : false,
+      "segment" : {
+        "duration" : "4002000000000000",
+        "id" : "00000000-0000-0000-0000-000000000002",
+        "language" : null,
+        "model" : "whisper-1",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b985400000"
+      },
+      "start" : "4020800000000000",
+      "sync" : "0"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "4029800000000000",
+      "exact" : true,
+      "segment" : {
+        "duration" : "4002000000000000",
+        "id" : "00000000-0000-0000-0000-000000000003",
+        "language" : null,
+        "model" : "whisper-1",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b985400000"
+      },
+      "start" : "4025000000000000",
+      "sync" : "3ff8000000000000"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "4026800000000000",
+      "exact" : false,
+      "segment" : {
+        "duration" : "4002000000000000",
+        "id" : "00000000-0000-0000-0000-000000000004",
+        "language" : null,
+        "model" : "apple",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b985400000"
+      },
+      "start" : "4022000000000000",
+      "sync" : "bff8000000000000"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "4025333333333333",
+      "exact" : false,
+      "segment" : {
+        "duration" : "4002000000000000",
+        "id" : "00000000-0000-0000-0000-000000000005",
+        "language" : null,
+        "model" : null,
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b985400000"
+      },
+      "start" : "4020b33333333333",
+      "sync" : "3fb999999999999a"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "403e000000000000",
+      "exact" : false,
+      "segment" : {
+        "duration" : "403e000000000000",
+        "id" : "00000000-0000-0000-0000-000000000006",
+        "language" : null,
+        "model" : "gpt-4o-transcribe",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b980800000"
+      },
+      "start" : "0",
+      "sync" : "0"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "4008000000000000",
+      "exact" : false,
+      "segment" : {
+        "duration" : "4008000000000000",
+        "id" : "00000000-0000-0000-0000-000000000007",
+        "language" : null,
+        "model" : "gemini-live",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b97b000000"
+      },
+      "start" : "0",
+      "sync" : "0"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "4025000000000000",
+      "exact" : false,
+      "segment" : {
+        "duration" : "c010000000000000",
+        "id" : "00000000-0000-0000-0000-000000000008",
+        "language" : null,
+        "model" : "apple-cloud",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b985400000"
+      },
+      "start" : "4025000000000000",
+      "sync" : "0"
+    },
+    {
+      "audio_start" : "41c830b980000000",
+      "end" : "402599999999999a",
+      "exact" : false,
+      "segment" : {
+        "duration" : null,
+        "id" : "00000000-0000-0000-0000-000000000009",
+        "language" : null,
+        "model" : "azure-openai-realtime",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b985400000"
+      },
+      "start" : "402599999999999a",
+      "sync" : "3fd3333333333333"
+    },
+    {
+      "audio_start" : "41c830b9803a5e36",
+      "end" : "4023ef1a9999999a",
+      "exact" : false,
+      "segment" : {
+        "duration" : "3fe8dd2f1a9fbe77",
+        "id" : "00000000-0000-0000-0000-00000000000A",
+        "language" : null,
+        "model" : "Soniox",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b9850fbe76"
+      },
+      "start" : "40226147a7ef9db3",
+      "sync" : "3fd3333333333333"
+    },
+    {
+      "audio_start" : "41c830b9803a5e36",
+      "end" : "3fe8dd2f1a9fbe77",
+      "exact" : false,
+      "segment" : {
+        "duration" : "3fe8dd2f1a9fbe77",
+        "id" : "00000000-0000-0000-0000-00000000000B",
+        "language" : null,
+        "model" : "",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830b9850fbe76"
+      },
+      "start" : "0",
+      "sync" : "c034000000000000"
+    },
+    {
+      "audio_start" : "41c830b9803a5e36",
+      "end" : "40ac3388b4333333",
+      "exact" : true,
+      "segment" : {
+        "duration" : "3fb999999999999a",
+        "id" : "00000000-0000-0000-0000-00000000000C",
+        "language" : null,
+        "model" : "soniox",
+        "source" : "microphone",
+        "speaker" : null,
+        "text" : "a",
+        "ts" : "41c830c08d0fbe76"
+      },
+      "start" : "40ac335581000000",
+      "sync" : "0"
+    }
+  ],
+  "plans" : [
+    {
+      "duration" : "4059000000000000",
+      "ids" : [
+
+      ],
+      "in" : {
+        "duration" : "4059000000000000",
+        "ranges" : [
+
+        ]
+      },
+      "is_removed" : [
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "kept" : [
+        [
+          "0",
+          "4059000000000000"
+        ]
+      ],
+      "map" : [
+        "bff0000000000000",
+        "0",
+        "4049000000000000",
+        "4059000000000000",
+        "4059400000000000"
+      ],
+      "probes" : [
+        "bff0000000000000",
+        "0",
+        "4049000000000000",
+        "4059000000000000",
+        "4059400000000000"
+      ],
+      "ranges" : [
+
+      ],
+      "removed_duration" : "0",
+      "result_duration" : "4059000000000000"
+    },
+    {
+      "duration" : "4059000000000000",
+      "ids" : [
+        "10.0-20.0"
+      ],
+      "in" : {
+        "duration" : "4059000000000000",
+        "ranges" : [
+          [
+            "4024000000000000",
+            "4034000000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "kept" : [
+        [
+          "0",
+          "4024000000000000"
+        ],
+        [
+          "4034000000000000",
+          "4059000000000000"
+        ]
+      ],
+      "map" : [
+        "0",
+        "4023ff7ced916873",
+        "4024000000000000",
+        "4024000000000000",
+        "4024000000000000",
+        "4024000000000000",
+        "4024000000000000",
+        "40240083126e978e",
+        "4056800000000000"
+      ],
+      "probes" : [
+        "0",
+        "4023ff7ced916873",
+        "4024000000000000",
+        "40240083126e978d",
+        "402e000000000000",
+        "4033ffbe76c8b439",
+        "4034000000000000",
+        "4034004189374bc7",
+        "4059000000000000"
+      ],
+      "ranges" : [
+        [
+          "4024000000000000",
+          "4034000000000000"
+        ]
+      ],
+      "removed_duration" : "4024000000000000",
+      "result_duration" : "4056800000000000"
+    },
+    {
+      "duration" : "4059000000000000",
+      "ids" : [
+        "0.0-2.0",
+        "10.0-25.0",
+        "30.0-45.0",
+        "65.0-70.0",
+        "90.0-100.0"
+      ],
+      "in" : {
+        "duration" : "4059000000000000",
+        "ranges" : [
+          [
+            "403e000000000000",
+            "4044000000000000"
+          ],
+          [
+            "4024000000000000",
+            "4034000000000000"
+          ],
+          [
+            "402e000000000000",
+            "4039000000000000"
+          ],
+          [
+            "4044000000000000",
+            "4046800000000000"
+          ],
+          [
+            "4056800000000000",
+            "4069000000000000"
+          ],
+          [
+            "c014000000000000",
+            "4000000000000000"
+          ],
+          [
+            "404e000000000000",
+            "404e000000000000"
+          ],
+          [
+            "4050400000000000",
+            "4051800000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "kept" : [
+        [
+          "4000000000000000",
+          "4024000000000000"
+        ],
+        [
+          "4039000000000000",
+          "403e000000000000"
+        ],
+        [
+          "4046800000000000",
+          "4050400000000000"
+        ],
+        [
+          "4051800000000000",
+          "4056800000000000"
+        ]
+      ],
+      "map" : [
+        "0",
+        "0",
+        "0",
+        "4008000000000000",
+        "4020000000000000",
+        "4020000000000000",
+        "4020000000000000",
+        "4024000000000000",
+        "402a000000000000",
+        "402a000000000000",
+        "4032000000000000",
+        "4040800000000000",
+        "4040800000000000",
+        "4040800000000000",
+        "404a800000000000",
+        "404a800000000000",
+        "404a800000000000",
+        "4059c00000000000"
+      ],
+      "probes" : [
+        "0",
+        "3ff0000000000000",
+        "4000000000000000",
+        "4014000000000000",
+        "4024000000000000",
+        "4028000000000000",
+        "4039000000000000",
+        "403b000000000000",
+        "403e000000000000",
+        "4046800000000000",
+        "4049000000000000",
+        "4050400000000000",
+        "4050e00000000000",
+        "4051800000000000",
+        "4056800000000000",
+        "4057c00000000000",
+        "4059000000000000",
+        "4062c00000000000"
+      ],
+      "ranges" : [
+        [
+          "0",
+          "4000000000000000"
+        ],
+        [
+          "4024000000000000",
+          "4039000000000000"
+        ],
+        [
+          "403e000000000000",
+          "4046800000000000"
+        ],
+        [
+          "4050400000000000",
+          "4051800000000000"
+        ],
+        [
+          "4056800000000000",
+          "4059000000000000"
+        ]
+      ],
+      "removed_duration" : "4047800000000000",
+      "result_duration" : "404a800000000000"
+    },
+    {
+      "duration" : "4059000000000000",
+      "ids" : [
+        "0.0-100.0"
+      ],
+      "in" : {
+        "duration" : "4059000000000000",
+        "ranges" : [
+          [
+            "0",
+            "4059000000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        true,
+        false
+      ],
+      "kept" : [
+
+      ],
+      "map" : [
+        "0",
+        "0",
+        "0"
+      ],
+      "probes" : [
+        "0",
+        "4049000000000000",
+        "4059000000000000"
+      ],
+      "ranges" : [
+        [
+          "0",
+          "4059000000000000"
+        ]
+      ],
+      "removed_duration" : "4059000000000000",
+      "result_duration" : "0"
+    },
+    {
+      "duration" : "4059000000000000",
+      "ids" : [
+        "0.0-10.0",
+        "90.0-100.0"
+      ],
+      "in" : {
+        "duration" : "4059000000000000",
+        "ranges" : [
+          [
+            "0",
+            "4024000000000000"
+          ],
+          [
+            "4056800000000000",
+            "4059000000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "kept" : [
+        [
+          "4024000000000000",
+          "4056800000000000"
+        ]
+      ],
+      "map" : [
+        "0",
+        "0",
+        "0",
+        "4044000000000000",
+        "4054000000000000",
+        "4054000000000000",
+        "4054000000000000"
+      ],
+      "probes" : [
+        "0",
+        "4014000000000000",
+        "4024000000000000",
+        "4049000000000000",
+        "4056800000000000",
+        "4057c00000000000",
+        "4059000000000000"
+      ],
+      "ranges" : [
+        [
+          "0",
+          "4024000000000000"
+        ],
+        [
+          "4056800000000000",
+          "4059000000000000"
+        ]
+      ],
+      "removed_duration" : "4034000000000000",
+      "result_duration" : "4054000000000000"
+    },
+    {
+      "duration" : "0",
+      "ids" : [
+
+      ],
+      "in" : {
+        "duration" : "c014000000000000",
+        "ranges" : [
+          [
+            "4024000000000000",
+            "4034000000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        false
+      ],
+      "kept" : [
+
+      ],
+      "map" : [
+        "0",
+        "402e000000000000"
+      ],
+      "probes" : [
+        "0",
+        "402e000000000000"
+      ],
+      "ranges" : [
+
+      ],
+      "removed_duration" : "0",
+      "result_duration" : "0"
+    },
+    {
+      "duration" : "0",
+      "ids" : [
+
+      ],
+      "in" : {
+        "duration" : "0",
+        "ranges" : [
+          [
+            "4024000000000000",
+            "4034000000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        false
+      ],
+      "kept" : [
+
+      ],
+      "map" : [
+        "0",
+        "402e000000000000"
+      ],
+      "probes" : [
+        "0",
+        "402e000000000000"
+      ],
+      "ranges" : [
+
+      ],
+      "removed_duration" : "0",
+      "result_duration" : "0"
+    },
+    {
+      "duration" : "3ff0000000000000",
+      "ids" : [
+        "0.1-0.3",
+        "0.30000000000000004-0.4",
+        "0.5-0.7"
+      ],
+      "in" : {
+        "duration" : "3ff0000000000000",
+        "ranges" : [
+          [
+            "3fb999999999999a",
+            "3fc999999999999a"
+          ],
+          [
+            "3fc999999999999a",
+            "3fd3333333333333"
+          ],
+          [
+            "3fd3333333333334",
+            "3fd999999999999a"
+          ],
+          [
+            "3fe0000000000000",
+            "3fe6666666666666"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false
+      ],
+      "kept" : [
+        [
+          "0",
+          "3fb999999999999a"
+        ],
+        [
+          "3fd3333333333333",
+          "3fd3333333333334"
+        ],
+        [
+          "3fd999999999999a",
+          "3fe0000000000000"
+        ],
+        [
+          "3fe6666666666666",
+          "3ff0000000000000"
+        ]
+      ],
+      "map" : [
+        "3fb999999999999a",
+        "3fb999999999999a",
+        "3fb999999999999a",
+        "3fb999999999999a",
+        "3fb999999999999a",
+        "3fb999999999999e",
+        "3fb99999999999a0",
+        "3fc3333333333336",
+        "3fc999999999999c",
+        "3fc999999999999c",
+        "3fe0000000000001"
+      ],
+      "probes" : [
+        "3fb999999999999a",
+        "3fc3333333333333",
+        "3fc999999999999a",
+        "3fd0000000000000",
+        "3fd3333333333333",
+        "3fd6666666666666",
+        "3fd999999999999a",
+        "3fdccccccccccccd",
+        "3fe3333333333333",
+        "3fe6666666666666",
+        "3ff0000000000000"
+      ],
+      "ranges" : [
+        [
+          "3fb999999999999a",
+          "3fd3333333333333"
+        ],
+        [
+          "3fd3333333333334",
+          "3fd999999999999a"
+        ],
+        [
+          "3fe0000000000000",
+          "3fe6666666666666"
+        ]
+      ],
+      "removed_duration" : "3fdffffffffffffe",
+      "result_duration" : "3fe0000000000001"
+    },
+    {
+      "duration" : "40bc201f7ced9168",
+      "ids" : [
+        "1e-09-2e-09",
+        "1234.5678-2345.6789",
+        "3600.25-3600.75"
+      ],
+      "in" : {
+        "duration" : "40bc201f7ced9168",
+        "ranges" : [
+          [
+            "3e112e0be826d695",
+            "3e212e0be826d695"
+          ],
+          [
+            "40934a456d5cfaad",
+            "40a2535b98c7e282"
+          ],
+          [
+            "40ac208000000000",
+            "40ac218000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        true,
+        true,
+        true,
+        false
+      ],
+      "kept" : [
+        [
+          "0",
+          "3e112e0be826d695"
+        ],
+        [
+          "3e212e0be826d695",
+          "40934a456d5cfaad"
+        ],
+        [
+          "40a2535b98c7e282",
+          "40ac208000000000"
+        ],
+        [
+          "40ac218000000000",
+          "40bc201f7ced9168"
+        ]
+      ],
+      "map" : [
+        "0",
+        "3e112e0be826d695",
+        "40934a456d5ce97f",
+        "40a372471de6923e",
+        "40b7c8830be0da87"
+      ],
+      "probes" : [
+        "0",
+        "3e19c511dc3a41df",
+        "4097700000000000",
+        "40ac210000000000",
+        "40bc201f7ced9168"
+      ],
+      "ranges" : [
+        [
+          "3e112e0be826d695",
+          "3e212e0be826d695"
+        ],
+        [
+          "40934a456d5cfaad",
+          "40a2535b98c7e282"
+        ],
+        [
+          "40ac208000000000",
+          "40ac218000000000"
+        ]
+      ],
+      "removed_duration" : "40915e71c432db85",
+      "result_duration" : "40b7c8830be0da87"
+    },
+    {
+      "duration" : "4024000000000000",
+      "ids" : [
+        "4.0-7.0"
+      ],
+      "in" : {
+        "duration" : "4024000000000000",
+        "ranges" : [
+          [
+            "4014000000000000",
+            "4018000000000000"
+          ],
+          [
+            "4014000000000000",
+            "4018000000000000"
+          ],
+          [
+            "4014000000000000",
+            "401c000000000000"
+          ],
+          [
+            "4010000000000000",
+            "4014000000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "kept" : [
+        [
+          "0",
+          "4010000000000000"
+        ],
+        [
+          "401c000000000000",
+          "4024000000000000"
+        ]
+      ],
+      "map" : [
+        "4010000000000000",
+        "4010000000000000",
+        "4010000000000000",
+        "4010000000000000",
+        "4010000000000000",
+        "4014000000000000"
+      ],
+      "probes" : [
+        "4010000000000000",
+        "4012000000000000",
+        "4014000000000000",
+        "4018000000000000",
+        "401c000000000000",
+        "4020000000000000"
+      ],
+      "ranges" : [
+        [
+          "4010000000000000",
+          "401c000000000000"
+        ]
+      ],
+      "removed_duration" : "4008000000000000",
+      "result_duration" : "401c000000000000"
+    },
+    {
+      "duration" : "401e000000000000",
+      "ids" : [
+        "1.0-2.0",
+        "3.0-4.0",
+        "5.0-6.0",
+        "7.0-7.5"
+      ],
+      "in" : {
+        "duration" : "401e000000000000",
+        "ranges" : [
+          [
+            "3ff0000000000000",
+            "4000000000000000"
+          ],
+          [
+            "4008000000000000",
+            "4010000000000000"
+          ],
+          [
+            "4014000000000000",
+            "4018000000000000"
+          ],
+          [
+            "401c000000000000",
+            "4020000000000000"
+          ]
+        ]
+      },
+      "is_removed" : [
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false
+      ],
+      "kept" : [
+        [
+          "0",
+          "3ff0000000000000"
+        ],
+        [
+          "4000000000000000",
+          "4008000000000000"
+        ],
+        [
+          "4010000000000000",
+          "4014000000000000"
+        ],
+        [
+          "4018000000000000",
+          "401c000000000000"
+        ]
+      ],
+      "map" : [
+        "3fe0000000000000",
+        "3ff0000000000000",
+        "3ff8000000000000",
+        "4000000000000000",
+        "4004000000000000",
+        "4008000000000000",
+        "400c000000000000",
+        "4010000000000000",
+        "4010000000000000"
+      ],
+      "probes" : [
+        "3fe0000000000000",
+        "3ff8000000000000",
+        "4004000000000000",
+        "400c000000000000",
+        "4012000000000000",
+        "4016000000000000",
+        "401a000000000000",
+        "401d000000000000",
+        "401e000000000000"
+      ],
+      "ranges" : [
+        [
+          "3ff0000000000000",
+          "4000000000000000"
+        ],
+        [
+          "4008000000000000",
+          "4010000000000000"
+        ],
+        [
+          "4014000000000000",
+          "4018000000000000"
+        ],
+        [
+          "401c000000000000",
+          "401e000000000000"
+        ]
+      ],
+      "removed_duration" : "400c000000000000",
+      "result_duration" : "4010000000000000"
+    }
+  ],
+  "retime" : [
+    {
+      "audio_start" : "41c830b980000000",
+      "entries" : [
+        {
+          "end" : "4008000000000000",
+          "segment" : {
+            "duration" : "4000000000000000",
+            "id" : "20000000-0000-0000-0000-000000000001",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "kept before",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "3ff0000000000000"
+        },
+        {
+          "end" : "4028000000000000",
+          "segment" : {
+            "duration" : "4010000000000000",
+            "id" : "20000000-0000-0000-0000-000000000002",
+            "language" : "el",
+            "model" : "soniox",
+            "source" : "system",
+            "speaker" : "2",
+            "text" : "half in",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4020000000000000"
+        },
+        {
+          "end" : "402a000000000000",
+          "segment" : {
+            "duration" : "4010000000000000",
+            "id" : "20000000-0000-0000-0000-000000000003",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "mostly in",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4022000000000000"
+        },
+        {
+          "end" : "402c000000000000",
+          "segment" : {
+            "duration" : "4000000000000000",
+            "id" : "20000000-0000-0000-0000-000000000004",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "inside",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4028000000000000"
+        },
+        {
+          "end" : "402e000000000000",
+          "segment" : {
+            "duration" : null,
+            "id" : "20000000-0000-0000-0000-000000000005",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "zero inside",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "402e000000000000"
+        },
+        {
+          "end" : "4024000000000000",
+          "segment" : {
+            "duration" : null,
+            "id" : "20000000-0000-0000-0000-000000000006",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "zero at edge",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4024000000000000"
+        },
+        {
+          "end" : "4034000000000000",
+          "segment" : {
+            "duration" : "0",
+            "id" : "20000000-0000-0000-0000-000000000007",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "zero at end edge",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4034000000000000"
+        },
+        {
+          "end" : "404b800000000000",
+          "segment" : {
+            "duration" : "4046800000000000",
+            "id" : "20000000-0000-0000-0000-000000000008",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "spans both",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4014000000000000"
+        },
+        {
+          "end" : "4049800000000000",
+          "segment" : {
+            "duration" : "4046800000000000",
+            "id" : "20000000-0000-0000-0000-000000000009",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "spans both short",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4022000000000000"
+        },
+        {
+          "end" : "404fe00000000000",
+          "segment" : {
+            "duration" : "400c000000000000",
+            "id" : "20000000-0000-0000-0000-00000000000A",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "after",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "404e200000000000"
+        },
+        {
+          "end" : "4039000000000000",
+          "segment" : {
+            "duration" : null,
+            "id" : "20000000-0000-0000-0000-00000000000B",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "negative length",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "403e000000000000"
+        },
+        {
+          "end" : "4046000000000000",
+          "segment" : {
+            "duration" : "3ff0000000000000",
+            "id" : "20000000-0000-0000-0000-00000000000C",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "negative length inside",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4046800000000000"
+        },
+        {
+          "end" : "4045000000000000",
+          "segment" : {
+            "duration" : "3ff0000000000000",
+            "id" : "20000000-0000-0000-0000-00000000000D",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "exactly half",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4043000000000000"
+        },
+        {
+          "end" : "4045000000000000",
+          "segment" : {
+            "duration" : "3ff0000000000000",
+            "id" : "20000000-0000-0000-0000-00000000000E",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "just under half",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "40430020c49ba5e3"
+        },
+        {
+          "end" : "404a000000000000",
+          "segment" : {
+            "duration" : null,
+            "id" : "20000000-0000-0000-0000-00000000000F",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "no duration half",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4048000000000000"
+        }
+      ],
+      "out" : [
+        {
+          "duration" : "4000000000000000",
+          "id" : "20000000-0000-0000-0000-000000000001",
+          "language" : null,
+          "last_updated" : "41c830b980800000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "kept before",
+          "ts" : "41c830b980800000"
+        },
+        {
+          "duration" : "4000000000000000",
+          "id" : "20000000-0000-0000-0000-000000000002",
+          "language" : "el",
+          "last_updated" : "41c830b984000000",
+          "model" : "soniox",
+          "source" : "system",
+          "speaker" : "2",
+          "text" : "half in",
+          "ts" : "41c830b984000000"
+        },
+        {
+          "duration" : null,
+          "id" : "20000000-0000-0000-0000-000000000006",
+          "language" : null,
+          "last_updated" : "41c830b985000000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "zero at edge",
+          "ts" : "41c830b985000000"
+        },
+        {
+          "duration" : "0",
+          "id" : "20000000-0000-0000-0000-000000000007",
+          "language" : null,
+          "last_updated" : "41c830b985000000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "zero at end edge",
+          "ts" : "41c830b985000000"
+        },
+        {
+          "duration" : "403e000000000000",
+          "id" : "20000000-0000-0000-0000-000000000008",
+          "language" : null,
+          "last_updated" : "41c830b982800000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "spans both",
+          "ts" : "41c830b982800000"
+        },
+        {
+          "duration" : "4036000000000000",
+          "id" : "20000000-0000-0000-0000-000000000009",
+          "language" : null,
+          "last_updated" : "41c830b984800000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "spans both short",
+          "ts" : "41c830b984800000"
+        },
+        {
+          "duration" : "400c000000000000",
+          "id" : "20000000-0000-0000-0000-00000000000A",
+          "language" : null,
+          "last_updated" : "41c830b994200000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "after",
+          "ts" : "41c830b994200000"
+        },
+        {
+          "duration" : null,
+          "id" : "20000000-0000-0000-0000-00000000000B",
+          "language" : null,
+          "last_updated" : "41c830b98a000000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "negative length",
+          "ts" : "41c830b98a000000"
+        },
+        {
+          "duration" : "4000000000000000",
+          "id" : "20000000-0000-0000-0000-00000000000D",
+          "language" : null,
+          "last_updated" : "41c830b98e000000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "exactly half",
+          "ts" : "41c830b98e000000"
+        },
+        {
+          "duration" : null,
+          "id" : "20000000-0000-0000-0000-00000000000F",
+          "language" : null,
+          "last_updated" : "41c830b98f000000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "no duration half",
+          "ts" : "41c830b98f000000"
+        }
+      ],
+      "plan" : {
+        "duration" : "4059000000000000",
+        "ranges" : [
+          [
+            "4024000000000000",
+            "4034000000000000"
+          ],
+          [
+            "4044000000000000",
+            "4049000000000000"
+          ]
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c830b9800fbe76",
+      "entries" : [
+        {
+          "end" : "400a666666666666",
+          "segment" : {
+            "duration" : "4000000000000000",
+            "id" : "20000000-0000-0000-0000-000000000011",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "untouched",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "3ff199999999999a"
+        },
+        {
+          "end" : "4029000000000000",
+          "segment" : {
+            "duration" : null,
+            "id" : "20000000-0000-0000-0000-000000000012",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "beyond",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4026000000000000"
+        }
+      ],
+      "out" : [
+        {
+          "duration" : "4001999999999999",
+          "id" : "20000000-0000-0000-0000-000000000011",
+          "language" : null,
+          "last_updated" : "41c830b9809c8b43",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "untouched",
+          "ts" : "41c830b9809c8b43"
+        },
+        {
+          "duration" : null,
+          "id" : "20000000-0000-0000-0000-000000000012",
+          "language" : null,
+          "last_updated" : "41c830b9858fbe76",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "beyond",
+          "ts" : "41c830b9858fbe76"
+        }
+      ],
+      "plan" : {
+        "duration" : "4024000000000000",
+        "ranges" : [
+
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c830b980400000",
+      "entries" : [
+        {
+          "end" : "3fe6666666666666",
+          "segment" : {
+            "duration" : "3fe3333333333333",
+            "id" : "20000000-0000-0000-0000-000000000021",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "a",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "3fb999999999999a"
+        },
+        {
+          "end" : "3feccccccccccccd",
+          "segment" : {
+            "duration" : "3fe3333333333333",
+            "id" : "20000000-0000-0000-0000-000000000022",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "b",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "3fd3333333333333"
+        },
+        {
+          "end" : "400b333333333333",
+          "segment" : {
+            "duration" : "4003333333333333",
+            "id" : "20000000-0000-0000-0000-000000000023",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "c",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "3ff0000000000000"
+        },
+        {
+          "end" : "4014000000000000",
+          "segment" : {
+            "duration" : "3fc999999999999a",
+            "id" : "20000000-0000-0000-0000-000000000024",
+            "language" : null,
+            "model" : null,
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "d",
+            "ts" : "41c830b980800000"
+          },
+          "start" : "4013333333333333"
+        }
+      ],
+      "out" : [
+        {
+          "duration" : "3fd9999999999999",
+          "id" : "20000000-0000-0000-0000-000000000021",
+          "language" : null,
+          "last_updated" : "41c830b980400000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "a",
+          "ts" : "41c830b980400000"
+        },
+        {
+          "duration" : "3fd9999999999999",
+          "id" : "20000000-0000-0000-0000-000000000022",
+          "language" : null,
+          "last_updated" : "41c830b980400000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "b",
+          "ts" : "41c830b980400000"
+        },
+        {
+          "duration" : "3ff3333333333334",
+          "id" : "20000000-0000-0000-0000-000000000023",
+          "language" : null,
+          "last_updated" : "41c830b980733333",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "c",
+          "ts" : "41c830b980733333"
+        },
+        {
+          "duration" : "3fc99999999999a0",
+          "id" : "20000000-0000-0000-0000-000000000024",
+          "language" : null,
+          "last_updated" : "41c830b981c00000",
+          "model" : null,
+          "source" : "microphone",
+          "speaker" : null,
+          "text" : "d",
+          "ts" : "41c830b981c00000"
+        }
+      ],
+      "plan" : {
+        "duration" : "4014000000000000",
+        "ranges" : [
+          [
+            "0",
+            "3fd3333333333333"
+          ],
+          [
+            "3fe6666666666666",
+            "3ff199999999999a"
+          ],
+          [
+            "400199999999999a",
+            "400a666666666666"
+          ]
+        ]
+      }
+    }
+  ],
+  "silence" : [
+    {
+      "duration" : "4059000000000000",
+      "steps" : [
+        {
+          "op" : [
+            "start"
+          ],
+          "state" : {
+            "is_empty" : true,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "microphone",
+            "4024000000000000",
+            "4034000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4024000000000000",
+                "4034000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4024000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "microphone",
+            "402e000000000000",
+            "403e000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4024000000000000",
+                "403e000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4034000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "system",
+            "4014000000000000",
+            "4018000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4024000000000000",
+                "403e000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4034000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+              [
+                "4014000000000000",
+                "4018000000000000"
+              ]
+            ],
+            "system_silenced" : "3ff0000000000000"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "microphone",
+            "4049000000000000",
+            "4044000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4024000000000000",
+                "403e000000000000"
+              ],
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "403e000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+              [
+                "4014000000000000",
+                "4018000000000000"
+              ]
+            ],
+            "system_silenced" : "3ff0000000000000"
+          }
+        },
+        {
+          "op" : [
+            "remove",
+            "microphone",
+            "4024000000000000",
+            "4034000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4024000000000000",
+                "403e000000000000"
+              ],
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "403e000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+              [
+                "4014000000000000",
+                "4018000000000000"
+              ]
+            ],
+            "system_silenced" : "3ff0000000000000"
+          }
+        },
+        {
+          "op" : [
+            "remove",
+            "microphone",
+            "4024000000000000",
+            "403e000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4024000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+              [
+                "4014000000000000",
+                "4018000000000000"
+              ]
+            ],
+            "system_silenced" : "3ff0000000000000"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "mixed",
+            "4056800000000000",
+            "4069000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4024000000000000",
+            "mixed" : [
+              [
+                "4056800000000000",
+                "4059000000000000"
+              ]
+            ],
+            "mixed_silenced" : "4024000000000000",
+            "system" : [
+              [
+                "4014000000000000",
+                "4018000000000000"
+              ]
+            ],
+            "system_silenced" : "3ff0000000000000"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "system",
+            "c014000000000000",
+            "0"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4024000000000000",
+            "mixed" : [
+              [
+                "4056800000000000",
+                "4059000000000000"
+              ]
+            ],
+            "mixed_silenced" : "4024000000000000",
+            "system" : [
+              [
+                "4014000000000000",
+                "4018000000000000"
+              ]
+            ],
+            "system_silenced" : "3ff0000000000000"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "system",
+            "4018000000000000",
+            "401c000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4024000000000000",
+            "mixed" : [
+              [
+                "4056800000000000",
+                "4059000000000000"
+              ]
+            ],
+            "mixed_silenced" : "4024000000000000",
+            "system" : [
+              [
+                "4014000000000000",
+                "401c000000000000"
+              ]
+            ],
+            "system_silenced" : "4000000000000000"
+          }
+        },
+        {
+          "op" : [
+            "remove",
+            "system",
+            "4014000000000000",
+            "401c000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4024000000000000",
+            "mixed" : [
+              [
+                "4056800000000000",
+                "4059000000000000"
+              ]
+            ],
+            "mixed_silenced" : "4024000000000000",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "remove",
+            "mixed",
+            "4056800000000000",
+            "4059000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "4044000000000000",
+                "4049000000000000"
+              ]
+            ],
+            "microphone_silenced" : "4024000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "remove",
+            "microphone",
+            "4049000000000000",
+            "4044000000000000"
+          ],
+          "state" : {
+            "is_empty" : true,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "microphone",
+            "3ff0000000000000",
+            "4000000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+              [
+                "3ff0000000000000",
+                "4000000000000000"
+              ]
+            ],
+            "microphone_silenced" : "3ff0000000000000",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "clear"
+          ],
+          "state" : {
+            "is_empty" : true,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "system",
+            "3fb999999999999a",
+            "3fc999999999999a"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+              [
+                "3fb999999999999a",
+                "3fc999999999999a"
+              ]
+            ],
+            "system_silenced" : "3fb999999999999a"
+          }
+        },
+        {
+          "op" : [
+            "remove",
+            "mixed",
+            "0",
+            "3ff0000000000000"
+          ],
+          "state" : {
+            "is_empty" : false,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+              [
+                "3fb999999999999a",
+                "3fc999999999999a"
+              ]
+            ],
+            "system_silenced" : "3fb999999999999a"
+          }
+        }
+      ]
+    },
+    {
+      "duration" : "0",
+      "steps" : [
+        {
+          "op" : [
+            "start"
+          ],
+          "state" : {
+            "is_empty" : true,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "add",
+            "microphone",
+            "3ff0000000000000",
+            "4000000000000000"
+          ],
+          "state" : {
+            "is_empty" : true,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        },
+        {
+          "op" : [
+            "remove",
+            "microphone",
+            "3ff0000000000000",
+            "4000000000000000"
+          ],
+          "state" : {
+            "is_empty" : true,
+            "microphone" : [
+
+            ],
+            "microphone_silenced" : "0",
+            "mixed" : [
+
+            ],
+            "mixed_silenced" : "0",
+            "system" : [
+
+            ],
+            "system_silenced" : "0"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,673 @@
+{
+  "changes" : [
+    {
+      "notes" : "",
+      "out" : ""
+    },
+    {
+      "notes" : "Just text, no heading.",
+      "out" : "Just text, no heading."
+    },
+    {
+      "notes" : "  \n leading and trailing space \n\n",
+      "out" : "leading and trailing space"
+    },
+    {
+      "notes" : "## Changes in 0.9.3\n\n- One\n- Two\n\n## Install\n\nbrew install",
+      "out" : "- One\n- Two"
+    },
+    {
+      "notes" : "Intro\n\n## Changes in 0.9.3\n- One\n",
+      "out" : "- One"
+    },
+    {
+      "notes" : "## Changes in 0.9.3",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in \n- empty version\n## Next\nmore",
+      "out" : "- empty version"
+    },
+    {
+      "notes" : "## Changes in0.9.3\n- no space\n## Next",
+      "out" : "## Changes in0.9.3\n- no space\n## Next"
+    },
+    {
+      "notes" : " ## Changes in 0.9.3\n- indented heading\n## Next",
+      "out" : "## Changes in 0.9.3\n- indented heading\n## Next"
+    },
+    {
+      "notes" : "## changes in 0.9.3\n- lower case\n## Next",
+      "out" : "## changes in 0.9.3\n- lower case\n## Next"
+    },
+    {
+      "notes" : "## Changes in 0.9.3\r\n\r\n- CRLF one\r\n- CRLF two\r\n\r\n## Install\r\n\r\nbrew",
+      "out" : "- CRLF one\r\n- CRLF two"
+    },
+    {
+      "notes" : "## Changes in 0.9.3\r- CR only\r## Install\rbrew",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in 0.9.3 - line separator ## Install brew",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in 0.9.3- NEL## Install",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in 0.9.3\n- a\n### Sub heading\n- b\n## Install\nx",
+      "out" : "- a\n### Sub heading\n- b"
+    },
+    {
+      "notes" : "## Changes in 0.9.3\n- a\n##No space heading\n- b\n## \n- c",
+      "out" : "- a\n##No space heading\n- b"
+    },
+    {
+      "notes" : "## Changes in 0.9.2\n- old\n## Changes in 0.9.3\n- new\n## End",
+      "out" : "- old"
+    },
+    {
+      "notes" : "text ## Changes in 0.9.3\n- inline heading is not one\n",
+      "out" : "text ## Changes in 0.9.3\n- inline heading is not one"
+    },
+    {
+      "notes" : "## Changes in 0.9.3 🎉 emoji and Ελληνικά\n- unicode ✓\n## Τέλος\nx",
+      "out" : "- unicode ✓"
+    },
+    {
+      "notes" : "## Changes in 0.9.3\n\n\n",
+      "out" : ""
+    },
+    {
+      "notes" : "## Install\nfirst\n## Changes in 1\nsecond\n",
+      "out" : "second"
+    },
+    {
+      "notes" : "Intro\r\n## Changes in 2\r\n- a\r\n## Next\r\nb",
+      "out" : "- a"
+    },
+    {
+      "notes" : "## Changes in 2\u000b- vt\n## N",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in 2\f- ff\n## N",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in 2\n- a\r\n\r\n## CRLF heading\r\nx",
+      "out" : "- a"
+    },
+    {
+      "notes" : "x\r## Changes in 2\n- after CR\n## N",
+      "out" : "- after CR"
+    },
+    {
+      "notes" : "## Changes in 2 - ps ## N",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in 2\n- é combining\n#́# not a heading\n## N",
+      "out" : "- é combining\n#́# not a heading"
+    },
+    {
+      "notes" : "## Changes in \r",
+      "out" : ""
+    },
+    {
+      "notes" : "## Changes in 2\r\n- a\r## CR heading\r\n## N",
+      "out" : "- a"
+    },
+    {
+      "notes" : "## Changes in 2\n- a\n ## after LS\n## N",
+      "out" : "- a"
+    },
+    {
+      "notes" : "## Changes in 2\n- a## after NEL\n## N",
+      "out" : "- a"
+    },
+    {
+      "notes" : "## Changes in 2\n- only ascii\n## N",
+      "out" : "- only ascii"
+    }
+  ],
+  "policy" : [
+    {
+      "busy" : false,
+      "current" : "0.9.2",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : true,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "0.9.3",
+      "is_check_due" : true,
+      "is_newer" : false,
+      "last_check" : "41c8308f50000000",
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "0.9.4",
+      "is_check_due" : false,
+      "is_newer" : false,
+      "last_check" : "41c8308f50800000",
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "0.9",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : "41c8308f4fc00000",
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : true,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : null,
+      "is_check_due" : false,
+      "is_newer" : false,
+      "last_check" : "41c830b980800000",
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : true,
+      "current" : "0.9.2",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "0.9.2",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : "0.9.3"
+    },
+    {
+      "busy" : false,
+      "current" : "0.9.2",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : "0.9.3",
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "0.9.2",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : "0.9.2",
+      "release" : 0,
+      "should_offer" : true,
+      "skipped" : "v0.9.3"
+    },
+    {
+      "busy" : false,
+      "current" : "not a version",
+      "is_check_due" : true,
+      "is_newer" : false,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "v0.9.2.9",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : true,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "0.10",
+      "is_check_due" : true,
+      "is_newer" : false,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 0,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "1.0.0",
+      "is_check_due" : true,
+      "is_newer" : false,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 1,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "1",
+      "is_check_due" : true,
+      "is_newer" : false,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 1,
+      "should_offer" : false,
+      "skipped" : null
+    },
+    {
+      "busy" : false,
+      "current" : "0.99",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 1,
+      "should_offer" : true,
+      "skipped" : "1.0.0"
+    },
+    {
+      "busy" : false,
+      "current" : "1.2.2",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 17,
+      "should_offer" : true,
+      "skipped" : "01.002.0003"
+    },
+    {
+      "busy" : false,
+      "current" : "1.2.2",
+      "is_check_due" : true,
+      "is_newer" : true,
+      "last_check" : null,
+      "now" : "41c830b980000000",
+      "offered" : null,
+      "release" : 17,
+      "should_offer" : false,
+      "skipped" : "1.2.3"
+    }
+  ],
+  "releases" : [
+    {
+      "in" : "{\"tag_name\":\"v0.9.3\",\"html_url\":\"https://github.com/biks2013-tools/untype-studio/releases/tag/v0.9.3\",\"body\":\"## Changes in 0.9.3\\n\\n- One\\n- Two\\n\\n## Install\\n\\nbrew ...\",\"draft\":false,\"prerelease\":false,\"assets\":[{\"name\":\"untype-studio-0.9.3.zip\",\"browser_download_url\":\"https://github.com/biks2013-tools/untype-studio/releases/download/v0.9.3/untype-studio-0.9.3.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://github.com/biks2013-tools/untype-studio/releases/download/v0.9.3/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://github.com/biks2013-tools/untype-studio/releases/download/v0.9.3/untype-studio-0.9.3.zip",
+        "archive_last_path_component" : "untype-studio-0.9.3.zip",
+        "archive_name" : "untype-studio-0.9.3.zip",
+        "changes" : "- One\n- Two",
+        "checksums" : "https://github.com/biks2013-tools/untype-studio/releases/download/v0.9.3/SHA256SUMS",
+        "notes" : "## Changes in 0.9.3\n\n- One\n- Two\n\n## Install\n\nbrew ...",
+        "page" : "https://github.com/biks2013-tools/untype-studio/releases/tag/v0.9.3",
+        "tag" : "v0.9.3",
+        "version" : "0.9.3"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/a.zip",
+        "archive_last_path_component" : "a.zip",
+        "archive_name" : "untype-studio-1.0.zip",
+        "changes" : "",
+        "checksums" : "https://example.com/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/r",
+        "tag" : "v1.0",
+        "version" : "1.0"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"draft\":true,\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"prerelease\":true,\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"draft\":1,\"prerelease\":\"true\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"draft\":0,\"prerelease\":null,\"html_url\":\"https://example.com/r\",\"body\":5,\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/a.zip",
+        "archive_last_path_component" : "a.zip",
+        "archive_name" : "untype-studio-1.0.zip",
+        "changes" : "",
+        "checksums" : "https://example.com/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/r",
+        "tag" : "v1.0",
+        "version" : "1.0"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"not a url with spaces\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a b.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"relative/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/a%20b.zip",
+        "archive_last_path_component" : "a b.zip",
+        "archive_name" : "untype-studio-1.0.zip",
+        "changes" : "",
+        "checksums" : "relative/SHA256SUMS",
+        "notes" : "",
+        "page" : "not%20a%20url%20with%20spaces",
+        "tag" : "v1.0",
+        "version" : "1.0"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\"},{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/second.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/first.zip\"},{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/second.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/first.zip",
+        "archive_last_path_component" : "first.zip",
+        "archive_name" : "untype-studio-1.0.zip",
+        "changes" : "",
+        "checksums" : "https://example.com/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/r",
+        "tag" : "v1.0",
+        "version" : "1.0"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.0.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[\"x\",{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\",\"assets\":{}}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/r\"}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v01.002.0003\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.2.3.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/a.zip",
+        "archive_last_path_component" : "a.zip",
+        "archive_name" : "untype-studio-1.2.3.zip",
+        "changes" : "",
+        "checksums" : "https://example.com/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/r",
+        "tag" : "v01.002.0003",
+        "version" : "1.2.3"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"vv1.0\",\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0-beta\",\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":5,\"html_url\":\"https://example.com/r\",\"assets\":[]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v2\",\"html_url\":\"https://example.com/r?q=1#f\",\"body\":\"\",\"assets\":[{\"name\":\"untype-studio-2.zip\",\"browser_download_url\":\"https://example.com/dir/\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\",\"size\":1},{\"name\":5}]}",
+      "out" : {
+        "archive" : "https://example.com/dir/",
+        "archive_last_path_component" : "dir",
+        "archive_name" : "untype-studio-2.zip",
+        "changes" : "",
+        "checksums" : "https://example.com/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/r?q=1#f",
+        "tag" : "v2",
+        "version" : "2"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\\n\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/b.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : null
+    },
+    {
+      "in" : "{\"tag_name\":\"v3.٤\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-3.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/a.zip",
+        "archive_last_path_component" : "a.zip",
+        "archive_name" : "untype-studio-3.zip",
+        "changes" : "",
+        "checksums" : "https://example.com/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/r",
+        "tag" : "v3.٤",
+        "version" : "3"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"v99999999999999999999.1\",\"html_url\":\"https://example.com/r\",\"assets\":[{\"name\":\"untype-studio-1.zip\",\"browser_download_url\":\"https://example.com/a.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"https://example.com/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/a.zip",
+        "archive_last_path_component" : "a.zip",
+        "archive_name" : "untype-studio-1.zip",
+        "changes" : "",
+        "checksums" : "https://example.com/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/r",
+        "tag" : "v99999999999999999999.1",
+        "version" : "1"
+      }
+    },
+    {
+      "in" : "{\"tag_name\":\"v1.0\",\"html_url\":\"https://example.com/Συνάντηση\",\"assets\":[{\"name\":\"untype-studio-1.0.zip\",\"browser_download_url\":\"https://example.com/a%20b.zip\"},{\"name\":\"SHA256SUMS\",\"browser_download_url\":\"HTTPS://EXAMPLE.com:443/SHA256SUMS\"}]}",
+      "out" : {
+        "archive" : "https://example.com/a%20b.zip",
+        "archive_last_path_component" : "a b.zip",
+        "archive_name" : "untype-studio-1.0.zip",
+        "changes" : "",
+        "checksums" : "HTTPS://EXAMPLE.com:443/SHA256SUMS",
+        "notes" : "",
+        "page" : "https://example.com/%CE%A3%CF%85%CE%BD%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7",
+        "tag" : "v1.0",
+        "version" : "1.0"
+      }
+    },
+    {
+      "in" : "[]",
+      "out" : null
+    },
+    {
+      "in" : "not json",
+      "out" : null
+    },
+    {
+      "in" : "",
+      "out" : null
+    },
+    {
+      "in" : "null",
+      "out" : null
+    }
+  ],
+  "sha256" : [
+    {
+      "out" : "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "repeat" : 1,
+      "text" : ""
+    },
+    {
+      "out" : "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "repeat" : 1,
+      "text" : "abc"
+    },
+    {
+      "out" : "d7a8fbb307d7809469ca9abcb0082e4f8d5651e46d3cdb762d02d0bf37c9e592",
+      "repeat" : 1,
+      "text" : "The quick brown fox jumps over the lazy dog"
+    },
+    {
+      "out" : "aca1cd027e979588d14b877b7b0cb8585ad9fec599eb45801992ee5382b3760f",
+      "repeat" : 65536,
+      "text" : "0123456789abcdef"
+    },
+    {
+      "out" : "87deabf1fc284cfec26f15ac5716c62c172cc1a1d2a910414822275fecc542fd",
+      "repeat" : 65537,
+      "text" : "0123456789abcdef"
+    },
+    {
+      "out" : "e2a43cdfcc80330d0a51af6fd95405543fc02789d8832e1731b45f48a0b04db2",
+      "repeat" : 300000,
+      "text" : "Γειά"
+    }
+  ],
+  "sha256_missing" : "The file “no-such-file” doesn’t exist.",
+  "swap_scripts" : [
+    {
+      "backup" : "/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/previous.app",
+      "installed" : "/Applications/untype studio.app",
+      "log" : "/Users/someone/Library/Logs/untype-studio/update.log",
+      "new" : "/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/unpacked/untype studio.app",
+      "out" : "#!/bin/sh\nexec >> '/Users/someone/Library/Logs/untype-studio/update.log' 2>&1\necho \"$(date -u +%FT%TZ) update: waiting for untype studio (4242) to quit\"\nn=0\nwhile kill -0 4242 2>/dev/null; do\n  n=$((n + 1))\n  if [ \"$n\" -gt 300 ]; then echo \"update: untype studio did not quit; nothing was changed\"; exit 1; fi\n  sleep 0.2\ndone\nif mv '/Applications/untype studio.app' '/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/previous.app'; then\n  if mv '/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/unpacked/untype studio.app' '/Applications/untype studio.app'; then\n    echo \"$(date -u +%FT%TZ) update: installed\"\n    rm -rf '/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/previous.app'\n  else\n    echo \"update: the new app could not be put in place; the previous one is back\"\n    mv '/private/var/folders/xy/T/TemporaryItems/NSIRD_untype-studio_abc/previous.app' '/Applications/untype studio.app'\n  fi\nelse\n  echo \"update: the installed app could not be moved; nothing was changed\"\nfi\n/usr/bin/open '/Applications/untype studio.app'",
+      "pid" : 4242
+    },
+    {
+      "backup" : "/tmp/b''.app",
+      "installed" : "/Applications/O'Brien's 'apps'/untype studio.app",
+      "log" : "/tmp/l o g/'",
+      "new" : "/tmp/it's new/a.app",
+      "out" : "#!/bin/sh\nexec >> '/tmp/l o g/'\\''' 2>&1\necho \"$(date -u +%FT%TZ) update: waiting for untype studio (1) to quit\"\nn=0\nwhile kill -0 1 2>/dev/null; do\n  n=$((n + 1))\n  if [ \"$n\" -gt 300 ]; then echo \"update: untype studio did not quit; nothing was changed\"; exit 1; fi\n  sleep 0.2\ndone\nif mv '/Applications/O'\\''Brien'\\''s '\\''apps'\\''/untype studio.app' '/tmp/b'\\'''\\''.app'; then\n  if mv '/tmp/it'\\''s new/a.app' '/Applications/O'\\''Brien'\\''s '\\''apps'\\''/untype studio.app'; then\n    echo \"$(date -u +%FT%TZ) update: installed\"\n    rm -rf '/tmp/b'\\'''\\''.app'\n  else\n    echo \"update: the new app could not be put in place; the previous one is back\"\n    mv '/tmp/b'\\'''\\''.app' '/Applications/O'\\''Brien'\\''s '\\''apps'\\''/untype studio.app'\n  fi\nelse\n  echo \"update: the installed app could not be moved; nothing was changed\"\nfi\n/usr/bin/open '/Applications/O'\\''Brien'\\''s '\\''apps'\\''/untype studio.app'",
+      "pid" : 1
+    },
+    {
+      "backup" : "/a/b.app/",
+      "installed" : "/a/$HOME `x` \"q\" \\ n.app",
+      "log" : "/a/log with 'quote'.txt",
+      "new" : "/a/Εφαρμογή.app",
+      "out" : "#!/bin/sh\nexec >> '/a/log with '\\''quote'\\''.txt' 2>&1\necho \"$(date -u +%FT%TZ) update: waiting for untype studio (0) to quit\"\nn=0\nwhile kill -0 0 2>/dev/null; do\n  n=$((n + 1))\n  if [ \"$n\" -gt 300 ]; then echo \"update: untype studio did not quit; nothing was changed\"; exit 1; fi\n  sleep 0.2\ndone\nif mv '/a/$HOME `x` \"q\" \\ n.app' '/a/b.app'; then\n  if mv '/a/Εφαρμογή.app' '/a/$HOME `x` \"q\" \\ n.app'; then\n    echo \"$(date -u +%FT%TZ) update: installed\"\n    rm -rf '/a/b.app'\n  else\n    echo \"update: the new app could not be put in place; the previous one is back\"\n    mv '/a/b.app' '/a/$HOME `x` \"q\" \\ n.app'\n  fi\nelse\n  echo \"update: the installed app could not be moved; nothing was changed\"\nfi\n/usr/bin/open '/a/$HOME `x` \"q\" \\ n.app'",
+      "pid" : 0
+    },
+    {
+      "backup" : "/",
+      "installed" : "/a//b.app",
+      "log" : "/a/log",
+      "new" : "/a/../b/./c.app",
+      "out" : "#!/bin/sh\nexec >> '/a/log' 2>&1\necho \"$(date -u +%FT%TZ) update: waiting for untype studio (-7) to quit\"\nn=0\nwhile kill -0 -7 2>/dev/null; do\n  n=$((n + 1))\n  if [ \"$n\" -gt 300 ]; then echo \"update: untype studio did not quit; nothing was changed\"; exit 1; fi\n  sleep 0.2\ndone\nif mv '/a//b.app' '/'; then\n  if mv '/a/../b/./c.app' '/a//b.app'; then\n    echo \"$(date -u +%FT%TZ) update: installed\"\n    rm -rf '/'\n  else\n    echo \"update: the new app could not be put in place; the previous one is back\"\n    mv '/' '/a//b.app'\n  fi\nelse\n  echo \"update: the installed app could not be moved; nothing was changed\"\nfi\n/usr/bin/open '/a//b.app'",
+      "pid" : -7
+    }
+  ],
+  "verify" : [
+    {
+      "app" : "/System/Applications/Calculator.app",
+      "out" : "ok",
+      "requirement" : "anchor apple"
+    },
+    {
+      "app" : "/System/Applications/Calculator.app",
+      "out" : "ok",
+      "requirement" : "identifier \"com.apple.calculator\" and anchor apple"
+    },
+    {
+      "app" : "/System/Applications/Calculator.app",
+      "error" : "The downloaded app is not signed as this untype studio is (The operation couldn’t be completed. (OSStatus error -67050.)). Nothing was installed. Install it from the release page once.",
+      "requirement" : "identifier \"com.example.other\""
+    },
+    {
+      "app" : "/System/Applications/Calculator.app",
+      "error" : "The downloaded app is not signed as this untype studio is (The operation couldn’t be completed. (OSStatus error -67050.)). Nothing was installed. Install it from the release page once.",
+      "requirement" : "anchor apple generic and certificate leaf[subject.OU] = \"ABCDE12345\""
+    },
+    {
+      "app" : "/nonexistent/Nothing.app",
+      "error" : "The downloaded app is not signed as this untype studio is (it cannot be read as an app). Nothing was installed. Install it from the release page once.",
+      "requirement" : "anchor apple"
+    },
+    {
+      "app" : "/usr/bin/true",
+      "out" : "ok",
+      "requirement" : "anchor apple"
+    },
+    {
+      "app" : "/etc/hosts",
+      "error" : "The downloaded app is not signed as this untype studio is (The operation couldn’t be completed. (OSStatus error -67062.)). Nothing was installed. Install it from the release page once.",
+      "requirement" : "anchor apple"
+    },
+    {
+      "app" : "/private/tmp",
+      "error" : "The downloaded app is not signed as this untype studio is (it cannot be read as an app). Nothing was installed. Install it from the release page once.",
+      "requirement" : "anchor apple"
+    }
+  ]
+}

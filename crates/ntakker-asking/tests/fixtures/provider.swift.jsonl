@@ -1,0 +1,50 @@
+{"allCases":[{"displayName":"OpenAI","id":"openai","isCloud":true,"rawValue":"openai"},{"displayName":"Anthropic","id":"anthropic","isCloud":true,"rawValue":"anthropic"},{"displayName":"Google Gemini","id":"google","isCloud":true,"rawValue":"google"},{"displayName":"Azure OpenAI","id":"azure-openai","isCloud":true,"rawValue":"azure-openai"},{"displayName":"Azure AI Foundry","id":"azure-ai-inference","isCloud":true,"rawValue":"azure-ai-inference"},{"displayName":"Ollama (local)","id":"ollama","isCloud":false,"rawValue":"ollama"},{"displayName":"LiteLLM proxy","id":"litellm","isCloud":true,"rawValue":"litellm"},{"displayName":"MLX (local)","id":"mlx","isCloud":false,"rawValue":"mlx"}]}
+{"canonicalSources":["shell environment","~/.tool-agents/ntakker/.env"]}
+{"provider":"openai","value":"openai"}
+{"provider":"anthropic","value":"anthropic"}
+{"provider":"google","value":"google"}
+{"provider":"azure-openai","value":"azure-openai"}
+{"provider":"azure-ai-inference","value":"azure-ai-inference"}
+{"provider":"ollama","value":"ollama"}
+{"provider":"litellm","value":"litellm"}
+{"provider":"mlx","value":"mlx"}
+{"provider":"anthropic","value":"claude"}
+{"provider":"google","value":"gemini"}
+{"provider":"azure-openai","value":"azure_openai"}
+{"provider":"azure-openai","value":"azure"}
+{"provider":"azure-ai-inference","value":"azure_ai_inference"}
+{"provider":"azure-ai-inference","value":"foundry"}
+{"provider":"mlx","value":"mlx-lm"}
+{"provider":"openai","value":"OpenAI"}
+{"provider":"anthropic","value":"ANTHROPIC"}
+{"provider":"anthropic","value":" Claude "}
+{"provider":"google","value":"\tGEMINI\n"}
+{"provider":"azure-openai","value":"Azure-OpenAI"}
+{"provider":"azure-ai-inference","value":"AZURE_AI_INFERENCE"}
+{"provider":"azure-ai-inference","value":"Foundry"}
+{"provider":"mlx","value":"MLX-LM"}
+{"provider":"ollama","value":" ollama "}
+{"provider":"litellm","value":" litellm "}
+{"provider":"mlx","value":"​mlx​"}
+{"provider":"openai","value":"　openai"}
+{"provider":null,"value":""}
+{"provider":null,"value":" "}
+{"provider":null,"value":"gpt"}
+{"provider":null,"value":"open ai"}
+{"provider":null,"value":"azureOpenAI"}
+{"provider":null,"value":"azure-ai"}
+{"provider":null,"value":"azure openai"}
+{"provider":null,"value":"mlx_lm"}
+{"provider":null,"value":"lite-llm"}
+{"provider":null,"value":"google-gemini"}
+{"provider":null,"value":"anthropic\u0000"}
+{"provider":null,"value":"K"}
+{"provider":"ollama","value":"OLLAMA\r\n"}
+{"provider":null,"value":"openai,anthropic"}
+{"provider":null,"value":"İ"}
+{"provider":null,"value":"azure‐openai"}
+{"provider":null,"value":"ｏpenai"}
+{"provider":null,"value":"MLX́"}
+{"provider":null,"value":"o\u0000llama"}
+{"provider":"google","value":"google"}
+{"provider":"azure-openai","value":" azure "}

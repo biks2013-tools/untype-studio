@@ -1,0 +1,1110 @@
+{
+  "bytes" : [
+    {
+      "bytes" : 0,
+      "out" : "Zero KB"
+    },
+    {
+      "bytes" : 1,
+      "out" : "1 byte"
+    },
+    {
+      "bytes" : 999,
+      "out" : "999 bytes"
+    },
+    {
+      "bytes" : 1000,
+      "out" : "1 KB"
+    },
+    {
+      "bytes" : 1023,
+      "out" : "1 KB"
+    },
+    {
+      "bytes" : 1024,
+      "out" : "1 KB"
+    },
+    {
+      "bytes" : 1500,
+      "out" : "2 KB"
+    },
+    {
+      "bytes" : 96044,
+      "out" : "96 KB"
+    },
+    {
+      "bytes" : 999999,
+      "out" : "1 MB"
+    },
+    {
+      "bytes" : 1000000,
+      "out" : "1 MB"
+    },
+    {
+      "bytes" : 1048576,
+      "out" : "1 MB"
+    },
+    {
+      "bytes" : 123456789,
+      "out" : "123,5 MB"
+    },
+    {
+      "bytes" : 999999999,
+      "out" : "1 GB"
+    },
+    {
+      "bytes" : 1000000000,
+      "out" : "1 GB"
+    },
+    {
+      "bytes" : 5368709120,
+      "out" : "5,37 GB"
+    },
+    {
+      "bytes" : 1234567890123,
+      "out" : "1,23 TB"
+    },
+    {
+      "bytes" : -5,
+      "out" : "-5 bytes"
+    }
+  ],
+  "dates" : [
+    {
+      "month" : "Undated",
+      "row" : "1 Jan at 1:34 AM",
+      "t" : -63114076800
+    },
+    {
+      "month" : "January 2001",
+      "row" : "1 Jan at 2:00 AM",
+      "t" : 0
+    },
+    {
+      "month" : "January 2026",
+      "row" : "1 Jan at 2:00 AM",
+      "t" : 788918400
+    },
+    {
+      "month" : "January 2027",
+      "row" : "1 Jan at 1:59 AM",
+      "t" : 820454399
+    },
+    {
+      "month" : "January 2027",
+      "row" : "1 Jan at 2:00 AM",
+      "t" : 820454400
+    },
+    {
+      "month" : "October 2027",
+      "row" : "31 Oct at 12:00 PM",
+      "t" : 846669600
+    },
+    {
+      "month" : "November 2027",
+      "row" : "29 Nov at 12:00 AM",
+      "t" : 849132000
+    },
+    {
+      "month" : "December 2027",
+      "row" : "27 Dec at 12:00 AM",
+      "t" : 851551200.5
+    },
+    {
+      "month" : "January 2028",
+      "row" : "27 Jan at 12:00 AM",
+      "t" : 854229600
+    },
+    {
+      "month" : "August 2027",
+      "row" : "2 Aug at 3:00 PM",
+      "t" : 838900800
+    },
+    {
+      "month" : "April 2027",
+      "row" : "21 Apr at 2:33 PM",
+      "t" : 830000000
+    },
+    {
+      "month" : "March 2027",
+      "row" : "2 Mar at 1:59 AM",
+      "t" : 825638399
+    },
+    {
+      "month" : "March 2027",
+      "row" : "2 Mar at 2:00 AM",
+      "t" : 825638400
+    },
+    {
+      "month" : "March 2028",
+      "row" : "22 Mar at 5:06 AM",
+      "t" : 859000000
+    }
+  ],
+  "locale" : "en_US@rg=grzzzz",
+  "markdown" : [
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "Title"
+            }
+          ],
+          "kind" : "heading",
+          "level" : 1,
+          "text" : "Title"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "first second line"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "first second line"
+        },
+        {
+          "checked" : false,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "open"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "open"
+        },
+        {
+          "checked" : true,
+          "indent" : 1,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "done"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "done"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "1. one"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "1. one"
+        },
+        {
+          "kind" : "rule"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "Sub"
+            }
+          ],
+          "kind" : "heading",
+          "level" : 3,
+          "text" : "Sub"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "plus"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "plus"
+        }
+      ],
+      "in" : "# Title\n\nfirst\nsecond line\n- [ ] open\n  - [X] done\n1. one\n***\n### Sub  \n+ plus"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "Decisions"
+            }
+          ],
+          "kind" : "heading",
+          "level" : 2,
+          "text" : "Decisions"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 2,
+              "link" : null,
+              "text" : "Budget"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " review moved to "
+            },
+            {
+              "intent" : 1,
+              "link" : null,
+              "text" : "Thursday"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=2",
+              "text" : "00:02"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "**Budget** review moved to *Thursday* [00:02]"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "The "
+            },
+            {
+              "intent" : 4,
+              "link" : null,
+              "text" : "roadmap"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " comes "
+            },
+            {
+              "intent" : 32,
+              "link" : null,
+              "text" : "second"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " first "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=3723",
+              "text" : "1:02:03"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "The `roadmap` comes ~~second~~ first [1:02:03]"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "See "
+            },
+            {
+              "intent" : 0,
+              "link" : "https://example.com/plan?a=1&b=2",
+              "text" : "the plan"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " and "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=754",
+              "text" : "12:34"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "."
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "See [the plan](https://example.com/plan?a=1&b=2) and [12:34]."
+        }
+      ],
+      "in" : "## Decisions\n\n- **Budget** review moved to *Thursday* [00:02]\n- The `roadmap` comes ~~second~~ first [1:02:03]\n\nSee [the plan](https://example.com/plan?a=1&b=2) and [12:34]."
+    },
+    {
+      "blocks" : [
+
+      ],
+      "in" : ""
+    },
+    {
+      "blocks" : [
+
+      ],
+      "in" : "\n\n\n"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "plain paragraph with a second line"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "plain paragraph with a second line"
+        },
+        {
+          "kind" : "rule"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "after the rule"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "after the rule"
+        }
+      ],
+      "in" : "plain paragraph\nwith a second line\n\n---\nafter the rule"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "NoSpace"
+            }
+          ],
+          "kind" : "heading",
+          "level" : 1,
+          "text" : "NoSpace"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "seven"
+            }
+          ],
+          "kind" : "heading",
+          "level" : 7,
+          "text" : "seven"
+        },
+        {
+          "inline" : [
+
+          ],
+          "kind" : "heading",
+          "level" : 1,
+          "text" : ""
+        },
+        {
+          "inline" : [
+
+          ],
+          "kind" : "heading",
+          "level" : 1,
+          "text" : ""
+        }
+      ],
+      "in" : "#NoSpace\n####### seven\n#\n# "
+    },
+    {
+      "blocks" : [
+        {
+          "checked" : null,
+          "indent" : 2,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "four spaces"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "four spaces"
+        },
+        {
+          "checked" : null,
+          "indent" : 3,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "six spaces"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "six spaces"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "tab first"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "tab first"
+        },
+        {
+          "checked" : true,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "lower"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "lower"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "[X]no space"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "[X]no space"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "[ ]"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "[ ]"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "-not a bullet -"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "-not a bullet -"
+        }
+      ],
+      "in" : "    - four spaces\n      * six spaces\n\t- tab first\n- [x] lower\n- [X]no space\n- [ ]\n-not a bullet\n-"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "12. twelve"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "12. twelve"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "3.no space . dot first 1."
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "3.no space . dot first 1."
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "٣. arabic digit"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "٣. arabic digit"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "1. "
+            },
+            {
+              "intent" : 2,
+              "link" : null,
+              "text" : "bold"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " item"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "1. **bold** item"
+        }
+      ],
+      "in" : "12. twelve\n3.no space\n. dot first\n1.\n٣. arabic digit\n1. **bold** item"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "Καλημέρα "
+            },
+            {
+              "intent" : 2,
+              "link" : null,
+              "text" : "κόσμε"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : ", η "
+            },
+            {
+              "intent" : 1,
+              "link" : null,
+              "text" : "σύσκεψη"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " αρχίζει "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=10",
+              "text" : "00:10"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "."
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "Καλημέρα **κόσμε**, η *σύσκεψη* αρχίζει [00:10]."
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "Πρώτο θέμα: "
+            },
+            {
+              "intent" : 4,
+              "link" : null,
+              "text" : "προϋπολογισμός"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "Πρώτο θέμα: `προϋπολογισμός`"
+        }
+      ],
+      "in" : "Καλημέρα **κόσμε**, η *σύσκεψη* αρχίζει [00:10].\n- Πρώτο θέμα: `προϋπολογισμός`"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "a line\n with carriage return\n"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "a line\r with carriage return\r"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "item\n"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "item\r"
+        }
+      ],
+      "in" : "a line\r\nwith carriage return\r\n- item\r"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "unbalanced **bold and *emphasis and `code [broken](link and image"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "unbalanced **bold and *emphasis and `code [broken](link and ![image](x.png)"
+        }
+      ],
+      "in" : "unbalanced **bold and *emphasis and `code\n[broken](link and ![image](x.png)"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 256,
+              "link" : null,
+              "text" : "<b>"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "html"
+            },
+            {
+              "intent" : 256,
+              "link" : null,
+              "text" : "</b>"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " & entities *escaped* and a_b_c snake_case "
+            },
+            {
+              "intent" : 2,
+              "link" : null,
+              "text" : "strong"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " "
+            },
+            {
+              "intent" : 1,
+              "link" : null,
+              "text" : "em"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "<b>html</b> &amp; entities \\*escaped\\* and a_b_c snake_case __strong__ _em_"
+        }
+      ],
+      "in" : "<b>html</b> &amp; entities \\*escaped\\* and a_b_c snake_case __strong__ _em_"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "trailing spaces hard break?\\ backslash break"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "trailing spaces hard break?\\ backslash break"
+        }
+      ],
+      "in" : "trailing spaces  \nhard break?\\\nbackslash break"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : "https://example.com/auto",
+              "text" : "https://example.com/auto"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " and "
+            },
+            {
+              "intent" : 0,
+              "link" : "https://example.com/angle",
+              "text" : "https://example.com/angle"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " and "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=0",
+              "text" : "00:00"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=5999",
+              "text" : "99:59"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " [0:5] "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=3723",
+              "text" : "01:02:03"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "https://example.com/auto and <https://example.com/angle> and [00:00] [99:59] [0:5] [01:02:03]"
+        }
+      ],
+      "in" : "https://example.com/auto and <https://example.com/angle> and [00:00] [99:59] [0:5] [01:02:03]"
+    },
+    {
+      "blocks" : [
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "star bullet"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "star bullet"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "plus bullet"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "plus bullet"
+        },
+        {
+          "kind" : "rule"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "* *"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "* *"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "- -"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "- -"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "___"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "___"
+        }
+      ],
+      "in" : "* star bullet\n+ plus bullet\n***\n* * *\n- - -\n___"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "indented paragraph three"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "indented paragraph three"
+        },
+        {
+          "checked" : null,
+          "indent" : 0,
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "bullet then"
+            }
+          ],
+          "kind" : "bullet",
+          "text" : "bullet then"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "text directly after"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "text directly after"
+        }
+      ],
+      "in" : "  indented paragraph\n   three\n- bullet then\ntext directly after"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 3,
+              "link" : null,
+              "text" : "bold italic"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " and "
+            },
+            {
+              "intent" : 2,
+              "link" : null,
+              "text" : "bold "
+            },
+            {
+              "intent" : 3,
+              "link" : null,
+              "text" : "nested italic"
+            },
+            {
+              "intent" : 2,
+              "link" : null,
+              "text" : " bold"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " and "
+            },
+            {
+              "intent" : 4,
+              "link" : null,
+              "text" : "code **not bold**"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "***bold italic*** and **bold *nested italic* bold** and `code **not bold**`"
+        }
+      ],
+      "in" : "***bold italic*** and **bold *nested italic* bold** and `code **not bold**`"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "| a | b | |---|---| | 1 | 2 |"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "| a | b | |---|---| | 1 | 2 |"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "> quote line"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "> quote line"
+        },
+        {
+          "inline" : [
+            {
+              "intent" : 4,
+              "link" : null,
+              "text" : "code fence"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "``` code fence ```"
+        }
+      ],
+      "in" : "| a | b |\n|---|---|\n| 1 | 2 |\n\n> quote line\n\n```\ncode fence\n```"
+    },
+    {
+      "blocks" : [
+        {
+          "inline" : [
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : "emoji 👩‍👩‍👧 and é combining "
+            },
+            {
+              "intent" : 0,
+              "link" : "untype-studio://seek?t=1",
+              "text" : "00:01"
+            },
+            {
+              "intent" : 0,
+              "link" : null,
+              "text" : " end"
+            }
+          ],
+          "kind" : "paragraph",
+          "text" : "emoji 👩‍👩‍👧 and é combining [00:01] end"
+        }
+      ],
+      "in" : "emoji 👩‍👩‍👧 and é combining [00:01] end"
+    }
+  ],
+  "timecodes" : [
+    {
+      "out" : "00:00",
+      "t" : -3
+    },
+    {
+      "out" : "00:00",
+      "t" : 0
+    },
+    {
+      "out" : "00:00",
+      "t" : 0.40000000000000002
+    },
+    {
+      "out" : "00:00",
+      "t" : 0.999
+    },
+    {
+      "out" : "00:01",
+      "t" : 1
+    },
+    {
+      "out" : "00:59",
+      "t" : 59.990000000000002
+    },
+    {
+      "out" : "01:00",
+      "t" : 60
+    },
+    {
+      "out" : "01:05",
+      "t" : 65.200000000000003
+    },
+    {
+      "out" : "09:59",
+      "t" : 599
+    },
+    {
+      "out" : "59:59",
+      "t" : 3599.9989999999998
+    },
+    {
+      "out" : "01:00:00",
+      "t" : 3600
+    },
+    {
+      "out" : "01:01:01",
+      "t" : 3661.5
+    },
+    {
+      "out" : "10:00:00",
+      "t" : 36000
+    },
+    {
+      "out" : "99:59:59",
+      "t" : 359999
+    },
+    {
+      "out" : "100:00:00",
+      "t" : 360000
+    }
+  ],
+  "zone" : "Europe/Athens"
+}

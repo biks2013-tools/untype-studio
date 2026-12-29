@@ -1,0 +1,7665 @@
+{
+ "processor": [
+  {
+   "name": "r48000-off-stable-s0-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 101,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 101,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-stable-s0-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 102,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 102,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-stable-s0.5-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 103,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 103,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-stable-s0.5-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 104,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 104,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-stable-s1-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 105,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 105,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-stable-s1-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 106,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 106,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-fast-s0-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 107,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 107,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-fast-s0-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 108,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 108,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-fast-s0.5-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 109,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 109,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-fast-s0.5-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 110,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 110,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-fast-s1-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 111,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 111,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-off-fast-s1-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 112,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 112,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-stable-s0-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 113,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 113,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-stable-s0-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 114,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 114,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-stable-s0.5-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 115,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 115,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-stable-s0.5-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 116,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 116,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-stable-s1-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 117,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 117,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-stable-s1-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 118,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 118,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-fast-s0-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 119,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 119,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-fast-s0-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 120,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 120,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-fast-s0.5-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 121,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 121,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-fast-s0.5-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 122,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 122,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-fast-s1-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 123,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 123,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-low-fast-s1-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 124,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 124,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-stable-s0-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 125,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 125,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-stable-s0-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 126,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 126,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-stable-s0.5-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 127,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 127,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-stable-s0.5-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 128,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 128,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-stable-s1-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 129,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 129,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-stable-s1-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 130,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 130,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-fast-s0-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 131,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 131,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-fast-s0-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 132,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 132,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-fast-s0.5-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 133,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 133,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-fast-s0.5-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 134,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 134,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-fast-s1-b8192",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 135,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 135,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r48000-high-fast-s1-b1777",
+   "rate": 48000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 136,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 211,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 136,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-stable-s0-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 137,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 137,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-stable-s0-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 138,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 138,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-stable-s0.5-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 139,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 139,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-stable-s0.5-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 140,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 140,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-stable-s1-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 141,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 141,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-stable-s1-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 142,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 142,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-fast-s0-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 143,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 143,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-fast-s0-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 144,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 144,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-fast-s0.5-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 145,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 145,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-fast-s0.5-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 146,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 146,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-fast-s1-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 147,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 147,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-off-fast-s1-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "off",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 148,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 148,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "low",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-stable-s0-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 149,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 149,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-stable-s0-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 150,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 150,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-stable-s0.5-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 151,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 151,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-stable-s0.5-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 152,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 152,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-stable-s1-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 153,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 153,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-stable-s1-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 154,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 154,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-fast-s0-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 155,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 155,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-fast-s0-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 156,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 156,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-fast-s0.5-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 157,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 157,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-fast-s0.5-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 158,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 158,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-fast-s1-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 159,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 159,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-low-fast-s1-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "low",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 160,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 160,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "high",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-stable-s0-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 161,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 161,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-stable-s0-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 162,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 162,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-stable-s0.5-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 163,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 163,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-stable-s0.5-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 164,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 164,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-stable-s1-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 165,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 165,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-stable-s1-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 166,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 166,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-fast-s0-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 167,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 167,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-fast-s0-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 168,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 168,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-fast-s0.5-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 169,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 169,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-fast-s0.5-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 170,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 170,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-fast-s1-b8192",
+   "rate": 16000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 171,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 171,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "r16000-high-fast-s1-b1777",
+   "rate": 16000,
+   "block": 1777,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 40000,
+       "seed": 172,
+       "amp": 0.3
+      },
+      "period": 12000,
+      "on": 9000
+     },
+     "delay": 80,
+     "gain": 0.5
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 40000,
+      "step": 0.2,
+      "amp": 0.05
+     },
+     "period": 20000,
+     "on": 6000
+    }
+   },
+   "ref": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 40000,
+     "seed": 172,
+     "amp": 0.3
+    },
+    "period": 12000,
+    "on": 9000
+   },
+   "events": [
+    {
+     "at": 9000,
+     "do": "reset"
+    },
+    {
+     "at": 15000,
+     "do": "clear"
+    },
+    {
+     "at": 28000,
+     "do": "update",
+     "settings": {
+      "strength": 0,
+      "suppression": "off",
+      "adaptation": "stable"
+     }
+    },
+    {
+     "at": 34000,
+     "do": "update",
+     "settings": {
+      "strength": 0.5,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     20000,
+     24000
+    ]
+   ]
+  },
+  {
+   "name": "small-b1",
+   "rate": 16000,
+   "block": 1,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 300,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 300,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "small-b255",
+   "rate": 16000,
+   "block": 255,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 301,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 301,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "small-b256",
+   "rate": 16000,
+   "block": 256,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 302,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 302,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "small-b257",
+   "rate": 16000,
+   "block": 257,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 303,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 303,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "small-b511",
+   "rate": 16000,
+   "block": 511,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 304,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 304,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "small-b512",
+   "rate": 16000,
+   "block": 512,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 305,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 305,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "small-b513",
+   "rate": 16000,
+   "block": 513,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 306,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 306,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "small-b4096",
+   "rate": 16000,
+   "block": 4096,
+   "settings": {
+    "strength": 0.75,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "tanh",
+      "of": {
+       "kind": "noise",
+       "n": 7000,
+       "seed": 307,
+       "amp": 0.4
+      },
+      "drive": 2.5,
+      "gain": 0.5
+     },
+     "delay": 40,
+     "gain": 1.0
+    },
+    "b": {
+     "kind": "tone",
+     "n": 7000,
+     "step": 0.11,
+     "amp": 0.1
+    }
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 7000,
+    "seed": 307,
+    "amp": 0.4
+   },
+   "events": [
+    {
+     "at": 3000,
+     "do": "update",
+     "settings": {
+      "strength": 0.25,
+      "suppression": "low",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 3000,
+     "do": "reset"
+    },
+    {
+     "at": 5000,
+     "do": "update",
+     "settings": {
+      "strength": 1,
+      "suppression": "off",
+      "adaptation": "fast"
+     }
+    },
+    {
+     "at": 6000,
+     "do": "update",
+     "settings": {
+      "strength": 1.5,
+      "suppression": "high",
+      "adaptation": "stable"
+     }
+    }
+   ],
+   "no_output": [
+    [
+     1000,
+     1500
+    ]
+   ]
+  },
+  {
+   "name": "short-reference",
+   "rate": 48000,
+   "block": 8192,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "noise",
+     "n": 30000,
+     "seed": 400,
+     "amp": 0.3
+    },
+    "delay": 100,
+    "gain": 0.5
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 21000,
+    "seed": 400,
+    "amp": 0.3
+   },
+   "events": [],
+   "no_output": []
+  },
+  {
+   "name": "empty-reference",
+   "rate": 48000,
+   "block": 4000,
+   "settings": {
+    "strength": 0.5,
+    "suppression": "low",
+    "adaptation": "stable"
+   },
+   "mic": {
+    "kind": "noise",
+    "n": 9000,
+    "seed": 401,
+    "amp": 0.3
+   },
+   "ref": {
+    "kind": "zeros",
+    "n": 0
+   },
+   "events": [],
+   "no_output": []
+  },
+  {
+   "name": "all-without-output",
+   "rate": 16000,
+   "block": 3000,
+   "settings": {
+    "strength": 1,
+    "suppression": "high",
+    "adaptation": "fast"
+   },
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "noise",
+     "n": 9000,
+     "seed": 402,
+     "amp": 0.3
+    },
+    "delay": 30,
+    "gain": 0.5
+   },
+   "ref": {
+    "kind": "noise",
+    "n": 9000,
+    "seed": 402,
+    "amp": 0.3
+   },
+   "events": [],
+   "no_output": [
+    [
+     0,
+     9000
+    ]
+   ]
+  }
+ ],
+ "suppressor": [
+  {
+   "name": "suppressor-0",
+   "over": 1.6,
+   "floor": 0.08,
+   "block": 3000,
+   "reset_at": [],
+   "output": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "noise",
+      "n": 12000,
+      "seed": 500,
+      "amp": 0.4
+     },
+     "delay": 3,
+     "gain": 0.2
+    },
+    "b": {
+     "kind": "tone",
+     "n": 12000,
+     "step": 0.3,
+     "amp": 0.1
+    }
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 12000,
+    "seed": 500,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "suppressor-1",
+   "over": 0.6,
+   "floor": 0.3,
+   "block": 256,
+   "reset_at": [],
+   "output": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "noise",
+      "n": 12000,
+      "seed": 501,
+      "amp": 0.4
+     },
+     "delay": 3,
+     "gain": 0.2
+    },
+    "b": {
+     "kind": "tone",
+     "n": 12000,
+     "step": 0.3,
+     "amp": 0.1
+    }
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 12000,
+    "seed": 501,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "suppressor-2",
+   "over": 1.6,
+   "floor": 0.08,
+   "block": 1,
+   "reset_at": [],
+   "output": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "noise",
+      "n": 12000,
+      "seed": 502,
+      "amp": 0.4
+     },
+     "delay": 3,
+     "gain": 0.2
+    },
+    "b": {
+     "kind": "tone",
+     "n": 12000,
+     "step": 0.3,
+     "amp": 0.1
+    }
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 12000,
+    "seed": 502,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "suppressor-3",
+   "over": 1.0,
+   "floor": 0.0,
+   "block": 4096,
+   "reset_at": [
+    5000
+   ],
+   "output": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "noise",
+      "n": 12000,
+      "seed": 503,
+      "amp": 0.4
+     },
+     "delay": 3,
+     "gain": 0.2
+    },
+    "b": {
+     "kind": "tone",
+     "n": 12000,
+     "step": 0.3,
+     "amp": 0.1
+    }
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 12000,
+    "seed": 503,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "suppressor-4",
+   "over": 0.6,
+   "floor": 0.3,
+   "block": 777,
+   "reset_at": [
+    1000,
+    1001,
+    9000
+   ],
+   "output": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "noise",
+      "n": 12000,
+      "seed": 504,
+      "amp": 0.4
+     },
+     "delay": 3,
+     "gain": 0.2
+    },
+    "b": {
+     "kind": "tone",
+     "n": 12000,
+     "step": 0.3,
+     "amp": 0.1
+    }
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 12000,
+    "seed": 504,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "suppressor-5",
+   "over": 2.5,
+   "floor": 0.5,
+   "block": 255,
+   "reset_at": [],
+   "output": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "noise",
+      "n": 12000,
+      "seed": 505,
+      "amp": 0.4
+     },
+     "delay": 3,
+     "gain": 0.2
+    },
+    "b": {
+     "kind": "tone",
+     "n": 12000,
+     "step": 0.3,
+     "amp": 0.1
+    }
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 12000,
+    "seed": 505,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "suppressor-6",
+   "over": 1.6,
+   "floor": 0.08,
+   "block": 257,
+   "reset_at": [
+    512
+   ],
+   "output": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "noise",
+      "n": 12000,
+      "seed": 506,
+      "amp": 0.4
+     },
+     "delay": 3,
+     "gain": 0.2
+    },
+    "b": {
+     "kind": "tone",
+     "n": 12000,
+     "step": 0.3,
+     "amp": 0.1
+    }
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 12000,
+    "seed": 506,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "no-echo",
+   "over": 1.6,
+   "floor": 0.08,
+   "block": 3000,
+   "reset_at": [],
+   "output": {
+    "kind": "noise",
+    "n": 20000,
+    "seed": 1,
+    "amp": 0.4
+   },
+   "echo": {
+    "kind": "zeros",
+    "n": 20000
+   }
+  },
+  {
+   "name": "echo-shorter",
+   "over": 1.6,
+   "floor": 0.08,
+   "block": 1000,
+   "reset_at": [],
+   "output": {
+    "kind": "noise",
+    "n": 9000,
+    "seed": 2,
+    "amp": 0.4
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 6500,
+    "seed": 3,
+    "amp": 0.4
+   }
+  },
+  {
+   "name": "output-is-echo",
+   "over": 1.6,
+   "floor": 0.08,
+   "block": 2048,
+   "reset_at": [],
+   "output": {
+    "kind": "noise",
+    "n": 9000,
+    "seed": 4,
+    "amp": 0.4
+   },
+   "echo": {
+    "kind": "noise",
+    "n": 9000,
+    "seed": 4,
+    "amp": 0.4
+   }
+  }
+ ],
+ "delay": [
+  {
+   "name": "lag-0",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 0,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "lag-1",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 1,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "lag-120",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 120,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "lag-137",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 137,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "lag-499",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 499,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "lag-500",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 500,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "lag-501",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 501,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "lag-650",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 650,
+    "gain": 0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "silent-mic",
+   "mic": {
+    "kind": "zeros",
+    "n": 20000
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "silent-system",
+   "mic": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   },
+   "system": {
+    "kind": "zeros",
+    "n": 20000
+   }
+  },
+  {
+   "name": "inverted",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 20000,
+      "seed": 5,
+      "amp": 1.0
+     },
+     "period": 700,
+     "on": 450
+    },
+    "delay": 120,
+    "gain": -0.4
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  },
+  {
+   "name": "unrelated",
+   "mic": {
+    "kind": "noise",
+    "n": 20000,
+    "seed": 77,
+    "amp": 1.0
+   },
+   "system": {
+    "kind": "noise",
+    "n": 20000,
+    "seed": 78,
+    "amp": 1.0
+   }
+  },
+  {
+   "name": "too-short",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "noise",
+     "n": 2000,
+     "seed": 6,
+     "amp": 1.0
+    },
+    "delay": 100,
+    "gain": 0.5
+   },
+   "system": {
+    "kind": "noise",
+    "n": 2000,
+    "seed": 6,
+    "amp": 1.0
+   }
+  },
+  {
+   "name": "just-long-enough",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "noise",
+     "n": 2001,
+     "seed": 6,
+     "amp": 1.0
+    },
+    "delay": 100,
+    "gain": 0.5
+   },
+   "system": {
+    "kind": "noise",
+    "n": 2001,
+    "seed": 6,
+    "amp": 1.0
+   }
+  },
+  {
+   "name": "different-lengths",
+   "mic": {
+    "kind": "delayed",
+    "of": {
+     "kind": "gated",
+     "of": {
+      "kind": "noise",
+      "n": 9000,
+      "seed": 8,
+      "amp": 1.0
+     },
+     "period": 300,
+     "on": 200
+    },
+    "delay": 60,
+    "gain": 0.7
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 15000,
+     "seed": 8,
+     "amp": 1.0
+    },
+    "period": 300,
+    "on": 200
+   }
+  },
+  {
+   "name": "with-speech",
+   "mic": {
+    "kind": "sum",
+    "a": {
+     "kind": "delayed",
+     "of": {
+      "kind": "gated",
+      "of": {
+       "kind": "noise",
+       "n": 20000,
+       "seed": 5,
+       "amp": 1.0
+      },
+      "period": 700,
+      "on": 450
+     },
+     "delay": 95,
+     "gain": 0.4
+    },
+    "b": {
+     "kind": "gated",
+     "of": {
+      "kind": "tone",
+      "n": 20000,
+      "step": 0.01,
+      "amp": 0.6
+     },
+     "period": 5000,
+     "on": 1500
+    }
+   },
+   "system": {
+    "kind": "gated",
+    "of": {
+     "kind": "noise",
+     "n": 20000,
+     "seed": 5,
+     "amp": 1.0
+    },
+    "period": 700,
+    "on": 450
+   }
+  }
+ ],
+ "combined": [
+  {
+   "name": "none",
+   "parts": []
+  },
+  {
+   "name": "one",
+   "parts": [
+    {
+     "peaks": [
+      0.1,
+      0.9,
+      0.3
+     ],
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "name": "two",
+   "parts": [
+    {
+     "peaks": [
+      0.1,
+      0.9,
+      0.3
+     ],
+     "duration": 4
+    },
+    {
+     "peaks": [
+      0.5,
+      0.2,
+      0.3
+     ],
+     "duration": 6.5
+    }
+   ]
+  },
+  {
+   "name": "other-length-skipped",
+   "parts": [
+    {
+     "peaks": [
+      0.1,
+      0.9,
+      0.3
+     ],
+     "duration": 9
+    },
+    {
+     "peaks": [
+      1,
+      1
+     ],
+     "duration": 2
+    },
+    {
+     "peaks": [
+      0,
+      0.95,
+      0.31
+     ],
+     "duration": 9
+    }
+   ]
+  },
+  {
+   "name": "first-empty",
+   "parts": [
+    {
+     "peaks": [],
+     "duration": 0
+    },
+    {
+     "peaks": [
+      0.4
+     ],
+     "duration": 3
+    }
+   ]
+  }
+ ]
+}

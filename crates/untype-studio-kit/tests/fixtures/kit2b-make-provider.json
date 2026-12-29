@@ -1,0 +1,998 @@
+[
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "case" : "transcriptionApiKeyMissing",
+      "code" : 18,
+      "description" : "transcription API key missing for provider 'gemini'",
+      "domain" : "NtakkerCore.NtakkerError",
+      "errorDescription" : "transcription API key missing for provider 'gemini'",
+      "localizedDescription" : "transcription API key missing for provider 'gemini'",
+      "shown" : "transcription API key missing for provider 'gemini'",
+      "type" : "NtakkerCore.NtakkerError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-no-key",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : null,
+    "languages" : [
+      "el-GR",
+      "en-US"
+    ],
+    "local_file" : null,
+    "name" : "gemini-languages",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+        "el-GR",
+        "en-US"
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : null,
+    "languages" : [
+      "el"
+    ],
+    "local_file" : null,
+    "name" : "gemini-one-language",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+        "el"
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K",
+      "NTAKKER_TRANSCRIBE_LANGUAGE" : "fr-FR,de-DE",
+      "NTAKKER_TRANSCRIBE_MODEL" : "gemini-2.5-flash"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-languages-from-settings",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+        "fr-FR",
+        "de-DE"
+      ],
+      "model_id" : "gemini-2.5-flash",
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K",
+      "NTAKKER_TRANSCRIBE_LANGUAGE" : "fr-FR"
+    },
+    "error" : null,
+    "languages" : [
+      "el-GR"
+    ],
+    "local_file" : null,
+    "name" : "gemini-languages-override-settings",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+        "el-GR"
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : null,
+    "languages" : [
+      ""
+    ],
+    "local_file" : null,
+    "name" : "gemini-blank-language",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : null,
+    "languages" : [
+      "not a language!"
+    ],
+    "local_file" : null,
+    "name" : "gemini-bad-language",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+        "not a language!"
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K",
+      "NTAKKER_TRANSCRIBE" : "soniox",
+      "OUTPUT_PATH" : "/nowhere/else.m4a"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-settings-name-another-provider",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-key-in-user-file",
+    "options" : {
+      "api_key" : "FROM_USER_FILE",
+      "custom_system_instruction" : null,
+      "key_expires_at" : "41c8ea3900000000",
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : "GOOGLE_API_KEY=FROM_USER_FILE\nNTAKKER_TRANSCRIBE_KEY_EXPIRES_AT=2027-06-30\n"
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "FROM_SHELL"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : "GOOGLE_API_KEY=FROM_LOCAL_FILE\n",
+    "name" : "gemini-key-in-local-file",
+    "options" : {
+      "api_key" : "FROM_LOCAL_FILE",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : "GOOGLE_API_KEY=FROM_USER_FILE\n"
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "FROM_SHELL",
+      "NTAKKER_TRANSCRIBE_MODEL" : "gemini-2.5-pro"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-user-file-over-shell",
+    "options" : {
+      "api_key" : "FROM_USER_FILE",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : "gemini-2.5-pro",
+      "provider_id" : "gemini"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Gemini",
+      "id" : "gemini",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "GeminiRESTTranscriptionProvider"
+    },
+    "provider_id" : "gemini",
+    "user_file" : "GOOGLE_API_KEY=FROM_USER_FILE\n"
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : {
+      "case" : "dotEnvParseError",
+      "code" : 2,
+      "description" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
+      "domain" : "NtakkerCore.NtakkerError",
+      "errorDescription" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
+      "localizedDescription" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
+      "shown" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
+      "type" : "NtakkerCore.NtakkerError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-broken-user-file",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "gemini",
+    "user_file" : "this line is not an assignment\n"
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K",
+      "NTAKKER_SAMPLE_RATE" : "12345"
+    },
+    "error" : {
+      "case" : "invalidConfigValue",
+      "code" : 1,
+      "description" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "domain" : "NtakkerCore.NtakkerError",
+      "errorDescription" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "localizedDescription" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "shown" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "type" : "NtakkerCore.NtakkerError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-bad-setting",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "AZURE_OPENAI_API_KEY" : "K",
+      "AZURE_OPENAI_DEPLOYMENT" : "dep",
+      "AZURE_OPENAI_ENDPOINT" : "https://my-resource.openai.azure.com"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "azure",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "azure"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Azure OpenAI",
+      "id" : "azure",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "AzureOpenAITranscriptionProvider"
+    },
+    "provider_id" : "azure",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "AZURE_OPENAI_API_KEY" : "K",
+      "AZURE_OPENAI_DEPLOYMENT" : "dep"
+    },
+    "error" : {
+      "case" : "transcriptionConfigConflict",
+      "code" : 21,
+      "description" : "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+      "domain" : "NtakkerCore.NtakkerError",
+      "errorDescription" : "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+      "localizedDescription" : "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+      "shown" : "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+      "type" : "NtakkerCore.NtakkerError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "azure-no-endpoint",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "azure",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "AZURE_OPENAI_DEPLOYMENT" : "dep",
+      "AZURE_OPENAI_ENDPOINT" : "https://my-resource.openai.azure.com"
+    },
+    "error" : {
+      "case" : "transcriptionApiKeyMissing",
+      "code" : 18,
+      "description" : "transcription API key missing for provider 'azure'",
+      "domain" : "NtakkerCore.NtakkerError",
+      "errorDescription" : "transcription API key missing for provider 'azure'",
+      "localizedDescription" : "transcription API key missing for provider 'azure'",
+      "shown" : "transcription API key missing for provider 'azure'",
+      "type" : "NtakkerCore.NtakkerError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "azure-no-key",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "azure",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "AZURE_OPENAI_API_KEY" : "K",
+      "AZURE_OPENAI_API_KEY_EXPIRES_AT" : "2027-03-01",
+      "AZURE_OPENAI_DEPLOYMENT" : "dep",
+      "AZURE_OPENAI_ENDPOINT" : "https://my-resource.openai.azure.com",
+      "NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT" : "2027-02-01"
+    },
+    "error" : null,
+    "languages" : [
+      "el"
+    ],
+    "local_file" : null,
+    "name" : "azure-expiry",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : "41c8880140000000",
+      "language_hints" : [
+        "el"
+      ],
+      "model_id" : null,
+      "provider_id" : "azure"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "Azure OpenAI",
+      "id" : "azure",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "AzureOpenAITranscriptionProvider"
+    },
+    "provider_id" : "azure",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "ELEVENLABS_API_KEY" : "K"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "elevenlabs",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "elevenlabs"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "ElevenLabs Scribe v2",
+      "id" : "elevenlabs",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "ElevenLabsTranscriptionProvider"
+    },
+    "provider_id" : "elevenlabs",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "case" : "transcriptionApiKeyMissing",
+      "code" : 18,
+      "description" : "transcription API key missing for provider 'elevenlabs'",
+      "domain" : "NtakkerCore.NtakkerError",
+      "errorDescription" : "transcription API key missing for provider 'elevenlabs'",
+      "localizedDescription" : "transcription API key missing for provider 'elevenlabs'",
+      "shown" : "transcription API key missing for provider 'elevenlabs'",
+      "type" : "NtakkerCore.NtakkerError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "elevenlabs-no-key",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "elevenlabs",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "ELEVENLABS_API_KEY" : "K",
+      "ELEVENLABS_MODEL_ID" : "scribe_v1"
+    },
+    "error" : null,
+    "languages" : [
+      "el",
+      "en"
+    ],
+    "local_file" : null,
+    "name" : "elevenlabs-languages",
+    "options" : {
+      "api_key" : "K",
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+        "el",
+        "en"
+      ],
+      "model_id" : null,
+      "provider_id" : "elevenlabs"
+    },
+    "provider" : {
+      "chunk_policy" : "drainAll",
+      "display_name" : "ElevenLabs Scribe v2",
+      "id" : "elevenlabs",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "ElevenLabsTranscriptionProvider"
+    },
+    "provider_id" : "elevenlabs",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "whisperkit",
+    "options" : {
+      "api_key" : null,
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "whisperkit"
+    },
+    "provider" : {
+      "chunk_policy" : "silenceCut:10.0:14.0",
+      "display_name" : "WhisperKit (openai_whisper-large-v3)",
+      "id" : "whisperkit",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "WhisperKitTranscriptionProvider"
+    },
+    "provider_id" : "whisperkit",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "NTAKKER_WHISPERKIT_LANGUAGE" : "el",
+      "NTAKKER_WHISPERKIT_MODEL" : "openai_whisper-small"
+    },
+    "error" : null,
+    "languages" : [
+      "el"
+    ],
+    "local_file" : null,
+    "name" : "whisperkit-tuned",
+    "options" : {
+      "api_key" : null,
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+        "el"
+      ],
+      "model_id" : null,
+      "provider_id" : "whisperkit"
+    },
+    "provider" : {
+      "chunk_policy" : "silenceCut:10.0:14.0",
+      "display_name" : "WhisperKit (openai_whisper-small)",
+      "id" : "whisperkit",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "WhisperKitTranscriptionProvider"
+    },
+    "provider_id" : "whisperkit",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "parakeet",
+    "options" : {
+      "api_key" : null,
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : null,
+      "provider_id" : "parakeet"
+    },
+    "provider" : {
+      "chunk_policy" : "silenceCut:10.0:14.0",
+      "display_name" : "Parakeet (parakeet-tdt-0.6b-v3)",
+      "id" : "parakeet",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "ParakeetTranscriptionProvider"
+    },
+    "provider_id" : "parakeet",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "NTAKKER_TRANSCRIBE_MODEL" : "shared-model"
+    },
+    "error" : null,
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "parakeet-model",
+    "options" : {
+      "api_key" : null,
+      "custom_system_instruction" : null,
+      "key_expires_at" : null,
+      "language_hints" : [
+
+      ],
+      "model_id" : "shared-model",
+      "provider_id" : "parakeet"
+    },
+    "provider" : {
+      "chunk_policy" : "silenceCut:10.0:14.0",
+      "display_name" : "Parakeet (shared-model)",
+      "id" : "parakeet",
+      "modes" : [
+        "batch"
+      ],
+      "swift_type" : "ParakeetTranscriptionProvider"
+    },
+    "provider_id" : "parakeet",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "SONIOX_API_KEY" : "K"
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "soniox only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "soniox only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "soniox only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "soniox",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "soniox",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "apple only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "apple only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "apple only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "apple",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "apple",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "apple-cloud only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "apple-cloud only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "apple-cloud only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "apple-cloud",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "apple-cloud",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "AZURE_OPENAI_API_KEY" : "K",
+      "AZURE_OPENAI_DEPLOYMENT" : "dep",
+      "AZURE_OPENAI_ENDPOINT" : "https://my-resource.openai.azure.com"
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "azure-openai-realtime only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "azure-openai-realtime only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "azure-openai-realtime only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "azure-openai-realtime",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "azure-openai-realtime",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "gemini-live only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "gemini-live only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "gemini-live only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "gemini-live",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "gemini-live",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "none only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "none only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "none only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "none",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "none",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : " only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : " only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : " only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "empty",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "",
+    "user_file" : null
+  },
+  {
+    "env" : {
+      "GOOGLE_API_KEY" : "K"
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "Gemini only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "Gemini only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "Gemini only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "uppercase",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "Gemini",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "bogus only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "bogus only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "bogus only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "unknown",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "bogus",
+    "user_file" : null
+  },
+  {
+    "env" : {
+
+    },
+    "error" : {
+      "code" : 0,
+      "domain" : "UntypeStudioKit.RetranscribeError",
+      "errorDescription" : "fake only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "localizedDescription" : "fake only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "shown" : "fake only transcribes live audio. Pick one of: parakeet, whisperkit, gemini, azure, elevenlabs.",
+      "type" : "UntypeStudioKit.RetranscribeError"
+    },
+    "languages" : [
+
+    ],
+    "local_file" : null,
+    "name" : "fake",
+    "options" : null,
+    "provider" : null,
+    "provider_id" : "fake",
+    "user_file" : null
+  }
+]

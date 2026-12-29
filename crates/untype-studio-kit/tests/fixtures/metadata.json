@@ -1,0 +1,1395 @@
+{
+  "linked" : [
+    {
+      "document" : "[{\"id\":\"a\",\"subject\":\"ACME | NORTHWIND\",\"start\":\"2026-10-02T15:30:00+03:00\",\"end\":\"2026-10-02T16:15:00+03:00\",\"myResponse\":\"accepted\",\"organizer\":{\"name\":\"Anna\",\"address\":\"anna@x.com\"},\"attendees\":[{\"address\":\"bob@x.com\"},{\"name\":\"\",\"address\":\"c@x.com\"},{\"name\":\"Dora\"}],\"location\":\"Room 1/2\",\"webLink\":\"https://x/y?z=1\"},{\"subject\":\"Plain\",\"start\":\"2026-10-02T15:30:00.250+03:00\",\"end\":\"2026-10-02T16:15:00.999+03:00\"}]",
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : {
+          "attendees" : [
+            "bob@x.com",
+            "c@x.com",
+            "Dora"
+          ],
+          "end" : "41c837f2ea000000",
+          "id" : "a",
+          "location" : "Room 1/2",
+          "organizer" : "Anna",
+          "start" : "41c837eda4000000",
+          "subject" : "ACME | NORTHWIND",
+          "web_link" : "https://x/y?z=1"
+        },
+        "speaker_names" : {
+          "1" : "Anna"
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "index" : 0,
+      "round_trips" : true,
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"meeting\" : {\n    \"attendees\" : [\n      \"bob@x.com\",\n      \"c@x.com\",\n      \"Dora\"\n    ],\n    \"end\" : \"2026-10-02T13:15:00.000Z\",\n    \"id\" : \"a\",\n    \"location\" : \"Room 1\\/2\",\n    \"organizer\" : \"Anna\",\n    \"start\" : \"2026-10-02T12:30:00.000Z\",\n    \"subject\" : \"ACME | NORTHWIND\",\n    \"webLink\" : \"https:\\/\\/x\\/y?z=1\"\n  },\n  \"speakerNames\" : {\n    \"1\" : \"Anna\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "document" : "[{\"id\":\"a\",\"subject\":\"ACME | NORTHWIND\",\"start\":\"2026-10-02T15:30:00+03:00\",\"end\":\"2026-10-02T16:15:00+03:00\",\"myResponse\":\"accepted\",\"organizer\":{\"name\":\"Anna\",\"address\":\"anna@x.com\"},\"attendees\":[{\"address\":\"bob@x.com\"},{\"name\":\"\",\"address\":\"c@x.com\"},{\"name\":\"Dora\"}],\"location\":\"Room 1/2\",\"webLink\":\"https://x/y?z=1\"},{\"subject\":\"Plain\",\"start\":\"2026-10-02T15:30:00.250+03:00\",\"end\":\"2026-10-02T16:15:00.999+03:00\"}]",
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : {
+          "attendees" : [
+
+          ],
+          "end" : "41c837f2ea7fdf3c",
+          "id" : "Plain@1790944200",
+          "location" : null,
+          "organizer" : null,
+          "start" : "41c837eda4200000",
+          "subject" : "Plain",
+          "web_link" : null
+        },
+        "speaker_names" : {
+          "1" : "Anna"
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "index" : 1,
+      "round_trips" : true,
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"meeting\" : {\n    \"attendees\" : [\n\n    ],\n    \"end\" : \"2026-10-02T13:15:00.999Z\",\n    \"id\" : \"Plain@1790944200\",\n    \"start\" : \"2026-10-02T12:30:00.250Z\",\n    \"subject\" : \"Plain\"\n  },\n  \"speakerNames\" : {\n    \"1\" : \"Anna\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    }
+  ],
+  "loads" : [
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"version\":1,\"speakerNames\":{},\"syncOffsetSec\":0,\"exactTimingTranscripts\":[]}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : "41c87d04c0000000",
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+          "x.transcript.jsonl"
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+          "1" : "Maria"
+        },
+        "sync_offset_sec" : "3ff8000000000000",
+        "version" : 1
+      },
+      "in" : "{\"version\":1,\"audioStart\":\"2027-01-15T08:00:00.000Z\",\"speakerNames\":{\"1\":\"Maria\"},\"syncOffsetSec\":1.5,\"exactTimingTranscripts\":[\"x.transcript.jsonl\"]}",
+      "saved" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"x.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Maria\"\n  },\n  \"syncOffsetSec\" : 1.5,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : "41c87d04c00fbe76",
+        "echo_delay_ms" : "4062c00000000000",
+        "exact_timing_transcripts" : [
+          "b",
+          "a",
+          "a"
+        ],
+        "meeting" : {
+          "attendees" : [
+            "bob@x.com",
+            "Carol"
+          ],
+          "end" : "41c837f2ea000000",
+          "id" : "AAMk/x==",
+          "location" : "Room 1/2",
+          "organizer" : "Anna",
+          "start" : "41c837eda4000000",
+          "subject" : "ACME | NORTHWIND <a href=\"x\">",
+          "web_link" : "https://teams.example.com/l/meetup-join/19%3a?x=1&y=2"
+        },
+        "speaker_names" : {
+          "" : "empty",
+          " " : "space",
+          "_" : "underscore",
+          "-1" : "neg",
+          "1" : "One",
+          "01" : "zero one",
+          "1.5" : "dec",
+          "2" : "Two",
+          "10" : "Ten",
+          "a" : "lower",
+          "ａ" : "wide a",
+          "A" : "upper A",
+          "ä" : "a uml",
+          "b" : "lower b",
+          "B" : "upper",
+          "e" : "plain e",
+          "é" : "e acute",
+          "f" : "f",
+          "spk:2" : "Bob",
+          "spk:10" : "x",
+          "z" : "z",
+          "Z" : "Z",
+          "Ω" : "omega"
+        },
+        "sync_offset_sec" : "bfd0000000000000",
+        "version" : 7
+      },
+      "in" : "{\"version\":7,\"audioStart\":\"2027-01-15T10:00:00.123+02:00\",\"speakerNames\":{\"spk:2\":\"Bob\",\"10\":\"Ten\",\"2\":\"Two\",\"1\":\"One\",\"spk:10\":\"x\",\"B\":\"upper\",\"a\":\"lower\",\"b\":\"lower b\",\"A\":\"upper A\",\"é\":\"e acute\",\"e\":\"plain e\",\"f\":\"f\",\"Ω\":\"omega\",\"\":\"empty\",\"_\":\"underscore\",\" \":\"space\",\"Z\":\"Z\",\"ａ\":\"wide a\",\"01\":\"zero one\",\"1.5\":\"dec\",\"-1\":\"neg\",\"ä\":\"a uml\",\"z\":\"z\"},\"syncOffsetSec\":-0.25,\"exactTimingTranscripts\":[\"b\",\"a\",\"a\"],\"echoDelayMs\":150,\"meeting\":{\"id\":\"AAMk/x==\",\"subject\":\"ACME | NORTHWIND <a href=\\\"x\\\">\",\"start\":\"2026-10-02T12:30:00.000Z\",\"end\":\"2026-10-02T13:15:00.000Z\",\"organizer\":\"Anna\",\"attendees\":[\"bob@x.com\",\"Carol\"],\"location\":\"Room 1/2\",\"webLink\":\"https://teams.example.com/l/meetup-join/19%3a?x=1&y=2\"}}",
+      "saved" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.123Z\",\n  \"echoDelayMs\" : 150,\n  \"exactTimingTranscripts\" : [\n    \"b\",\n    \"a\",\n    \"a\"\n  ],\n  \"meeting\" : {\n    \"attendees\" : [\n      \"bob@x.com\",\n      \"Carol\"\n    ],\n    \"end\" : \"2026-10-02T13:15:00.000Z\",\n    \"id\" : \"AAMk\\/x==\",\n    \"location\" : \"Room 1\\/2\",\n    \"organizer\" : \"Anna\",\n    \"start\" : \"2026-10-02T12:30:00.000Z\",\n    \"subject\" : \"ACME | NORTHWIND <a href=\\\"x\\\">\",\n    \"webLink\" : \"https:\\/\\/teams.example.com\\/l\\/meetup-join\\/19%3a?x=1&y=2\"\n  },\n  \"speakerNames\" : {\n    \"\" : \"empty\",\n    \" \" : \"space\",\n    \"-1\" : \"neg\",\n    \"01\" : \"zero one\",\n    \"1\" : \"One\",\n    \"1.5\" : \"dec\",\n    \"10\" : \"Ten\",\n    \"2\" : \"Two\",\n    \"A\" : \"upper A\",\n    \"B\" : \"upper\",\n    \"Z\" : \"Z\",\n    \"_\" : \"underscore\",\n    \"a\" : \"lower\",\n    \"b\" : \"lower b\",\n    \"e\" : \"plain e\",\n    \"f\" : \"f\",\n    \"spk:10\" : \"x\",\n    \"spk:2\" : \"Bob\",\n    \"z\" : \"z\",\n    \"ä\" : \"a uml\",\n    \"é\" : \"e acute\",\n    \"Ω\" : \"omega\",\n    \"ａ\" : \"wide a\"\n  },\n  \"syncOffsetSec\" : -0.25,\n  \"version\" : 7\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : {
+          "attendees" : [
+
+          ],
+          "end" : "41c837f2ea000000",
+          "id" : "a",
+          "location" : null,
+          "organizer" : null,
+          "start" : "41c837eda4000000",
+          "subject" : "s",
+          "web_link" : null
+        },
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"meeting\":{\"id\":\"a\",\"subject\":\"s\",\"start\":\"2026-10-02T12:30:00.000Z\",\"end\":\"2026-10-02T13:15:00.000Z\",\"attendees\":[]}}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"meeting\" : {\n    \"attendees\" : [\n\n    ],\n    \"end\" : \"2026-10-02T13:15:00.000Z\",\n    \"id\" : \"a\",\n    \"start\" : \"2026-10-02T12:30:00.000Z\",\n    \"subject\" : \"s\"\n  },\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.keyNotFound",
+      "in" : "{\"meeting\":{\"id\":\"a\",\"subject\":\"s\",\"start\":\"2026-10-02T12:30:00.000Z\",\"end\":\"2026-10-02T13:15:00.000Z\"}}",
+      "localized" : "The data couldn’t be read because it is missing."
+    },
+    {
+      "error" : "DecodingError.keyNotFound",
+      "in" : "{\"meeting\":{\"id\":\"a\",\"start\":\"2026-10-02T12:30:00.000Z\",\"end\":\"2026-10-02T13:15:00.000Z\",\"attendees\":[]}}",
+      "localized" : "The data couldn’t be read because it is missing."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"meeting\":null,\"audioStart\":null,\"echoDelayMs\":null,\"version\":null,\"speakerNames\":null,\"syncOffsetSec\":null,\"exactTimingTranscripts\":null}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+          "1" : "A"
+        },
+        "sync_offset_sec" : "0",
+        "version" : 2
+      },
+      "in" : "{\"unknown\":{\"deep\":[1,2,{\"x\":null}]},\"version\":2,\"speakerNames\":{\"1\":\"A\"},\"zzz\":true}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"A\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 2\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "3fb999999999999a",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "408f400000000000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":1e3,\"echoDelayMs\":0.1}",
+      "saved" : "{\n  \"echoDelayMs\" : 0.1,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 1000,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "3e7ad7f29abcaf48",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "3fd3333333333334",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":0.30000000000000004,\"echoDelayMs\":1e-7}",
+      "saved" : "{\n  \"echoDelayMs\" : 1e-07,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0.30000000000000004,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "7fefffffffffffff",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "437b69b4ba630f35",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":123456789012345678,\"echoDelayMs\":1.7976931348623157e308}",
+      "saved" : "{\n  \"echoDelayMs\" : 1.7976931348623157e+308,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 1.2345678901234568e+17,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "1",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "8000000000000000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":-0.0,\"echoDelayMs\":5e-324}",
+      "saved" : "{\n  \"echoDelayMs\" : 5e-324,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : -0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "4059000000000000",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "4008000000000000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":3,\"echoDelayMs\":100.0}",
+      "saved" : "{\n  \"echoDelayMs\" : 100,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 3,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "444b1ae4d6e2ef50",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "3fb999999999999a",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":0.1,\"echoDelayMs\":1e21}",
+      "saved" : "{\n  \"echoDelayMs\" : 1e+21,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0.1,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "3ee4f8b588e368f1",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "4341c37937e08000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":1e16,\"echoDelayMs\":1e-5}",
+      "saved" : "{\n  \"echoDelayMs\" : 1e-05,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 1e+16,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "3f201f31f46ed246",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "4340000000000000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":9007199254740993,\"echoDelayMs\":0.000123}",
+      "saved" : "{\n  \"echoDelayMs\" : 0.000123,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 9007199254740992,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"syncOffsetSec\":1e400}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"syncOffsetSec\":\"1\"}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"syncOffsetSec\":true}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"version\":1.0}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":1.5}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 100
+      },
+      "in" : "{\"version\":1e2}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 100\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : -3
+      },
+      "in" : "{\"version\":-3}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : -3\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 9223372036854775807
+      },
+      "in" : "{\"version\":9223372036854775807}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 9223372036854775807\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":9223372036854775808}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"version\":\"1\"}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"version\":true}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":1e-1}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":10000000000000000000000}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"audioStart\":\"2027-01-15T08:00:00Z\"}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : "41c87d04c0400000",
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"audioStart\":\"2027-01-15T08:00:00.5Z\"}",
+      "saved" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.500Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : "41c87d04c00fbe76",
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"audioStart\":\"2027-01-15T08:00:00.123456Z\"}",
+      "saved" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.123Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : "41c87d04c07fdf3c",
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"audioStart\":\"2027-01-15T08:00:00.9996Z\"}",
+      "saved" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.999Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"audioStart\":\"2027-01-15 08:00:00.000Z\"}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : "41c87cf6b0000000",
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"audioStart\":\"2027-01-15T08:00:00.000+0200\"}",
+      "saved" : "{\n  \"audioStart\" : \"2027-01-15T06:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"audioStart\":\"2027-01-15T08:00:00.000\"}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"audioStart\":1800000000}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"audioStart\":\"\"}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : "c22d63c8c5000000",
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"audioStart\":\"0001-01-01T00:00:00.000Z\"}",
+      "saved" : "{\n  \"audioStart\" : \"0001-01-01T00:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : "c1cd27e4400020c5",
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"audioStart\":\"1969-12-31T23:59:59.999Z\"}",
+      "saved" : "{\n  \"audioStart\" : \"1969-12-31T23:59:59.999Z\",\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"audioStart\":\"2027-01-15T08:00:00.000Z\",\"meeting\":{\"id\":\"a\",\"subject\":\"s\",\"start\":\"2026-10-02T12:30:00Z\",\"end\":\"2026-10-02T13:15:00.000Z\"}}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"speakerNames\":{\"1\":1}}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"speakerNames\":[]}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.valueNotFound",
+      "in" : "{\"speakerNames\":{\"1\":null}}",
+      "localized" : "The data couldn’t be read because it is missing."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+          "a" : "first"
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"speakerNames\":{\"a\":\"first\",\"a\":\"second\"}}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"a\" : \"first\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "3ff0000000000000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":1,\"syncOffsetSec\":2}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 1,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+          "é" : "decomposed"
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"speakerNames\":{\"e\\u0301\":\"decomposed\",\"\\u00e9\":\"composed\"}}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"é\" : \"decomposed\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"exactTimingTranscripts\":[\"a\",1]}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "{\"exactTimingTranscripts\":\"a\"}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+          "tab\there",
+          "nl\nx",
+          "quote\"q",
+          "back\\slash",
+          "sl/ash",
+          "ctl\u0001\u001f",
+          "  ",
+          "emoji 😀",
+          "😀",
+          "nul\u0000x",
+          "\b\f\r"
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"exactTimingTranscripts\":[\"tab\\there\",\"nl\\nx\",\"quote\\\"q\",\"back\\\\slash\",\"sl/ash\",\"ctl\\u0001\\u001f\\u007f\",\"\\u2028\\u2029\",\"emoji 😀\",\"\\ud83d\\ude00\",\"nul\\u0000x\",\"\\b\\f\\r\"]}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n    \"tab\\there\",\n    \"nl\\nx\",\n    \"quote\\\"q\",\n    \"back\\\\slash\",\n    \"sl\\/ash\",\n    \"ctl\\u0001\\u001f\",\n    \"  \",\n    \"emoji 😀\",\n    \"😀\",\n    \"nul\\u0000x\",\n    \"\\b\\f\\r\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "[]",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "[{\"version\":1}]",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.valueNotFound",
+      "in" : "null",
+      "localized" : "The data couldn’t be read because it is missing."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "1",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.typeMismatch",
+      "in" : "\"x\"",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : " ",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{not json",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"version\":1,}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":1} trailing",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"version\":1}\n\n",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 3
+      },
+      "in" : "{\"version\":3}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 3\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "4000000000000000",
+        "version" : 4
+      },
+      "in" : "  \n\t{\"version\" : 4 ,\n\"syncOffsetSec\"\t:\t2 }  ",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 2,\n  \"version\" : 4\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":01}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"syncOffsetSec\":.5}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"syncOffsetSec\":5.}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"syncOffsetSec\":+5}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"syncOffsetSec\":NaN}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"syncOffsetSec\":Infinity}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"syncOffsetSec\":0x10}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{'version':1}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":1 /* c */}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":1 // c\n}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":01}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":1.e5}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":-}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":\"bad \\x escape\"}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":\"lone \\ud800 surrogate\"}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":\"ctl \u0001 raw\"}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":\"tab \t raw\"}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"unknown\":tru}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"unknown\":nul}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":[1,2,]}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":{\"a\":1,\"a\":2}}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"unknown\":1e999}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"speakerNames\":{\"1\":\"lone \\ud800 surrogate\"}}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+          "1" : "pair 😀 ok"
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"speakerNames\":{\"1\":\"pair \\ud83d\\ude00 ok\"}}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"pair 😀 ok\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"speakerNames\":{\"1\":\"bad \\uZZZZ\"}}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"speakerNames\":{\"1\":\"ctl \u0001 raw\"}}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"speakerNames\":{\"1\":\"tab \t raw\"}}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"speakerNames\":{\"1\":\"nl \n raw\"}}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+          "1" : "del  raw"
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"speakerNames\":{\"1\":\"del  raw\"}}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"del  raw\"\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "{\"VERSION\":9,\"Version\":8}",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":2}{\"version\":3}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\":2}\u0000",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "{\"version\" 2}",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "beb0c6f7a0b5ed8d",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "be7ad7f29abcaf48",
+        "version" : 2
+      },
+      "in" : "{\"version\":2,\"syncOffsetSec\":-1e-7,\"echoDelayMs\":-0.000001}",
+      "saved" : "{\n  \"echoDelayMs\" : -1e-06,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : -1e-07,\n  \"version\" : 2\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "409f400000000000",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "4059000000000000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":1.0e+2,\"echoDelayMs\":2E3}",
+      "saved" : "{\n  \"echoDelayMs\" : 2000,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 100,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "3ff0000000000000",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "43e56a95319d63e1",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":12345678901234567890,\"echoDelayMs\":0.1e1}",
+      "saved" : "{\n  \"echoDelayMs\" : 1,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 1.2345678901234567e+19,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "4005666666666666",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "4011666666666666",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":4.35,\"echoDelayMs\":2.675}",
+      "saved" : "{\n  \"echoDelayMs\" : 2.675,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 4.35,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "40fe240c9fbe76c9",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "3ff0000000000001",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":1.0000000000000002,\"echoDelayMs\":123456.789}",
+      "saved" : "{\n  \"echoDelayMs\" : 123456.789,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 1.0000000000000002,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "4376345785d8a000",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "430c6bf526340000",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":1e15,\"echoDelayMs\":1e17}",
+      "saved" : "{\n  \"echoDelayMs\" : 1e+17,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 1000000000000000,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : "3ee4f8b588e368f1",
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "3f1a36e2eb1c432d",
+        "version" : 1
+      },
+      "in" : "{\"syncOffsetSec\":0.0001,\"echoDelayMs\":0.00001}",
+      "saved" : "{\n  \"echoDelayMs\" : 1e-05,\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0.0001,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "base64://57AH0A",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "base64:/v8AewB9",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "base64:ewB9AA==",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "fields" : {
+        "audio_start" : null,
+        "echo_delay_ms" : null,
+        "exact_timing_transcripts" : [
+
+        ],
+        "meeting" : null,
+        "speaker_names" : {
+
+        },
+        "sync_offset_sec" : "0",
+        "version" : 1
+      },
+      "in" : "base64:AHsAfQ==",
+      "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "base64:eyJ2ZXJzaW9uIjoy/30=",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "base64:eyJzcGVha2VyTmFtZXMiOnsiMSI6Iv8ifX0=",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "base64:77u/",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    },
+    {
+      "error" : "DecodingError.dataCorrupted",
+      "in" : "base64:7Q==",
+      "localized" : "The data couldn’t be read because it isn’t in the correct format."
+    }
+  ],
+  "missing" : {
+    "equals_default" : true,
+    "fields" : {
+      "audio_start" : null,
+      "echo_delay_ms" : null,
+      "exact_timing_transcripts" : [
+
+      ],
+      "meeting" : null,
+      "speaker_names" : {
+
+      },
+      "sync_offset_sec" : "0",
+      "version" : 1
+    },
+    "saved" : "{\n  \"exactTimingTranscripts\" : [\n\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}"
+  },
+  "modes" : {
+    "fresh" : 420,
+    "leftovers" : [
+
+    ],
+    "link_is_still_link" : false,
+    "link_target_text" : "{}",
+    "over_0600" : 384
+  }
+}

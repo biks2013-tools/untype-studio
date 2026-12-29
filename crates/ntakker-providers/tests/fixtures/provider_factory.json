@@ -1,0 +1,776 @@
+{
+  "env-apple": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Apple Speech (on-device)",
+    "id": "apple",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AppleSpeechTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-apple-cloud": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Apple Cloud",
+    "id": "apple-cloud",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AppleCloudTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-azure": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Azure OpenAI",
+    "id": "azure",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "AzureOpenAITranscriptionProvider",
+    "result": "ok"
+  },
+  "env-azure-http-endpoint": {
+    "case": "invalidConfigValue",
+    "description": "invalid value for AZURE_OPENAI_ENDPOINT: 'http://my-resource.openai.azure.com' (expected: valid https:// URL (e.g. https://my-resource.openai.azure.com))",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "invalid value for AZURE_OPENAI_ENDPOINT: 'http://my-resource.openai.azure.com' (expected: valid https:// URL (e.g. https://my-resource.openai.azure.com))",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-azure-no-deployment": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "stage": "build",
+    "result": "error"
+  },
+  "env-azure-no-endpoint": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "stage": "build",
+    "result": "error"
+  },
+  "env-azure-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'azure'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'azure'",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-azure-realtime": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Azure OpenAI Realtime",
+    "id": "azure-openai-realtime",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AzureOpenAIRealtimeTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-azure-realtime-no-endpoint": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "stage": "build",
+    "result": "error"
+  },
+  "env-azure-realtime-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'azure-openai-realtime'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'azure-openai-realtime'",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-azure-version": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Azure OpenAI",
+    "id": "azure",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "AzureOpenAITranscriptionProvider",
+    "result": "ok"
+  },
+  "env-bogus": {
+    "case": "invalidConfigValue",
+    "description": "invalid value for NTAKKER_TRANSCRIBE: 'bogus' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "invalid value for NTAKKER_TRANSCRIBE: 'bogus' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-elevenlabs": {
+    "chunkPolicy": "drainAll",
+    "displayName": "ElevenLabs Scribe v2",
+    "id": "elevenlabs",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ElevenLabsTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-elevenlabs-long-keyterm": {
+    "case": "invalidConfigValue",
+    "description": "invalid value for ELEVENLABS_KEYTERMS: 'abcdefghijklmnopqrstuvwxyz' (expected: each entry ≤ 20 chars)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "invalid value for ELEVENLABS_KEYTERMS: 'abcdefghijklmnopqrstuvwxyz' (expected: each entry ≤ 20 chars)",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-elevenlabs-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'elevenlabs'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'elevenlabs'",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-elevenlabs-tuned": {
+    "chunkPolicy": "drainAll",
+    "displayName": "ElevenLabs Scribe v2",
+    "id": "elevenlabs",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ElevenLabsTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-empty": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Apple Speech (on-device)",
+    "id": "apple",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AppleSpeechTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-gemini": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Gemini",
+    "id": "gemini",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "GeminiRESTTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-gemini-empty-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'gemini'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'gemini'",
+    "stage": "build",
+    "result": "error"
+  },
+  "env-gemini-live": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Gemini",
+    "id": "gemini",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "GeminiRESTTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-gemini-live-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'gemini'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'gemini'",
+    "stage": "build",
+    "result": "error"
+  },
+  "env-gemini-model": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Gemini",
+    "id": "gemini",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "GeminiRESTTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-gemini-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'gemini'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'gemini'",
+    "stage": "build",
+    "result": "error"
+  },
+  "env-gemini-override": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Gemini",
+    "id": "gemini",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "GeminiRESTTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-gemini-unknown-model": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Gemini",
+    "id": "gemini",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "GeminiRESTTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-none": {
+    "chunkPolicy": "drainAll",
+    "displayName": "None",
+    "id": "none",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "NoOpTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-parakeet": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "Parakeet (parakeet-tdt-0.6b-v3)",
+    "id": "parakeet",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ParakeetTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-parakeet-tuned": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "Parakeet (parakeet-custom)",
+    "id": "parakeet",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ParakeetTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-soniox": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Soniox (cloud, multilingual)",
+    "id": "soniox",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "SonioxStreamingTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-soniox-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'soniox'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'soniox'",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-unset": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Apple Speech (on-device)",
+    "id": "apple",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AppleSpeechTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-uppercase": {
+    "case": "invalidConfigValue",
+    "description": "invalid value for NTAKKER_TRANSCRIBE: 'Gemini' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "invalid value for NTAKKER_TRANSCRIBE: 'Gemini' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "stage": "resolve",
+    "result": "error"
+  },
+  "env-whisperkit": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "WhisperKit (openai_whisper-large-v3)",
+    "id": "whisperkit",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "WhisperKitTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-whisperkit-shared-model": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "WhisperKit (openai_whisper-base)",
+    "id": "whisperkit",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "WhisperKitTranscriptionProvider",
+    "result": "ok"
+  },
+  "env-whisperkit-tuned": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "WhisperKit (openai_whisper-small)",
+    "id": "whisperkit",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "WhisperKitTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-apple": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Apple Speech (on-device)",
+    "id": "apple",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AppleSpeechTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-apple-cloud": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Apple Cloud",
+    "id": "apple-cloud",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AppleCloudTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-azure": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Azure OpenAI",
+    "id": "azure",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "AzureOpenAITranscriptionProvider",
+    "result": "ok"
+  },
+  "in-azure-blank-deployment": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (got empty value)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (got empty value)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-blank-key": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Azure OpenAI",
+    "id": "azure",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "AzureOpenAITranscriptionProvider",
+    "result": "ok"
+  },
+  "in-azure-blank-version": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_API_VERSION (got empty); recommended starter '2025-04-01-preview'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_API_VERSION (got empty); recommended starter '2025-04-01-preview'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-empty-deployment": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-empty-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'azure'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'azure'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-http-endpoint": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT to be https:// (got: http://my-resource.openai.azure.com)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT to be https:// (got: http://my-resource.openai.azure.com)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-no-deployment": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-no-endpoint": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'azure'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'azure'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-no-scheme": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT to be https:// (got: my-resource.openai.azure.com)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure provider requires AZURE_OPENAI_ENDPOINT to be https:// (got: my-resource.openai.azure.com)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-realtime": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Azure OpenAI Realtime",
+    "id": "azure-openai-realtime",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "AzureOpenAIRealtimeTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-azure-realtime-empty-deployment": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-realtime-no-deployment": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_DEPLOYMENT (the deployment name backing gpt-4o-mini-transcribe)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-realtime-no-endpoint": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: Azure realtime provider requires AZURE_OPENAI_ENDPOINT (e.g. https://my-resource.openai.azure.com)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-realtime-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'azure-openai-realtime'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'azure-openai-realtime'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-azure-uppercase-scheme": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Azure OpenAI",
+    "id": "azure",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "AzureOpenAITranscriptionProvider",
+    "result": "ok"
+  },
+  "in-bogus": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: transcribe value 'bogus' invalid (allowed: 'none', 'apple', 'apple-cloud', 'gemini', 'whisperkit', 'parakeet', 'soniox', 'azure', 'azure-openai-realtime', 'elevenlabs')",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: transcribe value 'bogus' invalid (allowed: 'none', 'apple', 'apple-cloud', 'gemini', 'whisperkit', 'parakeet', 'soniox', 'azure', 'azure-openai-realtime', 'elevenlabs')",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs": {
+    "chunkPolicy": "drainAll",
+    "displayName": "ElevenLabs Scribe v2",
+    "id": "elevenlabs",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ElevenLabsTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-elevenlabs-51-keyterms": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: ELEVENLABS_KEYTERMS must contain at most 50 entries (got 51)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: ELEVENLABS_KEYTERMS must contain at most 50 entries (got 51)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-bad-entity": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: ELEVENLABS_ENTITY_DETECTION must be one of: pii, phi, pci, all (got 'everything')",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: ELEVENLABS_ENTITY_DETECTION must be one of: pii, phi, pci, all (got 'everything')",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-bad-format": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: ELEVENLABS_FILE_FORMAT must be 'pcm_s16le_16' or 'other' (got 'mp3')",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: ELEVENLABS_FILE_FORMAT must be 'pcm_s16le_16' or 'other' (got 'mp3')",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-blank-key": {
+    "chunkPolicy": "drainAll",
+    "displayName": "ElevenLabs Scribe v2",
+    "id": "elevenlabs",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ElevenLabsTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-elevenlabs-blank-model": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: ElevenLabs requires a model id (e.g. scribe_v2)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: ElevenLabs requires a model id (e.g. scribe_v2)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-empty-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'elevenlabs'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'elevenlabs'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-empty-keyterm": {
+    "chunkPolicy": "drainAll",
+    "displayName": "ElevenLabs Scribe v2",
+    "id": "elevenlabs",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ElevenLabsTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-elevenlabs-greek-keyterm-20": {
+    "chunkPolicy": "drainAll",
+    "displayName": "ElevenLabs Scribe v2",
+    "id": "elevenlabs",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ElevenLabsTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-elevenlabs-long-keyterm": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: ELEVENLABS_KEYTERMS entries must be at most 20 characters (got 'abcdefghijklmnopqrstuvwxyz' = 26 chars)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: ELEVENLABS_KEYTERMS entries must be at most 20 characters (got 'abcdefghijklmnopqrstuvwxyz' = 26 chars)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'elevenlabs'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'elevenlabs'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-speakers-0": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: ELEVENLABS_NUM_SPEAKERS must be in 1..32 (got 0)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: ELEVENLABS_NUM_SPEAKERS must be in 1..32 (got 0)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-elevenlabs-speakers-32": {
+    "chunkPolicy": "drainAll",
+    "displayName": "ElevenLabs Scribe v2",
+    "id": "elevenlabs",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ElevenLabsTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-elevenlabs-speakers-33": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: ELEVENLABS_NUM_SPEAKERS must be in 1..32 (got 33)",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: ELEVENLABS_NUM_SPEAKERS must be in 1..32 (got 33)",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-empty": {
+    "chunkPolicy": "drainAll",
+    "displayName": "None",
+    "id": "none",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "NoOpTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-gemini": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Gemini",
+    "id": "gemini",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "GeminiRESTTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-gemini-empty-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'gemini'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'gemini'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-gemini-live": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Gemini",
+    "id": "gemini",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "GeminiRESTTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-gemini-live-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'gemini'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'gemini'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-gemini-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'gemini'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'gemini'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-none": {
+    "chunkPolicy": "drainAll",
+    "displayName": "None",
+    "id": "none",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "NoOpTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-parakeet": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "Parakeet (parakeet-tdt-0.6b-v3)",
+    "id": "parakeet",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ParakeetTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-parakeet-model": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "Parakeet (own-model)",
+    "id": "parakeet",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ParakeetTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-parakeet-shared-model": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "Parakeet (shared-model)",
+    "id": "parakeet",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "ParakeetTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-soniox": {
+    "chunkPolicy": "drainAll",
+    "displayName": "Soniox (cloud, multilingual)",
+    "id": "soniox",
+    "modes": [
+      "streaming"
+    ],
+    "swiftType": "SonioxStreamingTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-soniox-empty-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'soniox'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'soniox'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-soniox-no-key": {
+    "case": "transcriptionApiKeyMissing",
+    "description": "transcription API key missing for provider 'soniox'",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription API key missing for provider 'soniox'",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-uppercase": {
+    "case": "transcriptionConfigConflict",
+    "description": "transcription configuration conflict: transcribe value 'GEMINI' invalid (allowed: 'none', 'apple', 'apple-cloud', 'gemini', 'whisperkit', 'parakeet', 'soniox', 'azure', 'azure-openai-realtime', 'elevenlabs')",
+    "errorType": "NtakkerCore.NtakkerError",
+    "localizedDescription": "transcription configuration conflict: transcribe value 'GEMINI' invalid (allowed: 'none', 'apple', 'apple-cloud', 'gemini', 'whisperkit', 'parakeet', 'soniox', 'azure', 'azure-openai-realtime', 'elevenlabs')",
+    "stage": "build",
+    "result": "error"
+  },
+  "in-whisperkit": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "WhisperKit (openai_whisper-large-v3)",
+    "id": "whisperkit",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "WhisperKitTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-whisperkit-model": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "WhisperKit (openai_whisper-tiny)",
+    "id": "whisperkit",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "WhisperKitTranscriptionProvider",
+    "result": "ok"
+  },
+  "in-whisperkit-shared-model": {
+    "chunkPolicy": "silenceCut:10.0:14.0",
+    "displayName": "WhisperKit (openai_whisper-large-v3)",
+    "id": "whisperkit",
+    "modes": [
+      "batch"
+    ],
+    "swiftType": "WhisperKitTranscriptionProvider",
+    "result": "ok"
+  }
+}

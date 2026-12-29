@@ -1,0 +1,20 @@
+open rate=16000 channels=2 length=40000 echo=false
+start 0
+block 0 gen=1 frames=8192 channels=2 last=false sha256=f7dd4dde04339457e41099c6e7d2d81522902329588148eb6202efcb44ec9337
+block 1 gen=1 frames=8192 channels=2 last=false sha256=390b69098060a822e05178ad88a47ce71dd596970fdc209eda39a9867b52806c
+block 2 gen=1 frames=8192 channels=2 last=false sha256=8ac9149255cffccfd58f0b4d5af8bd83074b409acfbe0f891ad675e00916f744
+block 3 gen=1 frames=8192 channels=2 last=false sha256=5e55df6c0b8d695ab61878a1b80d06e5e49e36e8893d611bafb0e6d204ee8ebe
+block 4 gen=1 frames=7232 channels=2 last=true sha256=1983d2992bc98fc486309589758b6fccae7ed5697ce73bd81fdd994d980869fa
+consumed block=0 gen=1 -> true
+consumed block=1 gen=1 -> true
+cancel
+dropped block=2 gen=1 -> false
+dropped block=3 gen=1 -> false
+dropped block=4 gen=1 -> false
+start 20000
+block 5 gen=3 frames=8192 channels=2 last=false sha256=9a973da4358863679f5371281b76a9eb7871a71e8f67637ed9bc27f81f8ef812
+block 6 gen=3 frames=8192 channels=2 last=false sha256=cc02428234f8c303776070eec8375c042b7eea8fd21a3690ae9c54d3ba5b8b58
+block 7 gen=3 frames=3616 channels=2 last=true sha256=0c3a1323f620703d24518eb4f86d72d3f9db54f4361bc2e30ac0e48e848da0d8
+consumed block=5 gen=3 -> true
+consumed block=6 gen=3 -> true
+consumed block=7 gen=3 -> true

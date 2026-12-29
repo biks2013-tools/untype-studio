@@ -1,0 +1,28 @@
+open rate=16000 channels=1 length=100000 echo=true
+start 0
+block 0 gen=1 frames=8192 channels=1 last=false sha256=472dcd420472283e5014159b1944e8936c6f211ded26cbef7f72284dc27cc0e1
+block 1 gen=1 frames=8192 channels=1 last=false sha256=6fe5b9d1bbf93ccc48b541e6a1d13ab01efea8d7b4bddd1abf8d586984bb429f
+block 2 gen=1 frames=8192 channels=1 last=false sha256=4ca9e2917fdfff177f3e9d951b17e787d9adf1d40b059467a8472e2752883efa
+block 3 gen=1 frames=8192 channels=1 last=false sha256=33cc3a880392d5c1f3f77d6a0e2ee6505e9bfa41c0243cd7721088bb03b91835
+block 4 gen=1 frames=8192 channels=1 last=false sha256=9ef4370180755b25c598d33322b0d0b8cb55220c67bfa1fe3aff45340be78b56
+consumed block=0 gen=1 -> true
+block 5 gen=1 frames=8192 channels=1 last=false sha256=8fc17bccd894693dcd44c1bb78423099b573b73aeabfbfa35864211fef7c742b
+consumed block=1 gen=1 -> true
+block 6 gen=1 frames=8192 channels=1 last=false sha256=ae219e7f6fbda045f2232aec8ffa18f8be56c30f497b65d947492bda4c8cc2f7
+consumed block=2 gen=1 -> true
+block 7 gen=1 frames=8192 channels=1 last=false sha256=4a3f5c8f4b66b72aaf68084cfb968ae0749ce19378e22ab07a235d32948ab6e9
+consumed block=3 gen=1 -> true
+block 8 gen=1 frames=8192 channels=1 last=false sha256=cbbeee4e23fb485646e13833fc4e0c91d9914d4fa876efe22556d9e1a05c5737
+consumed block=4 gen=1 -> true
+block 9 gen=1 frames=8192 channels=1 last=false sha256=c48b8ac0aeae63c620c7c7f77b8ff37b1c4a2091861a56e056fae91a3ddd37df
+consumed block=5 gen=1 -> true
+block 10 gen=1 frames=8192 channels=1 last=false sha256=7768dc68e381b21c57cf20c09c5aef5cdd650691b4ab7b8b6f35cc051cbdff73
+consumed block=6 gen=1 -> true
+block 11 gen=1 frames=8192 channels=1 last=false sha256=deeb7299690fcdbe4bd0e85b03784c4106242203dfb659f8ca8d8f2be4843002
+consumed block=7 gen=1 -> true
+block 12 gen=1 frames=1696 channels=1 last=true sha256=32cf28ed14f7f6040966779439f2eec826b79cc2c49736014db85f71def3e71e
+consumed block=8 gen=1 -> true
+consumed block=9 gen=1 -> true
+consumed block=10 gen=1 -> true
+consumed block=11 gen=1 -> true
+consumed block=12 gen=1 -> true

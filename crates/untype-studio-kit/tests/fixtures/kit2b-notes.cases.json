@@ -1,0 +1,386 @@
+[
+ {
+  "name": "qa-new",
+  "file": "r.studio-qa.md",
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q1",
+    "answer": "A1",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   },
+   {
+    "op": "exchange",
+    "question": "Q2",
+    "answer": "A2",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-texts",
+  "file": "r.studio-qa.md",
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Τι αποφασίστηκε;\nδεύτερη γραμμή",
+    "answer": "- ένα [00:05]\n- δύο\n\n",
+    "at": 1800000000.999,
+    "provider": "azure-openai",
+    "model": "gpt-4o · mini"
+   },
+   {
+    "op": "exchange",
+    "question": "",
+    "answer": "",
+    "at": 0,
+    "provider": "",
+    "model": ""
+   },
+   {
+    "op": "exchange",
+    "question": "## already a heading",
+    "answer": "---",
+    "at": 951782400.5,
+    "provider": "anthropic",
+    "model": "claude"
+   },
+   {
+    "op": "exchange",
+    "question": "before 1970",
+    "answer": "x",
+    "at": -1.5,
+    "provider": "p",
+    "model": "m"
+   },
+   {
+    "op": "exchange",
+    "question": "far",
+    "answer": "x",
+    "at": 32503680000.25,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-existing",
+  "file": "r.studio-qa.md",
+  "setup": {
+   "text": "my own notes, no line break at the end",
+   "mode": "600"
+  },
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-existing-empty",
+  "file": "r.studio-qa.md",
+  "setup": {
+   "text": ""
+  },
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-through-link",
+  "file": "r.studio-qa.md",
+  "setup": {
+   "link_to": "elsewhere.md",
+   "text": "linked\n"
+  },
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-dangling-link",
+  "file": "r.studio-qa.md",
+  "setup": {
+   "link_to": "missing/elsewhere.md"
+  },
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-is-a-folder",
+  "file": "r.studio-qa.md",
+  "setup": {
+   "directory": true
+  },
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-read-only",
+  "file": "r.studio-qa.md",
+  "setup": {
+   "text": "locked\n",
+   "mode": "444"
+  },
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "qa-no-folder",
+  "file": "missing/r.studio-qa.md",
+  "steps": [
+   {
+    "op": "exchange",
+    "question": "Q",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "minutes-new",
+  "file": "r.minutes.md",
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "# One",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   },
+   {
+    "op": "minutes",
+    "markdown": "# Two",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "minutes-texts",
+  "file": "r.minutes.md",
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "\n\n  # Τίτλος\n\n**Date:** … · **Length:** …\n\n## Summary\ntext  \n\n\n",
+    "at": 1800000000.5,
+    "provider": "google",
+    "model": "gemini-2.5-flash"
+   },
+   {
+    "op": "minutes",
+    "markdown": "",
+    "at": 0,
+    "provider": "",
+    "model": ""
+   },
+   {
+    "op": "minutes",
+    "markdown": " \n\t ",
+    "at": -0.25,
+    "provider": "p",
+    "model": "m"
+   },
+   {
+    "op": "minutes",
+    "markdown": " # nbsp and zero width​",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   },
+   {
+    "op": "minutes",
+    "markdown": "a\r\n",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "minutes-existing-600",
+  "file": "r.minutes.md",
+  "setup": {
+   "text": "old minutes",
+   "mode": "600"
+  },
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "# New",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "minutes-existing-read-only",
+  "file": "r.minutes.md",
+  "setup": {
+   "text": "old minutes",
+   "mode": "444"
+  },
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "# New",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "minutes-through-link",
+  "file": "r.minutes.md",
+  "setup": {
+   "link_to": "elsewhere.md",
+   "text": "linked\n"
+  },
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "# New",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "minutes-is-a-folder",
+  "file": "r.minutes.md",
+  "setup": {
+   "directory": true
+  },
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "# New",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "minutes-no-folder",
+  "file": "missing/r.minutes.md",
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "# New",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ },
+ {
+  "name": "append-raw",
+  "file": "notes.md",
+  "steps": [
+   {
+    "op": "append",
+    "text": "first"
+   },
+   {
+    "op": "append",
+    "text": ""
+   },
+   {
+    "op": "append",
+    "text": " δεύτερο\n"
+   }
+  ]
+ },
+ {
+  "name": "append-new-empty",
+  "file": "notes.md",
+  "steps": [
+   {
+    "op": "append",
+    "text": ""
+   }
+  ]
+ },
+ {
+  "name": "mixed",
+  "file": "r.minutes.md",
+  "steps": [
+   {
+    "op": "minutes",
+    "markdown": "# M",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   },
+   {
+    "op": "exchange",
+    "question": "Q after minutes",
+    "answer": "A",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   },
+   {
+    "op": "minutes",
+    "markdown": "# M2",
+    "at": 1800000000,
+    "provider": "p",
+    "model": "m"
+   }
+  ]
+ }
+]

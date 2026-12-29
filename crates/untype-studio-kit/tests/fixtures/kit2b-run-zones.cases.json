@@ -1,0 +1,342 @@
+{
+ "cuts": [],
+ "files": [],
+ "runs": [
+  {
+   "name": "zone-0",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "first part",
+     "second part",
+     "third part"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1800000900
+  },
+  {
+   "name": "zone-1",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "first part",
+     "second part",
+     "third part"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1798761599
+  },
+  {
+   "name": "zone-2",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "first part",
+     "second part",
+     "third part"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1798761600
+  },
+  {
+   "name": "zone-3",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "first part",
+     "second part",
+     "third part"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1774745999
+  },
+  {
+   "name": "zone-4",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "first part",
+     "second part",
+     "third part"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1774746000
+  },
+  {
+   "name": "zone-5",
+   "stem": "rec",
+   "tracks": [
+    {
+     "file": "rec.wav",
+     "rate": 16000,
+     "channels": [
+      {
+       "frames": 160000,
+       "parts": [
+        {
+         "from": 0,
+         "to": 48000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 64000,
+         "to": 112000,
+         "kind": "tone",
+         "amp": 0.5
+        },
+        {
+         "from": 128000,
+         "to": 160000,
+         "kind": "tone",
+         "amp": 0.5
+        }
+       ]
+      }
+     ],
+     "format": "int16"
+    }
+   ],
+   "provider": {
+    "id": "scripted",
+    "script": [
+     "first part",
+     "second part",
+     "third part"
+    ],
+    "policy": [
+     2,
+     3.5
+    ]
+   },
+   "options": {
+    "provider_id": "fake",
+    "language_hints": [
+     "en"
+    ]
+   },
+   "audio_start": 1800000000,
+   "now": 1783062000.999
+  }
+ ]
+}

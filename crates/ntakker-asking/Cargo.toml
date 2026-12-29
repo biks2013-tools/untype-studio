@@ -1,0 +1,25 @@
+[package]
+name = "ntakker-asking"
+description = "Port of untype studio's vendored NtakkerCore/Asking: Ask configuration and the streaming chat clients."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "ntakker_asking"
+
+[dependencies]
+ntakker-core = { workspace = true }
+# Name resolution, TCP and TLS with the system's trust store (as URLSession
+# uses it); the HTTP exchange itself is in src/url_session.rs.
+ureq = { workspace = true, features = ["platform-verifier"] }
+# gzip / deflate response bodies, which URLSession decodes.
+flate2 = { workspace = true }
+objc2 = { workspace = true }
+objc2-foundation = { workspace = true }
+unicode-segmentation = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }
+tempfile = { workspace = true }

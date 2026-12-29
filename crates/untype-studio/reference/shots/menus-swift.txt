@@ -1,0 +1,109 @@
+== untype-studio
+  About untype studio
+  Check for Updates…
+  ---
+  Settings…  [⌘,]
+  ---
+  Services
+    No Services Apply  (disabled)
+    Services Settings…
+  ---
+  Hide untype studio  [⌘H]
+  Hide Others  [⌥⌘H]
+  Show All  (disabled)
+  ---
+  Quit untype studio  [⌘Q]
+  Quit and Keep Windows  [⌥⌘Q]
+== File
+  New untype studio Window  [⌘N]
+  Choose Library Folder…  [⇧⌘O]
+  Rescan Library  [⌘R]
+  ---
+  Rename Recording…  (disabled)
+  Rename After Minutes…  (disabled)
+  Rename After Linked Meeting…  (disabled)
+  Remove Echo into a Copy  (disabled)
+  Move to Trash  [⌘]  (disabled)
+  ---
+  ---
+  Close  [⌘W]
+  Close All  [⌥⌘W]
+== Edit
+  Undo  [⌘Z]  (disabled)
+  Redo  [⇧⌘Z]  (disabled)
+  ---
+  Cut  [⌘X]  (disabled)
+  Copy  [⌘C]  (disabled)
+  Paste  [⌘V]  (disabled)
+  Delete
+  Select All  [⌘A]
+  ---
+  AutoFill
+    Contact…  (disabled)
+    Passwords…  (disabled)
+    Credit Card…  (disabled)
+  Start Dictation…  [D]
+  Emoji & Symbols  [E]
+== View
+  Show Tab Bar
+  Show All Tabs  [⇧⌘\]
+  ---
+  Appearance
+    System
+    Light
+    Dark  mark=✓
+  Enter Full Screen  [F]
+== Playback
+  Play / Pause  [⌥ ]
+  Back 5 Seconds  [⌥]
+  Forward 5 Seconds  [⌥]
+== Window
+  Minimize  [⌘M]
+  Minimize All  [⌥⌘M]
+  Zoom
+  Zoom All
+  Fill  [⌃F]
+  Center  [⌃C]
+  ---
+  Move & Resize
+    Halves  (disabled)
+    Left  [⌃vk123]
+    Right  [⌃vk124]
+    Top  [⌃vk126]
+    Bottom  [⌃vk125]
+    ---
+    Quarters  (disabled)
+    Top Left
+    Top Right
+    Bottom Left
+    Bottom Right
+    ---
+    Arrange  (disabled)
+    Left & Right  [⌃⇧vk123]
+    Left & Quarters  [⌃⌥⇧vk123]
+    Right & Left  [⌃⇧vk124]
+    Right & Quarters  [⌃⌥⇧vk124]
+    Top & Bottom  [⌃⇧vk126]
+    Top & Quarters  [⌃⌥⇧vk126]
+    Bottom & Top  [⌃⇧vk125]
+    Bottom & Quarters  [⌃⌥⇧vk125]
+    Quarters
+    ---
+    Return to Previous Size  [⌃R]  (disabled)
+  Full Screen Tile
+    Left of Screen
+    Right of Screen
+  ---
+  Bring All to Front
+  Arrange in Front
+  Remove Window from Set  (disabled)
+  ---
+  untype studio  mark=✓
+  ---
+  Show Previous Tab  [⌃⇧	]  (disabled)
+  Show Next Tab  [⌃	]  (disabled)
+  Move Tab to New Window  (disabled)
+  Merge All Windows  (disabled)
+  ---
+== Help
+  untype studio Help

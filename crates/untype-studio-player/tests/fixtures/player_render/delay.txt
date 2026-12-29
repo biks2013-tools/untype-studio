@@ -1,0 +1,52 @@
+open rate=16000 channels=1 length=100000 echo=true
+start 0
+block 0 gen=1 frames=8192 channels=1 last=false sha256=deb4a72537ba11140d148a6bc17bdb7a7dce9b634f82326e971f4cd87e6c50ff
+block 1 gen=1 frames=8192 channels=1 last=false sha256=633ddead9f5b66459b0ff29434ecc02f3ff92b5d4d2511936539f0212331ebe4
+block 2 gen=1 frames=8192 channels=1 last=false sha256=62b791fbb1828687425e63eab76c7adf473b7f1f61a645c7795b03fe8aad88b9
+block 3 gen=1 frames=8192 channels=1 last=false sha256=8ae8ce49e73ad74881567f0239eaf35f3424262865cbce4aacd120d838ad99dd
+block 4 gen=1 frames=8192 channels=1 last=false sha256=df9e1e72909c2f8c1e7ac89d6fdae2caa6f2e55afb37ca799c81beda50c6fbdc
+consumed block=0 gen=1 -> true
+block 5 gen=1 frames=8192 channels=1 last=false sha256=ab63a3ec9c2101ae50be5ad045a12d8c86b6d143af570998d26491783577dec2
+consumed block=1 gen=1 -> true
+block 6 gen=1 frames=8192 channels=1 last=false sha256=d7cfb6c3c005192602d6bbe99770c9eff486bcc3888e994ab10db47d85a0bbd9
+consumed block=2 gen=1 -> true
+block 7 gen=1 frames=8192 channels=1 last=false sha256=d96c77bf1f5f6dd239d988872a1bd42a381446d61b21494cc903c1dbd53ee7d0
+consumed block=3 gen=1 -> true
+block 8 gen=1 frames=8192 channels=1 last=false sha256=21c819184b470f4f928bb2f78c91bdc1d1f30efdf72daa034b085d87f60fe577
+consumed block=4 gen=1 -> true
+block 9 gen=1 frames=8192 channels=1 last=false sha256=07e3c416d489faf191072ed1d61db13339c62bc47a3528bfab9937610f464e89
+consumed block=5 gen=1 -> true
+block 10 gen=1 frames=8192 channels=1 last=false sha256=f8a876c1c351e25d18a94b50f40d743d2b0ea19386cd5c9ee702190a968e8c05
+consumed block=6 gen=1 -> true
+block 11 gen=1 frames=8192 channels=1 last=false sha256=4614cf182cda3afd60f02d19f8fa82dcdddb88e96dacffcf40e92f6c18daba24
+consumed block=7 gen=1 -> true
+cancel
+dropped block=8 gen=1 -> false
+dropped block=9 gen=1 -> false
+dropped block=10 gen=1 -> false
+dropped block=11 gen=1 -> false
+start 4000
+block 12 gen=3 frames=8192 channels=1 last=false sha256=603774bf5ee10d5b6ece94aebdbf815f8f7af551687e37f381f188924bc9b1ea
+block 13 gen=3 frames=8192 channels=1 last=false sha256=d122a7352726550a306f8658ff3237dc82490ad4ebadb768bc40ab6a5b20e439
+block 14 gen=3 frames=8192 channels=1 last=false sha256=9b23a09a1ff74b7d7ad84d927881f8371a235b079f64be4a3930de1ffd3d7fcf
+block 15 gen=3 frames=8192 channels=1 last=false sha256=c068882ba9ba7438e775ce008732ff30ca7ac4fc43edc7eb47afd348e19de360
+block 16 gen=3 frames=8192 channels=1 last=false sha256=82a08a3b4e3eb66aea02affebdba5f30f7a79e51bfa145fcac8ce922dfee7863
+consumed block=12 gen=3 -> true
+block 17 gen=3 frames=8192 channels=1 last=false sha256=9b2f35897ab6d9e79686f73981907289d5db476b2137be7356e023fa70b815b4
+consumed block=13 gen=3 -> true
+block 18 gen=3 frames=8192 channels=1 last=false sha256=2a24bb8f999dde25baaa278c1b6e48926e82058c9f33fa9141999158e6dccecd
+consumed block=14 gen=3 -> true
+block 19 gen=3 frames=8192 channels=1 last=false sha256=17dcab89ba1380e4b91f7ed00cedf0e8603441917809495571a15f03b00b250c
+consumed block=15 gen=3 -> true
+block 20 gen=3 frames=8192 channels=1 last=false sha256=4641a9ca72c2ae62fc0946164319f30a3d194556ef965cc6961f18b745cae83e
+consumed block=16 gen=3 -> true
+block 21 gen=3 frames=8192 channels=1 last=false sha256=477fec7665c333120d84c254f5d4bd3b087bcd4a6d719634b113aa0216acd02e
+consumed block=17 gen=3 -> true
+block 22 gen=3 frames=8192 channels=1 last=false sha256=1764f843c4ddbde1e414f1fe12f7585ad7ed2fab1b4bb0215f56845a2a24a519
+consumed block=18 gen=3 -> true
+block 23 gen=3 frames=5888 channels=1 last=true sha256=f412869963b21bc762575c2021d4d30a785d177eac8c7e3dbdc1584f1060246b
+consumed block=19 gen=3 -> true
+consumed block=20 gen=3 -> true
+consumed block=21 gen=3 -> true
+consumed block=22 gen=3 -> true
+consumed block=23 gen=3 -> true

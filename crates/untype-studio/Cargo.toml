@@ -1,0 +1,50 @@
+[package]
+name = "untype-studio"
+description = "Port of untype studio's app target (Sources/untype-studio): the GPUI app and its command line."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+build = "build.rs"
+
+[lib]
+name = "untype_studio"
+path = "src/lib.rs"
+
+[[bin]]
+name = "untype-studio"
+path = "src/main.rs"
+
+[dependencies]
+ntakker-core = { workspace = true }
+ntakker-settings-ui = { workspace = true }
+untype-studio-kit = { workspace = true }
+untype-studio-player = { workspace = true }
+ntakker-asking = { workspace = true }
+native-look = { workspace = true }
+apple-av = { workspace = true }
+gpui = { workspace = true }
+gpui-component = { workspace = true }
+gpui-lib = { workspace = true }
+objc2 = { workspace = true }
+objc2-foundation = { workspace = true }
+objc2-app-kit = { workspace = true }
+block2 = { workspace = true }
+jiff = { workspace = true }
+log = { workspace = true }
+unicode-segmentation = { workspace = true }
+
+[dev-dependencies]
+untype-studio-kit = { workspace = true, features = ["test-support"] }
+gpui = { workspace = true, features = ["test-support"] }
+serde_json = { workspace = true }
+sha2 = { workspace = true }
+tempfile = { workspace = true }
+
+[[example]]
+name = "synthetic_library"
+path = "examples/synthetic_library.rs"
+
+[[example]]
+name = "inspector_harness"
+path = "examples/inspector_harness.rs"

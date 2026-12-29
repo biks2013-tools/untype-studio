@@ -1,0 +1,21 @@
+[package]
+name = "ntakker-core"
+description = "Port of untype studio's vendored NtakkerCore: settings file, errors, transcript formats and shared types."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "ntakker_core"
+
+[dependencies]
+objc2 = { workspace = true }
+objc2-foundation = { workspace = true }
+jiff = { workspace = true }
+log = { workspace = true, features = ["kv"] }
+unicode-normalization = { workspace = true }
+unicode-segmentation = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

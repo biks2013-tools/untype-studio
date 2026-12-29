@@ -1,0 +1,25 @@
+[package]
+name = "ntakker-providers"
+description = "Port of untype studio's batch transcription providers (Gemini, Azure OpenAI, ElevenLabs, and the on-device adapters) and their factory."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "ntakker_providers"
+
+[dependencies]
+ntakker-core = { workspace = true }
+ondevice-bridge = { workspace = true }
+# `platform-verifier`: server certificates are checked by macOS, against the
+# keychain's roots, as URLSession does.
+ureq = { workspace = true, features = ["platform-verifier"] }
+serde_json = { workspace = true }
+objc2 = { workspace = true }
+objc2-foundation = { workspace = true }
+jiff = { workspace = true }
+log = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

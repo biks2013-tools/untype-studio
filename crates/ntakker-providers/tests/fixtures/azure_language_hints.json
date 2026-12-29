@@ -1,0 +1,70 @@
+{
+  "00": {
+    "language": null,
+    "prompt": null
+  },
+  "01": {
+    "language": null,
+    "prompt": "Use the glossary."
+  },
+  "02": {
+    "language": "el",
+    "prompt": null
+  },
+  "03": {
+    "language": "el",
+    "prompt": "Names: Νίκος, Maria."
+  },
+  "04": {
+    "language": "en",
+    "prompt": null
+  },
+  "05": {
+    "language": null,
+    "prompt": "The audio contains speech in Greek and English. Transcribe each utterance in its original language using the original script — do not translate."
+  },
+  "06": {
+    "language": null,
+    "prompt": "Banking terms.\n\nThe audio contains speech in Greek and English. Transcribe each utterance in its original language using the original script — do not translate."
+  },
+  "07": {
+    "language": "el",
+    "prompt": null
+  },
+  "08": {
+    "language": null,
+    "prompt": "The audio contains speech in English, Greek, French, and German. Transcribe each utterance in its original language using the original script — do not translate."
+  },
+  "09": {
+    "language": "en",
+    "prompt": null
+  },
+  "10": {
+    "language": "el",
+    "prompt": null
+  },
+  "11": {
+    "language": null,
+    "prompt": "The audio contains speech in Chinese and Portuguese. Transcribe each utterance in its original language using the original script — do not translate."
+  },
+  "12": {
+    "language": null,
+    "prompt": "The audio contains speech in XX and English. Transcribe each utterance in its original language using the original script — do not translate."
+  },
+  "13": {
+    "language": null,
+    "prompt": "The audio contains speech in QQQ and Klingon. Transcribe each utterance in its original language using the original script — do not translate."
+  },
+  "14": {
+    "language": null,
+    "prompt": "The audio contains speech in Hebrew, Hebrew, Norwegian Bokmål, Norwegian, Filipino, and Cantonese. Transcribe each utterance in its original language using the original script — do not translate."
+  },
+  "15": {
+    "language": "en",
+    "prompt": null
+  },
+  "16": {
+    "language": null,
+    "prompt": "spaced\n\nThe audio contains speech in Japanese, Korean, Arabic, Hindi, Russian, Turkish, Dutch, Swedish, Polish, and Ukrainian. Transcribe each utterance in its original language using the original script — do not translate."
+  }
+}

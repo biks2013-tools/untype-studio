@@ -1,0 +1,5 @@
+/target
+/dist
+.DS_Store
+# Written by a local tool of the author; holds paths of this machine.
+/docs/action-items.html

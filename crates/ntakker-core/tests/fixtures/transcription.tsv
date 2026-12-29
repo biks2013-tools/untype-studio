@@ -1,0 +1,891 @@
+# Produced by the Swift reference program (scratchpad core-ref/src/Golden.swift, `coreref golden <dir>`),
+# which compiles the unchanged Swift sources of Sources/NtakkerCore and calls them.
+# Fields are tab-separated; \\ \t \n \r and \u{hex} are escapes.
+# clean <raw> <chunkPeak Float bit pattern | nil> => <TranscriptSanitizer.clean(raw, chunkPeak:)>
+# peak <Float bit patterns, space separated> => <TranscriptSanitizer.peak bit pattern>
+# pcm <Float bit patterns> => <PCMConvert.floatToInt16LE hex> <PCMConvert.floatToInt16 decimals>
+# pcmback <hex bytes> => <PCMConvert.int16LEToFloat bit patterns>
+# wav <sampleRate> <Float bit patterns> => <AudioWAVEncoder.encode hex>
+clean		nil	
+clean		0	
+clean		3c1374bc	
+clean		3d48b439	
+clean		3d4ccccd	
+clean		3d4ccce8	
+clean		3f000000	
+clean		3f800000	
+clean		7fc00000	
+clean		bf800000	
+clean	 	nil	
+clean	 	0	
+clean	 	3c1374bc	
+clean	 	3d48b439	
+clean	 	3d4ccccd	
+clean	 	3d4ccce8	
+clean	 	3f000000	
+clean	 	3f800000	
+clean	 	7fc00000	
+clean	 	bf800000	
+clean	hello	nil	hello
+clean	hello	0	hello
+clean	hello	3c1374bc	hello
+clean	hello	3d48b439	hello
+clean	hello	3d4ccccd	hello
+clean	hello	3d4ccce8	hello
+clean	hello	3f000000	hello
+clean	hello	3f800000	hello
+clean	hello	7fc00000	hello
+clean	hello	bf800000	hello
+clean	  - hello there. 	nil	hello there.
+clean	  - hello there. 	0	hello there.
+clean	  - hello there. 	3c1374bc	hello there.
+clean	  - hello there. 	3d48b439	hello there.
+clean	  - hello there. 	3d4ccccd	hello there.
+clean	  - hello there. 	3d4ccce8	hello there.
+clean	  - hello there. 	3f000000	hello there.
+clean	  - hello there. 	3f800000	hello there.
+clean	  - hello there. 	7fc00000	hello there.
+clean	  - hello there. 	bf800000	hello there.
+clean	... , so	nil	so
+clean	... , so	0	so
+clean	... , so	3c1374bc	so
+clean	... , so	3d48b439	so
+clean	... , so	3d4ccccd	so
+clean	... , so	3d4ccce8	so
+clean	... , so	3f000000	so
+clean	... , so	3f800000	so
+clean	... , so	7fc00000	so
+clean	... , so	bf800000	so
+clean	[Speaker 1] hi	nil	[Speaker 1] hi
+clean	[Speaker 1] hi	0	[Speaker 1] hi
+clean	[Speaker 1] hi	3c1374bc	[Speaker 1] hi
+clean	[Speaker 1] hi	3d48b439	[Speaker 1] hi
+clean	[Speaker 1] hi	3d4ccccd	[Speaker 1] hi
+clean	[Speaker 1] hi	3d4ccce8	[Speaker 1] hi
+clean	[Speaker 1] hi	3f000000	[Speaker 1] hi
+clean	[Speaker 1] hi	3f800000	[Speaker 1] hi
+clean	[Speaker 1] hi	7fc00000	[Speaker 1] hi
+clean	[Speaker 1] hi	bf800000	[Speaker 1] hi
+clean	(laughs) well	nil	(laughs) well
+clean	(laughs) well	0	(laughs) well
+clean	(laughs) well	3c1374bc	(laughs) well
+clean	(laughs) well	3d48b439	(laughs) well
+clean	(laughs) well	3d4ccccd	(laughs) well
+clean	(laughs) well	3d4ccce8	(laughs) well
+clean	(laughs) well	3f000000	(laughs) well
+clean	(laughs) well	3f800000	(laughs) well
+clean	(laughs) well	7fc00000	(laughs) well
+clean	(laughs) well	bf800000	(laughs) well
+clean	\u{bf}Qu\u{e9} tal?	nil	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	0	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	3c1374bc	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	3d48b439	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	3d4ccccd	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	3d4ccce8	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	3f000000	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	3f800000	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	7fc00000	\u{bf}Qu\u{e9} tal?
+clean	\u{bf}Qu\u{e9} tal?	bf800000	\u{bf}Qu\u{e9} tal?
+clean	\u{a1}Hola!	nil	\u{a1}Hola!
+clean	\u{a1}Hola!	0	\u{a1}Hola!
+clean	\u{a1}Hola!	3c1374bc	\u{a1}Hola!
+clean	\u{a1}Hola!	3d48b439	\u{a1}Hola!
+clean	\u{a1}Hola!	3d4ccccd	\u{a1}Hola!
+clean	\u{a1}Hola!	3d4ccce8	\u{a1}Hola!
+clean	\u{a1}Hola!	3f000000	\u{a1}Hola!
+clean	\u{a1}Hola!	3f800000	\u{a1}Hola!
+clean	\u{a1}Hola!	7fc00000	\u{a1}Hola!
+clean	\u{a1}Hola!	bf800000	\u{a1}Hola!
+clean	"quoted"	nil	"quoted"
+clean	"quoted"	0	"quoted"
+clean	"quoted"	3c1374bc	"quoted"
+clean	"quoted"	3d48b439	"quoted"
+clean	"quoted"	3d4ccccd	"quoted"
+clean	"quoted"	3d4ccce8	"quoted"
+clean	"quoted"	3f000000	"quoted"
+clean	"quoted"	3f800000	"quoted"
+clean	"quoted"	7fc00000	"quoted"
+clean	"quoted"	bf800000	"quoted"
+clean	'single'	nil	'single'
+clean	'single'	0	'single'
+clean	'single'	3c1374bc	'single'
+clean	'single'	3d48b439	'single'
+clean	'single'	3d4ccccd	'single'
+clean	'single'	3d4ccce8	'single'
+clean	'single'	3f000000	'single'
+clean	'single'	3f800000	'single'
+clean	'single'	7fc00000	'single'
+clean	'single'	bf800000	'single'
+clean	\u{ab}fr\u{bb}	nil	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	0	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	3c1374bc	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	3d48b439	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	3d4ccccd	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	3d4ccce8	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	3f000000	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	3f800000	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	7fc00000	\u{ab}fr\u{bb}
+clean	\u{ab}fr\u{bb}	bf800000	\u{ab}fr\u{bb}
+clean	\u{201c}curly\u{201d}	nil	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	0	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	3c1374bc	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	3d48b439	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	3d4ccccd	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	3d4ccce8	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	3f000000	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	3f800000	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	7fc00000	\u{201c}curly\u{201d}
+clean	\u{201c}curly\u{201d}	bf800000	\u{201c}curly\u{201d}
+clean	\u{2018}c\u{2019}	nil	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	0	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	3c1374bc	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	3d48b439	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	3d4ccccd	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	3d4ccce8	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	3f000000	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	3f800000	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	7fc00000	\u{2018}c\u{2019}
+clean	\u{2018}c\u{2019}	bf800000	\u{2018}c\u{2019}
+clean	{x}	nil	{x}
+clean	{x}	0	{x}
+clean	{x}	3c1374bc	{x}
+clean	{x}	3d48b439	{x}
+clean	{x}	3d4ccccd	{x}
+clean	{x}	3d4ccce8	{x}
+clean	{x}	3f000000	{x}
+clean	{x}	3f800000	{x}
+clean	{x}	7fc00000	{x}
+clean	{x}	bf800000	{x}
+clean	...	nil	
+clean	...	0	
+clean	...	3c1374bc	
+clean	...	3d48b439	
+clean	...	3d4ccccd	
+clean	...	3d4ccce8	
+clean	...	3f000000	
+clean	...	3f800000	
+clean	...	7fc00000	
+clean	...	bf800000	
+clean	(\u{2026})	nil	
+clean	(\u{2026})	0	
+clean	(\u{2026})	3c1374bc	
+clean	(\u{2026})	3d48b439	
+clean	(\u{2026})	3d4ccccd	
+clean	(\u{2026})	3d4ccce8	
+clean	(\u{2026})	3f000000	
+clean	(\u{2026})	3f800000	
+clean	(\u{2026})	7fc00000	
+clean	(\u{2026})	bf800000	
+clean	42	nil	42
+clean	42	0	42
+clean	42	3c1374bc	42
+clean	42	3d48b439	42
+clean	42	3d4ccccd	42
+clean	42	3d4ccce8	42
+clean	42	3f000000	42
+clean	42	3f800000	42
+clean	42	7fc00000	42
+clean	42	bf800000	42
+clean	- 42	nil	42
+clean	- 42	0	42
+clean	- 42	3c1374bc	42
+clean	- 42	3d48b439	42
+clean	- 42	3d4ccccd	42
+clean	- 42	3d4ccce8	42
+clean	- 42	3f000000	42
+clean	- 42	3f800000	42
+clean	- 42	7fc00000	42
+clean	- 42	bf800000	42
+clean	Thanks for watching!	nil	
+clean	Thanks for watching!	0	
+clean	Thanks for watching!	3c1374bc	
+clean	Thanks for watching!	3d48b439	
+clean	Thanks for watching!	3d4ccccd	
+clean	Thanks for watching!	3d4ccce8	
+clean	Thanks for watching!	3f000000	
+clean	Thanks for watching!	3f800000	
+clean	Thanks for watching!	7fc00000	
+clean	Thanks for watching!	bf800000	
+clean	thank you for watching.	nil	
+clean	thank you for watching.	0	
+clean	thank you for watching.	3c1374bc	
+clean	thank you for watching.	3d48b439	
+clean	thank you for watching.	3d4ccccd	
+clean	thank you for watching.	3d4ccce8	
+clean	thank you for watching.	3f000000	
+clean	thank you for watching.	3f800000	
+clean	thank you for watching.	7fc00000	
+clean	thank you for watching.	bf800000	
+clean	Thanks so much for watching!!	nil	
+clean	Thanks so much for watching!!	0	
+clean	Thanks so much for watching!!	3c1374bc	
+clean	Thanks so much for watching!!	3d48b439	
+clean	Thanks so much for watching!!	3d4ccccd	
+clean	Thanks so much for watching!!	3d4ccce8	
+clean	Thanks so much for watching!!	3f000000	
+clean	Thanks so much for watching!!	3f800000	
+clean	Thanks so much for watching!!	7fc00000	
+clean	Thanks so much for watching!!	bf800000	
+clean	 You. 	nil	
+clean	 You. 	0	
+clean	 You. 	3c1374bc	
+clean	 You. 	3d48b439	
+clean	 You. 	3d4ccccd	
+clean	 You. 	3d4ccce8	
+clean	 You. 	3f000000	
+clean	 You. 	3f800000	
+clean	 You. 	7fc00000	
+clean	 You. 	bf800000	
+clean	you	nil	
+clean	you	0	
+clean	you	3c1374bc	
+clean	you	3d48b439	
+clean	you	3d4ccccd	
+clean	you	3d4ccce8	
+clean	you	3f000000	
+clean	you	3f800000	
+clean	you	7fc00000	
+clean	you	bf800000	
+clean	YOU?!	nil	
+clean	YOU?!	0	
+clean	YOU?!	3c1374bc	
+clean	YOU?!	3d48b439	
+clean	YOU?!	3d4ccccd	
+clean	YOU?!	3d4ccce8	
+clean	YOU?!	3f000000	
+clean	YOU?!	3f800000	
+clean	YOU?!	7fc00000	
+clean	YOU?!	bf800000	
+clean	Hmm...	nil	
+clean	Hmm...	0	
+clean	Hmm...	3c1374bc	
+clean	Hmm...	3d48b439	
+clean	Hmm...	3d4ccccd	
+clean	Hmm...	3d4ccce8	
+clean	Hmm...	3f000000	
+clean	Hmm...	3f800000	
+clean	Hmm...	7fc00000	
+clean	Hmm...	bf800000	
+clean	uh	nil	
+clean	uh	0	
+clean	uh	3c1374bc	
+clean	uh	3d48b439	
+clean	uh	3d4ccccd	
+clean	uh	3d4ccce8	
+clean	uh	3f000000	
+clean	uh	3f800000	
+clean	uh	7fc00000	
+clean	uh	bf800000	
+clean	Um,	nil	
+clean	Um,	0	
+clean	Um,	3c1374bc	
+clean	Um,	3d48b439	
+clean	Um,	3d4ccccd	
+clean	Um,	3d4ccce8	
+clean	Um,	3f000000	
+clean	Um,	3f800000	
+clean	Um,	7fc00000	
+clean	Um,	bf800000	
+clean	Subtitles by the Amara.org community	nil	
+clean	Subtitles by the Amara.org community	0	
+clean	Subtitles by the Amara.org community	3c1374bc	
+clean	Subtitles by the Amara.org community	3d48b439	
+clean	Subtitles by the Amara.org community	3d4ccccd	
+clean	Subtitles by the Amara.org community	3d4ccce8	
+clean	Subtitles by the Amara.org community	3f000000	
+clean	Subtitles by the Amara.org community	3f800000	
+clean	Subtitles by the Amara.org community	7fc00000	
+clean	Subtitles by the Amara.org community	bf800000	
+clean	Thank you.	nil	
+clean	Thank you.	0	
+clean	Thank you.	3c1374bc	
+clean	Thank you.	3d48b439	
+clean	Thank you.	3d4ccccd	Thank you.
+clean	Thank you.	3d4ccce8	Thank you.
+clean	Thank you.	3f000000	Thank you.
+clean	Thank you.	3f800000	Thank you.
+clean	Thank you.	7fc00000	
+clean	Thank you.	bf800000	
+clean	thanks	nil	
+clean	thanks	0	
+clean	thanks	3c1374bc	
+clean	thanks	3d48b439	
+clean	thanks	3d4ccccd	thanks
+clean	thanks	3d4ccce8	thanks
+clean	thanks	3f000000	thanks
+clean	thanks	3f800000	thanks
+clean	thanks	7fc00000	
+clean	thanks	bf800000	
+clean	Bye!	nil	
+clean	Bye!	0	
+clean	Bye!	3c1374bc	
+clean	Bye!	3d48b439	
+clean	Bye!	3d4ccccd	Bye!
+clean	Bye!	3d4ccce8	Bye!
+clean	Bye!	3f000000	Bye!
+clean	Bye!	3f800000	Bye!
+clean	Bye!	7fc00000	
+clean	Bye!	bf800000	
+clean	bye bye	nil	
+clean	bye bye	0	
+clean	bye bye	3c1374bc	
+clean	bye bye	3d48b439	
+clean	bye bye	3d4ccccd	bye bye
+clean	bye bye	3d4ccce8	bye bye
+clean	bye bye	3f000000	bye bye
+clean	bye bye	3f800000	bye bye
+clean	bye bye	7fc00000	
+clean	bye bye	bf800000	
+clean	Bye-bye.	nil	
+clean	Bye-bye.	0	
+clean	Bye-bye.	3c1374bc	
+clean	Bye-bye.	3d48b439	
+clean	Bye-bye.	3d4ccccd	Bye-bye.
+clean	Bye-bye.	3d4ccce8	Bye-bye.
+clean	Bye-bye.	3f000000	Bye-bye.
+clean	Bye-bye.	3f800000	Bye-bye.
+clean	Bye-bye.	7fc00000	
+clean	Bye-bye.	bf800000	
+clean	Goodbye	nil	
+clean	Goodbye	0	
+clean	Goodbye	3c1374bc	
+clean	Goodbye	3d48b439	
+clean	Goodbye	3d4ccccd	Goodbye
+clean	Goodbye	3d4ccce8	Goodbye
+clean	Goodbye	3f000000	Goodbye
+clean	Goodbye	3f800000	Goodbye
+clean	Goodbye	7fc00000	
+clean	Goodbye	bf800000	
+clean	Yeah.	nil	
+clean	Yeah.	0	
+clean	Yeah.	3c1374bc	
+clean	Yeah.	3d48b439	
+clean	Yeah.	3d4ccccd	Yeah.
+clean	Yeah.	3d4ccce8	Yeah.
+clean	Yeah.	3f000000	Yeah.
+clean	Yeah.	3f800000	Yeah.
+clean	Yeah.	7fc00000	
+clean	Yeah.	bf800000	
+clean	Okay	nil	
+clean	Okay	0	
+clean	Okay	3c1374bc	
+clean	Okay	3d48b439	
+clean	Okay	3d4ccccd	Okay
+clean	Okay	3d4ccce8	Okay
+clean	Okay	3f000000	Okay
+clean	Okay	3f800000	Okay
+clean	Okay	7fc00000	
+clean	Okay	bf800000	
+clean	OK	nil	
+clean	OK	0	
+clean	OK	3c1374bc	
+clean	OK	3d48b439	
+clean	OK	3d4ccccd	OK
+clean	OK	3d4ccce8	OK
+clean	OK	3f000000	OK
+clean	OK	3f800000	OK
+clean	OK	7fc00000	
+clean	OK	bf800000	
+clean	ok...	nil	
+clean	ok...	0	
+clean	ok...	3c1374bc	
+clean	ok...	3d48b439	
+clean	ok...	3d4ccccd	ok...
+clean	ok...	3d4ccce8	ok...
+clean	ok...	3f000000	ok...
+clean	ok...	3f800000	ok...
+clean	ok...	7fc00000	
+clean	ok...	bf800000	
+clean	Thank you very much.	nil	Thank you very much.
+clean	Thank you very much.	0	Thank you very much.
+clean	Thank you very much.	3c1374bc	Thank you very much.
+clean	Thank you very much.	3d48b439	Thank you very much.
+clean	Thank you very much.	3d4ccccd	Thank you very much.
+clean	Thank you very much.	3d4ccce8	Thank you very much.
+clean	Thank you very much.	3f000000	Thank you very much.
+clean	Thank you very much.	3f800000	Thank you very much.
+clean	Thank you very much.	7fc00000	Thank you very much.
+clean	Thank you very much.	bf800000	Thank you very much.
+clean	you know	nil	you know
+clean	you know	0	you know
+clean	you know	3c1374bc	you know
+clean	you know	3d48b439	you know
+clean	you know	3d4ccccd	you know
+clean	you know	3d4ccce8	you know
+clean	you know	3f000000	you know
+clean	you know	3f800000	you know
+clean	you know	7fc00000	you know
+clean	you know	bf800000	you know
+clean	\u{2014} well	nil	well
+clean	\u{2014} well	0	well
+clean	\u{2014} well	3c1374bc	well
+clean	\u{2014} well	3d48b439	well
+clean	\u{2014} well	3d4ccccd	well
+clean	\u{2014} well	3d4ccce8	well
+clean	\u{2014} well	3f000000	well
+clean	\u{2014} well	3f800000	well
+clean	\u{2014} well	7fc00000	well
+clean	\u{2014} well	bf800000	well
+clean	\u{2013}dash	nil	dash
+clean	\u{2013}dash	0	dash
+clean	\u{2013}dash	3c1374bc	dash
+clean	\u{2013}dash	3d48b439	dash
+clean	\u{2013}dash	3d4ccccd	dash
+clean	\u{2013}dash	3d4ccce8	dash
+clean	\u{2013}dash	3f000000	dash
+clean	\u{2013}dash	3f800000	dash
+clean	\u{2013}dash	7fc00000	dash
+clean	\u{2013}dash	bf800000	dash
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	nil	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	0	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	3c1374bc	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	3d48b439	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	3d4ccccd	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	3d4ccce8	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	3f000000	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	3f800000	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	7fc00000	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3001}\u{65e5}\u{672c}\u{8a9e}	bf800000	\u{65e5}\u{672c}\u{8a9e}
+clean	\u{3002}	nil	
+clean	\u{3002}	0	
+clean	\u{3002}	3c1374bc	
+clean	\u{3002}	3d48b439	
+clean	\u{3002}	3d4ccccd	
+clean	\u{3002}	3d4ccce8	
+clean	\u{3002}	3f000000	
+clean	\u{3002}	3f800000	
+clean	\u{3002}	7fc00000	
+clean	\u{3002}	bf800000	
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	nil	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	0	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	3c1374bc	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	3d48b439	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	3d4ccccd	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	3d4ccce8	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	3f000000	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	3f800000	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	7fc00000	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.	bf800000	\u{393}\u{3b5}\u{3b9}\u{3b1} \u{3c3}\u{3bf}\u{3c5}.
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	nil	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	0	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	3c1374bc	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	3d48b439	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	3d4ccccd	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	3d4ccce8	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	3f000000	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	3f800000	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	7fc00000	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}	bf800000	\u{395}\u{3c5}\u{3c7}\u{3b1}\u{3c1}\u{3b9}\u{3c3}\u{3c4}\u{3ce}
+clean	!?! what	nil	what
+clean	!?! what	0	what
+clean	!?! what	3c1374bc	what
+clean	!?! what	3d48b439	what
+clean	!?! what	3d4ccccd	what
+clean	!?! what	3d4ccce8	what
+clean	!?! what	3f000000	what
+clean	!?! what	3f800000	what
+clean	!?! what	7fc00000	what
+clean	!?! what	bf800000	what
+clean	\u{1f600}	nil	
+clean	\u{1f600}	0	
+clean	\u{1f600}	3c1374bc	
+clean	\u{1f600}	3d48b439	
+clean	\u{1f600}	3d4ccccd	
+clean	\u{1f600}	3d4ccce8	
+clean	\u{1f600}	3f000000	
+clean	\u{1f600}	3f800000	
+clean	\u{1f600}	7fc00000	
+clean	\u{1f600}	bf800000	
+clean	\u{1f600} hi	nil	\u{1f600} hi
+clean	\u{1f600} hi	0	\u{1f600} hi
+clean	\u{1f600} hi	3c1374bc	\u{1f600} hi
+clean	\u{1f600} hi	3d48b439	\u{1f600} hi
+clean	\u{1f600} hi	3d4ccccd	\u{1f600} hi
+clean	\u{1f600} hi	3d4ccce8	\u{1f600} hi
+clean	\u{1f600} hi	3f000000	\u{1f600} hi
+clean	\u{1f600} hi	3f800000	\u{1f600} hi
+clean	\u{1f600} hi	7fc00000	\u{1f600} hi
+clean	\u{1f600} hi	bf800000	\u{1f600} hi
+clean	#tag	nil	tag
+clean	#tag	0	tag
+clean	#tag	3c1374bc	tag
+clean	#tag	3d48b439	tag
+clean	#tag	3d4ccccd	tag
+clean	#tag	3d4ccce8	tag
+clean	#tag	3f000000	tag
+clean	#tag	3f800000	tag
+clean	#tag	7fc00000	tag
+clean	#tag	bf800000	tag
+clean	@you	nil	
+clean	@you	0	
+clean	@you	3c1374bc	
+clean	@you	3d48b439	
+clean	@you	3d4ccccd	
+clean	@you	3d4ccce8	
+clean	@you	3f000000	
+clean	@you	3f800000	
+clean	@you	7fc00000	
+clean	@you	bf800000	
+clean	$5	nil	$5
+clean	$5	0	$5
+clean	$5	3c1374bc	$5
+clean	$5	3d48b439	$5
+clean	$5	3d4ccccd	$5
+clean	$5	3d4ccce8	$5
+clean	$5	3f000000	$5
+clean	$5	3f800000	$5
+clean	$5	7fc00000	$5
+clean	$5	bf800000	$5
+clean	+1	nil	+1
+clean	+1	0	+1
+clean	+1	3c1374bc	+1
+clean	+1	3d48b439	+1
+clean	+1	3d4ccccd	+1
+clean	+1	3d4ccce8	+1
+clean	+1	3f000000	+1
+clean	+1	3f800000	+1
+clean	+1	7fc00000	+1
+clean	+1	bf800000	+1
+clean	* item	nil	item
+clean	* item	0	item
+clean	* item	3c1374bc	item
+clean	* item	3d48b439	item
+clean	* item	3d4ccccd	item
+clean	* item	3d4ccce8	item
+clean	* item	3f000000	item
+clean	* item	3f800000	item
+clean	* item	7fc00000	item
+clean	* item	bf800000	item
+clean	\u{2022} bullet	nil	bullet
+clean	\u{2022} bullet	0	bullet
+clean	\u{2022} bullet	3c1374bc	bullet
+clean	\u{2022} bullet	3d48b439	bullet
+clean	\u{2022} bullet	3d4ccccd	bullet
+clean	\u{2022} bullet	3d4ccce8	bullet
+clean	\u{2022} bullet	3f000000	bullet
+clean	\u{2022} bullet	3f800000	bullet
+clean	\u{2022} bullet	7fc00000	bullet
+clean	\u{2022} bullet	bf800000	bullet
+clean	\u{a0}- nbsp	nil	nbsp
+clean	\u{a0}- nbsp	0	nbsp
+clean	\u{a0}- nbsp	3c1374bc	nbsp
+clean	\u{a0}- nbsp	3d48b439	nbsp
+clean	\u{a0}- nbsp	3d4ccccd	nbsp
+clean	\u{a0}- nbsp	3d4ccce8	nbsp
+clean	\u{a0}- nbsp	3f000000	nbsp
+clean	\u{a0}- nbsp	3f800000	nbsp
+clean	\u{a0}- nbsp	7fc00000	nbsp
+clean	\u{a0}- nbsp	bf800000	nbsp
+clean	\n\tline\n	nil	line
+clean	\n\tline\n	0	line
+clean	\n\tline\n	3c1374bc	line
+clean	\n\tline\n	3d48b439	line
+clean	\n\tline\n	3d4ccccd	line
+clean	\n\tline\n	3d4ccce8	line
+clean	\n\tline\n	3f000000	line
+clean	\n\tline\n	3f800000	line
+clean	\n\tline\n	7fc00000	line
+clean	\n\tline\n	bf800000	line
+clean	a	nil	a
+clean	a	0	a
+clean	a	3c1374bc	a
+clean	a	3d48b439	a
+clean	a	3d4ccccd	a
+clean	a	3d4ccce8	a
+clean	a	3f000000	a
+clean	a	3f800000	a
+clean	a	7fc00000	a
+clean	a	bf800000	a
+clean	.a.	nil	a.
+clean	.a.	0	a.
+clean	.a.	3c1374bc	a.
+clean	.a.	3d48b439	a.
+clean	.a.	3d4ccccd	a.
+clean	.a.	3d4ccce8	a.
+clean	.a.	3f000000	a.
+clean	.a.	3f800000	a.
+clean	.a.	7fc00000	a.
+clean	.a.	bf800000	a.
+clean	-\u{301}x	nil	x
+clean	-\u{301}x	0	x
+clean	-\u{301}x	3c1374bc	x
+clean	-\u{301}x	3d48b439	x
+clean	-\u{301}x	3d4ccccd	x
+clean	-\u{301}x	3d4ccce8	x
+clean	-\u{301}x	3f000000	x
+clean	-\u{301}x	3f800000	x
+clean	-\u{301}x	7fc00000	x
+clean	-\u{301}x	bf800000	x
+clean	 \u{301}x	nil	\u{301}x
+clean	 \u{301}x	0	\u{301}x
+clean	 \u{301}x	3c1374bc	\u{301}x
+clean	 \u{301}x	3d48b439	\u{301}x
+clean	 \u{301}x	3d4ccccd	\u{301}x
+clean	 \u{301}x	3d4ccce8	\u{301}x
+clean	 \u{301}x	3f000000	\u{301}x
+clean	 \u{301}x	3f800000	\u{301}x
+clean	 \u{301}x	7fc00000	\u{301}x
+clean	 \u{301}x	bf800000	\u{301}x
+clean	THANK YOU	nil	
+clean	THANK YOU	0	
+clean	THANK YOU	3c1374bc	
+clean	THANK YOU	3d48b439	
+clean	THANK YOU	3d4ccccd	THANK YOU
+clean	THANK YOU	3d4ccce8	THANK YOU
+clean	THANK YOU	3f000000	THANK YOU
+clean	THANK YOU	3f800000	THANK YOU
+clean	THANK YOU	7fc00000	
+clean	THANK YOU	bf800000	
+clean	Thank you\u{2026}	nil	
+clean	Thank you\u{2026}	0	
+clean	Thank you\u{2026}	3c1374bc	
+clean	Thank you\u{2026}	3d48b439	
+clean	Thank you\u{2026}	3d4ccccd	Thank you\u{2026}
+clean	Thank you\u{2026}	3d4ccce8	Thank you\u{2026}
+clean	Thank you\u{2026}	3f000000	Thank you\u{2026}
+clean	Thank you\u{2026}	3f800000	Thank you\u{2026}
+clean	Thank you\u{2026}	7fc00000	
+clean	Thank you\u{2026}	bf800000	
+clean	thank you \u{1f600}	nil	thank you \u{1f600}
+clean	thank you \u{1f600}	0	thank you \u{1f600}
+clean	thank you \u{1f600}	3c1374bc	thank you \u{1f600}
+clean	thank you \u{1f600}	3d48b439	thank you \u{1f600}
+clean	thank you \u{1f600}	3d4ccccd	thank you \u{1f600}
+clean	thank you \u{1f600}	3d4ccce8	thank you \u{1f600}
+clean	thank you \u{1f600}	3f000000	thank you \u{1f600}
+clean	thank you \u{1f600}	3f800000	thank you \u{1f600}
+clean	thank you \u{1f600}	7fc00000	thank you \u{1f600}
+clean	thank you \u{1f600}	bf800000	thank you \u{1f600}
+clean	\u{130}	nil	\u{130}
+clean	\u{130}	0	\u{130}
+clean	\u{130}	3c1374bc	\u{130}
+clean	\u{130}	3d48b439	\u{130}
+clean	\u{130}	3d4ccccd	\u{130}
+clean	\u{130}	3d4ccce8	\u{130}
+clean	\u{130}	3f000000	\u{130}
+clean	\u{130}	3f800000	\u{130}
+clean	\u{130}	7fc00000	\u{130}
+clean	\u{130}	bf800000	\u{130}
+clean	you\u{301}	nil	you\u{301}
+clean	you\u{301}	0	you\u{301}
+clean	you\u{301}	3c1374bc	you\u{301}
+clean	you\u{301}	3d48b439	you\u{301}
+clean	you\u{301}	3d4ccccd	you\u{301}
+clean	you\u{301}	3d4ccce8	you\u{301}
+clean	you\u{301}	3f000000	you\u{301}
+clean	you\u{301}	3f800000	you\u{301}
+clean	you\u{301}	7fc00000	you\u{301}
+clean	you\u{301}	bf800000	you\u{301}
+clean	You	nil	
+clean	You	0	
+clean	You	3c1374bc	
+clean	You	3d48b439	
+clean	You	3d4ccccd	
+clean	You	3d4ccce8	
+clean	You	3f000000	
+clean	You	3f800000	
+clean	You	7fc00000	
+clean	You	bf800000	
+clean	_x_	nil	x_
+clean	_x_	0	x_
+clean	_x_	3c1374bc	x_
+clean	_x_	3d48b439	x_
+clean	_x_	3d4ccccd	x_
+clean	_x_	3d4ccce8	x_
+clean	_x_	3f000000	x_
+clean	_x_	3f800000	x_
+clean	_x_	7fc00000	x_
+clean	_x_	bf800000	x_
+clean	`code`	nil	`code`
+clean	`code`	0	`code`
+clean	`code`	3c1374bc	`code`
+clean	`code`	3d48b439	`code`
+clean	`code`	3d4ccccd	`code`
+clean	`code`	3d4ccce8	`code`
+clean	`code`	3f000000	`code`
+clean	`code`	3f800000	`code`
+clean	`code`	7fc00000	`code`
+clean	`code`	bf800000	`code`
+clean	^caret	nil	^caret
+clean	^caret	0	^caret
+clean	^caret	3c1374bc	^caret
+clean	^caret	3d48b439	^caret
+clean	^caret	3d4ccccd	^caret
+clean	^caret	3d4ccce8	^caret
+clean	^caret	3f000000	^caret
+clean	^caret	3f800000	^caret
+clean	^caret	7fc00000	^caret
+clean	^caret	bf800000	^caret
+clean	~tilde	nil	~tilde
+clean	~tilde	0	~tilde
+clean	~tilde	3c1374bc	~tilde
+clean	~tilde	3d48b439	~tilde
+clean	~tilde	3d4ccccd	~tilde
+clean	~tilde	3d4ccce8	~tilde
+clean	~tilde	3f000000	~tilde
+clean	~tilde	3f800000	~tilde
+clean	~tilde	7fc00000	~tilde
+clean	~tilde	bf800000	~tilde
+clean	<tag>	nil	<tag>
+clean	<tag>	0	<tag>
+clean	<tag>	3c1374bc	<tag>
+clean	<tag>	3d48b439	<tag>
+clean	<tag>	3d4ccccd	<tag>
+clean	<tag>	3d4ccce8	<tag>
+clean	<tag>	3f000000	<tag>
+clean	<tag>	3f800000	<tag>
+clean	<tag>	7fc00000	<tag>
+clean	<tag>	bf800000	<tag>
+clean	|pipe|	nil	|pipe|
+clean	|pipe|	0	|pipe|
+clean	|pipe|	3c1374bc	|pipe|
+clean	|pipe|	3d48b439	|pipe|
+clean	|pipe|	3d4ccccd	|pipe|
+clean	|pipe|	3d4ccce8	|pipe|
+clean	|pipe|	3f000000	|pipe|
+clean	|pipe|	3f800000	|pipe|
+clean	|pipe|	7fc00000	|pipe|
+clean	|pipe|	bf800000	|pipe|
+clean	=eq	nil	=eq
+clean	=eq	0	=eq
+clean	=eq	3c1374bc	=eq
+clean	=eq	3d48b439	=eq
+clean	=eq	3d4ccccd	=eq
+clean	=eq	3d4ccce8	=eq
+clean	=eq	3f000000	=eq
+clean	=eq	3f800000	=eq
+clean	=eq	7fc00000	=eq
+clean	=eq	bf800000	=eq
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	nil	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	0	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	3c1374bc	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	3d48b439	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	3d4ccccd	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	3d4ccce8	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	3f000000	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	3f800000	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	7fc00000	\u{5168}\u{89d2}\u{ff09}
+clean	\u{ff08}\u{5168}\u{89d2}\u{ff09}	bf800000	\u{5168}\u{89d2}\u{ff09}
+clean	\u{660}\u{661}	nil	\u{660}\u{661}
+clean	\u{660}\u{661}	0	\u{660}\u{661}
+clean	\u{660}\u{661}	3c1374bc	\u{660}\u{661}
+clean	\u{660}\u{661}	3d48b439	\u{660}\u{661}
+clean	\u{660}\u{661}	3d4ccccd	\u{660}\u{661}
+clean	\u{660}\u{661}	3d4ccce8	\u{660}\u{661}
+clean	\u{660}\u{661}	3f000000	\u{660}\u{661}
+clean	\u{660}\u{661}	3f800000	\u{660}\u{661}
+clean	\u{660}\u{661}	7fc00000	\u{660}\u{661}
+clean	\u{660}\u{661}	bf800000	\u{660}\u{661}
+clean	\u{2460}	nil	
+clean	\u{2460}	0	
+clean	\u{2460}	3c1374bc	
+clean	\u{2460}	3d48b439	
+clean	\u{2460}	3d4ccccd	
+clean	\u{2460}	3d4ccce8	
+clean	\u{2460}	3f000000	
+clean	\u{2460}	3f800000	
+clean	\u{2460}	7fc00000	
+clean	\u{2460}	bf800000	
+clean	\u{bd}	nil	
+clean	\u{bd}	0	
+clean	\u{bd}	3c1374bc	
+clean	\u{bd}	3d48b439	
+clean	\u{bd}	3d4ccccd	
+clean	\u{bd}	3d4ccce8	
+clean	\u{bd}	3f000000	
+clean	\u{bd}	3f800000	
+clean	\u{bd}	7fc00000	
+clean	\u{bd}	bf800000	
+clean	ok ok	nil	ok ok
+clean	ok ok	0	ok ok
+clean	ok ok	3c1374bc	ok ok
+clean	ok ok	3d48b439	ok ok
+clean	ok ok	3d4ccccd	ok ok
+clean	ok ok	3d4ccce8	ok ok
+clean	ok ok	3f000000	ok ok
+clean	ok ok	3f800000	ok ok
+clean	ok ok	7fc00000	ok ok
+clean	ok ok	bf800000	ok ok
+clean	okay.	nil	
+clean	okay.	0	
+clean	okay.	3c1374bc	
+clean	okay.	3d48b439	
+clean	okay.	3d4ccccd	okay.
+clean	okay.	3d4ccce8	okay.
+clean	okay.	3f000000	okay.
+clean	okay.	3f800000	okay.
+clean	okay.	7fc00000	
+clean	okay.	bf800000	
+clean	Okay!?	nil	
+clean	Okay!?	0	
+clean	Okay!?	3c1374bc	
+clean	Okay!?	3d48b439	
+clean	Okay!?	3d4ccccd	Okay!?
+clean	Okay!?	3d4ccce8	Okay!?
+clean	Okay!?	3f000000	Okay!?
+clean	Okay!?	3f800000	Okay!?
+clean	Okay!?	7fc00000	
+clean	Okay!?	bf800000	
+clean	o\u{308}k	nil	o\u{308}k
+clean	o\u{308}k	0	o\u{308}k
+clean	o\u{308}k	3c1374bc	o\u{308}k
+clean	o\u{308}k	3d48b439	o\u{308}k
+clean	o\u{308}k	3d4ccccd	o\u{308}k
+clean	o\u{308}k	3d4ccce8	o\u{308}k
+clean	o\u{308}k	3f000000	o\u{308}k
+clean	o\u{308}k	3f800000	o\u{308}k
+clean	o\u{308}k	7fc00000	o\u{308}k
+clean	o\u{308}k	bf800000	o\u{308}k
+clean	\u{2019}tis	nil	tis
+clean	\u{2019}tis	0	tis
+clean	\u{2019}tis	3c1374bc	tis
+clean	\u{2019}tis	3d48b439	tis
+clean	\u{2019}tis	3d4ccccd	tis
+clean	\u{2019}tis	3d4ccce8	tis
+clean	\u{2019}tis	3f000000	tis
+clean	\u{2019}tis	3f800000	tis
+clean	\u{2019}tis	7fc00000	tis
+clean	\u{2019}tis	bf800000	tis
+clean	. . . you . . .	nil	
+clean	. . . you . . .	0	
+clean	. . . you . . .	3c1374bc	
+clean	. . . you . . .	3d48b439	
+clean	. . . you . . .	3d4ccccd	
+clean	. . . you . . .	3d4ccce8	
+clean	. . . you . . .	3f000000	
+clean	. . . you . . .	3f800000	
+clean	. . . you . . .	7fc00000	
+clean	. . . you . . .	bf800000	
+peak		0
+pcm			
+wav	16000		524946462400000057415645666d74201000000001000100803e0000007d0000020010006461746100000000
+wav	48000		524946462400000057415645666d7420100000000100010080bb000000770100020010006461746100000000
+peak	0	0
+pcm	0	0000	0
+wav	16000	0	524946462600000057415645666d74201000000001000100803e0000007d00000200100064617461020000000000
+wav	48000	0	524946462600000057415645666d7420100000000100010080bb0000007701000200100064617461020000000000
+peak	3dcccccd bf333333 3e99999a	3f333333
+pcm	3dcccccd bf333333 3e99999a	cd0c67a66626	3277 -22937 9830
+wav	16000	3dcccccd bf333333 3e99999a	524946462a00000057415645666d74201000000001000100803e0000007d0000020010006461746106000000cd0c67a66626
+wav	48000	3dcccccd bf333333 3e99999a	524946462a00000057415645666d7420100000000100010080bb000000770100020010006461746106000000cd0c67a66626
+peak	7fc00000 3e4ccccd	3e4ccccd
+pcm	7fc00000 3e4ccccd	00009919	0 6553
+wav	16000	7fc00000 3e4ccccd	524946462800000057415645666d74201000000001000100803e0000007d000002001000646174610400000000009919
+wav	48000	7fc00000 3e4ccccd	524946462800000057415645666d7420100000000100010080bb00000077010002001000646174610400000000009919
+peak	ff800000	7f800000
+pcm	ff800000	0180	-32767
+wav	16000	ff800000	524946462600000057415645666d74201000000001000100803e0000007d00000200100064617461020000000180
+wav	48000	ff800000	524946462600000057415645666d7420100000000100010080bb0000007701000200100064617461020000000180
+peak	3f800000 bf800000 40000000 c0000000 3f000000 bf000000 38000100 3e800000 be800000 3f7fff58 bf7fff58 38400180 38a00140 38e001c0 b8400180 b8a00140 37800058 378001a8 7f800000 ff800000 7fc00000 da24260 8da24260 3dcccccd 3e4ccccd 3e99999a 3f333333 3f666666 bdcccccd bf666666 1 3f7ffdf8 37800074 384000ae 383fae00	7f800000
+pcm	3f800000 bf800000 40000000 c0000000 3f000000 bf000000 38000100 3e800000 be800000 3f7fff58 bf7fff58 38400180 38a00140 38e001c0 b8400180 b8a00140 37800058 378001a8 7f800000 ff800000 7fc00000 da24260 8da24260 3dcccccd 3e4ccccd 3e99999a 3f333333 3f666666 bdcccccd bf666666 1 3f7ffdf8 37800074 384000ae 383fae00	ff7f0180ff7f0180004000c00100002000e0ff7f0180020002000400fefffeff00000100ff7f0180000000000000cd0c991966269959327333f3ce8c0000fe7f000001000100	32767 -32767 32767 -32767 16384 -16384 1 8192 -8192 32767 -32767 2 2 4 -2 -2 0 1 32767 -32767 0 0 0 3277 6553 9830 22937 29490 -3277 -29490 0 32766 0 1 1
+wav	16000	3f800000 bf800000 40000000 c0000000 3f000000 bf000000 38000100 3e800000 be800000 3f7fff58 bf7fff58 38400180 38a00140 38e001c0 b8400180 b8a00140 37800058 378001a8 7f800000 ff800000 7fc00000 da24260 8da24260 3dcccccd 3e4ccccd 3e99999a 3f333333 3f666666 bdcccccd bf666666 1 3f7ffdf8 37800074 384000ae 383fae00	524946466a00000057415645666d74201000000001000100803e0000007d0000020010006461746146000000ff7f0180ff7f0180004000c00100002000e0ff7f0180020002000400fefffeff00000100ff7f0180000000000000cd0c991966269959327333f3ce8c0000fe7f000001000100
+wav	48000	3f800000 bf800000 40000000 c0000000 3f000000 bf000000 38000100 3e800000 be800000 3f7fff58 bf7fff58 38400180 38a00140 38e001c0 b8400180 b8a00140 37800058 378001a8 7f800000 ff800000 7fc00000 da24260 8da24260 3dcccccd 3e4ccccd 3e99999a 3f333333 3f666666 bdcccccd bf666666 1 3f7ffdf8 37800074 384000ae 383fae00	524946466a00000057415645666d7420100000000100010080bb000000770100020010006461746146000000ff7f0180ff7f0180004000c00100002000e0ff7f0180020002000400fefffeff00000100ff7f0180000000000000cd0c991966269959327333f3ce8c0000fe7f000001000100
+peak	0 3ecba96d 3f3de126 3f7c3a8f 3f8c3854 3f8758f9 3f605016 3f139224 3e4b6c71 be52f7f8 bf1533ae bf6177c1 bf879bdd bf8c2139 bf7b5e9b bf3c7539 bec8142a 3bf5a187 3ecf3c3b 3f3f4ad0 3f7d1383 3f8c4dc4 3f871479 3f5f25bf 3f11eedc 3e43de7f be5a80fe bf16d36b bf629cc1 bf87dd25 bf8c0873 bf7a7fac bf3b0713 bec47c8b 3c75a011 3ed2cc97 3f40b22b 3f7de977 3f8c6189 3f86ce5e 3f5df8c5 3f1049d8 3e3c4e38 be62076a bf187170 bf63bf00 bf881cce bf8bee04 bf799dc3 bf3996a6 bec0e296 3cb8386d 3ed65a72 3f42174e 3f7ebc5b 3f8c73a3 3f8686a6 3f5cc927 3f0ea30d 3e34bbb5 be698b6b bf1a0d86 bf64de9f bf885ad7 bf8bd1ea bf78b8d9 bf38241e bebd4634 3cf59a3a 3ed9e5e1 3f437a09 3f7f8c45 3f8c8411 3f863d5b 3f5b96de 3f0cfaaf 3e2d26c6 be710c1b bf1ba7e5 bf65fb70 bf889745 bf8bb425 bf77d10d bf36af4c beb9a7d4 3d197ec1 3edd6e77 3f44da71 3f802c93 3f8c92d4 3f85f277 3f5a61f8 3f0b5086 3e259053 be7889ee bf1d406b bf671599 bf88d210 bf8b94b8 bf76e63c bf353868 beb60740 3d382e92 3ee0f4ad 3f46389c 3f80917e 3f8c9fec 3f85a5f5 3f592aa5 3f09a4b4 3e1df75c be8002ab bf1ed712 bf682d04 bf890b3e bf8b73a6 bf75f87c bf33bf42 beb2643f 3d56d7cd 3ee47835 3f47946a 3f80f4d3 3f8cab57 3f8557dd 3f57f092 3f07f77d 3e165c86 be83bed9 bf206b9b bf6941ab bf8942cb bf8b50e8 bf7507f1 bf3243f9 beaebf1e 3d7582de 3ee7f906 3f48edd9 3f8156ad 3f8cb515 3f85082f 3f56b3ed 3f06486b 3e0ec0fd be877976 bf21fe77 bf6a5365 bf8978b5 bf8b2c81 bf74145b bf30c6c7 beab17eb 3d8a1583 3eeb7695 3f4a44e5 3f81b6fe 3f8cbd28 3f84b6f8 3f5574ba 3f0497bf 3e0722a9 be8b3277 bf238f65 bf6b627d bf89acf7 bf8b0672 bf731ddc bf2f4746 bea76eae 3d9967f1 3eeef1d7 3f4b9958 3f8215c5 3f8cc38e 3f846421 3f5432ff 3f02e5bf 3dff0576 be8ee9d1 bf251e28 bf6c6ec9 bf89dfa3 bf8adec3 bf72247b bf2dc577 bea3c3fb 3da8b88e 3ef269c3 3f4ceb90 3f8272ff 3f8cc848 3f840fb7 3f52eebc 3f0131f2 3defc290 be929f77 bf26ab2e bf6d7844 bf8a1097 bf8ab567 bf712837 bf2c423e bea016cd 3db80728 3ef5df4d 3f4e3b59 3f82ceac 3f8ccb55 3f83b9bb 3f51a7f7 3efef937 3de07cd1 be96524e bf283637 bf6e7eee bf8a3ff5 bf8a8a64 bf702917 bf2abc89 be9c67b9 3dc75392 3ef951e9 3f4f88af 3f8328cb 3f8cccb6 3f83622e 3f505f14 3efb8b81 3dd13467 be9a046d bf29bf43 bf6f82c1 bf8a6dae bf8a5dbc bf6f271b bf2934cc be98b6c8 3dd6993d 3efcc18f 3f50d38b 3f838141 3f8ccc6b 3f830911 3f4f1358 3ef81ace 3dc1e97f be9db4b6 bf2b4648 bf7083ba bf8a99c1 bf8a2f6e bf6e2292 bf27ab0d be950407 3de5e0bc 3f001719	3f8cccb6
+pcm	0 3ecba96d 3f3de126 3f7c3a8f 3f8c3854 3f8758f9 3f605016 3f139224 3e4b6c71 be52f7f8 bf1533ae bf6177c1 bf879bdd bf8c2139 bf7b5e9b bf3c7539 bec8142a 3bf5a187 3ecf3c3b 3f3f4ad0 3f7d1383 3f8c4dc4 3f871479 3f5f25bf 3f11eedc 3e43de7f be5a80fe bf16d36b bf629cc1 bf87dd25 bf8c0873 bf7a7fac bf3b0713 bec47c8b 3c75a011 3ed2cc97 3f40b22b 3f7de977 3f8c6189 3f86ce5e 3f5df8c5 3f1049d8 3e3c4e38 be62076a bf187170 bf63bf00 bf881cce bf8bee04 bf799dc3 bf3996a6 bec0e296 3cb8386d 3ed65a72 3f42174e 3f7ebc5b 3f8c73a3 3f8686a6 3f5cc927 3f0ea30d 3e34bbb5 be698b6b bf1a0d86 bf64de9f bf885ad7 bf8bd1ea bf78b8d9 bf38241e bebd4634 3cf59a3a 3ed9e5e1 3f437a09 3f7f8c45 3f8c8411 3f863d5b 3f5b96de 3f0cfaaf 3e2d26c6 be710c1b bf1ba7e5 bf65fb70 bf889745 bf8bb425 bf77d10d bf36af4c beb9a7d4 3d197ec1 3edd6e77 3f44da71 3f802c93 3f8c92d4 3f85f277 3f5a61f8 3f0b5086 3e259053 be7889ee bf1d406b bf671599 bf88d210 bf8b94b8 bf76e63c bf353868 beb60740 3d382e92 3ee0f4ad 3f46389c 3f80917e 3f8c9fec 3f85a5f5 3f592aa5 3f09a4b4 3e1df75c be8002ab bf1ed712 bf682d04 bf890b3e bf8b73a6 bf75f87c bf33bf42 beb2643f 3d56d7cd 3ee47835 3f47946a 3f80f4d3 3f8cab57 3f8557dd 3f57f092 3f07f77d 3e165c86 be83bed9 bf206b9b bf6941ab bf8942cb bf8b50e8 bf7507f1 bf3243f9 beaebf1e 3d7582de 3ee7f906 3f48edd9 3f8156ad 3f8cb515 3f85082f 3f56b3ed 3f06486b 3e0ec0fd be877976 bf21fe77 bf6a5365 bf8978b5 bf8b2c81 bf74145b bf30c6c7 beab17eb 3d8a1583 3eeb7695 3f4a44e5 3f81b6fe 3f8cbd28 3f84b6f8 3f5574ba 3f0497bf 3e0722a9 be8b3277 bf238f65 bf6b627d bf89acf7 bf8b0672 bf731ddc bf2f4746 bea76eae 3d9967f1 3eeef1d7 3f4b9958 3f8215c5 3f8cc38e 3f846421 3f5432ff 3f02e5bf 3dff0576 be8ee9d1 bf251e28 bf6c6ec9 bf89dfa3 bf8adec3 bf72247b bf2dc577 bea3c3fb 3da8b88e 3ef269c3 3f4ceb90 3f8272ff 3f8cc848 3f840fb7 3f52eebc 3f0131f2 3defc290 be929f77 bf26ab2e bf6d7844 bf8a1097 bf8ab567 bf712837 bf2c423e bea016cd 3db80728 3ef5df4d 3f4e3b59 3f82ceac 3f8ccb55 3f83b9bb 3f51a7f7 3efef937 3de07cd1 be96524e bf283637 bf6e7eee bf8a3ff5 bf8a8a64 bf702917 bf2abc89 be9c67b9 3dc75392 3ef951e9 3f4f88af 3f8328cb 3f8cccb6 3f83622e 3f505f14 3efb8b81 3dd13467 be9a046d bf29bf43 bf6f82c1 bf8a6dae bf8a5dbc bf6f271b bf2934cc be98b6c8 3dd6993d 3efcc18f 3f50d38b 3f838141 3f8ccc6b 3f830911 3f4f1358 3ef81ace 3dc1e97f be9db4b6 bf2b4648 bf7083ba bf8a99c1 bf8a2f6e bf6e2292 bf27ab0d be950407 3de5e0bc 3f001719	0000ea32f05e1c7eff7fff7f2770c8496d19a1e567b5458f018001805282c6a1fbcdf600cf33a55f897eff7fff7f926ff7487c18b0e497b4b38e01800180c1827da2e1ceeb01b3345860f47eff7fff7ffc6e24488a17bfe3c8b3218e01800180328335a3c8cfe10296350b615d7fff7fff7f646e51479716cfe2fab2928d01800180a583efa3afd0d6037936bc61c57fff7fff7fcb6d7d46a515dfe12db2038d018001801884a9a496d1cc045b376c62ff7fff7fff7f306da845b214efe060b1768c018001808e8465a57fd2c1053d381c63ff7fff7fff7f946cd244bf1300e095b0ea8b01800180058521a667d3b7061e39c963ff7fff7fff7ff76bfb43cb1211dfcbaf608b018001807d85dfa651d4ac07fe397664ff7fff7fff7f596b2443d81122de01afd78a01800180f7859da73ad5a108dd3a2265ff7fff7fff7fba6a4b42e41034dd39ae508a0180018072865da825d69609bc3bcc65ff7fff7fff7f196a7241f00f46dc72adca8901800180ef861ea90fd78b0a9a3c7566ff7fff7fff7f77699840fc0e58dbabac4589018001806d87e0a9fbd7800b773d1d67ff7fff7fff7fd368be3f080e6cdae6abc18801800180ec87a2aae6d8750c543ec467ff7fff7fff7f2f68e23e130d7fd921ab4088018001806d8866abd3d9690d303f6968ff7fff7fff7f8967063e1e0c93d85eaabf8701800180f0882bacbfda5e0e0b40	0 13034 24304 32284 32767 32767 28711 18888 6509 -6751 -19097 -28859 -32767 -32767 -32174 -24122 -12805 246 13263 24485 32393 32767 32767 28562 18679 6268 -6992 -19305 -29005 -32767 -32767 -32063 -23939 -12575 491 13491 24664 32500 32767 32767 28412 18468 6026 -7233 -19512 -29151 -32767 -32767 -31950 -23755 -12344 737 13718 24843 32605 32767 32767 28260 18257 5783 -7473 -19718 -29294 -32767 -32767 -31835 -23569 -12113 982 13945 25020 32709 32767 32767 28107 18045 5541 -7713 -19923 -29437 -32767 -32767 -31720 -23383 -11882 1228 14171 25196 32767 32767 32767 27952 17832 5298 -7953 -20128 -29578 -32767 -32767 -31602 -23195 -11649 1473 14397 25372 32767 32767 32767 27796 17618 5055 -8192 -20331 -29718 -32767 -32767 -31483 -23007 -11417 1719 14622 25545 32767 32767 32767 27639 17403 4811 -8431 -20533 -29856 -32767 -32767 -31363 -22817 -11183 1964 14846 25718 32767 32767 32767 27481 17188 4568 -8670 -20735 -29993 -32767 -32767 -31241 -22627 -10950 2209 15069 25890 32767 32767 32767 27322 16971 4324 -8908 -20935 -30128 -32767 -32767 -31118 -22435 -10715 2454 15292 26060 32767 32767 32767 27161 16754 4080 -9146 -21134 -30262 -32767 -32767 -30993 -22242 -10481 2699 15514 26229 32767 32767 32767 26999 16536 3836 -9384 -21333 -30395 -32767 -32767 -30867 -22048 -10245 2944 15735 26397 32767 32767 32767 26835 16318 3592 -9620 -21530 -30527 -32767 -32767 -30740 -21854 -10010 3189 15956 26564 32767 32767 32767 26671 16098 3347 -9857 -21727 -30656 -32767 -32767 -30611 -21658 -9773 3433 16176 26729 32767 32767 32767 26505 15878 3102 -10093 -21922 -30785 -32767 -32767 -30480 -21461 -9537 3678 16395
+wav	16000	0 3ecba96d 3f3de126 3f7c3a8f 3f8c3854 3f8758f9 3f605016 3f139224 3e4b6c71 be52f7f8 bf1533ae bf6177c1 bf879bdd bf8c2139 bf7b5e9b bf3c7539 bec8142a 3bf5a187 3ecf3c3b 3f3f4ad0 3f7d1383 3f8c4dc4 3f871479 3f5f25bf 3f11eedc 3e43de7f be5a80fe bf16d36b bf629cc1 bf87dd25 bf8c0873 bf7a7fac bf3b0713 bec47c8b 3c75a011 3ed2cc97 3f40b22b 3f7de977 3f8c6189 3f86ce5e 3f5df8c5 3f1049d8 3e3c4e38 be62076a bf187170 bf63bf00 bf881cce bf8bee04 bf799dc3 bf3996a6 bec0e296 3cb8386d 3ed65a72 3f42174e 3f7ebc5b 3f8c73a3 3f8686a6 3f5cc927 3f0ea30d 3e34bbb5 be698b6b bf1a0d86 bf64de9f bf885ad7 bf8bd1ea bf78b8d9 bf38241e bebd4634 3cf59a3a 3ed9e5e1 3f437a09 3f7f8c45 3f8c8411 3f863d5b 3f5b96de 3f0cfaaf 3e2d26c6 be710c1b bf1ba7e5 bf65fb70 bf889745 bf8bb425 bf77d10d bf36af4c beb9a7d4 3d197ec1 3edd6e77 3f44da71 3f802c93 3f8c92d4 3f85f277 3f5a61f8 3f0b5086 3e259053 be7889ee bf1d406b bf671599 bf88d210 bf8b94b8 bf76e63c bf353868 beb60740 3d382e92 3ee0f4ad 3f46389c 3f80917e 3f8c9fec 3f85a5f5 3f592aa5 3f09a4b4 3e1df75c be8002ab bf1ed712 bf682d04 bf890b3e bf8b73a6 bf75f87c bf33bf42 beb2643f 3d56d7cd 3ee47835 3f47946a 3f80f4d3 3f8cab57 3f8557dd 3f57f092 3f07f77d 3e165c86 be83bed9 bf206b9b bf6941ab bf8942cb bf8b50e8 bf7507f1 bf3243f9 beaebf1e 3d7582de 3ee7f906 3f48edd9 3f8156ad 3f8cb515 3f85082f 3f56b3ed 3f06486b 3e0ec0fd be877976 bf21fe77 bf6a5365 bf8978b5 bf8b2c81 bf74145b bf30c6c7 beab17eb 3d8a1583 3eeb7695 3f4a44e5 3f81b6fe 3f8cbd28 3f84b6f8 3f5574ba 3f0497bf 3e0722a9 be8b3277 bf238f65 bf6b627d bf89acf7 bf8b0672 bf731ddc bf2f4746 bea76eae 3d9967f1 3eeef1d7 3f4b9958 3f8215c5 3f8cc38e 3f846421 3f5432ff 3f02e5bf 3dff0576 be8ee9d1 bf251e28 bf6c6ec9 bf89dfa3 bf8adec3 bf72247b bf2dc577 bea3c3fb 3da8b88e 3ef269c3 3f4ceb90 3f8272ff 3f8cc848 3f840fb7 3f52eebc 3f0131f2 3defc290 be929f77 bf26ab2e bf6d7844 bf8a1097 bf8ab567 bf712837 bf2c423e bea016cd 3db80728 3ef5df4d 3f4e3b59 3f82ceac 3f8ccb55 3f83b9bb 3f51a7f7 3efef937 3de07cd1 be96524e bf283637 bf6e7eee bf8a3ff5 bf8a8a64 bf702917 bf2abc89 be9c67b9 3dc75392 3ef951e9 3f4f88af 3f8328cb 3f8cccb6 3f83622e 3f505f14 3efb8b81 3dd13467 be9a046d bf29bf43 bf6f82c1 bf8a6dae bf8a5dbc bf6f271b bf2934cc be98b6c8 3dd6993d 3efcc18f 3f50d38b 3f838141 3f8ccc6b 3f830911 3f4f1358 3ef81ace 3dc1e97f be9db4b6 bf2b4648 bf7083ba bf8a99c1 bf8a2f6e bf6e2292 bf27ab0d be950407 3de5e0bc 3f001719	524946462602000057415645666d74201000000001000100803e0000007d00000200100064617461020200000000ea32f05e1c7eff7fff7f2770c8496d19a1e567b5458f018001805282c6a1fbcdf600cf33a55f897eff7fff7f926ff7487c18b0e497b4b38e01800180c1827da2e1ceeb01b3345860f47eff7fff7ffc6e24488a17bfe3c8b3218e01800180328335a3c8cfe10296350b615d7fff7fff7f646e51479716cfe2fab2928d01800180a583efa3afd0d6037936bc61c57fff7fff7fcb6d7d46a515dfe12db2038d018001801884a9a496d1cc045b376c62ff7fff7fff7f306da845b214efe060b1768c018001808e8465a57fd2c1053d381c63ff7fff7fff7f946cd244bf1300e095b0ea8b01800180058521a667d3b7061e39c963ff7fff7fff7ff76bfb43cb1211dfcbaf608b018001807d85dfa651d4ac07fe397664ff7fff7fff7f596b2443d81122de01afd78a01800180f7859da73ad5a108dd3a2265ff7fff7fff7fba6a4b42e41034dd39ae508a0180018072865da825d69609bc3bcc65ff7fff7fff7f196a7241f00f46dc72adca8901800180ef861ea90fd78b0a9a3c7566ff7fff7fff7f77699840fc0e58dbabac4589018001806d87e0a9fbd7800b773d1d67ff7fff7fff7fd368be3f080e6cdae6abc18801800180ec87a2aae6d8750c543ec467ff7fff7fff7f2f68e23e130d7fd921ab4088018001806d8866abd3d9690d303f6968ff7fff7fff7f8967063e1e0c93d85eaabf8701800180f0882bacbfda5e0e0b40
+wav	48000	0 3ecba96d 3f3de126 3f7c3a8f 3f8c3854 3f8758f9 3f605016 3f139224 3e4b6c71 be52f7f8 bf1533ae bf6177c1 bf879bdd bf8c2139 bf7b5e9b bf3c7539 bec8142a 3bf5a187 3ecf3c3b 3f3f4ad0 3f7d1383 3f8c4dc4 3f871479 3f5f25bf 3f11eedc 3e43de7f be5a80fe bf16d36b bf629cc1 bf87dd25 bf8c0873 bf7a7fac bf3b0713 bec47c8b 3c75a011 3ed2cc97 3f40b22b 3f7de977 3f8c6189 3f86ce5e 3f5df8c5 3f1049d8 3e3c4e38 be62076a bf187170 bf63bf00 bf881cce bf8bee04 bf799dc3 bf3996a6 bec0e296 3cb8386d 3ed65a72 3f42174e 3f7ebc5b 3f8c73a3 3f8686a6 3f5cc927 3f0ea30d 3e34bbb5 be698b6b bf1a0d86 bf64de9f bf885ad7 bf8bd1ea bf78b8d9 bf38241e bebd4634 3cf59a3a 3ed9e5e1 3f437a09 3f7f8c45 3f8c8411 3f863d5b 3f5b96de 3f0cfaaf 3e2d26c6 be710c1b bf1ba7e5 bf65fb70 bf889745 bf8bb425 bf77d10d bf36af4c beb9a7d4 3d197ec1 3edd6e77 3f44da71 3f802c93 3f8c92d4 3f85f277 3f5a61f8 3f0b5086 3e259053 be7889ee bf1d406b bf671599 bf88d210 bf8b94b8 bf76e63c bf353868 beb60740 3d382e92 3ee0f4ad 3f46389c 3f80917e 3f8c9fec 3f85a5f5 3f592aa5 3f09a4b4 3e1df75c be8002ab bf1ed712 bf682d04 bf890b3e bf8b73a6 bf75f87c bf33bf42 beb2643f 3d56d7cd 3ee47835 3f47946a 3f80f4d3 3f8cab57 3f8557dd 3f57f092 3f07f77d 3e165c86 be83bed9 bf206b9b bf6941ab bf8942cb bf8b50e8 bf7507f1 bf3243f9 beaebf1e 3d7582de 3ee7f906 3f48edd9 3f8156ad 3f8cb515 3f85082f 3f56b3ed 3f06486b 3e0ec0fd be877976 bf21fe77 bf6a5365 bf8978b5 bf8b2c81 bf74145b bf30c6c7 beab17eb 3d8a1583 3eeb7695 3f4a44e5 3f81b6fe 3f8cbd28 3f84b6f8 3f5574ba 3f0497bf 3e0722a9 be8b3277 bf238f65 bf6b627d bf89acf7 bf8b0672 bf731ddc bf2f4746 bea76eae 3d9967f1 3eeef1d7 3f4b9958 3f8215c5 3f8cc38e 3f846421 3f5432ff 3f02e5bf 3dff0576 be8ee9d1 bf251e28 bf6c6ec9 bf89dfa3 bf8adec3 bf72247b bf2dc577 bea3c3fb 3da8b88e 3ef269c3 3f4ceb90 3f8272ff 3f8cc848 3f840fb7 3f52eebc 3f0131f2 3defc290 be929f77 bf26ab2e bf6d7844 bf8a1097 bf8ab567 bf712837 bf2c423e bea016cd 3db80728 3ef5df4d 3f4e3b59 3f82ceac 3f8ccb55 3f83b9bb 3f51a7f7 3efef937 3de07cd1 be96524e bf283637 bf6e7eee bf8a3ff5 bf8a8a64 bf702917 bf2abc89 be9c67b9 3dc75392 3ef951e9 3f4f88af 3f8328cb 3f8cccb6 3f83622e 3f505f14 3efb8b81 3dd13467 be9a046d bf29bf43 bf6f82c1 bf8a6dae bf8a5dbc bf6f271b bf2934cc be98b6c8 3dd6993d 3efcc18f 3f50d38b 3f838141 3f8ccc6b 3f830911 3f4f1358 3ef81ace 3dc1e97f be9db4b6 bf2b4648 bf7083ba bf8a99c1 bf8a2f6e bf6e2292 bf27ab0d be950407 3de5e0bc 3f001719	524946462602000057415645666d7420100000000100010080bb0000007701000200100064617461020200000000ea32f05e1c7eff7fff7f2770c8496d19a1e567b5458f018001805282c6a1fbcdf600cf33a55f897eff7fff7f926ff7487c18b0e497b4b38e01800180c1827da2e1ceeb01b3345860f47eff7fff7ffc6e24488a17bfe3c8b3218e01800180328335a3c8cfe10296350b615d7fff7fff7f646e51479716cfe2fab2928d01800180a583efa3afd0d6037936bc61c57fff7fff7fcb6d7d46a515dfe12db2038d018001801884a9a496d1cc045b376c62ff7fff7fff7f306da845b214efe060b1768c018001808e8465a57fd2c1053d381c63ff7fff7fff7f946cd244bf1300e095b0ea8b01800180058521a667d3b7061e39c963ff7fff7fff7ff76bfb43cb1211dfcbaf608b018001807d85dfa651d4ac07fe397664ff7fff7fff7f596b2443d81122de01afd78a01800180f7859da73ad5a108dd3a2265ff7fff7fff7fba6a4b42e41034dd39ae508a0180018072865da825d69609bc3bcc65ff7fff7fff7f196a7241f00f46dc72adca8901800180ef861ea90fd78b0a9a3c7566ff7fff7fff7f77699840fc0e58dbabac4589018001806d87e0a9fbd7800b773d1d67ff7fff7fff7fd368be3f080e6cdae6abc18801800180ec87a2aae6d8750c543ec467ff7fff7fff7f2f68e23e130d7fd921ab4088018001806d8866abd3d9690d303f6968ff7fff7fff7f8967063e1e0c93d85eaabf8701800180f0882bacbfda5e0e0b40
+pcmback		
+pcmback	01	
+pcmback	0080ff7f0040	bf800000 3f7ffe00 3f000000
+pcmback	0080ff7f004001	bf800000 3f7ffe00 3f000000
+pcmback	0100ffff00000080ff7f3412cdab	38000000 b8000000 0 bf800000 3f7ffe00 3e11a000 bf286600

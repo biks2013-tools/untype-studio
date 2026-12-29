@@ -1,0 +1,1589 @@
+{
+  "line_count" : 13,
+  "line_count_after_empty_update" : 0,
+  "recordings" : [
+    {
+      "created" : "41c830b980000000",
+      "metadata" : "{\"speakerNames\":{\"1\":\"Maria\"},\"syncOffsetSec\":0.5}",
+      "path" : "a.m4a",
+      "stem" : "a",
+      "transcripts" : [
+        {
+          "name" : "a.transcript.jsonl",
+          "segments" : [
+            {
+              "duration" : "4000000000000000",
+              "id" : "40000000-0000-0000-0000-000000000001",
+              "language" : null,
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : "1",
+              "text" : "Η συμφωνία υπογράφηκε χθες",
+              "ts" : "41c830b985000000"
+            },
+            {
+              "duration" : "4000000000000000",
+              "id" : "40000000-0000-0000-0000-000000000002",
+              "language" : null,
+              "model" : "soniox",
+              "source" : "system",
+              "speaker" : null,
+              "text" : "We talked about the BUDGET and the budget review",
+              "ts" : "41c830b982800000"
+            },
+            {
+              "duration" : null,
+              "id" : "40000000-0000-0000-0000-000000000003",
+              "language" : null,
+              "model" : "soniox",
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "   ",
+              "ts" : "41c830b98a000000"
+            },
+            {
+              "duration" : "4010000000000000",
+              "id" : "40000000-0000-0000-0000-000000000004",
+              "language" : null,
+              "model" : "whisper-1",
+              "source" : "microphone",
+              "speaker" : "2",
+              "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+              "ts" : "41c830b98f000000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "created" : "41c8317cd0000000",
+      "metadata" : "{\"audioStart\":\"2026-09-22T17:46:41.000Z\",\"exactTimingTranscripts\":[\"rec.system.transcript.jsonl\"],\"speakerNames\":{}}",
+      "path" : "session/rec.mic.m4a",
+      "stem" : "rec",
+      "transcripts" : [
+        {
+          "name" : "rec.microphone.transcript.jsonl",
+          "segments" : [
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000011",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "Συμφωνια για το budget",
+              "ts" : "41c8317cd5000000"
+            },
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000012",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "nothing here",
+              "ts" : "41c8317cda000000"
+            }
+          ]
+        },
+        {
+          "name" : "rec.system.transcript.jsonl",
+          "segments" : [
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000013",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+              "ts" : "41c8317cd7800000"
+            },
+            {
+              "duration" : null,
+              "id" : "40000000-0000-0000-0000-000000000014",
+              "language" : null,
+              "model" : null,
+              "source" : "system",
+              "speaker" : null,
+              "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+              "ts" : "41c8317cd1000000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "created" : "41c8317cd0000000",
+      "metadata" : "{not json",
+      "path" : "b.m4a",
+      "stem" : "b",
+      "transcripts" : [
+        {
+          "name" : "b.transcript.jsonl",
+          "segments" : [
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000021",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "budget in b, same date as the session",
+              "ts" : "41c8317cd5000000"
+            },
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000022",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "école and école and ECOLE",
+              "ts" : "41c8317cd5800000"
+            },
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000023",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "tab\tseparated nbsp　ideographic",
+              "ts" : "41c8317cd6000000"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "created" : "41c8291860000000",
+      "path" : "c.wav",
+      "stem" : "c",
+      "transcripts" : [
+
+      ]
+    },
+    {
+      "created" : "41c82ce8f0000000",
+      "path" : "d.m4a",
+      "stem" : "d",
+      "transcripts" : [
+        {
+          "name" : "d.transcript.jsonl",
+          "segments" : [
+
+          ]
+        },
+        {
+          "name" : "d.v2.transcript.jsonl",
+          "segments" : [
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000031",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "budget budget budget",
+              "ts" : "41c82ce8f0800000"
+            },
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000032",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "one more budget line",
+              "ts" : "41c82ce8f1000000"
+            },
+            {
+              "duration" : "3ff0000000000000",
+              "id" : "40000000-0000-0000-0000-000000000033",
+              "language" : null,
+              "model" : null,
+              "source" : "microphone",
+              "speaker" : null,
+              "text" : "third budget line",
+              "ts" : "41c82ce8f1800000"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "searches" : [
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000031",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000031",
+          "speaker" : "Microphone",
+          "start" : "0",
+          "text" : "budget budget budget",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000032",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000032",
+          "speaker" : "Microphone",
+          "start" : "3ff0000000000000",
+          "text" : "one more budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000033",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000033",
+          "speaker" : "Microphone",
+          "start" : "4000000000000000",
+          "text" : "third budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        }
+      ],
+      "query" : "budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000001",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000001",
+          "speaker" : "Maria",
+          "start" : "4025000000000000",
+          "text" : "Η συμφωνία υπογράφηκε χθες",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "συμφωνια"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        }
+      ],
+      "query" : "ΣΥΜΦΩΝΊΑ budget"
+    },
+    {
+      "hits" : [
+
+      ],
+      "query" : ""
+    },
+    {
+      "hits" : [
+
+      ],
+      "query" : "   "
+    },
+    {
+      "hits" : [
+
+      ],
+      "query" : "zzz"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "cafe naive"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "full width"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "final"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "strasse"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "straße"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        }
+      ],
+      "query" : "istanbul"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000023",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000023",
+          "speaker" : "Microphone",
+          "start" : "4026000000000000",
+          "text" : "tab\tseparated nbsp　ideographic",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000012",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000012",
+          "speaker" : "Microphone",
+          "start" : "4089900000000000",
+          "text" : "nothing here",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000032",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000032",
+          "speaker" : "Microphone",
+          "start" : "3ff0000000000000",
+          "text" : "one more budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000033",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000033",
+          "speaker" : "Microphone",
+          "start" : "4000000000000000",
+          "text" : "third budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        }
+      ],
+      "query" : "i"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000022",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000022",
+          "speaker" : "Microphone",
+          "start" : "4024000000000000",
+          "text" : "école and école and ECOLE",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        }
+      ],
+      "query" : "ecole"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000022",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000022",
+          "speaker" : "Microphone",
+          "start" : "4024000000000000",
+          "text" : "école and école and ECOLE",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        }
+      ],
+      "query" : "École"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "budget review"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "review budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000031",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000031",
+          "speaker" : "Microphone",
+          "start" : "0",
+          "text" : "budget budget budget",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000032",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000032",
+          "speaker" : "Microphone",
+          "start" : "3ff0000000000000",
+          "text" : "one more budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000033",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000033",
+          "speaker" : "Microphone",
+          "start" : "4000000000000000",
+          "text" : "third budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        }
+      ],
+      "query" : "bud get"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000031",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000031",
+          "speaker" : "Microphone",
+          "start" : "0",
+          "text" : "budget budget budget",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000032",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000032",
+          "speaker" : "Microphone",
+          "start" : "3ff0000000000000",
+          "text" : "one more budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000033",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000033",
+          "speaker" : "Microphone",
+          "start" : "4000000000000000",
+          "text" : "third budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        }
+      ],
+      "query" : "budget\tb"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000023",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000023",
+          "speaker" : "Microphone",
+          "start" : "4026000000000000",
+          "text" : "tab\tseparated nbsp　ideographic",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        }
+      ],
+      "query" : "nbsp ideographic"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000023",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000023",
+          "speaker" : "Microphone",
+          "start" : "4026000000000000",
+          "text" : "tab\tseparated nbsp　ideographic",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        }
+      ],
+      "query" : "separated　tab"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        }
+      ],
+      "query" : "ǆ"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000023",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000023",
+          "speaker" : "Microphone",
+          "start" : "4026000000000000",
+          "text" : "tab\tseparated nbsp　ideographic",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "s"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "ss"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000001",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000001",
+          "speaker" : "Maria",
+          "start" : "4025000000000000",
+          "text" : "Η συμφωνία υπογράφηκε χθες",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "Συμφων"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "the  the"
+    },
+    {
+      "hits" : [
+
+      ],
+      "query" : "́"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000022",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000022",
+          "speaker" : "Microphone",
+          "start" : "4024000000000000",
+          "text" : "école and école and ECOLE",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000023",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000023",
+          "speaker" : "Microphone",
+          "start" : "4026000000000000",
+          "text" : "tab\tseparated nbsp　ideographic",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000012",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000012",
+          "speaker" : "Microphone",
+          "start" : "4089900000000000",
+          "text" : "nothing here",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000014",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000014",
+          "speaker" : "System audio",
+          "start" : "4089080000000000",
+          "text" : "İstanbul ıslak STRASSE Ǆ ß ſ",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000031",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000031",
+          "speaker" : "Microphone",
+          "start" : "0",
+          "text" : "budget budget budget",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000032",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000032",
+          "speaker" : "Microphone",
+          "start" : "3ff0000000000000",
+          "text" : "one more budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000033",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000033",
+          "speaker" : "Microphone",
+          "start" : "4000000000000000",
+          "text" : "third budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        }
+      ],
+      "query" : "é"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000032",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000032",
+          "speaker" : "Microphone",
+          "start" : "3ff0000000000000",
+          "text" : "one more budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/d.v2.transcript.jsonl#40000000-0000-0000-0000-000000000033",
+          "recorded_at" : "41c82ce8f0000000",
+          "recording_id" : "{dir}/d",
+          "recording_name" : "d",
+          "segment_id" : "40000000-0000-0000-0000-000000000033",
+          "speaker" : "Microphone",
+          "start" : "4000000000000000",
+          "text" : "third budget line",
+          "transcript" : "{dir}/d.v2.transcript.jsonl"
+        }
+      ],
+      "query" : "line"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        }
+      ],
+      "query" : "BUDGETS"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000004",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000004",
+          "speaker" : "Speaker 2",
+          "start" : "403a800000000000",
+          "text" : "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "query" : "fi"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        }
+      ],
+      "limit" : 0,
+      "query" : "budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        }
+      ],
+      "limit" : 0,
+      "query" : "συμφωνια"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        }
+      ],
+      "limit" : 0,
+      "query" : "ΣΥΜΦΩΝΊΑ budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        }
+      ],
+      "limit" : 1,
+      "query" : "budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        }
+      ],
+      "limit" : 1,
+      "query" : "συμφωνια"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        }
+      ],
+      "limit" : 1,
+      "query" : "ΣΥΜΦΩΝΊΑ budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        }
+      ],
+      "limit" : 2,
+      "query" : "budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        }
+      ],
+      "limit" : 2,
+      "query" : "συμφωνια"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        }
+      ],
+      "limit" : 2,
+      "query" : "ΣΥΜΦΩΝΊΑ budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000002",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000002",
+          "speaker" : "System audio",
+          "start" : "4016000000000000",
+          "text" : "We talked about the BUDGET and the budget review",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "limit" : 4,
+      "query" : "budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/a.transcript.jsonl#40000000-0000-0000-0000-000000000001",
+          "recorded_at" : "41c830b980000000",
+          "recording_id" : "{dir}/a",
+          "recording_name" : "a",
+          "segment_id" : "40000000-0000-0000-0000-000000000001",
+          "speaker" : "Maria",
+          "start" : "4025000000000000",
+          "text" : "Η συμφωνία υπογράφηκε χθες",
+          "transcript" : "{dir}/a.transcript.jsonl"
+        }
+      ],
+      "limit" : 4,
+      "query" : "συμφωνια"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        },
+        {
+          "id" : "{dir}/session/rec.system.transcript.jsonl#40000000-0000-0000-0000-000000000013",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000013",
+          "speaker" : "System audio",
+          "start" : "4089700000000000",
+          "text" : "ΣΥΜΦΩΝΊΑ budget, Budget; budgets",
+          "transcript" : "{dir}/session/rec.system.transcript.jsonl"
+        }
+      ],
+      "limit" : 4,
+      "query" : "ΣΥΜΦΩΝΊΑ budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/b.transcript.jsonl#40000000-0000-0000-0000-000000000021",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/b",
+          "recording_name" : "b",
+          "segment_id" : "40000000-0000-0000-0000-000000000021",
+          "speaker" : "Microphone",
+          "start" : "4022000000000000",
+          "text" : "budget in b, same date as the session",
+          "transcript" : "{dir}/b.transcript.jsonl"
+        }
+      ],
+      "limit" : -1,
+      "query" : "budget"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        }
+      ],
+      "limit" : -1,
+      "query" : "συμφωνια"
+    },
+    {
+      "hits" : [
+        {
+          "id" : "{dir}/session/rec.microphone.transcript.jsonl#40000000-0000-0000-0000-000000000011",
+          "recorded_at" : "41c8317cd0000000",
+          "recording_id" : "{dir}/session/rec",
+          "recording_name" : "session",
+          "segment_id" : "40000000-0000-0000-0000-000000000011",
+          "speaker" : "Microphone",
+          "start" : "4089400000000000",
+          "text" : "Συμφωνια για το budget",
+          "transcript" : "{dir}/session/rec.microphone.transcript.jsonl"
+        }
+      ],
+      "limit" : -1,
+      "query" : "ΣΥΜΦΩΝΊΑ budget"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "recordings": [
+    {"path": "a.m4a", "stem": "a", "created": 1790000000, "transcripts": [
+      {"name": "a.transcript.jsonl", "segments": [
+        {"id": "40000000-0000-0000-0000-000000000001", "ts": 1790000010, "text": "Η συμφωνία υπογράφηκε χθες", "model": "soniox", "duration": 2, "speaker": "1"},
+        {"id": "40000000-0000-0000-0000-000000000002", "ts": 1790000005, "text": "We talked about the BUDGET and the budget review", "model": "soniox", "duration": 2, "source": "system"},
+        {"id": "40000000-0000-0000-0000-000000000003", "ts": 1790000020, "text": "   ", "model": "soniox"},
+        {"id": "40000000-0000-0000-0000-000000000004", "ts": 1790000030, "text": "Café naïve façade ＦＵＬＬ ｗｉｄｔｈ ﬁnal straße", "model": "whisper-1", "duration": 4, "speaker": "2"}
+      ]}
+    ], "metadata": "{\"speakerNames\":{\"1\":\"Maria\"},\"syncOffsetSec\":0.5}"},
+    {"path": "session/rec.mic.m4a", "stem": "rec", "created": 1790100000, "transcripts": [
+      {"name": "rec.microphone.transcript.jsonl", "segments": [
+        {"id": "40000000-0000-0000-0000-000000000011", "ts": 1790100010, "text": "Συμφωνια για το budget", "duration": 1},
+        {"id": "40000000-0000-0000-0000-000000000012", "ts": 1790100020, "text": "nothing here", "duration": 1}
+      ]},
+      {"name": "rec.system.transcript.jsonl", "segments": [
+        {"id": "40000000-0000-0000-0000-000000000013", "ts": 1790100015, "text": "ΣΥΜΦΩΝΊΑ budget, Budget; budgets", "source": "system", "duration": 1},
+        {"id": "40000000-0000-0000-0000-000000000014", "ts": 1790100002, "text": "İstanbul ıslak STRASSE Ǆ ß ſ", "source": "system"}
+      ]}
+    ], "metadata": "{\"audioStart\":\"2026-09-22T17:46:41.000Z\",\"exactTimingTranscripts\":[\"rec.system.transcript.jsonl\"],\"speakerNames\":{}}"},
+    {"path": "b.m4a", "stem": "b", "created": 1790100000, "transcripts": [
+      {"name": "b.transcript.jsonl", "segments": [
+        {"id": "40000000-0000-0000-0000-000000000021", "ts": 1790100010, "text": "budget in b, same date as the session", "duration": 1},
+        {"id": "40000000-0000-0000-0000-000000000022", "ts": 1790100011, "text": "e\u0301cole and école and ECOLE", "duration": 1},
+        {"id": "40000000-0000-0000-0000-000000000023", "ts": 1790100012, "text": "tab\tseparated\u00a0nbsp\u3000ideographic", "duration": 1}
+      ]}
+    ], "metadata": "{not json"},
+    {"path": "c.wav", "stem": "c", "created": 1789000000, "transcripts": []},
+    {"path": "d.m4a", "stem": "d", "created": 1789500000, "transcripts": [
+      {"name": "d.transcript.jsonl", "segments": []},
+      {"name": "d.v2.transcript.jsonl", "segments": [
+        {"id": "40000000-0000-0000-0000-000000000031", "ts": 1789500001, "text": "budget budget budget", "duration": 1},
+        {"id": "40000000-0000-0000-0000-000000000032", "ts": 1789500002, "text": "one more budget line", "duration": 1},
+        {"id": "40000000-0000-0000-0000-000000000033", "ts": 1789500003, "text": "third budget line", "duration": 1}
+      ]}
+    ]}
+  ],
+  "queries": [
+    "budget", "συμφωνια", "ΣΥΜΦΩΝΊΑ budget", "", "   ", "zzz", "cafe naive", "full width", "final", "strasse", "straße",
+    "istanbul", "i", "ecole", "École", "budget review", "review budget", "bud get", "budget\tb", "nbsp\u00a0ideographic",
+    "separated\u3000tab", "ǆ", "s", "ss", "Συμφων", "the  the", "\u0301", "e\u0301", "line", "BUDGETS", "fi"
+  ],
+  "limits": [0, 1, 2, 4, -1]
+}

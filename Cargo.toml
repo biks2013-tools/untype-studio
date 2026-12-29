@@ -1,0 +1,54 @@
+# untype studio 2 — the Rust + GPUI port of untype studio
+# (source of truth for behaviour: ../untype-studio, Swift).
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.10.0"
+edition = "2024"
+license = "MIT"
+publish = false
+
+# Versions vetted on 2026-12-26 (see "Issues - Pending Items.md",
+# Dependency vetting log). Add a dependency here first, then use
+# `name = { workspace = true }` in the crate.
+[workspace.dependencies]
+gpui = "0.3.0"
+gpui-component = "1.1.0"
+gpui_platform = { version = "0.3.0", features = ["font-kit", "runtime_shaders"] }
+image = { version = "0.25.10", default-features = false }
+raw-window-handle = "0.6.2"
+# The user's shared library of controls; it pins gpui-kit =1.1.0, which stands on
+# the gpui 0.3.0 and gpui-component 1.1.0 named above (one copy of each).
+gpui-lib = { path = "../../../worktrail/gpui-lib" }
+objc2 = "0.6.5"
+objc2-foundation = "0.3.2"
+objc2-avf-audio = "0.3.2"
+objc2-app-kit = "0.3.2"
+block2 = "0.6.2"
+ureq = "3.6.0"
+flate2 = "1.1.11"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+sha2 = "0.11.3"
+jiff = "1.1.1"
+unicode-normalization = "0.1.26"
+unicode-segmentation = "1.14.0"
+log = "0.4.35"
+thiserror = "2.0.24"
+tempfile = "3.27.0"
+
+ntakker-core = { path = "crates/ntakker-core" }
+ntakker-aec = { path = "crates/ntakker-aec" }
+ntakker-asking = { path = "crates/ntakker-asking" }
+ntakker-providers = { path = "crates/ntakker-providers" }
+ntakker-settings-ui = { path = "crates/ntakker-settings-ui" }
+untype-studio-kit = { path = "crates/untype-studio-kit" }
+native-look = { path = "crates/native-look" }
+apple-av = { path = "crates/apple-av" }
+ondevice-bridge = { path = "crates/ondevice-bridge" }
+untype-studio-player = { path = "crates/untype-studio-player" }
+
+[profile.release]
+debug = "line-tables-only"

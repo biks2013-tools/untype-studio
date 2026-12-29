@@ -1,0 +1,5112 @@
+{
+  "constants" : {
+    "batch_provider_ids" : [
+      "parakeet",
+      "whisperkit",
+      "gemini",
+      "azure",
+      "elevenlabs"
+    ],
+    "cloud_chunking" : "silenceCut:20.0:30.0",
+    "frame_samples" : 800,
+    "sample_rate" : "40cf400000000000",
+    "silence_threshold" : "3c23d70a"
+  },
+  "cuts" : [
+    {
+      "count" : 30000,
+      "cut" : 22800,
+      "max_n" : 24000,
+      "name" : "all-loud",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          }
+        ]
+      },
+      "sum" : "d0a668be7bd93f6d",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 20400,
+      "max_n" : 24000,
+      "name" : "all-loud-quieter-frame",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3ce6819e",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0.050000000000000003,
+            "from" : 20000,
+            "kind" : "noise",
+            "seed" : 2,
+            "to" : 20800
+          }
+        ]
+      },
+      "sum" : "50cd03a9fb535e38",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 18000,
+      "max_n" : 24000,
+      "name" : "all-loud-two-equal-quiet-frames",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3d4ccd16",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3d4ccd16",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0.050000000000000003,
+            "from" : 17600,
+            "kind" : "const",
+            "to" : 18400
+          },
+          {
+            "amp" : 0.050000000000000003,
+            "from" : 20800,
+            "kind" : "const",
+            "to" : 21600
+          }
+        ]
+      },
+      "sum" : "2cd56f60f9adcfc5",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 16400,
+      "max_n" : 24000,
+      "name" : "all-silent",
+      "quiet_to_count" : 16400,
+      "quiet_to_upper" : 16400,
+      "rms" : [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+
+        ]
+      },
+      "sum" : "e94d157b19346225",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 16400,
+      "max_n" : 24000,
+      "name" : "silence-at-target",
+      "quiet_to_count" : 16400,
+      "quiet_to_upper" : 16400,
+      "rms" : [
+        "0",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 16000,
+            "kind" : "zero",
+            "to" : 16800
+          }
+        ]
+      },
+      "sum" : "6c73df5349bd189a",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 16400,
+      "max_n" : 24000,
+      "name" : "silence-one-sample-before-target-frame",
+      "quiet_to_count" : 16400,
+      "quiet_to_upper" : 16400,
+      "rms" : [
+        "3c004b49",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 15999,
+            "kind" : "zero",
+            "to" : 16799
+          }
+        ]
+      },
+      "sum" : "76c5bb9b42a61958",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 22800,
+      "max_n" : 24000,
+      "name" : "silence-just-before-target",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 15000,
+            "kind" : "zero",
+            "to" : 16000
+          }
+        ]
+      },
+      "sum" : "eba6477d0da033fa",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 23600,
+      "max_n" : 24000,
+      "name" : "silence-last-frame-before-max",
+      "quiet_to_count" : 23600,
+      "quiet_to_upper" : 23600,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "0",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 23200,
+            "kind" : "zero",
+            "to" : 24000
+          }
+        ]
+      },
+      "sum" : "ccced890ffe44668",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 23600,
+      "max_n" : 24000,
+      "name" : "silence-straddling-max",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3df89e2b",
+        "3df8521f",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 23600,
+            "kind" : "zero",
+            "to" : 24400
+          }
+        ]
+      },
+      "sum" : "2ce1b86a2de785c6",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 22800,
+      "max_n" : 24000,
+      "name" : "silence-after-max",
+      "quiet_to_count" : 24400,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "0",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 24000,
+            "kind" : "zero",
+            "to" : 24800
+          }
+        ]
+      },
+      "sum" : "9d3232a6f9d0c9eb",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 18800,
+      "max_n" : 24000,
+      "name" : "silence-off-the-frame-grid",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3df6f559",
+        "3dbcc4e4",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 18000,
+            "kind" : "zero",
+            "to" : 19000
+          }
+        ]
+      },
+      "sum" : "fa9a00216babd295",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 18800,
+      "max_n" : 24000,
+      "name" : "silence-two-frames-off-grid",
+      "quiet_to_count" : 18800,
+      "quiet_to_upper" : 18800,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3df6f559",
+        "0",
+        "0",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0,
+            "from" : 18000,
+            "kind" : "zero",
+            "to" : 20000
+          }
+        ]
+      },
+      "sum" : "24c3acf28def5ab9",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 18000,
+      "max_n" : 24000,
+      "name" : "level-just-under-threshold",
+      "quiet_to_count" : 18000,
+      "quiet_to_upper" : 18000,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3c23d6c9",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0.0099999000000000008,
+            "from" : 17600,
+            "kind" : "const",
+            "to" : 18400
+          }
+        ]
+      },
+      "sum" : "647fbdd4521a488d",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 18000,
+      "max_n" : 24000,
+      "name" : "level-at-threshold",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3c23d73e",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0.01,
+            "from" : 17600,
+            "kind" : "const",
+            "to" : 18400
+          }
+        ]
+      },
+      "sum" : "49f746370104628d",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 18000,
+      "max_n" : 24000,
+      "name" : "level-just-over-threshold",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3c23d767",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0.0100001,
+            "from" : 17600,
+            "kind" : "const",
+            "to" : 18400
+          }
+        ]
+      },
+      "sum" : "8eb12df7ed9e028d",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 19600,
+      "max_n" : 24000,
+      "name" : "quiet-noise",
+      "quiet_to_count" : 19600,
+      "quiet_to_upper" : 19600,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3c2249cf",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          },
+          {
+            "amp" : 0.017000000000000001,
+            "from" : 19200,
+            "kind" : "noise",
+            "seed" : 5,
+            "to" : 20000
+          }
+        ]
+      },
+      "sum" : "d4dfb133a29b30fc",
+      "target_n" : 16000
+    },
+    {
+      "count" : 900,
+      "cut" : 900,
+      "max_n" : 24000,
+      "name" : "shorter-than-target",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+
+      ],
+      "samples" : {
+        "frames" : 900,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 900
+          }
+        ]
+      },
+      "sum" : "13045c01cecfe31b",
+      "target_n" : 16000
+    },
+    {
+      "count" : 0,
+      "cut" : 1,
+      "max_n" : 24000,
+      "name" : "empty",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+
+      ],
+      "samples" : {
+        "frames" : 0,
+        "parts" : [
+
+        ]
+      },
+      "sum" : "cbf29ce484222325",
+      "target_n" : 16000
+    },
+    {
+      "count" : 16000,
+      "cut" : 16000,
+      "max_n" : 24000,
+      "name" : "exactly-target",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+
+      ],
+      "samples" : {
+        "frames" : 16000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 16000
+          }
+        ]
+      },
+      "sum" : "4c5d382fd9c988e6",
+      "target_n" : 16000
+    },
+    {
+      "count" : 16800,
+      "cut" : 16400,
+      "max_n" : 24000,
+      "name" : "target-plus-one-frame-loud",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc"
+      ],
+      "samples" : {
+        "frames" : 16800,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 16800
+          }
+        ]
+      },
+      "sum" : "74a13b0f10d49251",
+      "target_n" : 16000
+    },
+    {
+      "count" : 16800,
+      "cut" : 16400,
+      "max_n" : 24000,
+      "name" : "target-plus-one-frame-quiet",
+      "quiet_to_count" : 16400,
+      "quiet_to_upper" : 16400,
+      "rms" : [
+        "0"
+      ],
+      "samples" : {
+        "frames" : 16800,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 16000
+          }
+        ]
+      },
+      "sum" : "fd59b2e5925d74e6",
+      "target_n" : 16000
+    },
+    {
+      "count" : 16799,
+      "cut" : 16799,
+      "max_n" : 24000,
+      "name" : "target-plus-799",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+
+      ],
+      "samples" : {
+        "frames" : 16799,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 16000
+          }
+        ]
+      },
+      "sum" : "8628c5223d553186",
+      "target_n" : 16000
+    },
+    {
+      "count" : 24000,
+      "cut" : 16400,
+      "max_n" : 24000,
+      "name" : "exactly-max-loud",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3eb35375",
+        "3eb523f8",
+        "3eb6aba2",
+        "3eb487fd",
+        "3eb37630",
+        "3eb5d8ea",
+        "3eb661c9",
+        "3eb3e24c",
+        "3eb3e5de",
+        "3eb66491"
+      ],
+      "samples" : {
+        "frames" : 24000,
+        "parts" : [
+          {
+            "amp" : 0.5,
+            "from" : 0,
+            "kind" : "tone",
+            "to" : 24000
+          }
+        ]
+      },
+      "sum" : "5e619c984136e27e",
+      "target_n" : 16000
+    },
+    {
+      "count" : 30000,
+      "cut" : 22800,
+      "max_n" : 23999,
+      "name" : "max-not-on-grid",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          }
+        ]
+      },
+      "sum" : "d0a668be7bd93f6d",
+      "target_n" : 16000
+    },
+    {
+      "count" : 4000,
+      "cut" : 400,
+      "max_n" : 1600,
+      "name" : "target-zero",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e30eac1",
+        "3e336ec8",
+        "3e302807",
+        "3e2ed4c2",
+        "3e303f87"
+      ],
+      "samples" : {
+        "frames" : 4000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 4000
+          }
+        ]
+      },
+      "sum" : "571edea3be2a3ee",
+      "target_n" : 0
+    },
+    {
+      "count" : 30000,
+      "cut" : 16000,
+      "max_n" : 16000,
+      "name" : "target-equals-max",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3e3261dc",
+        "3e2de1be",
+        "3e35e600",
+        "3e34b639",
+        "3e3547aa",
+        "3e31ee5c",
+        "3e30172e",
+        "3e2df237",
+        "3e2c359a",
+        "3e2ecf3d",
+        "3e302200",
+        "3e2f3fe8",
+        "3e328e43",
+        "3e2fdaf9",
+        "3e3266e9",
+        "3e30a01f",
+        "3e34c261"
+      ],
+      "samples" : {
+        "frames" : 30000,
+        "parts" : [
+          {
+            "amp" : 0.29999999999999999,
+            "from" : 0,
+            "kind" : "noise",
+            "seed" : 1,
+            "to" : 30000
+          }
+        ]
+      },
+      "sum" : "d0a668be7bd93f6d",
+      "target_n" : 16000
+    },
+    {
+      "count" : 500000,
+      "cut" : 357200,
+      "max_n" : 480000,
+      "name" : "cloud-sizes-loud",
+      "quiet_to_count" : null,
+      "quiet_to_upper" : null,
+      "rms" : [
+        "3eb5b3c7",
+        "3eb36785",
+        "3eb4b094",
+        "3eb6b12a",
+        "3eb4fa4a",
+        "3eb3571e",
+        "3eb56df7",
+        "3eb697d4",
+        "3eb44213",
+        "3eb399e8",
+        "3eb6164b",
+        "3eb63137",
+        "3eb3af03",
+        "3eb42261",
+        "3eb689e7",
+        "3eb59085",
+        "3eb35d91",
+        "3eb4d630",
+        "3eb6b2b5",
+        "3eb4d45a",
+        "3eb35e00",
+        "3eb59246",
+        "3eb68920",
+        "3eb420cc",
+        "3eb3b025",
+        "3eb63288",
+        "3eb614e5",
+        "3eb398c6",
+        "3eb443e4",
+        "3eb6987d",
+        "3eb56c03",
+        "3eb356e2",
+        "3eb4fc45",
+        "3eb6b0f8",
+        "3eb4ae9a",
+        "3eb3682b",
+        "3eb5b594",
+        "3eb67757",
+        "3eb4011e",
+        "3eb3c930",
+        "3eb64c5a",
+        "3eb5f672",
+        "3eb38557",
+        "3eb466e5",
+        "3eb6a3f6",
+        "3eb546a9",
+        "3eb3538c",
+        "3eb52265",
+        "3eb6abdf",
+        "3eb48983",
+        "3eb37590",
+        "3eb5d78b",
+        "3eb662b5",
+        "3eb3e37b",
+        "3eb3e4b2",
+        "3eb66399",
+        "3eb5d61e",
+        "3eb374ea",
+        "3eb48b19",
+        "3eb6ac2d",
+        "3eb520cb",
+        "3eb353a1",
+        "3eb54849",
+        "3eb6a387"
+      ],
+      "samples" : {
+        "frames" : 500000,
+        "parts" : [
+          {
+            "amp" : 0.5,
+            "from" : 0,
+            "kind" : "tone",
+            "to" : 500000
+          }
+        ]
+      },
+      "sum" : "a70cc0ad314d8102",
+      "target_n" : 320000
+    },
+    {
+      "count" : 500000,
+      "cut" : 400400,
+      "max_n" : 480000,
+      "name" : "cloud-sizes-pause",
+      "quiet_to_count" : 400400,
+      "quiet_to_upper" : 400400,
+      "rms" : [
+        "3eb5b3c7",
+        "3eb36785",
+        "3eb4b094",
+        "3eb6b12a",
+        "3eb4fa4a",
+        "3eb3571e",
+        "3eb56df7",
+        "3eb697d4",
+        "3eb44213",
+        "3eb399e8",
+        "3eb6164b",
+        "3eb63137",
+        "3eb3af03",
+        "3eb42261",
+        "3eb689e7",
+        "3eb59085",
+        "3eb35d91",
+        "3eb4d630",
+        "3eb6b2b5",
+        "3eb4d45a",
+        "3eb35e00",
+        "3eb59246",
+        "3eb68920",
+        "3eb420cc",
+        "3eb3b025",
+        "3eb63288",
+        "3eb614e5",
+        "3eb398c6",
+        "3eb443e4",
+        "3eb6987d",
+        "3eb56c03",
+        "3eb356e2",
+        "3eb4fc45",
+        "3eb6b0f8",
+        "3eb4ae9a",
+        "3eb3682b",
+        "3eb5b594",
+        "3eb67757",
+        "3eb4011e",
+        "3eb3c930",
+        "3eb64c5a",
+        "3eb5f672",
+        "3eb38557",
+        "3eb466e5",
+        "3eb6a3f6",
+        "3eb546a9",
+        "3eb3538c",
+        "3eb52265",
+        "3eb6abdf",
+        "3eb48983",
+        "3eb37590",
+        "3eb5d78b",
+        "3eb662b5",
+        "3eb3e37b",
+        "3eb3e4b2",
+        "3eb66399",
+        "3eb5d61e",
+        "3eb374ea",
+        "3eb48b19",
+        "3eb6ac2d",
+        "3eb520cb",
+        "3eb353a1",
+        "3eb54849",
+        "3eb6a387"
+      ],
+      "samples" : {
+        "frames" : 500000,
+        "parts" : [
+          {
+            "amp" : 0.5,
+            "from" : 0,
+            "kind" : "tone",
+            "to" : 500000
+          },
+          {
+            "amp" : 0,
+            "from" : 400000,
+            "kind" : "zero",
+            "to" : 408000
+          }
+        ]
+      },
+      "sum" : "c8e2294234900ea",
+      "target_n" : 320000
+    }
+  ],
+  "files" : [
+    {
+      "chunks" : [
+        {
+          "count" : 48400,
+          "fraction" : "3fda36e2eb1c432d",
+          "peak" : "3f000000",
+          "start" : "0",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "fraction" : "3fea36e2eb1c432d",
+          "peak" : "3f000000",
+          "start" : "4008333333333333",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3f000000",
+          "start" : "4019666666666666",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3f000000",
+          "start" : "4021c00000000000",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-16k-bursts",
+      "policy" : [
+        2,
+        3.5
+      ],
+      "sha256" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 160000,
+            "parts" : [
+              {
+                "amp" : 0.5,
+                "from" : 0,
+                "kind" : "tone",
+                "to" : 48000
+              },
+              {
+                "amp" : 0.5,
+                "from" : 64000,
+                "kind" : "tone",
+                "to" : 112000
+              },
+              {
+                "amp" : 0.5,
+                "from" : 128000,
+                "kind" : "tone",
+                "to" : 160000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 22800,
+          "fraction" : "3fd4f8b588e368f1",
+          "peak" : "3e999800",
+          "start" : "0",
+          "sum" : "f95c5cb0c88fc4"
+        },
+        {
+          "count" : 17200,
+          "fraction" : "3fe4f8b588e368f1",
+          "peak" : "3e999800",
+          "start" : "3ff6cccccccccccd",
+          "sum" : "7606769f5ffeed1d"
+        },
+        {
+          "count" : 22800,
+          "fraction" : "3fe4f8b588e368f1",
+          "peak" : "3e999800",
+          "start" : "4004000000000000",
+          "sum" : "fffa03b0193d3a87"
+        },
+        {
+          "count" : 19600,
+          "fraction" : "3fef75104d551d69",
+          "peak" : "3e999800",
+          "start" : "400f666666666666",
+          "sum" : "6443a3ed8871cb96"
+        },
+        {
+          "count" : 17600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e999800",
+          "start" : "401499999999999a",
+          "sum" : "9889738a3b49f222"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-16k-loud",
+      "policy" : [
+        1,
+        1.5
+      ],
+      "sha256" : "3bda6f2ba8cd333aa6e3bf5f2d8579d681ff876a721ae18c603d8cc10533b16f",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 100000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 100000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 16400,
+          "fraction" : "3fd4f8b588e368f1",
+          "peak" : "0",
+          "start" : "0",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 16400,
+          "fraction" : "3fe4f8b588e368f1",
+          "peak" : "0",
+          "start" : "3ff0666666666666",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 16400,
+          "fraction" : "3fe4f8b588e368f1",
+          "peak" : "0",
+          "start" : "4000666666666666",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 16400,
+          "fraction" : "3fef75104d551d69",
+          "peak" : "0",
+          "start" : "4008999999999999",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 16400,
+          "fraction" : "3fef75104d551d69",
+          "peak" : "0",
+          "start" : "4010666666666666",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 16400,
+          "fraction" : "3ff0000000000000",
+          "peak" : "0",
+          "start" : "4014800000000000",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 1600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "0",
+          "start" : "401899999999999a",
+          "sum" : "7501636cb8119725"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-16k-silent",
+      "policy" : [
+        1,
+        1.5
+      ],
+      "sha256" : "f27cd7819a8fb660921e85f8dda9b15945bf8be27e01ae57497669162a5099a5",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 100000,
+            "parts" : [
+
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 22800,
+          "fraction" : "3fd4f8b588e368f1",
+          "peak" : "3e999792",
+          "start" : "0",
+          "sum" : "774ec0dd21e07cb1"
+        },
+        {
+          "count" : 17200,
+          "fraction" : "3fe4f8b588e368f1",
+          "peak" : "3e999766",
+          "start" : "3ff6cccccccccccd",
+          "sum" : "84f328bfc47c25b7"
+        },
+        {
+          "count" : 20400,
+          "fraction" : "3fe4f8b588e368f1",
+          "peak" : "3e9998ca",
+          "start" : "4004000000000000",
+          "sum" : "abece47b24029492"
+        },
+        {
+          "count" : 22000,
+          "fraction" : "3fef75104d551d69",
+          "peak" : "3e999952",
+          "start" : "400e333333333333",
+          "sum" : "a12199874c1accc4"
+        },
+        {
+          "count" : 17600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e99967e",
+          "start" : "401499999999999a",
+          "sum" : "f1ffc867f023a3fc"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-16k-float32",
+      "policy" : [
+        1,
+        1.5
+      ],
+      "sha256" : "b4ed312350ff4723a3018da7551b5ba8a0e65e7247453038407b0b5864140bd0",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 100000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 100000
+              },
+              {
+                "amp" : 0,
+                "from" : 30000,
+                "kind" : "zero",
+                "to" : 34000
+              },
+              {
+                "amp" : 0.0040000000000000001,
+                "from" : 60000,
+                "kind" : "noise",
+                "seed" : 9,
+                "to" : 64000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "float32",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 24400,
+          "fraction" : "3fdc885dbbfbee8f",
+          "peak" : "3ea4aafe",
+          "start" : "0",
+          "sum" : "89f18f1036fac8fa"
+        },
+        {
+          "count" : 30800,
+          "fraction" : "3fec885dbbfbee8f",
+          "peak" : "3e9c8f81",
+          "start" : "3ff8666666666666",
+          "sum" : "40d72321e88a0843"
+        },
+        {
+          "count" : 24800,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3ea534ec",
+          "start" : "400b99999999999a",
+          "sum" : "5a013c58da5bd2f6"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-44k",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "2a38755cc0d3c220bbf734767c9f01b9add81f1fe6c8409df942f4cb93750509",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 220500,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 220500
+              },
+              {
+                "amp" : 0,
+                "from" : 66150,
+                "kind" : "zero",
+                "to" : 77175
+              },
+              {
+                "amp" : 0,
+                "from" : 150000,
+                "kind" : "zero",
+                "to" : 160000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 44100
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 24400,
+          "fraction" : "3fe179ec9cbd821e",
+          "peak" : "3f0000de",
+          "start" : "0",
+          "sum" : "84e31f16d34b4303"
+        },
+        {
+          "count" : 30000,
+          "fraction" : "3fee955e124ba3b4",
+          "peak" : "3f049158",
+          "start" : "3ff8666666666666",
+          "sum" : "2d8c21805573e681"
+        },
+        {
+          "count" : 25600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3f000142",
+          "start" : "400b333333333333",
+          "sum" : "c0d7ac952c581a7"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-48k",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "9247e71048d192429728bf0e216317b106744eed01bbd905657ffeff26724fe3",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 240000,
+            "parts" : [
+              {
+                "amp" : 0.5,
+                "from" : 0,
+                "kind" : "tone",
+                "to" : 240000
+              },
+              {
+                "amp" : 0,
+                "from" : 72000,
+                "kind" : "zero",
+                "to" : 84000
+              },
+              {
+                "amp" : 0,
+                "from" : 160000,
+                "kind" : "zero",
+                "to" : 170000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 48000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 24400,
+          "fraction" : "3fea36e2eb1c432d",
+          "peak" : "3ef91962",
+          "start" : "0",
+          "sum" : "b3aa9ae9aee6a268"
+        },
+        {
+          "count" : 18800,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3ef47386",
+          "start" : "3ff8666666666666",
+          "sum" : "1286428facc30cfe"
+        },
+        {
+          "count" : 31600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3ef56dc8",
+          "start" : "400599999999999a",
+          "sum" : "10c3a456e34d940a"
+        },
+        {
+          "count" : 5200,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3ee25c50",
+          "start" : "4012b33333333334",
+          "sum" : "7cad4ec263e2a5ce"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-8k",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "bc0562deaa826a6f717e79b347be0766e7529603d7b6774bc010f225187c820d",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 40000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 40000
+              },
+              {
+                "amp" : 0,
+                "from" : 12000,
+                "kind" : "zero",
+                "to" : 14000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 8000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 27600,
+          "fraction" : "3fe179ec9cbd821e",
+          "peak" : "3e81c524",
+          "start" : "0",
+          "sum" : "dc9eae2ef82269d9"
+        },
+        {
+          "count" : 22800,
+          "fraction" : "3fee955e124ba3b4",
+          "peak" : "3e6c682a",
+          "start" : "3ffb99999999999a",
+          "sum" : "e3079df3bbc03a53"
+        },
+        {
+          "count" : 29600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e7e5f66",
+          "start" : "4009333333333334",
+          "sum" : "f6bddbdde8b487b0"
+        }
+      ],
+      "error" : null,
+      "name" : "stereo-48k-other-side-loud",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "c6c7520a280adf75b458a684bcf1a2cd5e6d36d947bba7809a63df44f73819eb",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 240000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 3,
+                "to" : 240000
+              },
+              {
+                "amp" : 0,
+                "from" : 72000,
+                "kind" : "zero",
+                "to" : 96000
+              }
+            ]
+          },
+          {
+            "frames" : 240000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 4,
+                "to" : 240000
+              },
+              {
+                "amp" : 0,
+                "from" : 80000,
+                "kind" : "zero",
+                "to" : 110000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 48000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 16400,
+          "fraction" : "3fe7c6f8c751f177",
+          "peak" : "0",
+          "start" : "0",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 31600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e99d00a",
+          "start" : "3ff0666666666666",
+          "sum" : "651d79f422df21a2"
+        }
+      ],
+      "error" : null,
+      "name" : "stereo-44k-opposite-signs",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "86b3d2866a5a80ac705ade94ba2db1a720c83589638c4b87c5c167714aafb696",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 132300,
+            "parts" : [
+              {
+                "amp" : 0.40000000000000002,
+                "from" : 0,
+                "kind" : "const",
+                "to" : 132300
+              }
+            ]
+          },
+          {
+            "frames" : 132300,
+            "parts" : [
+              {
+                "amp" : -0.40000000000000002,
+                "from" : 0,
+                "kind" : "const",
+                "to" : 132300
+              },
+              {
+                "amp" : 0.20000000000000001,
+                "from" : 88200,
+                "kind" : "noise",
+                "seed" : 6,
+                "to" : 132300
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 44100
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 20400,
+          "fraction" : "3fda36e2eb1c432d",
+          "peak" : "3e1997ff",
+          "start" : "0",
+          "sum" : "a52f2e3ac5e3c4bf"
+        },
+        {
+          "count" : 18000,
+          "fraction" : "3fea36e2eb1c432d",
+          "peak" : "3e1997ff",
+          "start" : "3ff4666666666666",
+          "sum" : "a087821c4afc6674"
+        },
+        {
+          "count" : 28400,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e1993ff",
+          "start" : "4003333333333333",
+          "sum" : "25774c960c56f0e2"
+        },
+        {
+          "count" : 13200,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e1993ff",
+          "start" : "4010b33333333333",
+          "sum" : "941c5839559ee3c4"
+        }
+      ],
+      "error" : null,
+      "name" : "stereo-16k-one-side-silent",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "9802a39cede0f1042f97edc300be6f8e411f9f38adf68d71012cfc3a33bcd9de",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 80000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 7,
+                "to" : 80000
+              },
+              {
+                "amp" : 0,
+                "from" : 20000,
+                "kind" : "zero",
+                "to" : 24000
+              }
+            ]
+          },
+          {
+            "frames" : 80000,
+            "parts" : [
+
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 16400,
+          "fraction" : "3fe5d867c3ece2a5",
+          "peak" : "0",
+          "start" : "0",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 16400,
+          "fraction" : "3ff0000000000000",
+          "peak" : "0",
+          "start" : "3ff0666666666666",
+          "sum" : "acc64044fc910825"
+        },
+        {
+          "count" : 15200,
+          "fraction" : "3ff0000000000000",
+          "peak" : "0",
+          "start" : "4000666666666666",
+          "sum" : "48fd48384902f125"
+        }
+      ],
+      "error" : null,
+      "name" : "three-channels",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "d9ee108e3be599f8bb6f471932c808b37924a05695adfe6c2fa0c745e078c6dd",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 48000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 48000
+              }
+            ]
+          },
+          {
+            "frames" : 48000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 2,
+                "to" : 48000
+              }
+            ]
+          },
+          {
+            "frames" : 48000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 3,
+                "to" : 48000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 330800,
+          "fraction" : "3fd711947cfa26a2",
+          "peak" : "3e999800",
+          "start" : "0",
+          "sum" : "9ebc05aa5e6b6cb4"
+        },
+        {
+          "count" : 369200,
+          "fraction" : "3fea36e2eb1c432d",
+          "peak" : "3e999800",
+          "start" : "4034accccccccccd",
+          "sum" : "7804c1306562167f"
+        },
+        {
+          "count" : 300000,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e999800",
+          "start" : "4045e00000000000",
+          "sum" : "693f8aa52501f2ad"
+        }
+      ],
+      "error" : null,
+      "name" : "cloud-policy",
+      "policy" : "drainAll",
+      "sha256" : "3919ff994d54c8fddc58f7eb5d148f7234f92019f3d15cd0fc5eb16c6721629b",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 1000000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 1000000
+              },
+              {
+                "amp" : 0,
+                "from" : 330000,
+                "kind" : "zero",
+                "to" : 340000
+              },
+              {
+                "amp" : 0,
+                "from" : 700000,
+                "kind" : "zero",
+                "to" : 700400
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+
+      ],
+      "error" : null,
+      "name" : "very-short",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "dd18915bc441f9e80e2357f885a3c938d15dfe6cbf3cc9fb5648c55ce81405c2",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 799,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 799
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 800,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e992400",
+          "start" : "0",
+          "sum" : "2f0e14dc97ec6a4f"
+        }
+      ],
+      "error" : null,
+      "name" : "one-frame",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "4b83ef5a820c7b9a9a35d1774e6b22351a66810f5ea45069ecc76a9951270f2d",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 800,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 800
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 800,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e86b488",
+          "start" : "0",
+          "sum" : "7cf8f3aa3d1cf4be"
+        }
+      ],
+      "error" : null,
+      "name" : "short-48k-tail",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "2b749db817addbbc230c9b363829c63b439bd742d0249ad8afedfaf06fad84ec",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 2400,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 2400
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 48000
+      }
+    },
+    {
+      "chunks" : [
+
+      ],
+      "error" : null,
+      "name" : "short-48k-under-a-frame",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "87b39466e0e7b87045e9a86b3770157e33e1da3fe6426db4c6b33482fad636dd",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 2300,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 2300
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 48000
+      }
+    },
+    {
+      "chunks" : [
+
+      ],
+      "error" : null,
+      "name" : "no-frames",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "9e74c3e7947b5ddbbf989d2ea2034f351edb9116667134c93496ea3dd64f95ef",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 0,
+            "parts" : [
+
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 22800,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e999800",
+          "start" : "0",
+          "sum" : "f95c5cb0c88fc4"
+        },
+        {
+          "count" : 9200,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e999000",
+          "start" : "3ff6cccccccccccd",
+          "sum" : "40c91f0d634a2c28"
+        }
+      ],
+      "error" : null,
+      "name" : "exactly-max",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "8c44815645863b370fb9b63cf492683082f1ec6a6b49bb9642ccdc6b36edd4df",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 32000,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 32000
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 22800,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e999800",
+          "start" : "0",
+          "sum" : "f95c5cb0c88fc4"
+        },
+        {
+          "count" : 9600,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3e999000",
+          "start" : "3ff6cccccccccccd",
+          "sum" : "347e188e048feb9b"
+        }
+      ],
+      "error" : null,
+      "name" : "tail-after-cut",
+      "policy" : [
+        1,
+        2
+      ],
+      "sha256" : "8908a5566325d722941b705b049e33cf8bf56327c455f62c5edbb42ff6e6063f",
+      "track" : {
+        "channels" : [
+          {
+            "frames" : 32400,
+            "parts" : [
+              {
+                "amp" : 0.29999999999999999,
+                "from" : 0,
+                "kind" : "noise",
+                "seed" : 1,
+                "to" : 32400
+              }
+            ]
+          }
+        ],
+        "file" : "a.wav",
+        "format" : "int16",
+        "rate" : 16000
+      }
+    },
+    {
+      "chunks" : [
+
+      ],
+      "error" : {
+        "code" : 1,
+        "domain" : "UntypeStudioKit.RetranscribeError",
+        "localizedDescription" : "Could not decode nothing.wav: The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 2003334207.)",
+        "shown" : "Could not decode nothing.wav: The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 2003334207.)",
+        "type" : "UntypeStudioKit.RetranscribeError"
+      },
+      "missing" : "nothing.wav",
+      "name" : "missing-file",
+      "policy" : [
+        1,
+        2
+      ]
+    },
+    {
+      "chunks" : [
+
+      ],
+      "error" : {
+        "code" : 1,
+        "domain" : "UntypeStudioKit.RetranscribeError",
+        "localizedDescription" : "Could not decode broken.wav: The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 1954115647.)",
+        "shown" : "Could not decode broken.wav: The operation couldn’t be completed. (com.apple.coreaudio.avfaudio error 1954115647.)",
+        "type" : "UntypeStudioKit.RetranscribeError"
+      },
+      "name" : "not-audio",
+      "not_audio" : "this is not audio",
+      "policy" : [
+        1,
+        2
+      ]
+    },
+    {
+      "chunks" : [
+        {
+          "count" : 48400,
+          "fraction" : "3fda36e2eb1c432d",
+          "peak" : "3f056064",
+          "start" : "0",
+          "sum" : "8f984181e7910b44"
+        },
+        {
+          "count" : 32400,
+          "fraction" : "3fea36e2eb1c432d",
+          "peak" : "3f012bf6",
+          "start" : "4008333333333333",
+          "sum" : "617b05d5accd3cf0"
+        },
+        {
+          "count" : 32400,
+          "fraction" : "3fea36e2eb1c432d",
+          "peak" : "3f012df4",
+          "start" : "4014333333333333",
+          "sum" : "fc32496683ad57c"
+        },
+        {
+          "count" : 46800,
+          "fraction" : "3ff0000000000000",
+          "peak" : "3f00fb8c",
+          "start" : "401c4ccccccccccc",
+          "sum" : "58e5d7dce781dcf"
+        }
+      ],
+      "error" : null,
+      "fixture" : "kit2b-bursts.m4a",
+      "name" : "aac",
+      "policy" : [
+        2,
+        3.5
+      ]
+    }
+  ],
+  "runs" : [
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "mono",
+      "names" : [
+        "rec.fake-20270115-1015.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d0682000000",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "first part",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "second part",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "third part",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "first part",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "first part",
+          "second part",
+          "third part"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270115-1015.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20270115-1015.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270115-1015.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "en",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "second part",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "third part",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "en",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "first part",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0200000",
+      "calls" : [
+        {
+          "count" : 330800,
+          "provider_id" : "gemini",
+          "source" : "system",
+          "sum" : "9ebc05aa5e6b6cb4"
+        },
+        {
+          "count" : 441200,
+          "provider_id" : "gemini",
+          "source" : "system",
+          "sum" : "7fb18dd74fa60e4a"
+        },
+        {
+          "count" : 228000,
+          "provider_id" : "gemini",
+          "source" : "system",
+          "sum" : "8ec85408faa8e470"
+        }
+      ],
+      "error" : null,
+      "name" : "mono-cloud-policy",
+      "names" : [
+        "rec.gemini-20270704-1100.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c8ed1440733334",
+      "options" : {
+        "language_hints" : [
+          "el",
+          "en"
+        ],
+        "provider_id" : "gemini"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fd711947cfa26a2",
+          "last" : "Hello there.",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : null,
+          "segments" : 1
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : null,
+          "segments" : 1
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : "drainAll",
+        "script" : [
+          " - Hello there. ",
+          "",
+          "   ",
+          "second"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.gemini-20270704-1100.transcript.jsonl"
+        ],
+        "segment_count" : 1
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.250Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.gemini-20270704-1100.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "6f56c2191ebbfcecdec376a616b2b9b1ec5df269338991e7f8a2c82a06c6afad"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 1000000,
+              "parts" : [
+                {
+                  "amp" : 0.29999999999999999,
+                  "from" : 0,
+                  "kind" : "noise",
+                  "seed" : 1,
+                  "to" : 1000000
+                },
+                {
+                  "amp" : 0,
+                  "from" : 330000,
+                  "kind" : "zero",
+                  "to" : 340000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.gemini-20270704-1100.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4034accccccccccd",
+            "language" : null,
+            "last_updated" : "41c87d04c0200000",
+            "model" : "gemini",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "Hello there.",
+            "ts" : "41c87d04c0200000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 24400,
+          "provider_id" : "whisperkit",
+          "source" : "microphone",
+          "sum" : "84e31f16d34b4303"
+        },
+        {
+          "count" : 24400,
+          "provider_id" : "whisperkit",
+          "source" : "microphone",
+          "sum" : "746c41f555600f65"
+        },
+        {
+          "count" : 31200,
+          "provider_id" : "whisperkit",
+          "source" : "microphone",
+          "sum" : "e00304a17d1e8d38"
+        },
+        {
+          "count" : 16400,
+          "provider_id" : "whisperkit",
+          "source" : "system",
+          "sum" : "8a3162d353a4d298"
+        },
+        {
+          "count" : 31600,
+          "provider_id" : "whisperkit",
+          "source" : "system",
+          "sum" : "f2b7d828b7524420"
+        }
+      ],
+      "error" : null,
+      "name" : "split",
+      "names" : [
+        "rec.mic.wav",
+        "rec.microphone.whisperkit-20260703-1000.transcript.jsonl",
+        "rec.studio.json",
+        "rec.system.wav",
+        "rec.system.whisperkit-20260703-1000.transcript.jsonl"
+      ],
+      "now" : "41c7fbcab8000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "whisperkit"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fd179ec9cbd821e",
+          "last" : "mic one",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fde955e124ba3b4",
+          "last" : "mic two",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3fe0000000000000",
+          "last" : "sys one",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3febe37c63a8f8bc",
+          "last" : "sys two",
+          "segments" : 4
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "more",
+          "segments" : 5
+        }
+      ],
+      "provider" : {
+        "id" : "whisperkit",
+        "policy" : [
+          1,
+          2
+        ],
+        "script" : [
+          "mic one",
+          "mic two",
+          "sys one",
+          "sys two",
+          "more"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.mic.wav",
+          "role" : "microphone"
+        },
+        {
+          "file" : "rec.system.wav",
+          "role" : "system"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.microphone.whisperkit-20260703-1000.transcript.jsonl",
+          "rec.system.whisperkit-20260703-1000.transcript.jsonl"
+        ],
+        "segment_count" : 5
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.microphone.whisperkit-20260703-1000.transcript.jsonl\",\n    \"rec.system.whisperkit-20260703-1000.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.mic.wav" : "edb4f2bf559c4bfa37bf8cf01bb4c2dad4f3f178a22af919936e8d724c909261",
+        "rec.system.wav" : "a74e824fd46728d46358548448339f40a7e261288d53b315be9c4da70496195d"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 240000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 240000
+                },
+                {
+                  "amp" : 0,
+                  "from" : 72000,
+                  "kind" : "zero",
+                  "to" : 84000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.mic.wav",
+          "format" : "int16",
+          "rate" : 48000
+        },
+        {
+          "channels" : [
+            {
+              "frames" : 132300,
+              "parts" : [
+                {
+                  "amp" : 0.29999999999999999,
+                  "from" : 0,
+                  "kind" : "noise",
+                  "seed" : 1,
+                  "to" : 132300
+                },
+                {
+                  "amp" : 0,
+                  "from" : 44100,
+                  "kind" : "zero",
+                  "to" : 50000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.system.wav",
+          "format" : "int16",
+          "rate" : 44100
+        }
+      ],
+      "transcripts" : {
+        "rec.microphone.whisperkit-20260703-1000.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "3ff8666666666666",
+            "language" : null,
+            "last_updated" : "41c87d04c0000000",
+            "model" : "whisperkit",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "mic one",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff8666666666666",
+            "language" : null,
+            "last_updated" : "41c87d04c0c33334",
+            "model" : "whisperkit",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "mic two",
+            "ts" : "41c87d04c0c33334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3fff333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c1866666",
+            "model" : "whisperkit",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "sys one",
+            "ts" : "41c87d04c1866666"
+          }
+        ],
+        "rec.system.whisperkit-20260703-1000.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "3ff0666666666666",
+            "language" : null,
+            "last_updated" : "41c87d04c0000000",
+            "model" : "whisperkit",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "sys two",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3fff99999999999a",
+            "language" : null,
+            "last_updated" : "41c87d04c0833334",
+            "model" : "whisperkit",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "more",
+            "ts" : "41c87d04c0833334"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "4174b01801f7cee0",
+      "calls" : [
+        {
+          "count" : 22800,
+          "provider_id" : "azure",
+          "source" : "system",
+          "sum" : "2b1ecc040a6a60f1"
+        },
+        {
+          "count" : 25200,
+          "provider_id" : "azure",
+          "source" : "system",
+          "sum" : "488a338ec724c506"
+        }
+      ],
+      "error" : null,
+      "name" : "stereo-mixed",
+      "names" : [
+        "rec.azure-20270115-1000.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+          "el"
+        ],
+        "provider_id" : "azure"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fed208a5a912e32",
+          "last" : "a",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "b",
+          "segments" : 2
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          1,
+          2
+        ],
+        "script" : [
+          "a",
+          "b"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.azure-20270115-1000.transcript.jsonl"
+        ],
+        "segment_count" : 2
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2001-09-09T01:46:40.123Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.azure-20270115-1000.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "35e8b82f9fc44cd9dff2b317a23dad4199fed5df7e6a52e58d0329139b38e203"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 144000,
+              "parts" : [
+                {
+                  "amp" : 0.29999999999999999,
+                  "from" : 0,
+                  "kind" : "noise",
+                  "seed" : 3,
+                  "to" : 144000
+                }
+              ]
+            },
+            {
+              "frames" : 144000,
+              "parts" : [
+                {
+                  "amp" : 0.29999999999999999,
+                  "from" : 0,
+                  "kind" : "noise",
+                  "seed" : 4,
+                  "to" : 144000
+                },
+                {
+                  "amp" : 0,
+                  "from" : 60000,
+                  "kind" : "zero",
+                  "to" : 70000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 48000
+        }
+      ],
+      "transcripts" : {
+        "rec.azure-20270115-1000.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "3ff6cccccccccccd",
+            "language" : "el",
+            "last_updated" : "4174b01801f7cee0",
+            "model" : "azure",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "a",
+            "ts" : "4174b01801f7cee0"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff9333333333333",
+            "language" : "el",
+            "last_updated" : "4174b01818c49ba0",
+            "model" : "azure",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "b",
+            "ts" : "4174b01818c49ba0"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 16400,
+          "provider_id" : "parakeet",
+          "source" : "system",
+          "sum" : "ce6b7654e18df027"
+        },
+        {
+          "count" : 16400,
+          "provider_id" : "parakeet",
+          "source" : "system",
+          "sum" : "8078838f6acf1069"
+        },
+        {
+          "count" : 16400,
+          "provider_id" : "parakeet",
+          "source" : "system",
+          "sum" : "8cc239ac3ace767"
+        },
+        {
+          "count" : 17200,
+          "provider_id" : "parakeet",
+          "source" : "system",
+          "sum" : "f32035edf4f46134"
+        },
+        {
+          "count" : 16400,
+          "provider_id" : "parakeet",
+          "source" : "system",
+          "sum" : "a817c309c84eba"
+        },
+        {
+          "count" : 13200,
+          "provider_id" : "parakeet",
+          "source" : "system",
+          "sum" : "97374be2afba2025"
+        }
+      ],
+      "error" : null,
+      "name" : "silent-chunks-and-sanitizer",
+      "names" : [
+        "rec.parakeet-20270115-1000.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+          "en"
+        ],
+        "provider_id" : "parakeet"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fd5d867c3ece2a5",
+          "last" : "Thank you.",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fe5d867c3ece2a5",
+          "last" : null,
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fe5d867c3ece2a5",
+          "last" : null,
+          "segments" : 1
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "real words",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : null,
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "(music)",
+          "segments" : 3
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          1,
+          1.5
+        ],
+        "script" : [
+          "Thank you.",
+          "Thank you.",
+          "Thank you.",
+          "...real words",
+          "Thanks for watching!",
+          "(music)"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.parakeet-20270115-1000.transcript.jsonl"
+        ],
+        "segment_count" : 3
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.parakeet-20270115-1000.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "27048257eaf442b650ee8fd86f7c71cedb5377610ecbb9744d9c983eb61f0681"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 96000,
+              "parts" : [
+                {
+                  "amp" : 0.29999999999999999,
+                  "from" : 0,
+                  "kind" : "noise",
+                  "seed" : 1,
+                  "to" : 16000
+                },
+                {
+                  "amp" : 0.02,
+                  "from" : 32000,
+                  "kind" : "noise",
+                  "seed" : 2,
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.29999999999999999,
+                  "from" : 64000,
+                  "kind" : "noise",
+                  "seed" : 3,
+                  "to" : 80000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.parakeet-20270115-1000.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "3ff0666666666666",
+            "language" : "en",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "parakeet",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "Thank you.",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff1333333333333",
+            "language" : "en",
+            "last_updated" : "41c87d04c189999a",
+            "model" : "parakeet",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "real words",
+            "ts" : "41c87d04c189999a"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3fea666666666666",
+            "language" : "en",
+            "last_updated" : "41c87d04c2966666",
+            "model" : "parakeet",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "(music)",
+            "ts" : "41c87d04c2966666"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "elevenlabs",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "elevenlabs",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "elevenlabs",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "elevenlabs",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "all-empty-answers",
+      "names" : [
+        "rec.elevenlabs-20270115-1000.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "elevenlabs"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : null,
+          "segments" : 0
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : null,
+          "segments" : 0
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : null,
+          "segments" : 0
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : null,
+          "segments" : 0
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.elevenlabs-20270115-1000.transcript.jsonl"
+        ],
+        "segment_count" : 0
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.elevenlabs-20270115-1000.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.elevenlabs-20270115-1000.transcript.jsonl" : [
+
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "existing-metadata",
+      "names" : [
+        "rec.fake-20270115-1001.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04de000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "x",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "x",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "x",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "x",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "x"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270115-1001.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T07:59:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.old.transcript.jsonl\",\n    \"rec.fake-20270115-1001.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n    \"1\" : \"Maria\"\n  },\n  \"syncOffsetSec\" : 1.5,\n  \"version\" : 1\n}",
+      "texts" : {
+        "rec.studio.json" : "{\"version\":1,\"audioStart\":\"2027-01-15T07:59:00.000Z\",\"speakerNames\":{\"1\":\"Maria\"},\"syncOffsetSec\":1.5,\"exactTimingTranscripts\":[\"rec.old.transcript.jsonl\"]}"
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270115-1001.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : null,
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : null,
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0080000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "metadata-without-start",
+      "names" : [
+        "rec.fake-20270115-1001.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04de000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "x",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "x",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "x",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "x",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "x"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270115-1001.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.063Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20270115-1001.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+        "rec.studio.json" : "{\"version\":1,\"speakerNames\":{},\"syncOffsetSec\":0,\"exactTimingTranscripts\":[]}"
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270115-1001.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c0081062",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c0081062"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : null,
+            "last_updated" : "41c87d04c18b4396",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c18b4396"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c334dd30",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c334dd30"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : null,
+            "last_updated" : "41c87d04c4781062",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c4781062"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : {
+        "code" : 4864,
+        "domain" : "NSCocoaErrorDomain",
+        "localizedDescription" : "The data couldn’t be read because it isn’t in the correct format.",
+        "shown" : "The data couldn’t be read because it isn’t in the correct format.",
+        "type" : "Swift.DecodingError"
+      },
+      "name" : "corrupt-metadata",
+      "names" : [
+        "rec.fake-20270115-1001.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04de000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "x",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "x",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "x",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "x",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "x"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : null,
+      "stem" : "rec",
+      "studio_json" : "{not json",
+      "texts" : {
+        "rec.studio.json" : "{not json"
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270115-1001.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : null,
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : null,
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "x",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "same-minute-twice",
+      "names" : [
+        "rec.fake-20270115-1001.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04de000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "again",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "again",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "again",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "again",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "again"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270115-1001.transcript.jsonl"
+        ],
+        "segment_count" : 4
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20270115-1001.transcript.jsonl\",\n    \"rec.fake-20270115-1001.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+        "rec.fake-20270115-1001.transcript.jsonl" : "{\"text\":\"earlier run\",\"durationSec\":1.5,\"timestamp\":\"2027-01-15T08:00:00.000Z\",\"source\":\"system\",\"model\":\"fake\",\"id\":\"2BE9187B-0AD3-4A90-AC77-861C89957052\"}\n",
+        "rec.studio.json" : "{\"version\":1,\"speakerNames\":{},\"syncOffsetSec\":0,\"exactTimingTranscripts\":[\"rec.fake-20270115-1001.transcript.jsonl\"]}"
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270115-1001.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "again",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : null,
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "again",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "again",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : null,
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "again",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        }
+      ],
+      "error" : {
+        "code" : 1,
+        "domain" : "Swift.CancellationError",
+        "localizedDescription" : "The operation couldn’t be completed. (Swift.CancellationError error 1.)",
+        "shown" : "The operation couldn’t be completed. (Swift.CancellationError error 1.)",
+        "type" : "Swift.CancellationError"
+      },
+      "name" : "cancel-during-first-track",
+      "names" : [
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "one",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "two",
+          "segments" : 2
+        }
+      ],
+      "provider" : {
+        "cancel_at" : 1,
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "one",
+          "two",
+          "three"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : null,
+      "stem" : "rec",
+      "studio_json" : null,
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "microphone",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "microphone",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "microphone",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "fake",
+          "source" : "microphone",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : {
+        "code" : 1,
+        "domain" : "Swift.CancellationError",
+        "localizedDescription" : "The operation couldn’t be completed. (Swift.CancellationError error 1.)",
+        "shown" : "The operation couldn’t be completed. (Swift.CancellationError error 1.)",
+        "type" : "Swift.CancellationError"
+      },
+      "name" : "cancel-during-second-track",
+      "names" : [
+        "rec.mic.wav",
+        "rec.microphone.fake-20270115-1000.transcript.jsonl",
+        "rec.system.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fca36e2eb1c432d",
+          "last" : "one",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "two",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3fe0000000000000",
+          "last" : "three",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3fe0000000000000",
+          "last" : "four",
+          "segments" : 4
+        }
+      ],
+      "provider" : {
+        "cancel_at" : 3,
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "one",
+          "two",
+          "three",
+          "four",
+          "five",
+          "six"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.mic.wav",
+          "role" : "microphone"
+        },
+        {
+          "file" : "rec.system.wav",
+          "role" : "system"
+        }
+      ],
+      "result" : null,
+      "stem" : "rec",
+      "studio_json" : null,
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.mic.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2",
+        "rec.system.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.mic.wav",
+          "format" : "int16",
+          "rate" : 16000
+        },
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.system.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.microphone.fake-20270115-1000.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c0000000",
+            "model" : "fake",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "one",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : null,
+            "last_updated" : "41c87d04c1833334",
+            "model" : "fake",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "two",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : null,
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "fake",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "three",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : null,
+            "last_updated" : "41c87d04c4700000",
+            "model" : "fake",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "four",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        }
+      ],
+      "error" : {
+        "code" : 1,
+        "domain" : "Swift.CancellationError",
+        "localizedDescription" : "The operation couldn’t be completed. (Swift.CancellationError error 1.)",
+        "shown" : "The operation couldn’t be completed. (Swift.CancellationError error 1.)",
+        "type" : "Swift.CancellationError"
+      },
+      "name" : "cancel-at-last-chunk",
+      "names" : [
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "one",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fea36e2eb1c432d",
+          "last" : "two",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "three",
+          "segments" : 3
+        }
+      ],
+      "provider" : {
+        "cancel_at" : 2,
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "one",
+          "two",
+          "three"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : null,
+      "stem" : "rec",
+      "studio_json" : null,
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "fake",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        }
+      ],
+      "error" : {
+        "code" : 1,
+        "domain" : "swiftref.(unknown context at $10083e5b4).ScriptedProvider.Failure",
+        "localizedDescription" : "scripted failure",
+        "shown" : "scripted failure",
+        "type" : "swiftref.(unknown context at $10083e5b4).ScriptedProvider.Failure"
+      },
+      "name" : "provider-fails",
+      "names" : [
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "one",
+          "segments" : 1
+        }
+      ],
+      "provider" : {
+        "fail_at" : 1,
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "one",
+          "two",
+          "three"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : null,
+      "stem" : "rec",
+      "studio_json" : null,
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+
+      ],
+      "error" : {
+        "code" : 1,
+        "domain" : "swiftref.(unknown context at $10083e5b4).ScriptedProvider.Failure",
+        "localizedDescription" : "scripted failure",
+        "shown" : "scripted failure",
+        "type" : "swiftref.(unknown context at $10083e5b4).ScriptedProvider.Failure"
+      },
+      "name" : "prepare-fails",
+      "names" : [
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "prepare_fails" : true,
+        "script" : [
+          "one"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : null,
+      "stem" : "rec",
+      "studio_json" : null,
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+
+      ],
+      "error" : null,
+      "name" : "short-track",
+      "names" : [
+        "rec.fake-20270115-1000.transcript.jsonl",
+        "rec.studio.json",
+        "rec.wav"
+      ],
+      "now" : "41c87d04c0000000",
+      "options" : {
+        "language_hints" : [
+
+        ],
+        "provider_id" : "fake"
+      },
+      "prepared" : 1,
+      "progress" : [
+
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "never asked"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.wav",
+          "role" : "mixed"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.fake-20270115-1000.transcript.jsonl"
+        ],
+        "segment_count" : 0
+      },
+      "stem" : "rec",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.fake-20270115-1000.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.wav" : "b74a163d15e4ab3df2052a04085456d55ab5ab88cd90367e08c292cc61d7ba45"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 400,
+              "parts" : [
+                {
+                  "amp" : 0.29999999999999999,
+                  "from" : 0,
+                  "kind" : "noise",
+                  "seed" : 1,
+                  "to" : 400
+                }
+              ]
+            }
+          ],
+          "file" : "rec.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.fake-20270115-1000.transcript.jsonl" : [
+
+        ]
+      }
+    },
+    {
+      "audio_start" : "41c87d04c0000000",
+      "calls" : [
+        {
+          "count" : 48400,
+          "provider_id" : "gemini",
+          "source" : "microphone",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "gemini",
+          "source" : "microphone",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "gemini",
+          "source" : "microphone",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "gemini",
+          "source" : "microphone",
+          "sum" : "3a559650bdd4282b"
+        },
+        {
+          "count" : 48400,
+          "provider_id" : "gemini",
+          "source" : "system",
+          "sum" : "c752cd0dbb600f6a"
+        },
+        {
+          "count" : 53200,
+          "provider_id" : "gemini",
+          "source" : "system",
+          "sum" : "750243b911cf8c7c"
+        },
+        {
+          "count" : 40400,
+          "provider_id" : "gemini",
+          "source" : "system",
+          "sum" : "3d481834a59bdd29"
+        },
+        {
+          "count" : 18000,
+          "provider_id" : "gemini",
+          "source" : "system",
+          "sum" : "3a559650bdd4282b"
+        }
+      ],
+      "error" : null,
+      "name" : "part-of-a-split-recording",
+      "names" : [
+        "rec.part02.mic.wav",
+        "rec.part02.microphone.gemini-20270116-0100.transcript.jsonl",
+        "rec.part02.studio.json",
+        "rec.part02.system.gemini-20270116-0100.transcript.jsonl",
+        "rec.part02.system.wav"
+      ],
+      "now" : "41c87d6e38000000",
+      "options" : {
+        "language_hints" : [
+          "el-GR"
+        ],
+        "provider_id" : "gemini"
+      },
+      "prepared" : 1,
+      "progress" : [
+        {
+          "fraction" : "3fca36e2eb1c432d",
+          "last" : "m",
+          "segments" : 1
+        },
+        {
+          "fraction" : "3fda36e2eb1c432d",
+          "last" : "m",
+          "segments" : 2
+        },
+        {
+          "fraction" : "3fe0000000000000",
+          "last" : "m",
+          "segments" : 3
+        },
+        {
+          "fraction" : "3fe0000000000000",
+          "last" : "m",
+          "segments" : 4
+        },
+        {
+          "fraction" : "3fe68db8bac710cb",
+          "last" : "m",
+          "segments" : 5
+        },
+        {
+          "fraction" : "3fed1b71758e2196",
+          "last" : "m",
+          "segments" : 6
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "m",
+          "segments" : 7
+        },
+        {
+          "fraction" : "3ff0000000000000",
+          "last" : "m",
+          "segments" : 8
+        }
+      ],
+      "provider" : {
+        "id" : "scripted",
+        "policy" : [
+          2,
+          3.5
+        ],
+        "script" : [
+          "m"
+        ]
+      },
+      "recording_tracks" : [
+        {
+          "file" : "rec.part02.mic.wav",
+          "role" : "microphone"
+        },
+        {
+          "file" : "rec.part02.system.wav",
+          "role" : "system"
+        }
+      ],
+      "result" : {
+        "files" : [
+          "rec.part02.microphone.gemini-20270116-0100.transcript.jsonl",
+          "rec.part02.system.gemini-20270116-0100.transcript.jsonl"
+        ],
+        "segment_count" : 8
+      },
+      "stem" : "rec.part02",
+      "studio_json" : "{\n  \"audioStart\" : \"2027-01-15T08:00:00.000Z\",\n  \"exactTimingTranscripts\" : [\n    \"rec.part02.microphone.gemini-20270116-0100.transcript.jsonl\",\n    \"rec.part02.system.gemini-20270116-0100.transcript.jsonl\"\n  ],\n  \"speakerNames\" : {\n\n  },\n  \"syncOffsetSec\" : 0,\n  \"version\" : 1\n}",
+      "texts" : {
+
+      },
+      "track_hashes" : {
+        "rec.part02.mic.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2",
+        "rec.part02.system.wav" : "0d74a93b41cf98aa1eb3f1573b923e464f11a6c96ac0f2927fba05e04871c5a2"
+      },
+      "tracks" : [
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.part02.mic.wav",
+          "format" : "int16",
+          "rate" : 16000
+        },
+        {
+          "channels" : [
+            {
+              "frames" : 160000,
+              "parts" : [
+                {
+                  "amp" : 0.5,
+                  "from" : 0,
+                  "kind" : "tone",
+                  "to" : 48000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 64000,
+                  "kind" : "tone",
+                  "to" : 112000
+                },
+                {
+                  "amp" : 0.5,
+                  "from" : 128000,
+                  "kind" : "tone",
+                  "to" : 160000
+                }
+              ]
+            }
+          ],
+          "file" : "rec.part02.system.wav",
+          "format" : "int16",
+          "rate" : 16000
+        }
+      ],
+      "transcripts" : {
+        "rec.part02.microphone.gemini-20270116-0100.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "gemini",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "gemini",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "gemini",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "gemini",
+            "source" : "microphone",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c4700000"
+          }
+        ],
+        "rec.part02.system.gemini-20270116-0100.transcript.jsonl" : [
+          {
+            "confidence" : null,
+            "duration" : "4008333333333333",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c0000000",
+            "model" : "gemini",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c0000000"
+          },
+          {
+            "confidence" : null,
+            "duration" : "400a99999999999a",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c1833334",
+            "model" : "gemini",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c1833334"
+          },
+          {
+            "confidence" : null,
+            "duration" : "4004333333333333",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c32ccccc",
+            "model" : "gemini",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c32ccccc"
+          },
+          {
+            "confidence" : null,
+            "duration" : "3ff2000000000000",
+            "language" : "el-GR",
+            "last_updated" : "41c87d04c4700000",
+            "model" : "gemini",
+            "source" : "system",
+            "speaker" : null,
+            "text" : "m",
+            "ts" : "41c87d04c4700000"
+          }
+        ]
+      }
+    }
+  ],
+  "time_zone" : "Europe/Athens"
+}

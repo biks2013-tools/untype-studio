@@ -1,0 +1,437 @@
+{
+  "documents" : [
+    {
+      "events" : [
+        {
+          "all_day" : true,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "Days@1780347600",
+          "is_candidate" : false,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "Days",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"Days\",\"start\":\"2026-06-02\",\"end\":\"2026-06-03\",\"allDay\":true}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : true,
+          "attendees" : [
+
+          ],
+          "duration" : "40f4370000000000",
+          "end" : "41c7bce528000000",
+          "id" : "DST days spring@1774735200",
+          "is_candidate" : false,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7bc4370000000",
+          "subject" : "DST days spring",
+          "web_link" : null
+        },
+        {
+          "all_day" : true,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5f90000000000",
+          "end" : "41c84759b0000000",
+          "id" : "DST days autumn@1792875600",
+          "is_candidate" : false,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c846a9e8000000",
+          "subject" : "DST days autumn",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7af1470000000",
+          "id" : "US spring@1772920800",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7ae6bb0000000",
+          "subject" : "US spring",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c84bf6f0000000",
+          "id" : "US autumn@1793484000",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c84b4e30000000",
+          "subject" : "US autumn",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "c0f5180000000000",
+          "end" : "41c872db30000000",
+          "id" : "new year@1798754400",
+          "is_candidate" : false,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c87383f0000000",
+          "subject" : "new year",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c98baab0000000",
+          "id" : "leap@1835388000",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c98b01f0000000",
+          "subject" : "leap",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "c1cd27f250000000",
+          "id" : "old@-93600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "c1cd289b10000000",
+          "subject" : "old",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c0c7d1b0000000",
+          "id" : "Sao Paulo midnight gap@1541282400",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c0c728f0000000",
+          "subject" : "Sao Paulo midnight gap",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7ce08a8000000",
+          "id" : "Cairo gap@1776978000",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7cd5fe8000000",
+          "subject" : "Cairo gap",
+          "web_link" : null
+        },
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "4105180000000000",
+          "end" : "41b4ae6be0000000",
+          "id" : "Samoa skipped day@1325109600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41b4abc8e0000000",
+          "subject" : "Samoa skipped day",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"DST days spring\",\"start\":\"2026-03-29\",\"end\":\"2026-03-30\",\"allDay\":true},{\"subject\":\"DST days autumn\",\"start\":\"2026-10-25\",\"end\":\"2026-10-26\",\"allDay\":true},{\"subject\":\"US spring\",\"start\":\"2026-03-08\",\"end\":\"2026-03-09\"},{\"subject\":\"US autumn\",\"start\":\"2026-11-01\",\"end\":\"2026-11-02\"},{\"subject\":\"new year\",\"start\":\"2027-01-01\",\"end\":\"2026-12-31\"},{\"subject\":\"leap\",\"start\":\"2028-02-29\",\"end\":\"2028-03-01\"},{\"subject\":\"old\",\"start\":\"1969-12-31\",\"end\":\"1970-01-01\"},{\"subject\":\"Sao Paulo midnight gap\",\"start\":\"2018-11-04\",\"end\":\"2018-11-05\"},{\"subject\":\"Cairo gap\",\"start\":\"2026-04-24\",\"end\":\"2026-04-25\"},{\"subject\":\"Samoa skipped day\",\"start\":\"2011-12-29\",\"end\":\"2011-12-31\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41b4ae6be0000000",
+          "id" : "Samoa skipped day itself@1325196000",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41b4ad1a60000000",
+          "subject" : "Samoa skipped day itself",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"Samoa skipped day itself\",\"start\":\"2011-12-30\",\"end\":\"2011-12-31\"}]"
+    },
+    {
+      "error" : "Calendar event #1 is unusable: \"start\" is not an ISO 8601 date (with an offset) or a day: 2026-02-30",
+      "in" : "[{\"subject\":\"bad day\",\"start\":\"2026-02-30\",\"end\":\"2026-03-01\"}]"
+    },
+    {
+      "error" : "Calendar event #1 is unusable: \"start\" is not an ISO 8601 date (with an offset) or a day: 2026-13-01",
+      "in" : "[{\"subject\":\"bad month\",\"start\":\"2026-13-01\",\"end\":\"2026-03-01\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "short day@1780347600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "short day",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"short day\",\"start\":\"2026-6-2\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "day with tail@1780347600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "day with tail",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"day with tail\",\"start\":\"2026-06-02 \",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "day with head@1780347600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "day with head",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"day with head\",\"start\":\" 2026-06-02\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "day long year@1780347600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "day long year",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"day long year\",\"start\":\"12026-06-02\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "422d63cb40180000",
+          "end" : "41c7e7bde8000000",
+          "id" : "day short year@-61333724092",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "c22d042c48780000",
+          "subject" : "day short year",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"day short year\",\"start\":\"26-06-02\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "day 3 digit@1780347600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "day 3 digit",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"day 3 digit\",\"start\":\"2026-006-002\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "slashes@1780347600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "slashes",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"slashes\",\"start\":\"2026/06/02\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "error" : "Calendar event #1 is unusable: \"start\" is not an ISO 8601 date (with an offset) or a day: 20260602",
+      "in" : "[{\"subject\":\"compact\",\"start\":\"20260602\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "error" : "Calendar event #1 is unusable: \"start\" is not an ISO 8601 date (with an offset) or a day: 0000-01-01",
+      "in" : "[{\"subject\":\"year 0\",\"start\":\"0000-01-01\",\"end\":\"0001-01-01\"}]"
+    },
+    {
+      "error" : "Calendar event #1 is unusable: \"start\" is not an ISO 8601 date (with an offset) or a day: -2026-06-02",
+      "in" : "[{\"subject\":\"neg year\",\"start\":\"-2026-06-02\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "events" : [
+        {
+          "all_day" : false,
+          "attendees" : [
+
+          ],
+          "duration" : "40f5180000000000",
+          "end" : "41c7e7bde8000000",
+          "id" : "arabic digits@1780347600",
+          "is_candidate" : true,
+          "location" : null,
+          "my_response" : null,
+          "organizer" : null,
+          "show_as" : null,
+          "start" : "41c7e71528000000",
+          "subject" : "arabic digits",
+          "web_link" : null
+        }
+      ],
+      "in" : "[{\"subject\":\"arabic digits\",\"start\":\"٢٠٢٦-٠٦-٠٢\",\"end\":\"2026-06-03\"}]"
+    },
+    {
+      "error" : "Calendar event #1 is unusable: \"start\" is not an ISO 8601 date (with an offset) or a day: 2026-10-02 10:00:00Z",
+      "in" : "[{\"subject\":\"space sep\",\"start\":\"2026-10-02 10:00:00Z\",\"end\":\"2026-10-02T10:30:00Z\"}]"
+    },
+    {
+      "error" : "Calendar event #1 is unusable: \"start\" is not an ISO 8601 date (with an offset) or a day: 2026-10-02t10:00:00z",
+      "in" : "[{\"subject\":\"lower t z\",\"start\":\"2026-10-02t10:00:00z\",\"end\":\"2026-10-02T10:30:00Z\"}]"
+    }
+  ],
+  "lookups" : [
+
+  ],
+  "matches" : [
+
+  ],
+  "runs" : [
+
+  ],
+  "time_zone" : "Europe/Athens"
+}

@@ -1,0 +1,1050 @@
+{
+  "fold": [
+    "",
+    "Hello World",
+    "ΣΥΜΦΩΝΙΑ",
+    "συμφωνία",
+    "Συμφωνια",
+    "Η συμφωνία υπογράφηκε",
+    "ΟΔΟΣ",
+    "οδός",
+    "ΌΔΟΣ ΟΔΌΣ",
+    "ΐ ΰ ϊ ϋ Ϊ Ϋ ά έ ή ί ό ύ ώ Ά Έ Ή Ί Ό Ύ Ώ",
+    "ᾳ ῃ ῳ ᾼ ῌ ῼ ἀ ἁ ᾶ ῆ ῶ",
+    "ς σ Σ",
+    "ΑΣ ΑΣ.",
+    "µ μ",
+    "ϐ ϑ ϕ ϖ ϰ ϱ ϲ",
+    "ＡＢＣ ａｂｃ １２３",
+    "ﬁ ﬂ ﬀ ﬃ ﬄ ﬅ ﬆ",
+    "Straße STRASSE ẞ ß",
+    "İstanbul ISTANBUL ıstanbul i̇",
+    "I ı İ i",
+    "é É è ê ë ē ė ę é É",
+    "ñ Ñ ç Ç ø Ø å Å æ Æ œ Œ ð Þ þ ł Ł đ Đ",
+    "ö ü ä Ö Ü Ä ő ű",
+    "ｶﾞ ｶ ガ カ が か ﾊﾟ パ",
+    "㈱ ㎏ ① ⑩ Ⅳ ⅳ ½ ² ³",
+    "日本語 テキスト ﾃｷｽﾄ",
+    "한글 한글",
+    "가 각 힣",
+    "Ω Ω K K Å Å",
+    "ǅ ǆ Ǆ ǈ ǉ Ǉ",
+    "ſ ẛ",
+    "̈a ä ́",
+    "👨‍👩‍👧 🇬🇷 👍🏽 é",
+    "a​b a­b a‍b",
+    "tab\there\nnewline\r\n",
+    "Ａ　Ｂ　Ｃ",
+    "ｈｅｌｌｏ　ｗｏｒｌｄ！？",
+    "'’‘“”\"-–—…",
+    "ℌ ℍ ℝ ℂ ™ ℠ ©",
+    "Ǻ ǻ Ấ ấ Ệ ệ ở Ở",
+    "ӑ Ӑ й Й ё Ё ї Ї",
+    "א ב שׁ שׂ ַ ָ",
+    "ا أ إ آ ة ى ي ئ ؤ",
+    "क़ ख़ ड़ ढ़",
+    "Ὀδυσσεύς Ἀχιλλεύς",
+    "Дёготь ЁЛКА",
+    "İ ı I i ̇",
+    "ǰ J̌ ẖ H̱ ẗ T̈ ẘ ẙ ʼn",
+    "ﬓ ﬔ ﬕ ﬖ ﬗ",
+    "ΰ Ϋ́ ΐ Ϊ́",
+    "Ⓐ ⓐ 🄰",
+    "𝐀 𝐚 𝔸 𝕒",
+    "𐐀 𐐨",
+    "Ꭰ ꭰ ᏸ Ᏸ",
+    "ʰ ʲ ˢ ᵃ ᵇ",
+    "ⅰ Ⅰ ⅿ Ⅿ"
+  ],
+  "query_words": [
+    "",
+    "   ",
+    "review budget",
+    "  ΣΥΜΦΩΝΙΑ   υπογράφηκε ",
+    "a\tb\nc\r\nd",
+    "a b c　d",
+    "a​b",
+    "a b cd",
+    "one\u000btwo\fthree",
+    "Ａ　Ｂ",
+    "x y z w",
+    "é ́x"
+  ],
+  "contains": [
+    [
+      "budget review next week",
+      "review"
+    ],
+    [
+      "budget review next week",
+      "friday"
+    ],
+    [
+      "abc",
+      ""
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "",
+      "a"
+    ],
+    [
+      "é",
+      "e"
+    ],
+    [
+      "é",
+      "́"
+    ],
+    [
+      "éx",
+      "é"
+    ],
+    [
+      "é",
+      "é"
+    ],
+    [
+      "é",
+      "é"
+    ],
+    [
+      "é",
+      "e"
+    ],
+    [
+      "👨‍👩‍👧",
+      "👨"
+    ],
+    [
+      "👨‍👩‍👧",
+      "👩"
+    ],
+    [
+      "👨‍👩‍👧 x",
+      "👨‍👩‍👧"
+    ],
+    [
+      "🇬🇷🇫🇷",
+      "🇷🇫"
+    ],
+    [
+      "🇬🇷🇫🇷",
+      "🇫🇷"
+    ],
+    [
+      "👍🏽",
+      "👍"
+    ],
+    [
+      "a\r\nb",
+      "\n"
+    ],
+    [
+      "a\r\nb",
+      "\r"
+    ],
+    [
+      "a\r\nb",
+      "\r\n"
+    ],
+    [
+      "a\r\nb",
+      "a\r"
+    ],
+    [
+      "가",
+      "ᄀ"
+    ],
+    [
+      "각",
+      "가"
+    ],
+    [
+      "ｶﾞ",
+      "ｶ"
+    ],
+    [
+      "äb",
+      "a"
+    ],
+    [
+      "äb",
+      "ab"
+    ],
+    [
+      "äb",
+      "̈b"
+    ],
+    [
+      "xä",
+      "xa"
+    ],
+    [
+      "συμφωνια",
+      "φων"
+    ],
+    [
+      "oδoσ",
+      "δ"
+    ],
+    [
+      "aΩb",
+      "Ω"
+    ],
+    [
+      "aΩb",
+      "Ω"
+    ],
+    [
+      "aÅb",
+      "Å"
+    ],
+    [
+      "aÅb",
+      "A"
+    ],
+    [
+      "क्षि",
+      "क"
+    ],
+    [
+      "ab‍c",
+      "bc"
+    ],
+    [
+      "à́",
+      "á̀"
+    ],
+    [
+      "ạ́",
+      "ạ́"
+    ],
+    [
+      "ạ́",
+      "ạ"
+    ],
+    [
+      "ａ",
+      "a"
+    ],
+    [
+      "ß",
+      "ss"
+    ],
+    [
+      "ss",
+      "ß"
+    ]
+  ],
+  "compare": [
+    [
+      "abc",
+      "ab"
+    ],
+    [
+      "abc",
+      "bc"
+    ],
+    [
+      "abc",
+      ""
+    ],
+    [
+      "",
+      ""
+    ],
+    [
+      "éx",
+      "e"
+    ],
+    [
+      "éx",
+      "é"
+    ],
+    [
+      "éx",
+      "é"
+    ],
+    [
+      "éx",
+      "é"
+    ],
+    [
+      "xé",
+      "é"
+    ],
+    [
+      "xé",
+      "́"
+    ],
+    [
+      "a\r\n",
+      "a\r"
+    ],
+    [
+      "\r\nb",
+      "\n b"
+    ],
+    [
+      "\r\nb",
+      "\nb"
+    ],
+    [
+      "rec.part01",
+      "rec."
+    ],
+    [
+      "café.mic",
+      "café."
+    ],
+    [
+      "a",
+      "b"
+    ],
+    [
+      "B",
+      "a"
+    ],
+    [
+      "a",
+      "B"
+    ],
+    [
+      "é",
+      "f"
+    ],
+    [
+      "é",
+      "f"
+    ],
+    [
+      "é",
+      "é"
+    ],
+    [
+      "ab",
+      "abc"
+    ],
+    [
+      "eee.m4a",
+      "eee.mic.m4a"
+    ],
+    [
+      "eee.transcript.jsonl",
+      "eee.transcript.jsonl.orig"
+    ],
+    [
+      "Z",
+      "a"
+    ],
+    [
+      "ä",
+      "z"
+    ],
+    [
+      "한",
+      "한"
+    ],
+    [
+      "😀",
+      "￿"
+    ],
+    [
+      "ﬁ",
+      "fi"
+    ],
+    [
+      "x👨‍👩‍👧",
+      "👩‍👧"
+    ],
+    [
+      "x👨‍👩‍👧",
+      "👧"
+    ],
+    [
+      "👨‍👩‍👧x",
+      "👨"
+    ],
+    [
+      "ä",
+      "̈"
+    ],
+    [
+      "a.b",
+      ".b"
+    ]
+  ],
+  "sort": [
+    [
+      "eee.system.m4a",
+      "eee.m4a.questions.jsonl",
+      "eee.mic.m4a",
+      "eee.transcript.jsonl.orig",
+      "eee.transcript.jsonl",
+      "eee.studio.json",
+      "eee.minutes.md"
+    ],
+    [
+      "b",
+      "a",
+      "B",
+      "A",
+      "_",
+      "-",
+      ".",
+      "1",
+      "10",
+      "2",
+      " ",
+      "~"
+    ],
+    [
+      "é",
+      "é",
+      "f",
+      "e",
+      "z",
+      "ä",
+      "ä",
+      "Ω",
+      "ω",
+      "α",
+      "あ",
+      "ア",
+      "😀",
+      "￿",
+      "한"
+    ],
+    [
+      "rec.part10",
+      "rec.part02",
+      "rec",
+      "rec.part01.transcript.jsonl",
+      "rec-2",
+      "rec 2"
+    ],
+    [
+      "x.B",
+      "x.a",
+      "x.A",
+      "x.b",
+      "X.a"
+    ]
+  ],
+  "paths": [
+    "a.m4a",
+    "a.M4A",
+    "a.mic.m4a",
+    "a",
+    ".hidden",
+    ".hidden.wav",
+    "a.",
+    "a..m4a",
+    "a.b c",
+    "a.b c.wav",
+    "a .wav",
+    "Budget review",
+    "v1.2 final",
+    "x.tar.gz",
+    "a.b‮c",
+    "a.b‎c",
+    "a.é",
+    "a.日本",
+    "a.b-c",
+    "a.b_c",
+    "a.b+c",
+    "a.b:c",
+    "a.b~",
+    "a.123",
+    "a.b,c",
+    "..",
+    "...",
+    "a.b.",
+    "untype-studio.app",
+    "name.app.bak",
+    "a.caf",
+    "a.WAV ",
+    " .m4a",
+    "a.́",
+    "á.m4a",
+    "a.b\tc",
+    "a.b\nc",
+    "rec.part01",
+    "a.b😀",
+    "a.b(1)",
+    "a.b[1]",
+    "a.b'c",
+    "a.b\"c",
+    "a.b#c",
+    "a.b%c",
+    "a.b&c",
+    "a.b=c",
+    "a.b?c",
+    "a.b@c",
+    "a.b!c",
+    "a.b$c",
+    "a.b;c",
+    "a.b*c",
+    "a.b<c",
+    "a.b>c",
+    "a.b|c",
+    "a.b\\c",
+    "a.b^c",
+    "a.b`c",
+    "a.b{c}",
+    "..a",
+    "a..",
+    ".a.",
+    "a. b",
+    "a.b ",
+    "a.‮",
+    "a.b.c d",
+    ".a.b",
+    "a.b c.d",
+    "é",
+    "Åx",
+    "豈",
+    "가",
+    "ΐ.m4a"
+  ],
+  "lower": [
+    "ACME",
+    "ΟΔΟΣ",
+    "ΟΔΟΣ ΑΣ",
+    "Σ",
+    "ΑΣ.",
+    "ΑΣΑ",
+    "ΆΣ",
+    "ΑΣ́",
+    "İSTANBUL",
+    "I",
+    "STRASSE ẞ",
+    "ǅ Ǆ",
+    "ÉCOLE",
+    "Meeting-2026",
+    "Ω K Å",
+    "ＡＢＣ",
+    "ᾈ ᾼ",
+    "ΑΣ'Β",
+    "ΑΣ-",
+    "Σ.Σ",
+    "ΌΣΟΣ ΟΣΟΣ!"
+  ],
+  "sanitized": [
+    "  .FW: Q3/Q4  plan\nreview - ",
+    " /: ",
+    "",
+    "Partner sync",
+    "a/b/c",
+    "a:b",
+    "a::b",
+    "a : b",
+    "...hidden",
+    ". . x",
+    "x...",
+    "x - ",
+    "x-",
+    "x .",
+    "  x  ",
+    "tab\tsep nbsp em　ideographic​zwsp ls psnel\u000bvt\fff\rcr",
+    "αααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααα",
+    "0123456789012345678901234567890123456789012345678901234567890123456789012345678 X tail that is cut",
+    "0123456789012345678901234567890123456789012345678901234567890123456789012345678  -tail",
+    "012345678901234567890123456789012345678901234567890123456789012345678901234567. .tail",
+    "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééXYZ",
+    "👨‍👩‍👧 family: plans",
+    ".́x",
+    " .́",
+    "x.́",
+    "x-́",
+    "/",
+    ":",
+    "//",
+    "a/:b",
+    "Re: Re: FW: x",
+    "x\r\ny",
+    "x ́ y",
+    "x​",
+    "​x",
+    "x﻿",
+    "-x-",
+    "..-..",
+    "a\u0000b",
+    "Q3 / Q4",
+    "名前：テスト",
+    "a／b",
+    "a∶b",
+    "x .- .-"
+  ],
+  "minutes_title": [
+    "\n# **Roadmap** για το Q3\n\n**Date:** …\n## Summary",
+    "## Summary\n# Late title",
+    "",
+    "# ",
+    "#  ",
+    "# `code` **bold** *it*",
+    "   # Indented  ",
+    "\t# Tab",
+    "#NoSpace",
+    "# A\r\n## B",
+    "\r\n\r\n# After CRLF",
+    " # After LS",
+    "x # After LS",
+    "# One # Two",
+    "# OneTwo",
+    "# One\u000bTwo",
+    "# One\fTwo",
+    " # nbsp",
+    "# nbsp",
+    "# **",
+    "# ``",
+    "# * *",
+    "#\tTab after",
+    "#  x ",
+    "\n\n\n",
+    "text\n# T",
+    " \n \n# T ",
+    "# T\n",
+    "# ***x***",
+    "# a**b`c",
+    "​# zwsp",
+    "﻿# bom",
+    "# x​",
+    "# é**"
+  ],
+  "tail_of": [
+    "northwind-recording-2026-11-13-17-02-clean-2026-11-21-23-40-10",
+    "northwind-2026-06-19-15-01",
+    "my meeting",
+    "recording-2026-11-13-17-02",
+    "x-recording-2026-11-13-17-02.part01",
+    "recording-recording-2026-11-13-17-02",
+    "a-2026-1-13-17-02",
+    "2026-11-13-17-0",
+    "x2026-11-13-17-02y",
+    "12026-11-13-17-023",
+    "x-recording-٢٠٢٦-١١-١٣-١٧-٠٢",
+    "x-Recording-2026-11-13-17-02",
+    "x-recording2026-11-13-17-02",
+    "x-recording--2026-11-13-17-02",
+    "é-2026-11-13-17-02",
+    "é-2026-11-13-17-02",
+    "2026-11-13-17-02",
+    "a recording-2026-11-13-17-02 b recording-2027-01-01-00-00",
+    "x-2026-11-13-17-02-recording-2027-01-01-00-00",
+    "x\n2026-11-13-17-02",
+    "９９９９-11-13-17-02",
+    "x-recording-",
+    "",
+    "x-二〇二六-10-02-11-22",
+    "2026-1́0-02-11-22 2027-01-01-01-01",
+    "recording-2026-10-02-11-2́2",
+    "a-recording-٢٠٢٦-10-02-11-22",
+    "x-recordinǵ-2026-10-02-11-22",
+    "½½½½-10-10-10-10",
+    "2026-10-02-11-22\n",
+    "é2026-10-02-11-22"
+  ],
+  "ignored_words": [
+    "Acme, bank;prep  test",
+    " ",
+    "",
+    "ACME",
+    "a,b,c",
+    "über-straße ΣΟΦΟΣ",
+    "x1y2z",
+    "éa é",
+    "名前 テスト",
+    "á,́b",
+    "İstanbul",
+    "one_two-three.four",
+    "ｆｕｌｌ ＷＩＤＴＨ",
+    "a‍b",
+    "ⅳ Ⅳ ½",
+    "x'y",
+    "x’y",
+    "ª º",
+    "ʰello",
+    "a­b"
+  ],
+  "linkify": [
+    "See [12:34] and [01:02:03], not [12:75] or [00:05](x).",
+    "",
+    "[0:00]",
+    "[0:0]",
+    "[000:00]",
+    "[1000:00]",
+    "[99:59:59]",
+    "[100:00:00]",
+    "[1:2:03]",
+    "[01:60:00]",
+    "[61:00]",
+    "[12:34][56:07]",
+    "[12:34] (x)",
+    "[12:34]​(x)",
+    "[[12:34]]",
+    "[12:34](",
+    "x[1:23]y[4:56](z)[7:08]",
+    "[١٢:٣٤]",
+    "[１２:３４]",
+    "[12：34]",
+    "[12:34 ]",
+    "[ 12:34]",
+    "[12:34:56:78]",
+    "[1:23:45]",
+    "[123:45:07]",
+    "😀[12:34]😀 é[01:02]é",
+    "[12:34]\n[12:34](a)",
+    "[999:59]",
+    "[0:00:00]",
+    "[-1:00]",
+    "[1:00:60]",
+    "[59:59]",
+    "[60:59]",
+    "[1:60:59]",
+    "[00:00:5]",
+    "[12:34]]",
+    "[12:34](untype-studio://seek?t=754)",
+    "[999:00]",
+    "[12:3٤]"
+  ],
+  "timecode_seconds": [
+    "12:34",
+    "01:02:03",
+    "12:75",
+    "0:0",
+    "1:2:3",
+    "100:59",
+    "1000:00",
+    "60:00",
+    "0:60",
+    "1:60:00",
+    "100:00:00",
+    "",
+    ":",
+    "1:",
+    ":1",
+    "1::2",
+    "::",
+    "1:2:3:4",
+    "+1:02",
+    "-1:02",
+    " 1:02",
+    "1:02 ",
+    "١:٠٢",
+    "1",
+    "abc",
+    "1:b",
+    "99999999999999999999:00",
+    "3000000000000000:00",
+    "00:00",
+    "5:-5",
+    "+5:+5",
+    "1:2::"
+  ],
+  "seek_urls": [
+    "untype-studio://seek?t=754",
+    "https://seek?t=1",
+    "untype-studio://seek",
+    "untype-studio://seek?t=",
+    "untype-studio://seek?t=1.5",
+    "untype-studio://seek?t=abc",
+    "untype-studio://seek?x=1&t=2&t=3",
+    "untype-studio://SEEK?t=1",
+    "UNTYPE-STUDIO://seek?t=1",
+    "untype-studio://seek/path?t=7",
+    "untype-studio:seek?t=1",
+    "untype-studio://seek?t=%31%30",
+    "untype-studio://seek?t=1e3",
+    "untype-studio://seek?t=0x10",
+    "untype-studio://seek?t=inf",
+    "untype-studio://seek?t=nan",
+    "untype-studio://seek?t=+5",
+    "untype-studio://seek?t=-5",
+    "untype-studio://seek?t= 5",
+    "untype-studio://seek?T=5",
+    "untype-studio://seek?t=5#frag",
+    "untype-studio://user@seek:80?t=5",
+    "untype-studio://seek?t",
+    "untype-studio://seek?&t=9",
+    "untype-studio://seek?t=1+2",
+    "untype-studio://seek?t=٥"
+  ],
+  "url_for_seconds": [
+    0,
+    754,
+    754.9,
+    3723,
+    0.999,
+    -0.5,
+    -5.7,
+    86400,
+    1E+9,
+    123456789012
+  ],
+  "versions": [
+    "0.9.1",
+    "0.9.0",
+    "0.10.0",
+    "0.9.9",
+    "v1.0",
+    "1.0.0",
+    "0.9.0-beta",
+    "",
+    "v",
+    "vv1",
+    "V1.0",
+    "1",
+    "1.",
+    ".1",
+    "1..2",
+    "1.2.3.4.5",
+    "01.002",
+    "1.0\n",
+    "1.0\n\n",
+    "1.0\r",
+    "1.0\r\n",
+    "\n1.0",
+    " 1.0",
+    "1.0 ",
+    "١.٢",
+    "1.٢",
+    "99999999999999999999.1",
+    "1.99999999999999999999",
+    "9223372036854775807",
+    "1.0 ",
+    "1.0",
+    "v1.0\n",
+    "0",
+    "0.0",
+    "00",
+    "1.0.0.0",
+    "+1.0",
+    "-1.0",
+    "1,0",
+    "１.０",
+    "v0.9.2",
+    "0.9.2",
+    "0.9.10",
+    "1.0́",
+    "1́.0",
+    "1.二",
+    "v1.0 ",
+    "v1.0́",
+    "12345678.12",
+    "1234567.1234",
+    "1.0\u000b",
+    "v",
+    "1.½",
+    "1234567.1234\n",
+    "123456.123\n",
+    "12.1\n",
+    "123456.1\n",
+    "1.0\ń",
+    "1234567.12345678\n",
+    "123456789012.45\n",
+    "12345678901.345\n",
+    "12345678901.34\n",
+    "1234567.12345678\r\n",
+    "1234567.123456789"
+  ],
+  "checksums": [
+    [
+      "untype-studio-0.9.1.zip",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  untype-studio-0.9.1.zip\nBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  untype-studio-0.9.1.dmg\n"
+    ],
+    [
+      "untype-studio-0.9.1.dmg",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  untype-studio-0.9.1.zip\nBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  untype-studio-0.9.1.dmg\n"
+    ],
+    [
+      "other.zip",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  untype-studio-0.9.1.zip\n"
+    ],
+    [
+      "a.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789 *a.zip\r\n"
+    ],
+    [
+      "a.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789 **a.zip**"
+    ],
+    [
+      "a.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef012345678  a.zip"
+    ],
+    [
+      "a.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789\ta.zip"
+    ],
+    [
+      "a.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip  extra"
+    ],
+    [
+      "a b.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a b.zip"
+    ],
+    [
+      "a.zip",
+      "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz  a.zip\rABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip"
+    ],
+    [
+      "a.zip",
+      "\n\n  ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789     a.zip    x"
+    ],
+    [
+      "café.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  café.zip"
+    ],
+    [
+      "*",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  *"
+    ],
+    [
+      "",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  ***"
+    ],
+    [
+      "a.zip",
+      "ÀBCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip"
+    ],
+    [
+      "a.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip"
+    ],
+    [
+      "a.zip",
+      "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip\u000bx"
+    ],
+    [
+      "a.zip",
+      ""
+    ]
+  ],
+  "echo_from": [
+    {},
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0.75",
+      "NTAKKER_STUDIO_ECHO_SUPPRESSION": "high",
+      "NTAKKER_STUDIO_ECHO_ADAPTATION": "stable"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_SUPPRESSION": "loud"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "2"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "-1"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "abc"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": " 0.5"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0.5 "
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "nan"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "inf"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0x1p-1"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "1e-1"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": ""
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0,5"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_SUPPRESSION": "OFF",
+      "NTAKKER_STUDIO_ECHO_ADAPTATION": "Fast"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_SUPPRESSION": "off",
+      "NTAKKER_STUDIO_ECHO_ADAPTATION": "fast"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_SUPPRESSION": "low",
+      "NTAKKER_STUDIO_ECHO_ADAPTATION": ""
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0.005"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0.125"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0.995"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "0.375"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "-0.0"
+    },
+    {
+      "NTAKKER_STUDIO_ECHO_STRENGTH": "+.5"
+    }
+  ],
+  "echo_init": [
+    0,
+    1,
+    0.5,
+    0.125,
+    0.375,
+    0.625,
+    0.875,
+    0.005,
+    0.015,
+    0.025,
+    0.035,
+    0.045,
+    0.995,
+    0.994999,
+    0.3333333333333333,
+    0.6666666666666666,
+    2,
+    -3,
+    1E-9,
+    0.115,
+    0.285,
+    0.565
+  ],
+  "speaker_names": [
+    {
+      "names": {
+        "1": "Maria",
+        "spk:2": "",
+        "3": ""
+      },
+      "raw": [
+        "1",
+        "spk:2",
+        "2",
+        "spk:1",
+        null,
+        "",
+        "3",
+        "spk:",
+        "SPK:4",
+        "spk:spk:5",
+        "x y"
+      ]
+    }
+  ]
+}

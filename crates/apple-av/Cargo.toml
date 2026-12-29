@@ -1,0 +1,23 @@
+[package]
+name = "apple-av"
+description = "Safe wrappers over exactly the AVFoundation, Accelerate and Foundation calls untype studio makes, so the Rust port runs the same framework code as the Swift app."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[lib]
+name = "apple_av"
+path = "src/lib.rs"
+
+[dependencies]
+# `exception`: Objective-C exceptions raised by AVFoundation on misuse are
+# caught at each call that can raise (see `error::catch_exception`).
+objc2 = { workspace = true, features = ["exception"] }
+objc2-foundation = { workspace = true }
+objc2-avf-audio = { workspace = true }
+block2 = { workspace = true }
+
+[dev-dependencies]
+sha2 = { workspace = true }
+tempfile = { workspace = true }

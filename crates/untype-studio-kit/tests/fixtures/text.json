@@ -1,0 +1,4224 @@
+{
+  "checksums" : [
+    {
+      "name" : "untype-studio-0.9.1.zip",
+      "out" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sums" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  untype-studio-0.9.1.zip\nBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  untype-studio-0.9.1.dmg\n"
+    },
+    {
+      "name" : "untype-studio-0.9.1.dmg",
+      "out" : "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sums" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  untype-studio-0.9.1.zip\nBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB  untype-studio-0.9.1.dmg\n"
+    },
+    {
+      "name" : "other.zip",
+      "out" : null,
+      "sums" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa  untype-studio-0.9.1.zip\n"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789 *a.zip\r\n"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789 **a.zip**"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef012345678  a.zip"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789\ta.zip"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip  extra"
+    },
+    {
+      "name" : "a b.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a b.zip"
+    },
+    {
+      "name" : "a.zip",
+      "out" : "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+      "sums" : "zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz  a.zip\rABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "\n\n  ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789     a.zip    x"
+    },
+    {
+      "name" : "café.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  café.zip"
+    },
+    {
+      "name" : "*",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  *"
+    },
+    {
+      "name" : "",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  ***"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ÀBCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : "ABCDEFabcdef0123456789ABCDEFabcdef0123456789ABCDEFabcdef0123456789  a.zip\u000bx"
+    },
+    {
+      "name" : "a.zip",
+      "out" : null,
+      "sums" : ""
+    }
+  ],
+  "compare" : [
+    {
+      "a" : "abc",
+      "b" : "ab",
+      "equal" : false,
+      "has_prefix" : true,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "abc",
+      "b" : "bc",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : true,
+      "less" : true
+    },
+    {
+      "a" : "abc",
+      "b" : "",
+      "equal" : false,
+      "has_prefix" : true,
+      "has_suffix" : true,
+      "less" : false
+    },
+    {
+      "a" : "",
+      "b" : "",
+      "equal" : true,
+      "has_prefix" : true,
+      "has_suffix" : true,
+      "less" : false
+    },
+    {
+      "a" : "éx",
+      "b" : "e",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "éx",
+      "b" : "é",
+      "equal" : false,
+      "has_prefix" : true,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "éx",
+      "b" : "é",
+      "equal" : false,
+      "has_prefix" : true,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "éx",
+      "b" : "é",
+      "equal" : false,
+      "has_prefix" : true,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "xé",
+      "b" : "é",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : true,
+      "less" : true
+    },
+    {
+      "a" : "xé",
+      "b" : "́",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "a\r\n",
+      "b" : "a\r",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "\r\nb",
+      "b" : "\n b",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "\r\nb",
+      "b" : "\nb",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "rec.part01",
+      "b" : "rec.",
+      "equal" : false,
+      "has_prefix" : true,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "café.mic",
+      "b" : "café.",
+      "equal" : false,
+      "has_prefix" : true,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "a",
+      "b" : "b",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "B",
+      "b" : "a",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "a",
+      "b" : "B",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "é",
+      "b" : "f",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "é",
+      "b" : "f",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "é",
+      "b" : "é",
+      "equal" : true,
+      "has_prefix" : true,
+      "has_suffix" : true,
+      "less" : false
+    },
+    {
+      "a" : "ab",
+      "b" : "abc",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "eee.m4a",
+      "b" : "eee.mic.m4a",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "eee.transcript.jsonl",
+      "b" : "eee.transcript.jsonl.orig",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "Z",
+      "b" : "a",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "ä",
+      "b" : "z",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "한",
+      "b" : "한",
+      "equal" : true,
+      "has_prefix" : true,
+      "has_suffix" : true,
+      "less" : false
+    },
+    {
+      "a" : "😀",
+      "b" : "￿",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "ﬁ",
+      "b" : "fi",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "x👨‍👩‍👧",
+      "b" : "👩‍👧",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "x👨‍👩‍👧",
+      "b" : "👧",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "👨‍👩‍👧x",
+      "b" : "👨",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : false
+    },
+    {
+      "a" : "ä",
+      "b" : "̈",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : false,
+      "less" : true
+    },
+    {
+      "a" : "a.b",
+      "b" : ".b",
+      "equal" : false,
+      "has_prefix" : false,
+      "has_suffix" : true,
+      "less" : false
+    }
+  ],
+  "constants" : {
+    "active_write_window" : "4024000000000000",
+    "audio_extensions" : [
+      "caf",
+      "m4a",
+      "wav"
+    ],
+    "built_in_ignored_words" : [
+      "and",
+      "call",
+      "clean",
+      "copy",
+      "meeting",
+      "part",
+      "record",
+      "recording",
+      "studio",
+      "the",
+      "video",
+      "with"
+    ],
+    "calendar_timeout" : 120,
+    "check_interval" : "40d5180000000000",
+    "fade_seconds" : "3f847ae147ae147b",
+    "latest_release_url" : "https://api.github.com/repos/biks2013-tools/untype-studio/releases/latest",
+    "max_depth" : 4,
+    "max_range_days" : 31,
+    "max_title_length" : 80,
+    "metadata_version" : 1,
+    "minimum_kept_fraction" : "3fe0000000000000",
+    "streaming_provider_ids" : [
+      "apple",
+      "apple-cloud",
+      "azure-openai-realtime",
+      "gemini-live",
+      "soniox"
+    ],
+    "timecode_scheme" : "untype-studio"
+  },
+  "contains" : [
+    {
+      "hay" : "budget review next week",
+      "needle" : "review",
+      "out" : true
+    },
+    {
+      "hay" : "budget review next week",
+      "needle" : "friday",
+      "out" : false
+    },
+    {
+      "hay" : "abc",
+      "needle" : "",
+      "out" : false
+    },
+    {
+      "hay" : "",
+      "needle" : "",
+      "out" : false
+    },
+    {
+      "hay" : "",
+      "needle" : "a",
+      "out" : false
+    },
+    {
+      "hay" : "é",
+      "needle" : "e",
+      "out" : false
+    },
+    {
+      "hay" : "é",
+      "needle" : "́",
+      "out" : false
+    },
+    {
+      "hay" : "éx",
+      "needle" : "é",
+      "out" : true
+    },
+    {
+      "hay" : "é",
+      "needle" : "é",
+      "out" : true
+    },
+    {
+      "hay" : "é",
+      "needle" : "é",
+      "out" : true
+    },
+    {
+      "hay" : "é",
+      "needle" : "e",
+      "out" : false
+    },
+    {
+      "hay" : "👨‍👩‍👧",
+      "needle" : "👨",
+      "out" : false
+    },
+    {
+      "hay" : "👨‍👩‍👧",
+      "needle" : "👩",
+      "out" : false
+    },
+    {
+      "hay" : "👨‍👩‍👧 x",
+      "needle" : "👨‍👩‍👧",
+      "out" : true
+    },
+    {
+      "hay" : "🇬🇷🇫🇷",
+      "needle" : "🇷🇫",
+      "out" : false
+    },
+    {
+      "hay" : "🇬🇷🇫🇷",
+      "needle" : "🇫🇷",
+      "out" : true
+    },
+    {
+      "hay" : "👍🏽",
+      "needle" : "👍",
+      "out" : false
+    },
+    {
+      "hay" : "a\r\nb",
+      "needle" : "\n",
+      "out" : false
+    },
+    {
+      "hay" : "a\r\nb",
+      "needle" : "\r",
+      "out" : false
+    },
+    {
+      "hay" : "a\r\nb",
+      "needle" : "\r\n",
+      "out" : true
+    },
+    {
+      "hay" : "a\r\nb",
+      "needle" : "a\r",
+      "out" : false
+    },
+    {
+      "hay" : "가",
+      "needle" : "ᄀ",
+      "out" : false
+    },
+    {
+      "hay" : "각",
+      "needle" : "가",
+      "out" : false
+    },
+    {
+      "hay" : "ｶﾞ",
+      "needle" : "ｶ",
+      "out" : false
+    },
+    {
+      "hay" : "äb",
+      "needle" : "a",
+      "out" : false
+    },
+    {
+      "hay" : "äb",
+      "needle" : "ab",
+      "out" : false
+    },
+    {
+      "hay" : "äb",
+      "needle" : "̈b",
+      "out" : false
+    },
+    {
+      "hay" : "xä",
+      "needle" : "xa",
+      "out" : false
+    },
+    {
+      "hay" : "συμφωνια",
+      "needle" : "φων",
+      "out" : true
+    },
+    {
+      "hay" : "oδoσ",
+      "needle" : "δ",
+      "out" : true
+    },
+    {
+      "hay" : "aΩb",
+      "needle" : "Ω",
+      "out" : true
+    },
+    {
+      "hay" : "aΩb",
+      "needle" : "Ω",
+      "out" : true
+    },
+    {
+      "hay" : "aÅb",
+      "needle" : "Å",
+      "out" : true
+    },
+    {
+      "hay" : "aÅb",
+      "needle" : "A",
+      "out" : false
+    },
+    {
+      "hay" : "क्षि",
+      "needle" : "क",
+      "out" : false
+    },
+    {
+      "hay" : "ab‍c",
+      "needle" : "bc",
+      "out" : false
+    },
+    {
+      "hay" : "à́",
+      "needle" : "á̀",
+      "out" : false
+    },
+    {
+      "hay" : "ạ́",
+      "needle" : "ạ́",
+      "out" : true
+    },
+    {
+      "hay" : "ạ́",
+      "needle" : "ạ",
+      "out" : false
+    },
+    {
+      "hay" : "ａ",
+      "needle" : "a",
+      "out" : false
+    },
+    {
+      "hay" : "ß",
+      "needle" : "ss",
+      "out" : false
+    },
+    {
+      "hay" : "ss",
+      "needle" : "ß",
+      "out" : false
+    }
+  ],
+  "echo_from" : [
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "stable",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.75",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.75",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "strength" : "3fe8000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "loud"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "2"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "-1"
+      },
+      "strength" : "0",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "abc"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : " 0.5"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.5 "
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "nan"
+      },
+      "strength" : "0",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "inf"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.50",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0x1p-1"
+      },
+      "strength" : "3fe0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.10",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1e-1"
+      },
+      "strength" : "3fb999999999999a",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : ""
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0,5"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "Fast",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "OFF"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "off"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "off"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "off"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "strength" : "3ff0000000000000",
+      "suppression" : "low"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.01",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.005"
+      },
+      "strength" : "3f747ae147ae147b",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.12",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.125"
+      },
+      "strength" : "3fc0000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.99",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.995"
+      },
+      "strength" : "3fefd70a3d70a3d7",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.38",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.375"
+      },
+      "strength" : "3fd8000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "-0.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "-0.0"
+      },
+      "strength" : "8000000000000000",
+      "suppression" : "high"
+    },
+    {
+      "adaptation" : "fast",
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.50",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+      },
+      "in" : {
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "+.5"
+      },
+      "strength" : "3fe0000000000000",
+      "suppression" : "high"
+    }
+  ],
+  "echo_init" : [
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "0",
+      "strength" : "0"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3ff0000000000000",
+      "strength" : "3ff0000000000000"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.50",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fe0000000000000",
+      "strength" : "3fe0000000000000"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.12",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fc0000000000000",
+      "strength" : "3fc0000000000000"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.38",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fd8000000000000",
+      "strength" : "3fd8000000000000"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.62",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fe4000000000000",
+      "strength" : "3fe4000000000000"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.88",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fec000000000000",
+      "strength" : "3fec000000000000"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.01",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3f747ae147ae147b",
+      "strength" : "3f747ae147ae147b"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.01",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3f8eb851eb851eb8",
+      "strength" : "3f8eb851eb851eb8"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.03",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3f9999999999999a",
+      "strength" : "3f9999999999999a"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.04",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fa1eb851eb851ec",
+      "strength" : "3fa1eb851eb851ec"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.04",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fa70a3d70a3d70a",
+      "strength" : "3fa70a3d70a3d70a"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.99",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fefd70a3d70a3d7",
+      "strength" : "3fefd70a3d70a3d7"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.99",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fefd7082491afc0",
+      "strength" : "3fefd7082491afc0"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.33",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fd5555555555555",
+      "strength" : "3fd5555555555555"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.67",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fe5555555555555",
+      "strength" : "3fe5555555555555"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "4000000000000000",
+      "strength" : "3ff0000000000000"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "c008000000000000",
+      "strength" : "0"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3e112e0be826d695",
+      "strength" : "3e112e0be826d695"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.12",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fbd70a3d70a3d71",
+      "strength" : "3fbd70a3d70a3d71"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.28",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fd23d70a3d70a3d",
+      "strength" : "3fd23d70a3d70a3d"
+    },
+    {
+      "file_values" : {
+        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
+        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.56",
+        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+      },
+      "in" : "3fe2147ae147ae14",
+      "strength" : "3fe2147ae147ae14"
+    }
+  ],
+  "echo_standard" : {
+    "adaptation" : "fast",
+    "strength" : "3ff0000000000000",
+    "suppression" : "high"
+  },
+  "errors" : {
+    "CalendarCommandError.failed" : {
+      "description" : "The calendar command failed (exit 3): Not signed in",
+      "localized" : "The calendar command failed (exit 3): Not signed in"
+    },
+    "CalendarCommandError.failed-empty" : {
+      "description" : "The calendar command failed (exit 3).",
+      "localized" : "The calendar command failed (exit 3)."
+    },
+    "CalendarCommandError.failed-long" : {
+      "description" : "The calendar command failed (exit -1): αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδ",
+      "localized" : "The calendar command failed (exit -1): αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδε αβγδ"
+    },
+    "CalendarCommandError.launch" : {
+      "description" : "The calendar command could not be started: NAME",
+      "localized" : "The calendar command could not be started: NAME"
+    },
+    "CalendarCommandError.missingPlaceholders" : {
+      "description" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
+      "localized" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD)."
+    },
+    "CalendarCommandError.notConfigured" : {
+      "description" : "No calendar command is configured. Set NTAKKER_CALENDAR_COMMAND in ~/.tool-agents/ntakker/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`.",
+      "localized" : "No calendar command is configured. Set NTAKKER_CALENDAR_COMMAND in ~/.tool-agents/ntakker/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`."
+    },
+    "CalendarCommandError.timedOut" : {
+      "description" : "The calendar command did not finish within 120 s.",
+      "localized" : "The calendar command did not finish within 120 s."
+    },
+    "CalendarDocumentError.badEvent" : {
+      "description" : "Calendar event #5 is unusable: NAME",
+      "localized" : "Calendar event #5 is unusable: NAME"
+    },
+    "CalendarDocumentError.noEventList" : {
+      "description" : "The calendar JSON has no event list: expected { \"events\": [ … ] } or [ … ].",
+      "localized" : "The calendar JSON has no event list: expected { \"events\": [ … ] } or [ … ]."
+    },
+    "CalendarDocumentError.notJSON" : {
+      "description" : "The calendar command did not print JSON: NAME",
+      "localized" : "The calendar command did not print JSON: NAME"
+    },
+    "RecordingFileOpsError.alreadyExists" : {
+      "description" : "“NAME” already exists in that folder.",
+      "localized" : "“NAME” already exists in that folder."
+    },
+    "RecordingFileOpsError.emptyName" : {
+      "description" : "The name can't be empty.",
+      "localized" : "The name can't be empty."
+    },
+    "RecordingFileOpsError.invalidName" : {
+      "description" : "“NAME” can't be used as a name: no “/” or “:”, and it can't start with a dot.",
+      "localized" : "“NAME” can't be used as a name: no “/” or “:”, and it can't start with a dot."
+    },
+    "RecordingFileOpsError.nothingSilenced" : {
+      "description" : "No range is silenced on a track this recording has.",
+      "localized" : "No range is silenced on a track this recording has."
+    },
+    "RecordingFileOpsError.noTrack" : {
+      "description" : "This recording has no separate NAME track.",
+      "localized" : "This recording has no separate NAME track."
+    },
+    "RecordingFileOpsError.onlyTrack" : {
+      "description" : "The NAME track is the recording's only audio; move the recording to the Trash instead.",
+      "localized" : "The NAME track is the recording's only audio; move the recording to the Trash instead."
+    },
+    "RecordingFileOpsError.outsideLibrary" : {
+      "description" : "“NAME” is not inside the library folder.",
+      "localized" : "“NAME” is not inside the library folder."
+    },
+    "RecordingFileOpsError.stillRecording" : {
+      "description" : "“NAME” is still being recorded. Stop the recording first.",
+      "localized" : "“NAME” is still being recorded. Stop the recording first."
+    },
+    "StudioUpdateError.busy" : {
+      "description" : "NAME Install the update afterwards.",
+      "localized" : "NAME Install the update afterwards."
+    },
+    "StudioUpdateError.checksum" : {
+      "description" : "The downloaded file does not match the checksum published with the release. Nothing was installed.",
+      "localized" : "The downloaded file does not match the checksum published with the release. Nothing was installed."
+    },
+    "StudioUpdateError.network" : {
+      "description" : "The download failed: NAME",
+      "localized" : "The download failed: NAME"
+    },
+    "StudioUpdateError.notAnApp" : {
+      "description" : "This copy of untype studio is not an installed app, so it cannot update itself.",
+      "localized" : "This copy of untype studio is not an installed app, so it cannot update itself."
+    },
+    "StudioUpdateError.notNewer" : {
+      "description" : "The downloaded app is not newer than the one running. Nothing was installed.",
+      "localized" : "The downloaded app is not newer than the one running. Nothing was installed."
+    },
+    "StudioUpdateError.notWritable" : {
+      "description" : "untype studio cannot write in NAME. Download the new version from the release page and replace the app by hand.",
+      "localized" : "untype studio cannot write in NAME. Download the new version from the release page and replace the app by hand."
+    },
+    "StudioUpdateError.signature" : {
+      "description" : "The downloaded app is not signed as this untype studio is (NAME). Nothing was installed. Install it from the release page once.",
+      "localized" : "The downloaded app is not signed as this untype studio is (NAME). Nothing was installed. Install it from the release page once."
+    },
+    "StudioUpdateError.unpack" : {
+      "description" : "The downloaded file could not be opened: NAME",
+      "localized" : "The downloaded file could not be opened: NAME"
+    }
+  },
+  "fold" : [
+    {
+      "in" : "",
+      "out" : ""
+    },
+    {
+      "in" : "Hello World",
+      "out" : "hello world"
+    },
+    {
+      "in" : "ΣΥΜΦΩΝΙΑ",
+      "out" : "συμφωνια"
+    },
+    {
+      "in" : "συμφωνία",
+      "out" : "συμφωνια"
+    },
+    {
+      "in" : "Συμφωνια",
+      "out" : "συμφωνια"
+    },
+    {
+      "in" : "Η συμφωνία υπογράφηκε",
+      "out" : "η συμφωνια υπογραφηκε"
+    },
+    {
+      "in" : "ΟΔΟΣ",
+      "out" : "οδοσ"
+    },
+    {
+      "in" : "οδός",
+      "out" : "οδοσ"
+    },
+    {
+      "in" : "ΌΔΟΣ ΟΔΌΣ",
+      "out" : "οδοσ οδοσ"
+    },
+    {
+      "in" : "ΐ ΰ ϊ ϋ Ϊ Ϋ ά έ ή ί ό ύ ώ Ά Έ Ή Ί Ό Ύ Ώ",
+      "out" : "ι υ ι υ ι υ α ε η ι ο υ ω α ε η ι ο υ ω"
+    },
+    {
+      "in" : "ᾳ ῃ ῳ ᾼ ῌ ῼ ἀ ἁ ᾶ ῆ ῶ",
+      "out" : "α η ω α η ω α α α η ω"
+    },
+    {
+      "in" : "ς σ Σ",
+      "out" : "σ σ σ"
+    },
+    {
+      "in" : "ΑΣ ΑΣ.",
+      "out" : "ασ ασ."
+    },
+    {
+      "in" : "µ μ",
+      "out" : "μ μ"
+    },
+    {
+      "in" : "ϐ ϑ ϕ ϖ ϰ ϱ ϲ",
+      "out" : "β θ φ π κ ρ ϲ"
+    },
+    {
+      "in" : "ＡＢＣ ａｂｃ １２３",
+      "out" : "abc abc 123"
+    },
+    {
+      "in" : "ﬁ ﬂ ﬀ ﬃ ﬄ ﬅ ﬆ",
+      "out" : "fi fl ff ffi ffl st st"
+    },
+    {
+      "in" : "Straße STRASSE ẞ ß",
+      "out" : "strasse strasse ss ss"
+    },
+    {
+      "in" : "İstanbul ISTANBUL ıstanbul i̇",
+      "out" : "istanbul istanbul ıstanbul i"
+    },
+    {
+      "in" : "I ı İ i",
+      "out" : "i ı i i"
+    },
+    {
+      "in" : "é É è ê ë ē ė ę é É",
+      "out" : "e e e e e e e e e e"
+    },
+    {
+      "in" : "ñ Ñ ç Ç ø Ø å Å æ Æ œ Œ ð Þ þ ł Ł đ Đ",
+      "out" : "n n c c ø ø a a æ æ œ œ ð þ þ ł ł đ đ"
+    },
+    {
+      "in" : "ö ü ä Ö Ü Ä ő ű",
+      "out" : "o u a o u a o u"
+    },
+    {
+      "in" : "ｶﾞ ｶ ガ カ が か ﾊﾟ パ",
+      "out" : "カﾞ カ ガ カ が か ハﾟ パ"
+    },
+    {
+      "in" : "㈱ ㎏ ① ⑩ Ⅳ ⅳ ½ ² ³",
+      "out" : "㈱ ㎏ ① ⑩ ⅳ ⅳ ½ ² ³"
+    },
+    {
+      "in" : "日本語 テキスト ﾃｷｽﾄ",
+      "out" : "日本語 テキスト テキスト"
+    },
+    {
+      "in" : "한글 한글",
+      "out" : "한글 한글"
+    },
+    {
+      "in" : "가 각 힣",
+      "out" : "가 각 힣"
+    },
+    {
+      "in" : "Ω Ω K K Å Å",
+      "out" : "ω ω k k a a"
+    },
+    {
+      "in" : "ǅ ǆ Ǆ ǈ ǉ Ǉ",
+      "out" : "ǆ ǆ ǆ ǉ ǉ ǉ"
+    },
+    {
+      "in" : "ſ ẛ",
+      "out" : "s s"
+    },
+    {
+      "in" : "̈a ä ́",
+      "out" : "̈a a "
+    },
+    {
+      "in" : "👨‍👩‍👧 🇬🇷 👍🏽 é",
+      "out" : "👨‍👩‍👧 🇬🇷 👍🏽 e"
+    },
+    {
+      "in" : "a​b a­b a‍b",
+      "out" : "a​b a­b a‍b"
+    },
+    {
+      "in" : "tab\there\nnewline\r\n",
+      "out" : "tab\there\nnewline\r\n"
+    },
+    {
+      "in" : "Ａ　Ｂ　Ｃ",
+      "out" : "a　b　c"
+    },
+    {
+      "in" : "ｈｅｌｌｏ　ｗｏｒｌｄ！？",
+      "out" : "hello　world!?"
+    },
+    {
+      "in" : "'’‘“”\"-–—…",
+      "out" : "'’‘“”\"-–—…"
+    },
+    {
+      "in" : "ℌ ℍ ℝ ℂ ™ ℠ ©",
+      "out" : "ℌ ℍ ℝ ℂ ™ ℠ ©"
+    },
+    {
+      "in" : "Ǻ ǻ Ấ ấ Ệ ệ ở Ở",
+      "out" : "a a a a e e o o"
+    },
+    {
+      "in" : "ӑ Ӑ й Й ё Ё ї Ї",
+      "out" : "а а и и е е і і"
+    },
+    {
+      "in" : "א ב שׁ שׂ ַ ָ",
+      "out" : "א ב שׁ שׂ  "
+    },
+    {
+      "in" : "ا أ إ آ ة ى ي ئ ؤ",
+      "out" : "ا أ إ آ ة ى ي ئ ؤ"
+    },
+    {
+      "in" : "क़ ख़ ड़ ढ़",
+      "out" : "क़ ख़ ड़ ढ़"
+    },
+    {
+      "in" : "Ὀδυσσεύς Ἀχιλλεύς",
+      "out" : "οδυσσευσ αχιλλευσ"
+    },
+    {
+      "in" : "Дёготь ЁЛКА",
+      "out" : "деготь елка"
+    },
+    {
+      "in" : "İ ı I i ̇",
+      "out" : "i ı i i "
+    },
+    {
+      "in" : "ǰ J̌ ẖ H̱ ẗ T̈ ẘ ẙ ʼn",
+      "out" : "j j h h t t w y ʼn"
+    },
+    {
+      "in" : "ﬓ ﬔ ﬕ ﬖ ﬗ",
+      "out" : "մն մե մի վն մխ"
+    },
+    {
+      "in" : "ΰ Ϋ́ ΐ Ϊ́",
+      "out" : "υ υ ι ι"
+    },
+    {
+      "in" : "Ⓐ ⓐ 🄰",
+      "out" : "ⓐ ⓐ 🄰"
+    },
+    {
+      "in" : "𝐀 𝐚 𝔸 𝕒",
+      "out" : "𝐀 𝐚 𝔸 𝕒"
+    },
+    {
+      "in" : "𐐀 𐐨",
+      "out" : "𐐨 𐐨"
+    },
+    {
+      "in" : "Ꭰ ꭰ ᏸ Ᏸ",
+      "out" : "ꭰ ꭰ ᏸ ᏸ"
+    },
+    {
+      "in" : "ʰ ʲ ˢ ᵃ ᵇ",
+      "out" : "ʰ ʲ ˢ ᵃ ᵇ"
+    },
+    {
+      "in" : "ⅰ Ⅰ ⅿ Ⅿ",
+      "out" : "ⅰ ⅰ ⅿ ⅿ"
+    }
+  ],
+  "ignored_words" : [
+    {
+      "in" : "Acme, bank;prep  test",
+      "out" : [
+        "acme",
+        "bank",
+        "prep",
+        "test"
+      ]
+    },
+    {
+      "in" : " ",
+      "out" : [
+
+      ]
+    },
+    {
+      "in" : "",
+      "out" : [
+
+      ]
+    },
+    {
+      "in" : "ACME",
+      "out" : [
+        "acme"
+      ]
+    },
+    {
+      "in" : "a,b,c",
+      "out" : [
+        "a",
+        "b",
+        "c"
+      ]
+    },
+    {
+      "in" : "über-straße ΣΟΦΟΣ",
+      "out" : [
+        "straße",
+        "über",
+        "σοφοσ"
+      ]
+    },
+    {
+      "in" : "x1y2z",
+      "out" : [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "in" : "éa é",
+      "out" : [
+        "é",
+        "éa"
+      ]
+    },
+    {
+      "in" : "名前 テスト",
+      "out" : [
+        "テスト",
+        "名前"
+      ]
+    },
+    {
+      "in" : "á,́b",
+      "out" : [
+        "b",
+        "á"
+      ]
+    },
+    {
+      "in" : "İstanbul",
+      "out" : [
+        "i̇stanbul"
+      ]
+    },
+    {
+      "in" : "one_two-three.four",
+      "out" : [
+        "four",
+        "one",
+        "three",
+        "two"
+      ]
+    },
+    {
+      "in" : "ｆｕｌｌ ＷＩＤＴＨ",
+      "out" : [
+        "ｆｕｌｌ",
+        "ｗｉｄｔｈ"
+      ]
+    },
+    {
+      "in" : "a‍b",
+      "out" : [
+        "a‍b"
+      ]
+    },
+    {
+      "in" : "ⅳ Ⅳ ½",
+      "out" : [
+        "ⅳ"
+      ]
+    },
+    {
+      "in" : "x'y",
+      "out" : [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "in" : "x’y",
+      "out" : [
+        "x",
+        "y"
+      ]
+    },
+    {
+      "in" : "ª º",
+      "out" : [
+        "ª",
+        "º"
+      ]
+    },
+    {
+      "in" : "ʰello",
+      "out" : [
+        "ʰello"
+      ]
+    },
+    {
+      "in" : "a­b",
+      "out" : [
+        "a",
+        "b"
+      ]
+    }
+  ],
+  "linkify" : [
+    {
+      "in" : "See [12:34] and [01:02:03], not [12:75] or [00:05](x).",
+      "out" : "See [12:34](untype-studio://seek?t=754) and [01:02:03](untype-studio://seek?t=3723), not [12:75] or [00:05](x)."
+    },
+    {
+      "in" : "",
+      "out" : ""
+    },
+    {
+      "in" : "[0:00]",
+      "out" : "[0:00](untype-studio://seek?t=0)"
+    },
+    {
+      "in" : "[0:0]",
+      "out" : "[0:0]"
+    },
+    {
+      "in" : "[000:00]",
+      "out" : "[000:00](untype-studio://seek?t=0)"
+    },
+    {
+      "in" : "[1000:00]",
+      "out" : "[1000:00]"
+    },
+    {
+      "in" : "[99:59:59]",
+      "out" : "[99:59:59](untype-studio://seek?t=359999)"
+    },
+    {
+      "in" : "[100:00:00]",
+      "out" : "[100:00:00]"
+    },
+    {
+      "in" : "[1:2:03]",
+      "out" : "[1:2:03](untype-studio://seek?t=3723)"
+    },
+    {
+      "in" : "[01:60:00]",
+      "out" : "[01:60:00]"
+    },
+    {
+      "in" : "[61:00]",
+      "out" : "[61:00](untype-studio://seek?t=3660)"
+    },
+    {
+      "in" : "[12:34][56:07]",
+      "out" : "[12:34](untype-studio://seek?t=754)[56:07](untype-studio://seek?t=3367)"
+    },
+    {
+      "in" : "[12:34] (x)",
+      "out" : "[12:34](untype-studio://seek?t=754) (x)"
+    },
+    {
+      "in" : "[12:34]​(x)",
+      "out" : "[12:34](untype-studio://seek?t=754)​(x)"
+    },
+    {
+      "in" : "[[12:34]]",
+      "out" : "[[12:34](untype-studio://seek?t=754)]"
+    },
+    {
+      "in" : "[12:34](",
+      "out" : "[12:34]("
+    },
+    {
+      "in" : "x[1:23]y[4:56](z)[7:08]",
+      "out" : "x[1:23](untype-studio://seek?t=83)y[4:56](z)[7:08](untype-studio://seek?t=428)"
+    },
+    {
+      "in" : "[١٢:٣٤]",
+      "out" : "[١٢:٣٤]"
+    },
+    {
+      "in" : "[１２:３４]",
+      "out" : "[１２:３４]"
+    },
+    {
+      "in" : "[12：34]",
+      "out" : "[12：34]"
+    },
+    {
+      "in" : "[12:34 ]",
+      "out" : "[12:34 ]"
+    },
+    {
+      "in" : "[ 12:34]",
+      "out" : "[ 12:34]"
+    },
+    {
+      "in" : "[12:34:56:78]",
+      "out" : "[12:34:56:78]"
+    },
+    {
+      "in" : "[1:23:45]",
+      "out" : "[1:23:45](untype-studio://seek?t=5025)"
+    },
+    {
+      "in" : "[123:45:07]",
+      "out" : "[123:45:07]"
+    },
+    {
+      "in" : "😀[12:34]😀 é[01:02]é",
+      "out" : "😀[12:34](untype-studio://seek?t=754)😀 é[01:02](untype-studio://seek?t=62)é"
+    },
+    {
+      "in" : "[12:34]\n[12:34](a)",
+      "out" : "[12:34](untype-studio://seek?t=754)\n[12:34](a)"
+    },
+    {
+      "in" : "[999:59]",
+      "out" : "[999:59](untype-studio://seek?t=59999)"
+    },
+    {
+      "in" : "[0:00:00]",
+      "out" : "[0:00:00](untype-studio://seek?t=0)"
+    },
+    {
+      "in" : "[-1:00]",
+      "out" : "[-1:00]"
+    },
+    {
+      "in" : "[1:00:60]",
+      "out" : "[1:00:60]"
+    },
+    {
+      "in" : "[59:59]",
+      "out" : "[59:59](untype-studio://seek?t=3599)"
+    },
+    {
+      "in" : "[60:59]",
+      "out" : "[60:59](untype-studio://seek?t=3659)"
+    },
+    {
+      "in" : "[1:60:59]",
+      "out" : "[1:60:59]"
+    },
+    {
+      "in" : "[00:00:5]",
+      "out" : "[00:00:5]"
+    },
+    {
+      "in" : "[12:34]]",
+      "out" : "[12:34](untype-studio://seek?t=754)]"
+    },
+    {
+      "in" : "[12:34](untype-studio://seek?t=754)",
+      "out" : "[12:34](untype-studio://seek?t=754)"
+    },
+    {
+      "in" : "[999:00]",
+      "out" : "[999:00](untype-studio://seek?t=59940)"
+    },
+    {
+      "in" : "[12:3٤]",
+      "out" : "[12:3٤]"
+    }
+  ],
+  "lower" : [
+    {
+      "count" : 4,
+      "in" : "ACME",
+      "out" : "acme"
+    },
+    {
+      "count" : 4,
+      "in" : "ΟΔΟΣ",
+      "out" : "οδοσ"
+    },
+    {
+      "count" : 7,
+      "in" : "ΟΔΟΣ ΑΣ",
+      "out" : "οδοσ ασ"
+    },
+    {
+      "count" : 1,
+      "in" : "Σ",
+      "out" : "σ"
+    },
+    {
+      "count" : 3,
+      "in" : "ΑΣ.",
+      "out" : "ασ."
+    },
+    {
+      "count" : 3,
+      "in" : "ΑΣΑ",
+      "out" : "ασα"
+    },
+    {
+      "count" : 2,
+      "in" : "ΆΣ",
+      "out" : "άσ"
+    },
+    {
+      "count" : 2,
+      "in" : "ΑΣ́",
+      "out" : "ασ́"
+    },
+    {
+      "count" : 8,
+      "in" : "İSTANBUL",
+      "out" : "i̇stanbul"
+    },
+    {
+      "count" : 1,
+      "in" : "I",
+      "out" : "i"
+    },
+    {
+      "count" : 9,
+      "in" : "STRASSE ẞ",
+      "out" : "strasse ß"
+    },
+    {
+      "count" : 3,
+      "in" : "ǅ Ǆ",
+      "out" : "ǆ ǆ"
+    },
+    {
+      "count" : 5,
+      "in" : "ÉCOLE",
+      "out" : "école"
+    },
+    {
+      "count" : 12,
+      "in" : "Meeting-2026",
+      "out" : "meeting-2026"
+    },
+    {
+      "count" : 5,
+      "in" : "Ω K Å",
+      "out" : "ω k å"
+    },
+    {
+      "count" : 3,
+      "in" : "ＡＢＣ",
+      "out" : "ａｂｃ"
+    },
+    {
+      "count" : 3,
+      "in" : "ᾈ ᾼ",
+      "out" : "ᾀ ᾳ"
+    },
+    {
+      "count" : 4,
+      "in" : "ΑΣ'Β",
+      "out" : "ασ'β"
+    },
+    {
+      "count" : 3,
+      "in" : "ΑΣ-",
+      "out" : "ασ-"
+    },
+    {
+      "count" : 3,
+      "in" : "Σ.Σ",
+      "out" : "σ.σ"
+    },
+    {
+      "count" : 10,
+      "in" : "ΌΣΟΣ ΟΣΟΣ!",
+      "out" : "όσοσ οσοσ!"
+    }
+  ],
+  "minutes_scope" : [
+    {
+      "file_suffix" : "minutes.md",
+      "id" : "whole",
+      "job_id" : "/lib/rec",
+      "label" : "Both",
+      "prompt_note" : null,
+      "raw" : "whole",
+      "source" : null
+    },
+    {
+      "file_suffix" : "mic.minutes.md",
+      "id" : "microphone",
+      "job_id" : "/lib/rec\u001fmicrophone",
+      "label" : "Mic",
+      "prompt_note" : "This transcript holds only what the microphone recorded: the person who made the recording and anyone in the room with them. What came through the computer (the other side of a call) is left out, though some of it may have leaked into the microphone. Write the minutes of this side alone, and say in the summary what kind of conversation it is: one side of a call, or people talking in the room.",
+      "raw" : "microphone",
+      "source" : "microphone"
+    },
+    {
+      "file_suffix" : "system.minutes.md",
+      "id" : "system",
+      "job_id" : "/lib/rec\u001fsystem",
+      "label" : "System",
+      "prompt_note" : "This transcript holds only the system audio: what came through the computer (the remote participants of a call or meeting, or anything else that was played). What was said into the microphone is left out. Write the minutes of this side alone.",
+      "raw" : "system",
+      "source" : "system"
+    }
+  ],
+  "minutes_title" : [
+    {
+      "in" : "\n# **Roadmap** για το Q3\n\n**Date:** …\n## Summary",
+      "out" : "Roadmap για το Q3"
+    },
+    {
+      "in" : "## Summary\n# Late title",
+      "out" : null
+    },
+    {
+      "in" : "",
+      "out" : null
+    },
+    {
+      "in" : "# ",
+      "out" : null
+    },
+    {
+      "in" : "#  ",
+      "out" : null
+    },
+    {
+      "in" : "# `code` **bold** *it*",
+      "out" : "code bold *it*"
+    },
+    {
+      "in" : "   # Indented  ",
+      "out" : "Indented"
+    },
+    {
+      "in" : "\t# Tab",
+      "out" : "Tab"
+    },
+    {
+      "in" : "#NoSpace",
+      "out" : null
+    },
+    {
+      "in" : "# A\r\n## B",
+      "out" : "A"
+    },
+    {
+      "in" : "\r\n\r\n# After CRLF",
+      "out" : "After CRLF"
+    },
+    {
+      "in" : " # After LS",
+      "out" : "After LS"
+    },
+    {
+      "in" : "x # After LS",
+      "out" : null
+    },
+    {
+      "in" : "# One # Two",
+      "out" : "One"
+    },
+    {
+      "in" : "# OneTwo",
+      "out" : "One"
+    },
+    {
+      "in" : "# One\u000bTwo",
+      "out" : "One"
+    },
+    {
+      "in" : "# One\fTwo",
+      "out" : "One"
+    },
+    {
+      "in" : " # nbsp",
+      "out" : "nbsp"
+    },
+    {
+      "in" : "# nbsp",
+      "out" : null
+    },
+    {
+      "in" : "# **",
+      "out" : null
+    },
+    {
+      "in" : "# ``",
+      "out" : null
+    },
+    {
+      "in" : "# * *",
+      "out" : "* *"
+    },
+    {
+      "in" : "#\tTab after",
+      "out" : null
+    },
+    {
+      "in" : "#  x ",
+      "out" : "x"
+    },
+    {
+      "in" : "\n\n\n",
+      "out" : null
+    },
+    {
+      "in" : "text\n# T",
+      "out" : null
+    },
+    {
+      "in" : " \n \n# T ",
+      "out" : "T"
+    },
+    {
+      "in" : "# T\n",
+      "out" : "T"
+    },
+    {
+      "in" : "# ***x***",
+      "out" : "*x*"
+    },
+    {
+      "in" : "# a**b`c",
+      "out" : "abc"
+    },
+    {
+      "in" : "​# zwsp",
+      "out" : "zwsp"
+    },
+    {
+      "in" : "# bom",
+      "out" : "bom"
+    },
+    {
+      "in" : "# x​",
+      "out" : "x"
+    },
+    {
+      "in" : "# é**",
+      "out" : "é"
+    }
+  ],
+  "paths" : [
+    {
+      "base" : "a",
+      "ext" : "m4a",
+      "in" : "a.m4a",
+      "last" : "a.m4a"
+    },
+    {
+      "base" : "a",
+      "ext" : "M4A",
+      "in" : "a.M4A",
+      "last" : "a.M4A"
+    },
+    {
+      "base" : "a.mic",
+      "ext" : "m4a",
+      "in" : "a.mic.m4a",
+      "last" : "a.mic.m4a"
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a",
+      "last" : "a"
+    },
+    {
+      "base" : ".hidden",
+      "ext" : "",
+      "in" : ".hidden",
+      "last" : ".hidden"
+    },
+    {
+      "base" : ".hidden",
+      "ext" : "wav",
+      "in" : ".hidden.wav",
+      "last" : ".hidden.wav"
+    },
+    {
+      "base" : "a.",
+      "ext" : "",
+      "in" : "a.",
+      "last" : "a."
+    },
+    {
+      "base" : "a.",
+      "ext" : "m4a",
+      "in" : "a..m4a",
+      "last" : "a..m4a"
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a.b c",
+      "last" : "a.b c"
+    },
+    {
+      "base" : "a.b c",
+      "ext" : "wav",
+      "in" : "a.b c.wav",
+      "last" : "a.b c.wav"
+    },
+    {
+      "base" : "a ",
+      "ext" : "wav",
+      "in" : "a .wav",
+      "last" : "a .wav"
+    },
+    {
+      "base" : "Budget review",
+      "ext" : "",
+      "in" : "Budget review",
+      "last" : "Budget review"
+    },
+    {
+      "base" : "v1",
+      "ext" : "",
+      "in" : "v1.2 final",
+      "last" : "v1.2 final"
+    },
+    {
+      "base" : "x.tar",
+      "ext" : "gz",
+      "in" : "x.tar.gz",
+      "last" : "x.tar.gz"
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a.b‮c",
+      "last" : "a.b‮c"
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a.b‎c",
+      "last" : "a.b‎c"
+    },
+    {
+      "base" : "a",
+      "ext" : "é",
+      "in" : "a.é",
+      "last" : "a.é"
+    },
+    {
+      "base" : "a",
+      "ext" : "日本",
+      "in" : "a.日本",
+      "last" : "a.日本"
+    },
+    {
+      "base" : "a",
+      "ext" : "b-c",
+      "in" : "a.b-c",
+      "last" : "a.b-c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b_c",
+      "in" : "a.b_c",
+      "last" : "a.b_c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b+c",
+      "in" : "a.b+c",
+      "last" : "a.b+c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b:c",
+      "in" : "a.b:c",
+      "last" : "a.b:c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b~",
+      "in" : "a.b~",
+      "last" : "a.b~"
+    },
+    {
+      "base" : "a",
+      "ext" : "123",
+      "in" : "a.123",
+      "last" : "a.123"
+    },
+    {
+      "base" : "a",
+      "ext" : "b,c",
+      "in" : "a.b,c",
+      "last" : "a.b,c"
+    },
+    {
+      "base" : "..",
+      "ext" : "",
+      "in" : "..",
+      "last" : ".."
+    },
+    {
+      "base" : "...",
+      "ext" : "",
+      "in" : "...",
+      "last" : "..."
+    },
+    {
+      "base" : "a.b.",
+      "ext" : "",
+      "in" : "a.b.",
+      "last" : "a.b."
+    },
+    {
+      "base" : "untype-studio",
+      "ext" : "app",
+      "in" : "untype-studio.app",
+      "last" : "untype-studio.app"
+    },
+    {
+      "base" : "name.app",
+      "ext" : "bak",
+      "in" : "name.app.bak",
+      "last" : "name.app.bak"
+    },
+    {
+      "base" : "a",
+      "ext" : "caf",
+      "in" : "a.caf",
+      "last" : "a.caf"
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a.WAV ",
+      "last" : "a.WAV "
+    },
+    {
+      "base" : " ",
+      "ext" : "m4a",
+      "in" : " .m4a",
+      "last" : " .m4a"
+    },
+    {
+      "base" : "a",
+      "ext" : "́",
+      "in" : "a.́",
+      "last" : "a.́"
+    },
+    {
+      "base" : "á",
+      "ext" : "m4a",
+      "in" : "á.m4a",
+      "last" : "á.m4a"
+    },
+    {
+      "base" : "a",
+      "ext" : "b\tc",
+      "in" : "a.b\tc",
+      "last" : "a.b\tc"
+    },
+    {
+      "base" : "a",
+      "ext" : "b\nc",
+      "in" : "a.b\nc",
+      "last" : "a.b\nc"
+    },
+    {
+      "base" : "rec",
+      "ext" : "part01",
+      "in" : "rec.part01",
+      "last" : "rec.part01"
+    },
+    {
+      "base" : "a",
+      "ext" : "b😀",
+      "in" : "a.b😀",
+      "last" : "a.b😀"
+    },
+    {
+      "base" : "a",
+      "ext" : "b(1)",
+      "in" : "a.b(1)",
+      "last" : "a.b(1)"
+    },
+    {
+      "base" : "a",
+      "ext" : "b[1]",
+      "in" : "a.b[1]",
+      "last" : "a.b[1]"
+    },
+    {
+      "base" : "a",
+      "ext" : "b'c",
+      "in" : "a.b'c",
+      "last" : "a.b'c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b\"c",
+      "in" : "a.b\"c",
+      "last" : "a.b\"c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b#c",
+      "in" : "a.b#c",
+      "last" : "a.b#c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b%c",
+      "in" : "a.b%c",
+      "last" : "a.b%c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b&c",
+      "in" : "a.b&c",
+      "last" : "a.b&c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b=c",
+      "in" : "a.b=c",
+      "last" : "a.b=c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b?c",
+      "in" : "a.b?c",
+      "last" : "a.b?c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b@c",
+      "in" : "a.b@c",
+      "last" : "a.b@c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b!c",
+      "in" : "a.b!c",
+      "last" : "a.b!c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b$c",
+      "in" : "a.b$c",
+      "last" : "a.b$c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b;c",
+      "in" : "a.b;c",
+      "last" : "a.b;c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b*c",
+      "in" : "a.b*c",
+      "last" : "a.b*c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b<c",
+      "in" : "a.b<c",
+      "last" : "a.b<c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b>c",
+      "in" : "a.b>c",
+      "last" : "a.b>c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b|c",
+      "in" : "a.b|c",
+      "last" : "a.b|c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b\\c",
+      "in" : "a.b\\c",
+      "last" : "a.b\\c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b^c",
+      "in" : "a.b^c",
+      "last" : "a.b^c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b`c",
+      "in" : "a.b`c",
+      "last" : "a.b`c"
+    },
+    {
+      "base" : "a",
+      "ext" : "b{c}",
+      "in" : "a.b{c}",
+      "last" : "a.b{c}"
+    },
+    {
+      "base" : "..a",
+      "ext" : "",
+      "in" : "..a",
+      "last" : "..a"
+    },
+    {
+      "base" : "a..",
+      "ext" : "",
+      "in" : "a..",
+      "last" : "a.."
+    },
+    {
+      "base" : ".a.",
+      "ext" : "",
+      "in" : ".a.",
+      "last" : ".a."
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a. b",
+      "last" : "a. b"
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a.b ",
+      "last" : "a.b "
+    },
+    {
+      "base" : "a",
+      "ext" : "",
+      "in" : "a.‮",
+      "last" : "a.‮"
+    },
+    {
+      "base" : "a.b",
+      "ext" : "",
+      "in" : "a.b.c d",
+      "last" : "a.b.c d"
+    },
+    {
+      "base" : ".a",
+      "ext" : "b",
+      "in" : ".a.b",
+      "last" : ".a.b"
+    },
+    {
+      "base" : "a.b c",
+      "ext" : "d",
+      "in" : "a.b c.d",
+      "last" : "a.b c.d"
+    },
+    {
+      "base" : "é",
+      "ext" : "",
+      "in" : "é",
+      "last" : "é"
+    },
+    {
+      "base" : "Åx",
+      "ext" : "",
+      "in" : "Åx",
+      "last" : "Åx"
+    },
+    {
+      "base" : "豈",
+      "ext" : "",
+      "in" : "豈",
+      "last" : "豈"
+    },
+    {
+      "base" : "가",
+      "ext" : "",
+      "in" : "가",
+      "last" : "가"
+    },
+    {
+      "base" : "ΐ",
+      "ext" : "m4a",
+      "in" : "ΐ.m4a",
+      "last" : "ΐ.m4a"
+    }
+  ],
+  "query_words" : [
+    {
+      "in" : "",
+      "out" : [
+
+      ]
+    },
+    {
+      "in" : "   ",
+      "out" : [
+
+      ]
+    },
+    {
+      "in" : "review budget",
+      "out" : [
+        "review",
+        "budget"
+      ]
+    },
+    {
+      "in" : "  ΣΥΜΦΩΝΙΑ   υπογράφηκε ",
+      "out" : [
+        "συμφωνια",
+        "υπογραφηκε"
+      ]
+    },
+    {
+      "in" : "a\tb\nc\r\nd",
+      "out" : [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "in" : "a b c　d",
+      "out" : [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "in" : "a​b",
+      "out" : [
+        "a​b"
+      ]
+    },
+    {
+      "in" : "a b cd",
+      "out" : [
+        "a",
+        "b",
+        "c",
+        "d"
+      ]
+    },
+    {
+      "in" : "one\u000btwo\fthree",
+      "out" : [
+        "one",
+        "two",
+        "three"
+      ]
+    },
+    {
+      "in" : "Ａ　Ｂ",
+      "out" : [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "in" : "x y z w",
+      "out" : [
+        "x",
+        "y",
+        "z",
+        "w"
+      ]
+    },
+    {
+      "in" : "é ́x",
+      "out" : [
+        "e",
+        "x"
+      ]
+    }
+  ],
+  "roles" : [
+    {
+      "file_token" : "mixed",
+      "raw" : "mixed",
+      "source_tag" : "system"
+    },
+    {
+      "file_token" : "microphone",
+      "raw" : "microphone",
+      "source_tag" : "microphone"
+    },
+    {
+      "file_token" : "system",
+      "raw" : "system",
+      "source_tag" : "system"
+    }
+  ],
+  "sanitized" : [
+    {
+      "in" : "  .FW: Q3/Q4  plan\nreview - ",
+      "out" : "FW - Q3-Q4 plan review"
+    },
+    {
+      "in" : " /: ",
+      "out" : ""
+    },
+    {
+      "in" : "",
+      "out" : ""
+    },
+    {
+      "in" : "Partner sync",
+      "out" : "Partner sync"
+    },
+    {
+      "in" : "a/b/c",
+      "out" : "a-b-c"
+    },
+    {
+      "in" : "a:b",
+      "out" : "a -b"
+    },
+    {
+      "in" : "a::b",
+      "out" : "a - -b"
+    },
+    {
+      "in" : "a : b",
+      "out" : "a - b"
+    },
+    {
+      "in" : "...hidden",
+      "out" : "hidden"
+    },
+    {
+      "in" : ". . x",
+      "out" : "x"
+    },
+    {
+      "in" : "x...",
+      "out" : "x"
+    },
+    {
+      "in" : "x - ",
+      "out" : "x"
+    },
+    {
+      "in" : "x-",
+      "out" : "x"
+    },
+    {
+      "in" : "x .",
+      "out" : "x"
+    },
+    {
+      "in" : "  x  ",
+      "out" : "x"
+    },
+    {
+      "in" : "tab\tsep nbsp em　ideographic​zwsp ls psnel\u000bvt\fff\rcr",
+      "out" : "tab sep nbsp em ideographic zwsp ls ps nel vt ff cr"
+    },
+    {
+      "in" : "αααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααα",
+      "out" : "αααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααααα"
+    },
+    {
+      "in" : "0123456789012345678901234567890123456789012345678901234567890123456789012345678 X tail that is cut",
+      "out" : "0123456789012345678901234567890123456789012345678901234567890123456789012345678"
+    },
+    {
+      "in" : "0123456789012345678901234567890123456789012345678901234567890123456789012345678  -tail",
+      "out" : "0123456789012345678901234567890123456789012345678901234567890123456789012345678"
+    },
+    {
+      "in" : "012345678901234567890123456789012345678901234567890123456789012345678901234567. .tail",
+      "out" : "012345678901234567890123456789012345678901234567890123456789012345678901234567"
+    },
+    {
+      "in" : "ééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééXYZ",
+      "out" : "éééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééééé"
+    },
+    {
+      "in" : "👨‍👩‍👧 family: plans",
+      "out" : "👨‍👩‍👧 family - plans"
+    },
+    {
+      "in" : ".́x",
+      "out" : ".́x"
+    },
+    {
+      "in" : " .́",
+      "out" : ".́"
+    },
+    {
+      "in" : "x.́",
+      "out" : "x.́"
+    },
+    {
+      "in" : "x-́",
+      "out" : "x-́"
+    },
+    {
+      "in" : "/",
+      "out" : ""
+    },
+    {
+      "in" : ":",
+      "out" : ""
+    },
+    {
+      "in" : "//",
+      "out" : ""
+    },
+    {
+      "in" : "a/:b",
+      "out" : "a- -b"
+    },
+    {
+      "in" : "Re: Re: FW: x",
+      "out" : "Re - Re - FW - x"
+    },
+    {
+      "in" : "x\r\ny",
+      "out" : "x y"
+    },
+    {
+      "in" : "x ́ y",
+      "out" : "x ́ y"
+    },
+    {
+      "in" : "x​",
+      "out" : "x"
+    },
+    {
+      "in" : "​x",
+      "out" : "x"
+    },
+    {
+      "in" : "x﻿",
+      "out" : "x﻿"
+    },
+    {
+      "in" : "-x-",
+      "out" : "-x"
+    },
+    {
+      "in" : "..-..",
+      "out" : ""
+    },
+    {
+      "in" : "a\u0000b",
+      "out" : "a\u0000b"
+    },
+    {
+      "in" : "Q3 / Q4",
+      "out" : "Q3 - Q4"
+    },
+    {
+      "in" : "名前：テスト",
+      "out" : "名前：テスト"
+    },
+    {
+      "in" : "a／b",
+      "out" : "a／b"
+    },
+    {
+      "in" : "a∶b",
+      "out" : "a∶b"
+    },
+    {
+      "in" : "x .- .-",
+      "out" : "x"
+    }
+  ],
+  "seek_urls" : [
+    {
+      "in" : "untype-studio://seek?t=754",
+      "out" : "4087900000000000",
+      "url" : "untype-studio://seek?t=754"
+    },
+    {
+      "in" : "https://seek?t=1",
+      "out" : null,
+      "url" : "https://seek?t=1"
+    },
+    {
+      "in" : "untype-studio://seek",
+      "out" : null,
+      "url" : "untype-studio://seek"
+    },
+    {
+      "in" : "untype-studio://seek?t=",
+      "out" : null,
+      "url" : "untype-studio://seek?t="
+    },
+    {
+      "in" : "untype-studio://seek?t=1.5",
+      "out" : "3ff8000000000000",
+      "url" : "untype-studio://seek?t=1.5"
+    },
+    {
+      "in" : "untype-studio://seek?t=abc",
+      "out" : null,
+      "url" : "untype-studio://seek?t=abc"
+    },
+    {
+      "in" : "untype-studio://seek?x=1&t=2&t=3",
+      "out" : "4000000000000000",
+      "url" : "untype-studio://seek?x=1&t=2&t=3"
+    },
+    {
+      "in" : "untype-studio://SEEK?t=1",
+      "out" : null,
+      "url" : "untype-studio://SEEK?t=1"
+    },
+    {
+      "in" : "UNTYPE-STUDIO://seek?t=1",
+      "out" : null,
+      "url" : "UNTYPE-STUDIO://seek?t=1"
+    },
+    {
+      "in" : "untype-studio://seek/path?t=7",
+      "out" : "401c000000000000",
+      "url" : "untype-studio://seek/path?t=7"
+    },
+    {
+      "in" : "untype-studio:seek?t=1",
+      "out" : null,
+      "url" : "untype-studio:seek?t=1"
+    },
+    {
+      "in" : "untype-studio://seek?t=%31%30",
+      "out" : "4024000000000000",
+      "url" : "untype-studio://seek?t=%31%30"
+    },
+    {
+      "in" : "untype-studio://seek?t=1e3",
+      "out" : "408f400000000000",
+      "url" : "untype-studio://seek?t=1e3"
+    },
+    {
+      "in" : "untype-studio://seek?t=0x10",
+      "out" : "4030000000000000",
+      "url" : "untype-studio://seek?t=0x10"
+    },
+    {
+      "in" : "untype-studio://seek?t=inf",
+      "out" : "7ff0000000000000",
+      "url" : "untype-studio://seek?t=inf"
+    },
+    {
+      "in" : "untype-studio://seek?t=nan",
+      "out" : "7ff8000000000000",
+      "url" : "untype-studio://seek?t=nan"
+    },
+    {
+      "in" : "untype-studio://seek?t=+5",
+      "out" : "4014000000000000",
+      "url" : "untype-studio://seek?t=+5"
+    },
+    {
+      "in" : "untype-studio://seek?t=-5",
+      "out" : "c014000000000000",
+      "url" : "untype-studio://seek?t=-5"
+    },
+    {
+      "in" : "untype-studio://seek?t= 5",
+      "out" : null,
+      "url" : "untype-studio://seek?t=%205"
+    },
+    {
+      "in" : "untype-studio://seek?T=5",
+      "out" : null,
+      "url" : "untype-studio://seek?T=5"
+    },
+    {
+      "in" : "untype-studio://seek?t=5#frag",
+      "out" : "4014000000000000",
+      "url" : "untype-studio://seek?t=5#frag"
+    },
+    {
+      "in" : "untype-studio://user@seek:80?t=5",
+      "out" : "4014000000000000",
+      "url" : "untype-studio://user@seek:80?t=5"
+    },
+    {
+      "in" : "untype-studio://seek?t",
+      "out" : null,
+      "url" : "untype-studio://seek?t"
+    },
+    {
+      "in" : "untype-studio://seek?&t=9",
+      "out" : "4022000000000000",
+      "url" : "untype-studio://seek?&t=9"
+    },
+    {
+      "in" : "untype-studio://seek?t=1+2",
+      "out" : null,
+      "url" : "untype-studio://seek?t=1+2"
+    },
+    {
+      "in" : "untype-studio://seek?t=٥",
+      "out" : null,
+      "url" : "untype-studio://seek?t=%D9%A5"
+    }
+  ],
+  "sort" : [
+    {
+      "in" : [
+        "eee.system.m4a",
+        "eee.m4a.questions.jsonl",
+        "eee.mic.m4a",
+        "eee.transcript.jsonl.orig",
+        "eee.transcript.jsonl",
+        "eee.studio.json",
+        "eee.minutes.md"
+      ],
+      "out" : [
+        "eee.m4a.questions.jsonl",
+        "eee.mic.m4a",
+        "eee.minutes.md",
+        "eee.studio.json",
+        "eee.system.m4a",
+        "eee.transcript.jsonl",
+        "eee.transcript.jsonl.orig"
+      ]
+    },
+    {
+      "in" : [
+        "b",
+        "a",
+        "B",
+        "A",
+        "_",
+        "-",
+        ".",
+        "1",
+        "10",
+        "2",
+        " ",
+        "~"
+      ],
+      "out" : [
+        " ",
+        "-",
+        ".",
+        "1",
+        "10",
+        "2",
+        "A",
+        "B",
+        "_",
+        "a",
+        "b",
+        "~"
+      ]
+    },
+    {
+      "in" : [
+        "é",
+        "é",
+        "f",
+        "e",
+        "z",
+        "ä",
+        "ä",
+        "Ω",
+        "ω",
+        "α",
+        "あ",
+        "ア",
+        "😀",
+        "￿",
+        "한"
+      ],
+      "out" : [
+        "e",
+        "f",
+        "z",
+        "ä",
+        "ä",
+        "é",
+        "é",
+        "Ω",
+        "α",
+        "ω",
+        "あ",
+        "ア",
+        "한",
+        "￿",
+        "😀"
+      ]
+    },
+    {
+      "in" : [
+        "rec.part10",
+        "rec.part02",
+        "rec",
+        "rec.part01.transcript.jsonl",
+        "rec-2",
+        "rec 2"
+      ],
+      "out" : [
+        "rec",
+        "rec 2",
+        "rec-2",
+        "rec.part01.transcript.jsonl",
+        "rec.part02",
+        "rec.part10"
+      ]
+    },
+    {
+      "in" : [
+        "x.B",
+        "x.a",
+        "x.A",
+        "x.b",
+        "X.a"
+      ],
+      "out" : [
+        "X.a",
+        "x.A",
+        "x.B",
+        "x.a",
+        "x.b"
+      ]
+    }
+  ],
+  "speaker_names" : [
+    {
+      "names" : {
+        "1" : "Maria",
+        "3" : "",
+        "spk:2" : ""
+      },
+      "out" : [
+        "Maria",
+        "Speaker 2",
+        "Speaker 2",
+        "Speaker 1",
+        null,
+        null,
+        "Speaker 3",
+        "Speaker ",
+        "Speaker SPK:4",
+        "Speaker spk:5",
+        "Speaker x y"
+      ],
+      "raw" : [
+        "1",
+        "spk:2",
+        "2",
+        "spk:1",
+        null,
+        "",
+        "3",
+        "spk:",
+        "SPK:4",
+        "spk:spk:5",
+        "x y"
+      ]
+    }
+  ],
+  "tail_of" : [
+    {
+      "in" : "northwind-recording-2026-11-13-17-02-clean-2026-11-21-23-40-10",
+      "out" : "recording-2026-11-13-17-02-clean-2026-11-21-23-40-10"
+    },
+    {
+      "in" : "northwind-2026-06-19-15-01",
+      "out" : "2026-06-19-15-01"
+    },
+    {
+      "in" : "my meeting",
+      "out" : null
+    },
+    {
+      "in" : "recording-2026-11-13-17-02",
+      "out" : "recording-2026-11-13-17-02"
+    },
+    {
+      "in" : "x-recording-2026-11-13-17-02.part01",
+      "out" : "recording-2026-11-13-17-02.part01"
+    },
+    {
+      "in" : "recording-recording-2026-11-13-17-02",
+      "out" : "recording-2026-11-13-17-02"
+    },
+    {
+      "in" : "a-2026-1-13-17-02",
+      "out" : null
+    },
+    {
+      "in" : "2026-11-13-17-0",
+      "out" : null
+    },
+    {
+      "in" : "x2026-11-13-17-02y",
+      "out" : "2026-11-13-17-02y"
+    },
+    {
+      "in" : "12026-11-13-17-023",
+      "out" : "2026-11-13-17-023"
+    },
+    {
+      "in" : "x-recording-٢٠٢٦-١١-١٣-١٧-٠٢",
+      "out" : "recording-٢٠٢٦-١١-١٣-١٧-٠٢"
+    },
+    {
+      "in" : "x-Recording-2026-11-13-17-02",
+      "out" : "2026-11-13-17-02"
+    },
+    {
+      "in" : "x-recording2026-11-13-17-02",
+      "out" : "2026-11-13-17-02"
+    },
+    {
+      "in" : "x-recording--2026-11-13-17-02",
+      "out" : "2026-11-13-17-02"
+    },
+    {
+      "in" : "é-2026-11-13-17-02",
+      "out" : "2026-11-13-17-02"
+    },
+    {
+      "in" : "é-2026-11-13-17-02",
+      "out" : "2026-11-13-17-02"
+    },
+    {
+      "in" : "2026-11-13-17-02",
+      "out" : "2026-11-13-17-02"
+    },
+    {
+      "in" : "a recording-2026-11-13-17-02 b recording-2027-01-01-00-00",
+      "out" : "recording-2026-11-13-17-02 b recording-2027-01-01-00-00"
+    },
+    {
+      "in" : "x-2026-11-13-17-02-recording-2027-01-01-00-00",
+      "out" : "2026-11-13-17-02-recording-2027-01-01-00-00"
+    },
+    {
+      "in" : "x\n2026-11-13-17-02",
+      "out" : "2026-11-13-17-02"
+    },
+    {
+      "in" : "９９９９-11-13-17-02",
+      "out" : "９９９９-11-13-17-02"
+    },
+    {
+      "in" : "x-recording-",
+      "out" : null
+    },
+    {
+      "in" : "",
+      "out" : null
+    },
+    {
+      "in" : "x-二〇二六-10-02-11-22",
+      "out" : "二〇二六-10-02-11-22"
+    },
+    {
+      "in" : "2026-1́0-02-11-22 2027-01-01-01-01",
+      "out" : "2026-1́0-02-11-22 2027-01-01-01-01"
+    },
+    {
+      "in" : "recording-2026-10-02-11-2́2",
+      "out" : "recording-2026-10-02-11-2́2"
+    },
+    {
+      "in" : "a-recording-٢٠٢٦-10-02-11-22",
+      "out" : "recording-٢٠٢٦-10-02-11-22"
+    },
+    {
+      "in" : "x-recordinǵ-2026-10-02-11-22",
+      "out" : "2026-10-02-11-22"
+    },
+    {
+      "in" : "½½½½-10-10-10-10",
+      "out" : "½½½½-10-10-10-10"
+    },
+    {
+      "in" : "2026-10-02-11-22\n",
+      "out" : "2026-10-02-11-22\n"
+    },
+    {
+      "in" : "é2026-10-02-11-22",
+      "out" : "2026-10-02-11-22"
+    }
+  ],
+  "timecode_seconds" : [
+    {
+      "in" : "12:34",
+      "out" : "4087900000000000"
+    },
+    {
+      "in" : "01:02:03",
+      "out" : "40ad160000000000"
+    },
+    {
+      "in" : "12:75",
+      "out" : null
+    },
+    {
+      "in" : "0:0",
+      "out" : "0"
+    },
+    {
+      "in" : "1:2:3",
+      "out" : "40ad160000000000"
+    },
+    {
+      "in" : "100:59",
+      "out" : "40b7ab0000000000"
+    },
+    {
+      "in" : "1000:00",
+      "out" : "40ed4c0000000000"
+    },
+    {
+      "in" : "60:00",
+      "out" : "40ac200000000000"
+    },
+    {
+      "in" : "0:60",
+      "out" : null
+    },
+    {
+      "in" : "1:60:00",
+      "out" : null
+    },
+    {
+      "in" : "100:00:00",
+      "out" : "4115f90000000000"
+    },
+    {
+      "in" : "",
+      "out" : null
+    },
+    {
+      "in" : ":",
+      "out" : null
+    },
+    {
+      "in" : "1:",
+      "out" : null
+    },
+    {
+      "in" : ":1",
+      "out" : null
+    },
+    {
+      "in" : "1::2",
+      "out" : "404f000000000000"
+    },
+    {
+      "in" : "::",
+      "out" : null
+    },
+    {
+      "in" : "1:2:3:4",
+      "out" : null
+    },
+    {
+      "in" : "+1:02",
+      "out" : "404f000000000000"
+    },
+    {
+      "in" : "-1:02",
+      "out" : "c04d000000000000"
+    },
+    {
+      "in" : " 1:02",
+      "out" : null
+    },
+    {
+      "in" : "1:02 ",
+      "out" : null
+    },
+    {
+      "in" : "١:٠٢",
+      "out" : null
+    },
+    {
+      "in" : "1",
+      "out" : null
+    },
+    {
+      "in" : "abc",
+      "out" : null
+    },
+    {
+      "in" : "1:b",
+      "out" : null
+    },
+    {
+      "in" : "99999999999999999999:00",
+      "out" : null
+    },
+    {
+      "in" : "3000000000000000:00",
+      "out" : "4383fbe85edc9000"
+    },
+    {
+      "in" : "00:00",
+      "out" : "0"
+    },
+    {
+      "in" : "5:-5",
+      "out" : "4072700000000000"
+    },
+    {
+      "in" : "+5:+5",
+      "out" : "4073100000000000"
+    },
+    {
+      "in" : "1:2::",
+      "out" : "404f000000000000"
+    }
+  ],
+  "transcript_display_names" : [
+    {
+      "label" : "",
+      "out" : "Transcript"
+    },
+    {
+      "label" : "microphone",
+      "out" : "Microphone"
+    },
+    {
+      "label" : "system",
+      "out" : "System audio"
+    },
+    {
+      "label" : "parakeet-1",
+      "out" : "parakeet-1"
+    }
+  ],
+  "url_for_seconds" : [
+    {
+      "in" : "0",
+      "out" : "untype-studio://seek?t=0"
+    },
+    {
+      "in" : "4087900000000000",
+      "out" : "untype-studio://seek?t=754"
+    },
+    {
+      "in" : "4087973333333333",
+      "out" : "untype-studio://seek?t=754"
+    },
+    {
+      "in" : "40ad160000000000",
+      "out" : "untype-studio://seek?t=3723"
+    },
+    {
+      "in" : "3feff7ced916872b",
+      "out" : "untype-studio://seek?t=0"
+    },
+    {
+      "in" : "bfe0000000000000",
+      "out" : "untype-studio://seek?t=0"
+    },
+    {
+      "in" : "c016cccccccccccd",
+      "out" : "untype-studio://seek?t=-5"
+    },
+    {
+      "in" : "40f5180000000000",
+      "out" : "untype-studio://seek?t=86400"
+    },
+    {
+      "in" : "41cdcd6500000000",
+      "out" : "untype-studio://seek?t=1000000000"
+    },
+    {
+      "in" : "423cbe991a140000",
+      "out" : "untype-studio://seek?t=123456789012"
+    }
+  ],
+  "version_order" : [
+    "=><<<<<<<><<<<>>><><<<<><<<<<<",
+    "<=<<<<<<<><<<<>>><><<<<><<<<<<",
+    ">>=><<<<<><<<<>>><>>>><><<<<<<",
+    ">><=<<<<<><<<<>>><>>><<><<<<<<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>>>>=>>>>><>>>>>>>>>>>><<><",
+    ">>>>>>><=>>>><>>>>>>>>>>>><<><",
+    "<<<<<<<<<=<<<<===<=<<<<=<<<<<<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>>>>>>>>>>=>>>>>>>>>>>>>>>>",
+    "<<<<<<<<<=<<<<===<=<<<<=<<<<<<",
+    "<<<<<<<<<=<<<<===<=<<<<=<<<<<<",
+    "<<<<<<<<<=<<<<===<=<<<<=<<<<<<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    "<<<<<<<<<=<<<<===<=<<<<=<<<<<<",
+    ">><<<<<<<><<<<>>><>==<<><<<<<<",
+    ">><<<<<<<><<<<>>><>==<<><<<<<<",
+    ">><><<<<<><<<<>>><>>>=<><<<<<<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    "<<<<<<<<<=<<<<===<=<<<<=<<<<<<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>>>>>>>>>><>>>>>>>>>>>>=>>>",
+    ">>>>>>>>>>>>><>>>>>>>>>>>><=><",
+    ">>>>===<<>===<>>>=>>>>=>==<<=<",
+    ">>>>>>>>>>>>><>>>>>>>>>>>><>>="
+  ],
+  "versions" : [
+    {
+      "description" : "0.9.1",
+      "in" : "0.9.1",
+      "parts" : [
+        0,
+        9,
+        1
+      ]
+    },
+    {
+      "description" : "0.9.0",
+      "in" : "0.9.0",
+      "parts" : [
+        0,
+        9,
+        0
+      ]
+    },
+    {
+      "description" : "0.10.0",
+      "in" : "0.10.0",
+      "parts" : [
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "description" : "0.9.9",
+      "in" : "0.9.9",
+      "parts" : [
+        0,
+        9,
+        9
+      ]
+    },
+    {
+      "description" : "1.0",
+      "in" : "v1.0",
+      "parts" : [
+        1,
+        0
+      ]
+    },
+    {
+      "description" : "1.0.0",
+      "in" : "1.0.0",
+      "parts" : [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "0.9.0-beta",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "v",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "vv1",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "V1.0",
+      "parts" : null
+    },
+    {
+      "description" : "1",
+      "in" : "1",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : ".1",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1..2",
+      "parts" : null
+    },
+    {
+      "description" : "1.2.3.4.5",
+      "in" : "1.2.3.4.5",
+      "parts" : [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "description" : "1.2",
+      "in" : "01.002",
+      "parts" : [
+        1,
+        2
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.0\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\n\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\r",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\r\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "\n1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : " 1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0 ",
+      "parts" : null
+    },
+    {
+      "description" : "",
+      "in" : "١.٢",
+      "parts" : [
+
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.٢",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "99999999999999999999.1",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.99999999999999999999",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "9223372036854775807",
+      "in" : "9223372036854775807",
+      "parts" : [
+        9223372036854775807
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.0 ",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "v1.0\n",
+      "parts" : null
+    },
+    {
+      "description" : "0",
+      "in" : "0",
+      "parts" : [
+        0
+      ]
+    },
+    {
+      "description" : "0.0",
+      "in" : "0.0",
+      "parts" : [
+        0,
+        0
+      ]
+    },
+    {
+      "description" : "0",
+      "in" : "00",
+      "parts" : [
+        0
+      ]
+    },
+    {
+      "description" : "1.0.0.0",
+      "in" : "1.0.0.0",
+      "parts" : [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "+1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "-1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1,0",
+      "parts" : null
+    },
+    {
+      "description" : "",
+      "in" : "１.０",
+      "parts" : [
+
+      ]
+    },
+    {
+      "description" : "0.9.2",
+      "in" : "v0.9.2",
+      "parts" : [
+        0,
+        9,
+        2
+      ]
+    },
+    {
+      "description" : "0.9.2",
+      "in" : "0.9.2",
+      "parts" : [
+        0,
+        9,
+        2
+      ]
+    },
+    {
+      "description" : "0.9.10",
+      "in" : "0.9.10",
+      "parts" : [
+        0,
+        9,
+        10
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.0́",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "0",
+      "in" : "1́.0",
+      "parts" : [
+        0
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.二",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "v1.0 ",
+      "parts" : null
+    },
+    {
+      "description" : "1",
+      "in" : "v1.0́",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "12345678.12",
+      "in" : "12345678.12",
+      "parts" : [
+        12345678,
+        12
+      ]
+    },
+    {
+      "description" : "1234567.1234",
+      "in" : "1234567.1234",
+      "parts" : [
+        1234567,
+        1234
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.0\u000b",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "v",
+      "parts" : null
+    },
+    {
+      "description" : "1",
+      "in" : "1.½",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1234567.1234\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "123456.123\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "12.1\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "123456.1\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\ń",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1234567.12345678\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "123456789012.45\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "12345678901.345\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "12345678901.34\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1234567.12345678\r\n",
+      "parts" : null
+    },
+    {
+      "description" : "1234567.123456789",
+      "in" : "1234567.123456789",
+      "parts" : [
+        1234567,
+        123456789
+      ]
+    }
+  ],
+  "versions_bridged" : [
+    {
+      "description" : "0.9.1",
+      "in" : "0.9.1",
+      "parts" : [
+        0,
+        9,
+        1
+      ]
+    },
+    {
+      "description" : "0.9.0",
+      "in" : "0.9.0",
+      "parts" : [
+        0,
+        9,
+        0
+      ]
+    },
+    {
+      "description" : "0.10.0",
+      "in" : "0.10.0",
+      "parts" : [
+        0,
+        10,
+        0
+      ]
+    },
+    {
+      "description" : "0.9.9",
+      "in" : "0.9.9",
+      "parts" : [
+        0,
+        9,
+        9
+      ]
+    },
+    {
+      "description" : "1.0",
+      "in" : "v1.0",
+      "parts" : [
+        1,
+        0
+      ]
+    },
+    {
+      "description" : "1.0.0",
+      "in" : "1.0.0",
+      "parts" : [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "0.9.0-beta",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "v",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "vv1",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "V1.0",
+      "parts" : null
+    },
+    {
+      "description" : "1",
+      "in" : "1",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : ".1",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1..2",
+      "parts" : null
+    },
+    {
+      "description" : "1.2.3.4.5",
+      "in" : "1.2.3.4.5",
+      "parts" : [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "description" : "1.2",
+      "in" : "01.002",
+      "parts" : [
+        1,
+        2
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.0\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\n\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\r",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\r\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "\n1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : " 1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0 ",
+      "parts" : null
+    },
+    {
+      "description" : "",
+      "in" : "١.٢",
+      "parts" : [
+
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.٢",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "99999999999999999999.1",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.99999999999999999999",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "9223372036854775807",
+      "in" : "9223372036854775807",
+      "parts" : [
+        9223372036854775807
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.0 ",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "1",
+      "in" : "1.0",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "v1.0\n",
+      "parts" : null
+    },
+    {
+      "description" : "0",
+      "in" : "0",
+      "parts" : [
+        0
+      ]
+    },
+    {
+      "description" : "0.0",
+      "in" : "0.0",
+      "parts" : [
+        0,
+        0
+      ]
+    },
+    {
+      "description" : "0",
+      "in" : "00",
+      "parts" : [
+        0
+      ]
+    },
+    {
+      "description" : "1.0.0.0",
+      "in" : "1.0.0.0",
+      "parts" : [
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "+1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "-1.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1,0",
+      "parts" : null
+    },
+    {
+      "description" : "",
+      "in" : "１.０",
+      "parts" : [
+
+      ]
+    },
+    {
+      "description" : "0.9.2",
+      "in" : "v0.9.2",
+      "parts" : [
+        0,
+        9,
+        2
+      ]
+    },
+    {
+      "description" : "0.9.2",
+      "in" : "0.9.2",
+      "parts" : [
+        0,
+        9,
+        2
+      ]
+    },
+    {
+      "description" : "0.9.10",
+      "in" : "0.9.10",
+      "parts" : [
+        0,
+        9,
+        10
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.0́",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1́.0",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.二",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "v1.0 ",
+      "parts" : null
+    },
+    {
+      "description" : "1",
+      "in" : "v1.0́",
+      "parts" : [
+        1
+      ]
+    },
+    {
+      "description" : "12345678.12",
+      "in" : "12345678.12",
+      "parts" : [
+        12345678,
+        12
+      ]
+    },
+    {
+      "description" : "1234567.1234",
+      "in" : "1234567.1234",
+      "parts" : [
+        1234567,
+        1234
+      ]
+    },
+    {
+      "description" : null,
+      "in" : "1.0\u000b",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "v",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.½",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1234567.1234\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "123456.123\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "12.1\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "123456.1\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1.0\ń",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1234567.12345678\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "123456789012.45\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "12345678901.345\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "12345678901.34\n",
+      "parts" : null
+    },
+    {
+      "description" : null,
+      "in" : "1234567.12345678\r\n",
+      "parts" : null
+    },
+    {
+      "description" : "1234567.123456789",
+      "in" : "1234567.123456789",
+      "parts" : [
+        1234567,
+        123456789
+      ]
+    }
+  ]
+}
