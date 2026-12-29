@@ -46,6 +46,12 @@ pub trait TranscriptionProvider: Send + Sync {
         Ok(())
     }
 
+    /// `prepare`, telling what takes long (a first download) and how much
+    /// of it is done. Not in Swift, where nothing is said meanwhile.
+    fn prepare_reporting(&self, _report: &mut dyn FnMut(&str)) -> Result<(), AnyError> {
+        self.prepare()
+    }
+
     /// How the batch pipeline cuts audio into chunks for this provider.
     /// Default: `DrainAll`, the short chunks the cloud batch APIs want.
     fn chunk_policy(&self) -> ChunkPolicy {

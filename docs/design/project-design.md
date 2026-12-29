@@ -11,7 +11,7 @@ Started 2026-12-26 (user request: a full and exact copy, checked against the exi
 | `ntakker-core` | `Sources/NtakkerCore` (Errors, Config, Bootstrap, Logging, Devices, transcript types and persistence, sanitizer, PCM/WAV helpers, the provider protocol) | Settings file, errors, transcript formats, shared types. |
 | `ntakker-aec` | `Sources/NtakkerCore/Capture/SoftwareAECProcessor.swift` (sample-aligned path) | The NLMS echo canceller. |
 | `ntakker-asking` | `Sources/NtakkerCore/Asking` | Ask configuration and the streaming chat clients. |
-| `ntakker-providers` | `Sources/NtakkerCore/Transcription/Providers`, `Net` | Batch transcription providers and their factory. |
+| `ntakker-providers` | `Sources/NtakkerCore/Transcription/Providers`, `Net` | Batch transcription providers and their factory; and `cohere`, which is not in Swift: Cohere Transcribe 2 through transcribe.cpp (plan 001). |
 | `ntakker-settings-ui` | `Sources/NtakkerSettingsUI` | Settings store and panes (GPUI). |
 | `untype-studio-kit` | `Sources/UntypeStudioKit` | All testable studio logic. |
 | `untype-studio-player` | `Sources/untype-studio/Model/PlayerController.swift` | Playback engine (`PlayerController`, `BlockReader`), without GPUI so it is testable with offline rendering. The echo settings are given to its constructor; it reads no settings file. |
@@ -19,7 +19,6 @@ Started 2026-12-26 (user request: a full and exact copy, checked against the exi
 | `apple-av` | — | Wrappers over the AVFoundation / Accelerate / FileManager calls the Swift code makes. |
 | `native-look` | — | SwiftUI's names and layout rules over `gpui-lib`: builders (`Button`, `Picker`, …), text styles, forms, theme (AppKit's colours), window shell, menu bar. |
 | `gpui-lib` (`~/worktrail/gpui-lib`, another repository) | — | The user's shared library: every control, the menus, SF Symbols, alerts, open panel, toolbar, long lists, sidebar list, scroll areas. |
-| `ondevice-bridge` (+ `bridge/ondevice-bridge`, Swift) | `ParakeetTranscriptionProvider`, `WhisperKitTranscriptionProvider` | Runs the original Swift on-device providers through `libUntypeOnDevice.dylib`, loaded at run time. |
 
 Only the parts of `NtakkerCore` the studio reaches are ported (54 of 123 files). Not ported, because the studio never runs them: the recorder (`RecordingSession`, `Capture` sources, `Encoding`, `Mixing`, `Aligning`, `Daemon`, recorder permissions), the streaming providers (Apple Speech, Soniox, Azure realtime), the SRT/VTT/TXT writers, `AskService`/`AskPromptBuilder`, `PredefinedQuestionsStore`, `SessionState`. `FakeTranscriptionProvider` is ported for the tests.
 
@@ -85,12 +84,12 @@ Only the parts of `NtakkerCore` the studio reaches are ported (54 of 123 files).
 
 **Settings.** The app has no configuration folder of its own. `ntakker-settings-ui` reads and edits `~/.tool-agents/ntakker/.env`; a missing required setting is an error, nothing is defaulted beyond what the Swift app defaults.
 
-**Packaging** (`scripts/package-app.sh`; both `CARGO_TARGET_DIR` and `ONDEVICE_BRIDGE_BUILD_DIR` are required). The bundle is the Swift app's — same `Info.plist` (also embedded in the executable by `build.rs`), icon and `PkgInfo` — plus what the on-device bridge needs: `Contents/Frameworks/libUntypeOnDevice.dylib` (where `crates/ondevice-bridge` looks for it) and the two SwiftPM resource bundles in `Contents/Resources`. Source paths are remapped out of the binaries. Signing is ad-hoc unless `CODESIGN_IDENTITY` is set. `scripts/release.sh` (Developer ID, notarization, zip, DMG, `SHA256SUMS`, cask) is the Swift script's counterpart and publishes under the same repository and names, so that an installed Swift copy can update itself to the Rust one.
+**Packaging** (`scripts/package-app.sh`; `CARGO_TARGET_DIR` is required). The bundle is the Swift app's — same `Info.plist` (also embedded in the executable by `build.rs`), icon and `PkgInfo`. Source paths are remapped out of the binaries. Signing is ad-hoc unless `CODESIGN_IDENTITY` is set. `scripts/release.sh` (Developer ID, notarization, zip, DMG, `SHA256SUMS`, cask) is the Swift script's counterpart and publishes under the same repository and names, so that an installed Swift copy can update itself to the Rust one.
 
 ## 5. Checking against the Swift implementation
 
 - Ported unit tests (rule 5): `cargo test --workspace`. They use temporary folders, in-memory preferences and fixed echo settings.
-- **Differential tests**: `test_scripts/swift-reference` compiles the original Swift sources into the command `swiftref`; the crates' tests compare with fixtures it wrote (`crates/*/tests/fixtures/`) and run it live when `SWIFTREF_BIN` is set. The on-device bridge is tested when `UNTYPE_ONDEVICE_DYLIB` points to the built library.
+- **Differential tests**: `test_scripts/swift-reference` compiles the original Swift sources into the command `swiftref`; the crates' tests compare with fixtures it wrote (`crates/*/tests/fixtures/`) and run it live when `SWIFTREF_BIN` is set.
 - **Command line**: the same invocations given to both executables on identical synthetic homes; output, exit code and written folders compared.
 - **Side-by-side UI checks:** throwaway copies of both app bundles (own bundle ids) on the same synthetic library, driven with the same events, each window captured and compared; pairs and shares of differing pixels in `crates/untype-studio/reference/shots/` (taken before the controls moved to `gpui-lib`: they still show positions, texts and behaviour, not the controls' look).
 - **Real input events:** `inspector_harness run … --do click=x:y,double=…,right=…,drag=x:y:x2:y2,key=…` (examples of `crates/untype-studio`) sends presses and keys through the window's own event path, without taking the keyboard from the user.

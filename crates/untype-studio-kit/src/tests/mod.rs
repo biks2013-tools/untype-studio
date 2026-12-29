@@ -11,6 +11,7 @@ mod ask_search_retranscribe_tests;
 mod calendar_match_tests;
 mod channel_copy_tests;
 mod channel_silence_tests;
+mod cohere_retranscription_tests;
 mod cut_in_place_tests;
 mod differential;
 mod echo_clean_copy_tests;

@@ -18,8 +18,6 @@ use crate::providers::eleven_labs::eleven_labs_config::ElevenLabsConfig;
 use crate::providers::eleven_labs::eleven_labs_transcription_provider::ElevenLabsTranscriptionProvider;
 use crate::providers::gemini_rest_transcription_provider::GeminiRESTTranscriptionProvider;
 use crate::providers::no_op_transcription_provider::NoOpTranscriptionProvider;
-use crate::providers::parakeet_transcription_provider::ParakeetTranscriptionProvider;
-use crate::providers::whisper_kit_transcription_provider::WhisperKitTranscriptionProvider;
 
 #[derive(Debug, Clone, PartialEq)]
 pub struct TranscriptionProviderFactoryInput {
@@ -154,6 +152,11 @@ impl TranscriptionProviderFactory {
         format!("the '{provider_id}' provider transcribes live audio only and is not part of untype studio 2")
     }
 
+    /// The message for ntakker's own on-device providers.
+    pub fn replaced_reason(provider_id: &str) -> String {
+        format!("the '{provider_id}' provider is not part of untype studio 2; use Cohere Transcribe 2")
+    }
+
     /// Build a concrete `TranscriptionProvider` from resolved options.
     /// Honours the `gemini-live` deprecation alias for one release.
     ///
@@ -218,34 +221,11 @@ impl TranscriptionProviderFactory {
             // provider; 2026-05-01 — Apple's cloud Speech-to-Text path via
             // `SFSpeechRecognizer`. Swift builds both without any check.
             "apple" | "apple-cloud" => Err(not_part_of_studio(normalized)),
-            "whisperkit" => {
-                // On-device, multilingual fallback for locales whose Apple
-                // Speech asset is not downloadable. No API key required.
-                //
-                // Model resolution precedence (added 2026-05-02):
-                //   1. WhisperKit-specific override `whisper_kit_model`
-                //      (`NTAKKER_WHISPERKIT_MODEL`).
-                //   2. Shared `model_id` (`NTAKKER_TRANSCRIBE_MODEL`).
-                //   3. Provider default.
-                //
-                // The four other tunables (`language`, `task`,
-                // `temperature`, `word_timestamps`) are forwarded as-is —
-                // the provider applies its own defaults when each is
-                // `None`. All of this happens in the Swift factory inside
-                // the on-device library, which is given the same input.
-                Ok(Box::new(WhisperKitTranscriptionProvider::from_factory_input(input, url_session.cancel_flag().cloned())?))
-            }
-            "parakeet" => {
-                // plan-012 Phase B — On-device multilingual ASR via
-                // FluidAudio's Parakeet TDT V3 wrapper. No API key.
-                // Model-resolution precedence mirrors WhisperKit:
-                //   1. Parakeet-specific override `parakeet_model`.
-                //   2. Shared `model_id`.
-                //   3. Provider default (`parakeet-tdt-0.6b-v3`).
-                //
-                // Language hint is informational only — see provider doc.
-                Ok(Box::new(ParakeetTranscriptionProvider::from_factory_input(input, url_session.cancel_flag().cloned())?))
-            }
+            // ntakker's on-device batch providers. They ran here until
+            // Cohere Transcribe 2 took their place (plan 001).
+            "whisperkit" | "parakeet" => Err(NtakkerError::TranscriptionProviderUnavailable {
+                reason: Self::replaced_reason(normalized),
+            }),
             "soniox" => {
                 // plan-006 Phase D / Unit D2 — Soniox cloud streaming
                 // provider. Requires a non-empty API key.

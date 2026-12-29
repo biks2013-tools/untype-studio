@@ -15,12 +15,10 @@
         speakers, edits transcript text, re-transcribes a recording with a
         batch provider, and searches the text of every recording in the
         library. It does not record (that stays in `ntakker`). Rust rather
-        than TypeScript: the port was requested as such (2026-12-26); the
-        on-device transcription providers stay in Swift behind a small dynamic
-        library (see "The on-device bridge").
+        than TypeScript: the port was requested as such (2026-12-26).
     </objective>
     <command>
-        CARGO_TARGET_DIR=… ONDEVICE_BRIDGE_BUILD_DIR=… bash scripts/package-app.sh
+        CARGO_TARGET_DIR=… bash scripts/package-app.sh
         open dist/untype-studio.app
     </command>
     <info>
@@ -49,10 +47,11 @@
         ## System requirements
 
         - macOS 26 (Tahoe) or later (`LSMinimumSystemVersion` 26.0, as the
-          Swift app; the on-device bridge is built for macOS 26).
+          Swift app).
         - To build: Rust 1.100.1 (`rust-toolchain.toml`), the
-          shared library `gpui-lib` in `~/worktrail/gpui-lib` and, for the
-          on-device bridge and the reference harness, Xcode's Swift toolchain.
+          shared library `gpui-lib` in `~/worktrail/gpui-lib`, CMake
+          (for transcribe.cpp) and, for the reference harness only, Xcode's
+          Swift toolchain.
         - No Screen Recording or Microphone permission is needed: the
           studio only plays and reads files. Audio playback and waveform
           decoding use `AVFoundation` on files the user already owns.
@@ -63,13 +62,11 @@
         ## Build, package, run
 
         The project folder is on a shared volume, so build products go to a
-        local folder. Both variables below are required by the packaging
-        script; it has no defaults for them and stops with an error when one
-        is missing.
+        local folder. The variable below is required by the packaging script;
+        it has no default for it and stops with an error when it is missing.
 
         ```sh
         export CARGO_TARGET_DIR="$HOME/Library/Caches/untype-studio-2-target"
-        export ONDEVICE_BRIDGE_BUILD_DIR="$HOME/Library/Caches/untype-studio-2-target/ondevice-bridge-build"
 
         cargo build -p untype-studio            # debug build: $CARGO_TARGET_DIR/debug/untype-studio
         cargo test --workspace                  # every crate's tests (see "Checking against the Swift app")
@@ -88,21 +85,17 @@
           `Contents/Resources/AppIcon.icns` (from
           `crates/untype-studio/resources/StudioAppIcon.icns`, a copy of the
           Swift project's `Resources/StudioAppIcon.icns`) and
-          `Contents/PkgInfo`. In addition it builds the on-device bridge and
-          adds `Contents/Frameworks/libUntypeOnDevice.dylib`,
-          `Contents/Resources/swift-transformers_Hub.bundle` and
-          `Contents/Resources/swift-crypto_Crypto.bundle`.
-        - Source paths compiled into the executable and the bridge are written
+          `Contents/PkgInfo`.
+        - Source paths compiled into the executable are written
           relative to the repository and the home folder
           (`--remap-path-prefix`, `-file-prefix-map`), as the Swift script does.
         - Signing is the Swift script's: ad-hoc (`codesign --force --deep
           --sign -`) unless `CODESIGN_IDENTITY` names an identity, in which
-          case the hardened runtime and a secure timestamp are added; the
-          bridge library is then signed first with the same identity.
-        - The script stops with an error when the Info.plist, the icon, the
-          bridge package, a build product or a resource bundle is missing,
+          case the hardened runtime and a secure timestamp are added.
+        - The script stops with an error when the Info.plist, the icon or
+          the built executable is missing,
           when the Info.plist's version is not the workspace's, or when the
-          bridge library links anything that is not a system library. The icon
+          executable links anything that is not a system library. The icon
           is not regenerated here (its source is the Swift project's
           `scripts/generate-studio-appicon.swift`).
         - `scripts/release.sh` is the counterpart of the Swift project's: it
@@ -110,8 +103,7 @@
           `untype-studio-<version>.zip`, a `.dmg` and `SHA256SUMS` to
           `dist/release/` and the cask to `homebrew-tap/Casks/`. Required:
           `UNTYPE_STUDIO_SIGN_IDENTITY`, `NOTARY_PROFILE`,
-          `CARGO_TARGET_DIR`, `ONDEVICE_BRIDGE_BUILD_DIR`. To replace the
-          Swift app, publish on `biks2013-tools/untype-studio` with a version
+          `CARGO_TARGET_DIR`. Publish on `biks2013-tools/untype-studio` with a version
           above the released one (set it in `Cargo.toml` and in the Info.plist):
           installed copies, the Swift ones too, then update themselves. First
           run for 0.10.0 (2026-12-29).
@@ -128,24 +120,20 @@
           (`~/Library/Preferences/com.giorgosmarinos.untype-studio.plist`,
           window frame included) and the same settings file.
 
-        ## The on-device bridge
+        ## Cohere Transcribe 2
 
-        Parakeet (FluidAudio) and WhisperKit exist only as Swift packages, so
-        the two on-device re-transcription providers run the original Swift
-        provider classes. `bridge/ondevice-bridge` is a SwiftPM package that
-        compiles them (through a symbolic link to the Swift project's
-        `Sources/NtakkerCore`) into `libUntypeOnDevice.dylib` with a C ABI;
-        the crate `crates/ondevice-bridge` opens it with `dlopen` the first
-        time an on-device provider is needed. It looks at
-        `$UNTYPE_ONDEVICE_DYLIB`, then
-        `<executable>/../Frameworks/libUntypeOnDevice.dylib` (the packaged
-        app), then beside the executable; when it is in none of them the
-        provider reports that it is unavailable, with the paths tried. The
-        library links only system libraries. Its Swift packages read their
-        resource bundles from the app's `Contents/Resources`, which is why the
-        two `.bundle` folders are packaged. Models are not packaged: they are
-        downloaded on first use to the folders the Swift app uses. Details:
-        `bridge/ondevice-bridge/README.md`.
+        The default provider of the Re-transcribe tab (id `cohere`; not in the
+        Swift app). It runs on this Mac through transcribe.cpp, compiled into the
+        executable by cargo (the build needs CMake), and handles Greek with
+        English terms or whole English sentences in between. The first use
+        downloads 2.4 GB to `~/Library/Application Support/untype-studio/Models`
+        (an interrupted download goes on; the files are checked by SHA-256);
+        after that it needs no network. Languages: ar, de, el, en, es, fr, it,
+        ja, ko, nl, pl, pt, vi, zh. Give those spoken, the main one first
+        (`el, en`); left blank, `NTAKKER_TRANSCRIBE_LANGUAGE` is used, else all
+        14 are looked for. It has no other settings. How it works and what was
+        measured: `docs/plans/plan-001-cohere-transcribe.md`. Checks with the
+        real model: `UNTYPE_COHERE_RUN=1 cargo test -p ntakker-providers --test cohere`.
 
         ## Checking against the Swift app
 
@@ -160,7 +148,6 @@
           swift build -c release --package-path test_scripts/swift-reference \
             --scratch-path "$CARGO_TARGET_DIR/swiftref-build" --product swiftref
           SWIFTREF_BIN="$CARGO_TARGET_DIR/swiftref-build/release/swiftref" \
-          UNTYPE_ONDEVICE_DYLIB="$ONDEVICE_BRIDGE_BUILD_DIR/release/libUntypeOnDevice.dylib" \
             cargo test --workspace
           ```
           The tests use temporary folders, in-memory preferences and fixed
@@ -564,15 +551,16 @@
 
         ### Re-transcribe
 
-        Produces a new transcript from the audio with one of ntakker's
-        **batch** providers: `parakeet`, `whisperkit`, `gemini`, `azure`,
-        `elevenlabs`. Provider settings are resolved through
+        Produces a new transcript from the audio with `cohere` (Cohere
+        Transcribe 2, on this Mac; see its section) or one of ntakker's
+        cloud **batch** providers: `gemini`, `azure`, `elevenlabs`. ntakker's
+        `parakeet` and `whisperkit` were offered until 0.10. The settings
+        of the cloud providers are resolved through
         `ConfigResolver(toolName: "ntakker")`, i.e. ntakker's
         configuration, and the provider is built with
         `TranscriptionProviderFactory`. The audio is decoded to 16 kHz
         and chunked on silence: cloud providers get a 20 s target / 30 s
-        maximum chunk; on-device providers use their own chunking
-        policy. Streaming-only providers (`apple`, `apple-cloud`,
+        maximum chunk, Cohere 12 s / 28 s. Streaming-only providers (`apple`, `apple-cloud`,
         `soniox`, `azure-openai-realtime`, `gemini-live`) are refused.
         The result is written as
         `<stem>[.<track>].<provider>-<yyyyMMdd-HHmm>.transcript.jsonl`
@@ -676,15 +664,15 @@
           behaviours differ (AppKit-supplied menu items, sheets and popovers
           without animation, selectable text); every known difference is in
           `Issues - Pending Items.md`.
-        - On-device re-transcription has not been compared with the Swift app
-          on real speech (the models were not downloaded on the test machine).
+        - Cohere Transcribe 2: rarely, a sentence right after a change of language
+          is lost or translated.
 
         ## File locations
 
         - **App:** `dist/untype-studio.app` (packaged).
         - **Preferences:** `~/Library/Preferences/com.giorgosmarinos.untype-studio.plist`.
         - **Configuration:** none of its own; reads `~/.tool-agents/ntakker/.env`.
-        - **Sources:** `crates/untype-studio/` (app and command line), `crates/untype-studio-kit/` (kit), `crates/untype-studio-player/` (player), the other crates under `crates/`, `bridge/ondevice-bridge/` (Swift), `test_scripts/swift-reference/` (Swift reference harness).
+        - **Sources:** `crates/untype-studio/` (app and command line), `crates/untype-studio-kit/` (kit), `crates/untype-studio-player/` (player), the other crates under `crates/`, `test_scripts/swift-reference/` (Swift reference harness).
 
         ## Shared settings file
 

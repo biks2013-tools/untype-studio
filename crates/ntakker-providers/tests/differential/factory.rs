@@ -131,7 +131,6 @@ fn build_matches_swift() {
     });
     assert_eq!(expected.len(), cases.len(), "one Swift result per case");
 
-    let dylib_available = ondevice_bridge::version().is_ok();
     let mut refused = Vec::new();
     for case in &cases {
         let name = case["name"].as_str().unwrap();
@@ -141,7 +140,7 @@ fn build_matches_swift() {
             Ok(resolved) => match TranscriptionProviderFactory::build(&resolved.input) {
                 Ok(provider) => describe_provider(provider.as_ref()),
                 Err(error) => {
-                    // The two documented differences from Swift.
+                    // The documented differences from Swift.
                     if swift["result"] == "ok" && STREAMING_IDS.contains(&swift["id"].as_str().unwrap()) {
                         assert_eq!(
                             error,
@@ -158,11 +157,10 @@ fn build_matches_swift() {
                         refused.push(name.to_string());
                         continue;
                     }
-                    if !dylib_available && swift["result"] == "ok" && ["whisperkit", "parakeet"].contains(&swift["id"].as_str().unwrap()) {
-                        let NtakkerError::TranscriptionProviderUnavailable { reason } = &error else {
-                            panic!("case {name}: {error:?}");
-                        };
-                        assert!(reason.contains("libUntypeOnDevice.dylib not found (tried: "), "case {name}: {reason}");
+                    let id = swift["id"].as_str().unwrap_or_default();
+                    if swift["result"] == "ok" && ["whisperkit", "parakeet"].contains(&id) {
+                        let reason = TranscriptionProviderFactory::replaced_reason(id);
+                        assert_eq!(error, NtakkerError::TranscriptionProviderUnavailable { reason }, "case {name}");
                         continue;
                     }
                     with_stage(describe_ntakker_error(&error), "build")

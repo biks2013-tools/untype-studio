@@ -5,7 +5,7 @@ resolver = "3"
 members = ["crates/*"]
 
 [workspace.package]
-version = "0.10.0"
+version = "0.11.0"
 edition = "2024"
 license = "MIT"
 publish = false
@@ -29,14 +29,14 @@ objc2-app-kit = "0.3.2"
 block2 = "0.6.2"
 ureq = "3.6.0"
 flate2 = "1.1.11"
-serde = { version = "1.0.230", features = ["derive"] }
 serde_json = { version = "1.0.157", features = ["preserve_order"] }
 sha2 = "0.11.3"
 jiff = "1.1.1"
 unicode-normalization = "0.1.26"
 unicode-segmentation = "1.14.0"
 log = "0.4.35"
-thiserror = "2.0.24"
+# On-device transcription (Cohere Transcribe 2), compiled from source with CMake.
+transcribe-cpp = "0.6.0"
 tempfile = "3.27.0"
 
 ntakker-core = { path = "crates/ntakker-core" }
@@ -47,7 +47,6 @@ ntakker-settings-ui = { path = "crates/ntakker-settings-ui" }
 untype-studio-kit = { path = "crates/untype-studio-kit" }
 native-look = { path = "crates/native-look" }
 apple-av = { path = "crates/apple-av" }
-ondevice-bridge = { path = "crates/ondevice-bridge" }
 untype-studio-player = { path = "crates/untype-studio-player" }
 
 [profile.release]

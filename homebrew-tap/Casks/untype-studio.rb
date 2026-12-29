@@ -1,6 +1,6 @@
 cask "untype-studio" do
-  version "0.10.0"
-  sha256 "2cd744f39b09c87edb869c13a18843d9ddc3878b36a711ca6a7022860aa40c59"
+  version "0.11.0"
+  sha256 "52799e2c4da8181a6fc68a22c406d259661dcf21c633b8d624a2e12ec3d4b838"
 
   url "https://github.com/biks2013-tools/untype-studio/releases/download/v#{version}/untype-studio-#{version}.zip"
   name "untype studio"

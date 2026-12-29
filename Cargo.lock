@@ -286,7 +286,7 @@ checksum = "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902"
 
 [[package]]
 name = "apple-av"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "block2 0.6.2",
  "objc2 0.6.5",
@@ -4432,7 +4432,7 @@ dependencies = [
 
 [[package]]
 name = "native-look"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "block2 0.6.2",
  "gpui",
@@ -4546,7 +4546,7 @@ dependencies = [
 
 [[package]]
 name = "ntakker-aec"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "log",
  "tempfile",
@@ -4554,7 +4554,7 @@ dependencies = [
 
 [[package]]
 name = "ntakker-asking"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "flate2",
  "ntakker-core",
@@ -4568,7 +4568,7 @@ dependencies = [
 
 [[package]]
 name = "ntakker-core"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "jiff 1.1.1",
  "log",
@@ -4581,22 +4581,23 @@ dependencies = [
 
 [[package]]
 name = "ntakker-providers"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "jiff 1.1.1",
  "log",
  "ntakker-core",
  "objc2 0.6.5",
  "objc2-foundation 0.3.2",
- "ondevice-bridge",
  "serde_json",
+ "sha2",
  "tempfile",
+ "transcribe-cpp",
  "ureq",
 ]
 
 [[package]]
 name = "ntakker-settings-ui"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "gpui",
  "gpui-component",
@@ -5117,16 +5118,6 @@ name = "once_cell"
 version = "1.21.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9f7c3e4beb33f85d45ae3e3a1792185706c8e16d043238c593331cc7cd313b50"
-
-[[package]]
-name = "ondevice-bridge"
-version = "0.10.0"
-dependencies = [
- "serde",
- "serde_json",
- "tempfile",
- "thiserror 2.0.24",
-]
 
 [[package]]
 name = "oo7"
@@ -7511,6 +7502,34 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f"
 
 [[package]]
+name = "transcribe-cpp"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "ed958c9cb5e615db6d234747d45c02d20dafd7f61a67a89fde9c4cba4523ebba"
+dependencies = [
+ "log",
+ "thiserror 2.0.24",
+ "transcribe-cpp-sys",
+ "transcribe-cpp-types",
+]
+
+[[package]]
+name = "transcribe-cpp-sys"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7f20aca77f01e07a7080ee850286b03518e65514b7478348287d2c7a7c69473e"
+dependencies = [
+ "cmake",
+ "serde_json",
+]
+
+[[package]]
+name = "transcribe-cpp-types"
+version = "0.6.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "7e7f97482b15eaef61f3233de7ddbf6b0fcef437e87df2f714408c4b79112d91"
+
+[[package]]
 name = "triomphe"
 version = "0.1.17"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7636,7 +7655,7 @@ checksum = "8ecb6da28b8a351d773b68d5825ac39017e680750f980f3a1a85cd8dd28a47c1"
 
 [[package]]
 name = "untype-studio"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "apple-av",
  "block2 0.6.2",
@@ -7662,7 +7681,7 @@ dependencies = [
 
 [[package]]
 name = "untype-studio-kit"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "apple-av",
  "jiff 1.1.1",
@@ -7682,7 +7701,7 @@ dependencies = [
 
 [[package]]
 name = "untype-studio-player"
-version = "0.10.0"
+version = "0.11.0"
 dependencies = [
  "apple-av",
  "log",

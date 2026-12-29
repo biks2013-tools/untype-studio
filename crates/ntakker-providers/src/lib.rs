@@ -7,14 +7,13 @@
 //!   [`AzureOpenAITranscriptionProvider`],
 //!   [`ElevenLabsTranscriptionProvider`] — the same URLs, header fields,
 //!   bodies, timeouts, retries and error messages as the Swift providers.
-//! * On-device: [`WhisperKitTranscriptionProvider`],
-//!   [`ParakeetTranscriptionProvider`] — adapters over the original Swift
-//!   providers in `libUntypeOnDevice.dylib` (`ondevice-bridge`).
+//! * On-device, of this app only: [`CohereTranscribeProvider`].
 //! * [`TranscriptionProviderFactory`] and its input.
 //!
 //! The streaming providers of ntakker (Apple Speech, Apple cloud, Soniox,
 //! Azure realtime) are not part of untype studio 2; the factory refuses
-//! their ids.
+//! their ids, and those of WhisperKit and Parakeet, whose place on this Mac
+//! Cohere Transcribe 2 took on 2026-12-30.
 
 pub mod net;
 pub mod providers;
@@ -25,11 +24,9 @@ pub use net::url_session::{HTTPURLResponse, URLError, URLRequest, URLSession};
 pub use providers::azure::azure_language_hints::AzureLanguageHints;
 pub use providers::azure::azure_open_ai_config::AzureOpenAIConfig;
 pub use providers::azure::azure_open_ai_transcription_provider::AzureOpenAITranscriptionProvider;
+pub use providers::cohere::cohere_transcribe_provider::CohereTranscribeProvider;
 pub use providers::eleven_labs::eleven_labs_config::ElevenLabsConfig;
 pub use providers::eleven_labs::eleven_labs_transcription_provider::ElevenLabsTranscriptionProvider;
 pub use providers::gemini_rest_transcription_provider::GeminiRESTTranscriptionProvider;
 pub use providers::no_op_transcription_provider::NoOpTranscriptionProvider;
-pub use providers::on_device_adapter::BridgedSwiftError;
-pub use providers::parakeet_transcription_provider::ParakeetTranscriptionProvider;
 pub use providers::transcription_provider_factory::{TranscriptionProviderFactory, TranscriptionProviderFactoryInput};
-pub use providers::whisper_kit_transcription_provider::WhisperKitTranscriptionProvider;

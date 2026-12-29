@@ -64,6 +64,13 @@
 - **Scope**: buttons, fields, switches, pickers, sliders, progress, lists, popover, sheet. They are drawn with GPUI in the library's macOS 26 look. Texts, files, behaviour and the command line stay identical to the Swift app.
 - **How to apply**: the library is `~/worktrail/gpui-lib` (its own repository, shared with Trail, Fixer, Untype-2 and untype-w2; read its `CLAUDE.md` first). Never draw a control or write a control's colour or size here: add it to the library's `controls`, with a test and a place in its example window. `crates/native-look` gives the library's controls SwiftUI's names and still composes a few pieces itself; which ones and why is in `docs/design/project-design.md`, "What is drawn where".
 
+### Exception 003 — A transcription provider that the Swift app does not have
+
+- **Rule overridden**: "a full and exact copy" (Exception 001), for re-transcription only.
+- **Approved**: 2026-12-30 (user request: a current local model that understands Greek and English together, in place of the old Whisper and Parakeet).
+- **Scope**: the provider `cohere` (Cohere Transcribe 2 through transcribe.cpp), first in the Re-transcribe tab and its default. ntakker's settings, its list of providers and the Settings panes are not touched.
+- **How to apply**: `docs/plans/plan-001-cohere-transcribe.md`. WhisperKit, Parakeet and the Swift bridge were removed on 2026-12-30, after the user's trial. Their panes in Settings stay: they edit ntakker's settings, which its recorder uses.
+
 ### What this project is
 
 A port of `../untype-studio` (Swift). The Swift project is the specification; the porting rules are in `docs/design/project-design.md` §2. Like the Swift app it has no configuration folder of its own: it reads and edits ntakker's settings file `~/.tool-agents/ntakker/.env` (`NTAKKER_*`). A missing required setting is reported as an error; nothing is defaulted beyond what the Swift app defaults.
@@ -76,7 +83,7 @@ The folder is on a shared (VirtioFS) volume. Build with the target directory on 
 CARGO_TARGET_DIR="$HOME/Library/Caches/untype-studio-2-target" cargo build
 ```
 
-The app bundle is made by `scripts/package-app.sh`, which requires `CARGO_TARGET_DIR` and `ONDEVICE_BRIDGE_BUILD_DIR` (no defaults) and writes `dist/untype-studio.app`, ad-hoc signed unless `CODESIGN_IDENTITY` is set. A public release is made by `scripts/release.sh` (Developer ID, notarization, cask).
+The app bundle is made by `scripts/package-app.sh`, which requires `CARGO_TARGET_DIR` (no default) and CMake and writes `dist/untype-studio.app`, ad-hoc signed unless `CODESIGN_IDENTITY` is set. A public release is made by `scripts/release.sh` (Developer ID, notarization, cask).
 
 Rust is pinned to 1.100.1 (`rust-toolchain.toml`): GPUI 0.3.0 does not compile with 1.98.1. The build needs `gpui-lib` at `../../../worktrail/gpui-lib` (relative to this folder).
 
@@ -84,9 +91,15 @@ Rust is pinned to 1.100.1 (`rust-toolchain.toml`): GPUI 0.3.0 does not compile w
 
 ### untype-studio (Rust)
 
-The Rust + GPUI port of untype studio (bundle id `com.giorgosmarinos.untype-studio`, as the Swift app), the macOS Dock app for exploring finished ntakker recordings: library and full-text search, playback with the transcript followed line by line, cutting, joining, echo removal, Ask and meeting minutes, speaker renaming, transcript edits, re-transcription with batch providers and mapping recordings to calendar meetings. Same functions, files and command line as the Swift app (`untype-studio match-meetings`, `join`, `clean-echo`, `<folder>`); the two on-device transcription providers run the Swift classes through `bridge/ondevice-bridge` (`libUntypeOnDevice.dylib`, packaged in the bundle's `Frameworks`). The document also covers how the port is checked against the Swift app.
+The Rust + GPUI port of untype studio (bundle id `com.giorgosmarinos.untype-studio`, as the Swift app), the macOS Dock app for exploring finished ntakker recordings: library and full-text search, playback with the transcript followed line by line, cutting, joining, echo removal, Ask and meeting minutes, speaker renaming, transcript edits, re-transcription with batch providers (by default Cohere Transcribe 2, on this Mac) and mapping recordings to calendar meetings. Same functions, files and command line as the Swift app (`untype-studio match-meetings`, `join`, `clean-echo`, `<folder>`). The document also covers how the port is checked against the Swift app.
 
 Documentation: [docs/tools/untype-studio.md](docs/tools/untype-studio.md)
+
+### cohere-benchmark (test tool)
+
+Makes clips of Greek, English and mixed speech and counts the word errors of a speech model on them.
+
+Documentation: [test_scripts/cohere-benchmark/README.md](test_scripts/cohere-benchmark/README.md)
 
 ### swiftref (test tool, Swift)
 

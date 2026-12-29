@@ -578,7 +578,15 @@ impl RecordingWorkspace {
                 }
                 match show_only {
                     Some(show_only) if !show_only.is_empty() => {
-                        this.visible_transcripts = show_only.into_iter().collect();
+                        // By name: they are all in the recording's folder, and
+                        // in a library that is a link the paths of the scan
+                        // are written differently.
+                        let names: HashSet<_> = show_only.iter().filter_map(|url| url.file_name()).collect();
+                        let transcripts = this.recording.transcripts.iter();
+                        this.visible_transcripts = transcripts
+                            .filter(|t| t.url.file_name().is_some_and(|name| names.contains(name)))
+                            .map(|t| t.url.clone())
+                            .collect();
                     }
                     _ => this.visible_transcripts.extend(added.iter().map(|t| t.url.clone())),
                 }

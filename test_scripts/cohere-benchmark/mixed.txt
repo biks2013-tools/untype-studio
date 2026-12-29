@@ -1,0 +1,12 @@
+Το deployment στο production θα γίνει την Παρασκευή, αφού περάσει το code review.
+Πρέπει να κάνουμε update το roadmap πριν από το επόμενο steering committee.
+Έστειλα το draft στο Teams, δώστε μου feedback μέχρι αύριο.
+Το API επιστρέφει λάθος response όταν λήξει το token.
+Θέλω ένα meeting με το security team για τα access rights.
+Το budget του project εγκρίθηκε, αλλά το timeline είναι πολύ aggressive.
+Ας κάνουμε ένα follow up call με τον vendor την επόμενη εβδομάδα.
+Το dashboard δείχνει ότι το latency ανέβηκε μετά το τελευταίο release.
+Χρειαζόμαστε καλύτερο monitoring και alerts για τα microservices.
+Το machine learning model θέλει νέα training data από το data warehouse.
+Στο κλείσιμο του sprint θα κάνουμε demo στους stakeholders.
+Ο product owner ζήτησε να αλλάξει το priority στο backlog.

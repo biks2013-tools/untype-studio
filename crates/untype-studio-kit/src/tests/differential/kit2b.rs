@@ -632,8 +632,9 @@ fn kit2b_chunking_constants() {
     diff.eq(|| "frame samples".into(), Retranscriber::FRAME_SAMPLES, int(&k["frame_samples"]));
     diff.eq(
         || "batch provider ids".into(),
-        Retranscriber::BATCH_PROVIDER_IDS.map(str::to_string).to_vec(),
-        strings(&k["batch_provider_ids"]),
+        // The first is this app's own; it took the place of two of Swift's.
+        Retranscriber::BATCH_PROVIDER_IDS[1..].iter().map(|id| id.to_string()).collect::<Vec<_>>(),
+        strings(&k["batch_provider_ids"]).into_iter().filter(|id| !REPLACED.contains(&id.as_str())).collect(),
     );
     diff.eq(|| "cloud chunking".into(), policy_text(Retranscriber::CLOUD_CHUNKING), s(&k["cloud_chunking"]).to_string());
     diff.eq(
@@ -944,11 +945,8 @@ fn kit2b_run_zones() {
 
 // MARK: - kit2b-make-provider
 
-/// As the tests of `ntakker-providers`: the bridge library is named by the
-/// environment (`ondevice_bridge::DYLIB_ENV`).
-fn dylib_configured() -> bool {
-    std::env::var_os("UNTYPE_ONDEVICE_DYLIB").is_some_and(|path| Path::new(&path).is_file())
-}
+/// Swift's on-device providers, which this app no longer has.
+const REPLACED: [&str; 2] = ["parakeet", "whisperkit"];
 
 /// `Retranscriber.makeProvider` with the three sources of settings a case
 /// gives. Swift read them from the process environment and from the two
@@ -1006,15 +1004,10 @@ fn kit2b_make_provider() {
                 "error": null,
             }))
         })();
-        // The on-device providers are the original Swift classes in
-        // `libUntypeOnDevice.dylib`: without it (`UNTYPE_ONDEVICE_DYLIB`
-        // names it) they cannot be built, and the case is not compared.
-        let on_device = matches!(s(&c["provider_id"]), "whisperkit" | "parakeet");
-        if on_device && !dylib_configured() {
-            let error = made.err().unwrap_or_else(|| panic!("{name}: built without the dylib"));
-            let unavailable =
-                matches!(error.downcast_ref::<NtakkerError>(), Some(NtakkerError::TranscriptionProviderUnavailable { .. }));
-            diff.eq(|| format!("make-provider {name}: unavailable without the dylib ({error})"), unavailable, true);
+        if REPLACED.contains(&s(&c["provider_id"])) {
+            let error = made.err().unwrap_or_else(|| panic!("{name}: built"));
+            let refused = matches!(error.downcast_ref::<RetranscribeError>(), Some(RetranscribeError::NotBatchCapable(_)));
+            diff.eq(|| format!("make-provider {name}: refused ({error})"), refused, true);
             continue;
         }
         let rust = made.unwrap_or_else(|e| json!({"provider": null, "options": null, "error": error_object(&e, &[])}));
@@ -1024,6 +1017,9 @@ fn kit2b_make_provider() {
         };
         let expected =
             json!({"provider": swift_provider, "options": c["options"], "error": swift_error_object(&c["error"])});
+        // Swift does not have this app's own provider in the list.
+        let expected = serde_json::from_str(&expected.to_string().replace("Pick one of: parakeet, whisperkit", "Pick one of: cohere"))
+            .expect("the same document");
         diff.eq_json(|| format!("make-provider {name}"), rust, expected);
     }
     diff.finish(35);

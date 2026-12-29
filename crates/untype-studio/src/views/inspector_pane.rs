@@ -1691,7 +1691,8 @@ pub struct RetranscribePanel {
     workspace: Entity<RecordingWorkspace>,
     scroll: ScrollArea,
     defaults: UserDefaults,
-    /// `@AppStorage("studio.retranscribeProvider") private var provider = "parakeet"`.
+    /// `@AppStorage("studio.retranscribeProvider")`; Swift's default is
+    /// `parakeet`.
     provider: String,
     /// `@AppStorage("studio.retranscribeLanguages") private var languages = ""`.
     languages: Entity<InputState>,
@@ -1700,10 +1701,12 @@ pub struct RetranscribePanel {
 impl RetranscribePanel {
     pub const PROVIDER_KEY: &'static str = "studio.retranscribeProvider";
     pub const LANGUAGES_KEY: &'static str = "studio.retranscribeLanguages";
-    pub const DEFAULT_PROVIDER: &'static str = "parakeet";
+    pub const DEFAULT_PROVIDER: &'static str = "cohere";
+    /// Choices of earlier versions; the default stands for them.
+    pub const REPLACED_PROVIDERS: [&'static str; 2] = ["parakeet", "whisperkit"];
     pub const INTRODUCTION: &'static str = "Run the recording through a transcription provider again, for a better transcript or one from a different engine. The result is saved as a new transcript next to the recording, with exact timing; the existing ones stay.";
     pub const LANGUAGES_PROMPT: &'static str = "Languages, e.g. el, en (blank: provider decides)";
-    pub const SETTINGS_NOTE: &'static str = "Keys and models come from ntakker's settings (~/.tool-agents/ntakker/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
+    pub const SETTINGS_NOTE: &'static str = "Cohere Transcribe 2 runs on this Mac: no audio leaves it, and its model (2.4 GB) is downloaded the first time. Give it the languages spoken, the main one first. Keys and models of the others come from ntakker's settings (~/.tool-agents/ntakker/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
 
     pub fn new(
         workspace: Entity<RecordingWorkspace>,
@@ -1711,7 +1714,10 @@ impl RetranscribePanel {
         window: &mut Window,
         cx: &mut Context<Self>,
     ) -> Self {
-        let provider = defaults.string(Self::PROVIDER_KEY).unwrap_or_else(|| Self::DEFAULT_PROVIDER.to_string());
+        let provider = defaults
+            .string(Self::PROVIDER_KEY)
+            .filter(|id| !Self::REPLACED_PROVIDERS.contains(&id.as_str()))
+            .unwrap_or_else(|| Self::DEFAULT_PROVIDER.to_string());
         let stored = defaults.string(Self::LANGUAGES_KEY).unwrap_or_default();
         let languages = cx.new(|cx| InputState::new(window, cx).placeholder(Self::LANGUAGES_PROMPT).default_value(stored));
         cx.subscribe(&languages, |this, state, event: &InputEvent, cx| {
@@ -1730,8 +1736,7 @@ impl RetranscribePanel {
     /// `names[id] ?? id`.
     pub fn provider_name(id: &str) -> &str {
         match id {
-            "parakeet" => "Parakeet (on this Mac)",
-            "whisperkit" => "WhisperKit (on this Mac)",
+            "cohere" => "Cohere Transcribe 2 (on this Mac)",
             "gemini" => "Google Gemini",
             "azure" => "Azure OpenAI",
             "elevenlabs" => "ElevenLabs",

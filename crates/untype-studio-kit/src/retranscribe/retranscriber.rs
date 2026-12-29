@@ -20,6 +20,10 @@
 //! Streaming-only providers (apple, apple-cloud, soniox,
 //! azure-openai-realtime) are refused.
 //!
+//! Not in Swift: `cohere` (Cohere Transcribe 2, on this Mac), a provider of
+//! this app that ntakker does not know, and what `prepare` says while it
+//! downloads a model.
+//!
 //! Differences in form from Swift (project conventions):
 //!
 //! * `run` is a blocking function. The cancellation of the Swift task is
@@ -45,7 +49,7 @@ use ntakker_core::{
     CancelFlag, ChunkPolicy, ConfigResolver, Logger, TranscriptSanitizer, TranscriptSegment, TranscriptionMode,
     TranscriptionOptions, TranscriptionProvider,
 };
-use ntakker_providers::{TranscriptionProviderFactory, TranscriptionProviderFactoryInput};
+use ntakker_providers::{CohereTranscribeProvider, TranscriptionProviderFactory, TranscriptionProviderFactoryInput};
 use objc2::rc::autoreleasepool;
 use objc2_foundation::{NSDateFormatter, NSLocale, NSTemporaryDirectory};
 
@@ -103,8 +107,10 @@ pub struct RetranscribeResult {
 pub struct Retranscriber;
 
 impl Retranscriber {
-    /// Provider ids that can transcribe a recorded file.
-    pub const BATCH_PROVIDER_IDS: [&'static str; 5] = ["parakeet", "whisperkit", "gemini", "azure", "elevenlabs"];
+    /// Provider ids that can transcribe a recorded file: this app's own, then
+    /// Swift's cloud ones. Swift's `parakeet` and `whisperkit` are not here
+    /// any more: Cohere Transcribe 2 took their place.
+    pub const BATCH_PROVIDER_IDS: [&'static str; 4] = [CohereTranscribeProvider::ID, "gemini", "azure", "elevenlabs"];
 
     /// Chunking for cloud providers (`ChunkPolicy.drainAll` live):
     /// aim for 20 s, cut at the first quiet frame, never past 30 s.
@@ -139,17 +145,25 @@ impl Retranscriber {
         if !Self::BATCH_PROVIDER_IDS.contains(&provider_id) {
             return Err(RetranscribeError::NotBatchCapable(provider_id.to_string()).into());
         }
+        // ntakker's settings do not know the provider: only the languages are
+        // read from there, when none are given.
+        let own = provider_id == CohereTranscribeProvider::ID;
         let mut overrides: HashMap<String, String> = HashMap::from([
             (
                 keys::OUTPUT.to_string(),
                 format!("{}untype-studio-retranscribe.m4a", autoreleasepool(|_| NSTemporaryDirectory().to_string())),
             ),
-            (keys::TRANSCRIBE.to_string(), provider_id.to_string()),
+            (keys::TRANSCRIBE.to_string(), if own { "none" } else { provider_id }.to_string()),
         ]);
         if !languages.is_empty() {
             overrides.insert(keys::TRANSCRIBE_LANGUAGE.to_string(), languages.join(","));
         }
         let options = resolver.resolve(&overrides)?;
+        if own {
+            let hints = options.transcription_language_hints;
+            let provider = CohereTranscribeProvider::new(&hints, Some(cancel.clone()))?;
+            return Ok((Box::new(provider), TranscriptionOptions::new(provider_id, None, None, hints, None, None)));
+        }
         let logger = Logger::new(Self::LOGGER_LABEL);
         let provider = TranscriptionProviderFactory::build_cancellable(
             &TranscriptionProviderFactoryInput::from_options(&options, logger),
@@ -195,7 +209,13 @@ impl Retranscriber {
         cancel: &CancelFlag,
         progress: &mut dyn FnMut(RetranscribeProgress),
     ) -> Result<RetranscribeResult, AnyError> {
-        provider.prepare()?;
+        let prepared = provider.prepare_reporting(&mut |doing| {
+            progress(RetranscribeProgress::new(0.0, 0, Some(doing.to_string())));
+        });
+        if cancel.is_cancelled() {
+            return Err(CancellationError.into());
+        }
+        prepared?;
         let policy =
             if provider.chunk_policy() == ChunkPolicy::DrainAll { Self::CLOUD_CHUNKING } else { provider.chunk_policy() };
         let stamp = autoreleasepool(|_| {

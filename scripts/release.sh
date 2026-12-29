@@ -16,7 +16,6 @@
 #                                (xcrun notarytool store-credentials <name>).
 #
 #   CARGO_TARGET_DIR             cargo's target directory (scripts/package-app.sh)
-#   ONDEVICE_BRIDGE_BUILD_DIR    SwiftPM scratch path of the bridge (same)
 #
 # Output in dist/release/: untype-studio-<version>.zip, a stapled .dmg and
 # SHA256SUMS; and homebrew-tap/Casks/untype-studio.rb. Publishing (tag,
@@ -32,7 +31,6 @@ TAP_NAME="biks2013-tools/untype"
 [[ -n "${UNTYPE_STUDIO_SIGN_IDENTITY:-}" ]] || { echo "error: UNTYPE_STUDIO_SIGN_IDENTITY is not set (Developer ID Application SHA-1)" >&2; exit 1; }
 [[ -n "${NOTARY_PROFILE:-}" ]] || { echo "error: NOTARY_PROFILE is not set (a release must be notarized)" >&2; exit 1; }
 [[ -n "${CARGO_TARGET_DIR:-}" ]] || { echo "error: CARGO_TARGET_DIR is not set" >&2; exit 1; }
-[[ -n "${ONDEVICE_BRIDGE_BUILD_DIR:-}" ]] || { echo "error: ONDEVICE_BRIDGE_BUILD_DIR is not set" >&2; exit 1; }
 
 VERSION="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleShortVersionString' "$PLIST")"
 BUNDLE_ID="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "$PLIST")"

@@ -1981,6 +1981,28 @@ fn retranscription_adds_a_transcript_and_shows_it_alone(cx: &mut TestAppContext)
     });
 }
 
+/// The library is often a link (`~/Recordings` to a folder in iCloud
+/// Drive): the scan and the retranscriber then write the same file's path
+/// differently.
+#[gpui::test]
+fn retranscription_is_shown_in_a_library_that_is_a_link(cx: &mut TestAppContext) {
+    let mut f = Fixture::new();
+    let real = f.home.join("the real library");
+    std::fs::rename(&f.library, &real).expect("moved");
+    std::os::unix::fs::symlink(&real, &f.library).expect("the link");
+    let store = f.store(cx);
+    let ws = open(&store, cx, "recording-2026-12-18");
+    ws.update(cx, |ws, cx| ws.retranscribe("fake", &["el".to_string()], cx));
+    cx.run_until_parked();
+    ws.read_with(cx, |ws, _| {
+        assert_eq!(ws.last_error, None);
+        let shown: Vec<_> = ws.recording().transcripts.iter().filter(|t| ws.visible_transcripts().contains(&t.url)).collect();
+        assert_eq!(shown.len(), 1, "the new transcript alone");
+        assert!(!ws.entries().is_empty());
+        assert!(ws.entries().iter().all(|e| e.segment.text == "a line from the fake provider"), "{:?}", texts_of(ws));
+    });
+}
+
 // MARK: - The inspector's panels (views/inspector_pane.rs)
 
 /// A window with nothing in it: the panels are made in it (their fields
@@ -2176,9 +2198,14 @@ fn the_minutes_language_and_the_retranscription_choices_are_stored(cx: &mut Test
     window.update(cx, |_, window, cx| pane.update(cx, |pane, cx| pane.set_tab(Tab::Retranscribe, window, cx))).expect("the window");
     let panel = pane.read_with(cx, |pane, _| pane.retranscribe_panel().cloned()).expect("the Re-transcribe panel");
     panel.read_with(cx, |panel, cx| {
-        assert_eq!(panel.provider(), "parakeet", "nothing stored: Parakeet");
+        assert_eq!(panel.provider(), "cohere", "nothing stored: Cohere Transcribe 2");
         assert_eq!(panel.languages().read(cx).value().as_ref(), "");
     });
+    // A choice from before 0.11: Cohere Transcribe 2 stands for it.
+    suite.defaults.set_string(RetranscribePanel::PROVIDER_KEY, "parakeet");
+    let old = inspector(window, &ws, &suite.defaults, cx);
+    let old = old.read_with(cx, |pane, _| pane.retranscribe_panel().cloned()).expect("the Re-transcribe panel");
+    old.read_with(cx, |panel, _| assert_eq!(panel.provider(), "cohere"));
     panel.update(cx, |panel, cx| panel.set_provider("fake", cx));
     assert_eq!(suite.defaults.string(RetranscribePanel::PROVIDER_KEY).as_deref(), Some("fake"));
     let languages = panel.read_with(cx, |panel, _| panel.languages().clone());
