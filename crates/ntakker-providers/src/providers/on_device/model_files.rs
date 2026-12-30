@@ -9,6 +9,8 @@ use std::time::Duration;
 use ntakker_core::CancelFlag;
 use sha2::{Digest, Sha256};
 
+use super::model::OnDeviceModelKind;
+
 /// A file at a fixed revision.
 pub(crate) struct ModelFile {
     pub(crate) name: &'static str,
@@ -39,8 +41,45 @@ pub(crate) const LANGUAGE: ModelFile = ModelFile {
     sha256: "063e6cb0af3d53085fc7d68356dfde5ecee2ffa7bc79855f7e4ff930081bfe3a",
 };
 
-/// All of them, the large one last.
-pub(crate) const ALL: [&ModelFile; 3] = [&SPEECH, &LANGUAGE, &TRANSCRIBE];
+/// Whisper Large v3 Turbo (OpenAI; MIT), whisper.cpp's file of it.
+pub(crate) const WHISPER: ModelFile = ModelFile {
+    name: "ggml-large-v3-turbo.bin",
+    url: "https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-large-v3-turbo.bin",
+    size: 1_624_555_275,
+    sha256: "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69",
+};
+
+/// What finds the speech and its language, for every model.
+const HELPERS: [&ModelFile; 2] = [&SPEECH, &LANGUAGE];
+/// The models that write.
+const WRITERS: [&ModelFile; 2] = [&TRANSCRIBE, &WHISPER];
+
+/// What a model needs, the large file last.
+pub(crate) fn files(model: OnDeviceModelKind) -> [&'static ModelFile; 3] {
+    [HELPERS[0], HELPERS[1], writer(model)]
+}
+
+/// The file that writes.
+pub(crate) fn writer(model: OnDeviceModelKind) -> &'static ModelFile {
+    match model {
+        OnDeviceModelKind::Cohere => &TRANSCRIBE,
+        OnDeviceModelKind::Whisper => &WHISPER,
+    }
+}
+
+/// Removes a model; what the others need too stays while one of them is there
+/// or on its way.
+pub(crate) fn remove_model(model: OnDeviceModelKind, folder: &Path) -> Result<(), String> {
+    remove(&[writer(model)], folder)?;
+    if WRITERS.iter().any(|file| file.is_in(folder) || file.partial(folder).exists()) { Ok(()) } else { remove(&HELPERS, folder) }
+}
+
+/// `~/whisper-models`, where whisper.cpp's own tools are often given their
+/// models: a file that is there is not downloaded again. On one volume the
+/// copy takes no room.
+fn elsewhere() -> Option<PathBuf> {
+    std::env::var_os("HOME").map(|home| Path::new(&home).join("whisper-models"))
+}
 
 /// Held while a file is downloaded or removed: Settings and a
 /// re-transcription may ask for the same one at once.
@@ -56,7 +95,7 @@ fn try_turn() -> Option<MutexGuard<'static, ()>> {
 }
 
 /// Removes `files`, whole and partial, from `folder`.
-pub(crate) fn remove(files: &[&ModelFile], folder: &Path) -> Result<(), String> {
+fn remove(files: &[&ModelFile], folder: &Path) -> Result<(), String> {
     let _turn = try_turn().ok_or("the model is being downloaded")?;
     for file in files {
         for path in [folder.join(file.name), file.partial(folder)] {
@@ -124,6 +163,11 @@ impl ModelFile {
         }
         fs::create_dir_all(folder).map_err(|e| cannot("make the folder of", &e))?;
         let partial = self.partial(folder);
+        if let Some(there) = elsewhere().filter(|elsewhere| self.is_in(elsewhere)) {
+            // Then it is checked like a download.
+            report("Copying the model…");
+            fs::copy(there.join(self.name), &partial).map_err(|e| cannot("copy", &e))?;
+        }
         let mut file = OpenOptions::new()
             .create(true)
             .truncate(false)

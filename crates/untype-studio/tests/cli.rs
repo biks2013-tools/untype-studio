@@ -18,6 +18,8 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 
 use serde_json::{Value, json};
+use untype_studio::cli;
+use untype_studio::studio_command_line::StudioCommandLine;
 
 const RUST_BIN: &str = env!("CARGO_BIN_EXE_untype-studio");
 
@@ -158,14 +160,28 @@ fn run_all(bin: &Path, home: &Path) -> Value {
     Value::Object(results)
 }
 
-/// Swift's results with the one text that differs on purpose: the example of a calendar command
-/// names fixer, which took the place of m365mail.
-fn with_fixer(swift: &Value) -> Value {
-    serde_json::from_str(&swift.to_string().replace("/full/path/m365mail ", "/full/path/fixer ")).expect("JSON")
+/// Swift's results with the texts that differ on purpose: the example of a calendar command names
+/// fixer, which took the place of m365mail; the usage goes on with the commands Swift does not have
+/// (`cli`, tested in `cli_commands.rs`), and `help` with their explanations.
+fn with_our_texts(swift: &Value) -> Value {
+    let text = swift.to_string().replace("/full/path/m365mail ", "/full/path/fixer ");
+    let mut swift: Value = serde_json::from_str(&text).expect("JSON");
+    for (name, result) in swift.as_object_mut().expect("results") {
+        for stream in ["stdout", "stderr"] {
+            let text = result[stream].as_str().expect("text");
+            let Some((before, _)) = text.split_once("usage: untype-studio [folder") else { continue };
+            let usage = if name.ends_with("/ help") { cli::full_help() } else { StudioCommandLine::USAGE.to_string() };
+            // What Swift's usage says is still there, first.
+            let swifts = text[before.len()..].trim_end();
+            assert!(usage.starts_with(swifts), "{name}: the usage begins as Swift's\n{swifts}");
+            result[stream] = json!(format!("{before}{usage}\n"));
+        }
+    }
+    swift
 }
 
 fn assert_same(what: &str, rust: &Value, swift: &Value) {
-    let swift = &with_fixer(swift);
+    let swift = &with_our_texts(swift);
     let rust = rust.as_object().expect("results");
     let swift = swift.as_object().expect("results");
     assert_eq!(rust.keys().collect::<Vec<_>>(), swift.keys().collect::<Vec<_>>(), "{what}: the same runs");

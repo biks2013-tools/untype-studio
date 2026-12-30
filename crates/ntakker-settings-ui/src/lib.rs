@@ -15,6 +15,7 @@
 
 pub mod api_key_status_chip;
 pub mod api_key_status_row;
+pub mod catalogue;
 pub mod extras;
 pub mod panes;
 pub mod provider_key_field;

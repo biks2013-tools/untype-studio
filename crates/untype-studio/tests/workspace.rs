@@ -838,6 +838,17 @@ fn metadata_edits_are_saved_with_the_recording(cx: &mut TestAppContext) {
     assert!(saved().speaker_names.is_empty(), "an empty name removes it");
     ws.read_with(cx, |ws, _| assert_eq!(ws.speakers()[1].label, "Speaker Speaker 2"));
 
+    // What another program (the command line) wrote since the recording was
+    // opened is kept.
+    let mut outside = saved();
+    outside.speaker_names.insert("Speaker 1".to_string(), "Ben".to_string());
+    outside.save(&file).expect("studio.json");
+    ws.update(cx, |ws, cx| ws.rename_speaker("Speaker 2", "Ada", cx));
+    let names = saved().speaker_names;
+    assert_eq!((names["Speaker 1"].as_str(), names["Speaker 2"].as_str()), ("Ben", "Ada"));
+    ws.update(cx, |ws, cx| ws.rename_speaker("Speaker 1", "", cx));
+    ws.update(cx, |ws, cx| ws.rename_speaker("Speaker 2", "", cx));
+
     // The sync offset moves every line; kept to the hundredth.
     ws.update(cx, |ws, cx| ws.set_sync_offset(1.2349, cx));
     assert_eq!(saved().sync_offset_sec, 1.23);
@@ -2232,8 +2243,8 @@ fn the_minutes_language_and_the_retranscription_choices_are_stored(cx: &mut Test
 
 #[gpui::test]
 fn settings_and_the_retranscribe_tab_share_the_languages_and_show_the_model(cx: &mut TestAppContext) {
-    use untype_studio::views::cohere_settings::{CohereModelDownload, CohereSettingsPane};
-    use untype_studio_kit::retranscribe::{CohereModel, CohereModelStatus};
+    use untype_studio::views::on_device_settings::{OnDeviceModelDownload, OnDeviceSettingsPane};
+    use untype_studio_kit::retranscribe::{OnDeviceModel, OnDeviceModelKind, OnDeviceModelStatus};
     let mut f = Fixture::new();
     let store = f.store(cx);
     let ws = open(&store, cx, "recording-2026-12-18");
@@ -2242,7 +2253,10 @@ fn settings_and_the_retranscribe_tab_share_the_languages_and_show_the_model(cx: 
     // A part of the smallest file: an interrupted download.
     std::fs::write(models.path().join("silero-vad-v6.2-F32.gguf.partial"), b"half").unwrap();
     std::fs::write(models.path().join("not-ours"), b"x").unwrap();
-    let download = cx.update(|cx| CohereModelDownload::install(Ok(CohereModel::in_folder(models.path().to_path_buf())), cx));
+    let download = cx.update(|cx| {
+        let kind = OnDeviceModelKind::Cohere;
+        OnDeviceModelDownload::install(kind, Ok(OnDeviceModel::in_folder(kind, models.path().to_path_buf())), cx)
+    });
 
     let window = panel_window(cx);
     let inspector = inspector(window, &ws, &suite.defaults, cx);
@@ -2250,7 +2264,7 @@ fn settings_and_the_retranscribe_tab_share_the_languages_and_show_the_model(cx: 
     let tab = inspector.read_with(cx, |pane, _| pane.retranscribe_panel().cloned()).expect("the Re-transcribe panel");
     let tab = tab.read_with(cx, |panel, _| panel.languages().clone());
     let defaults = suite.defaults.clone();
-    let pane = window.update(cx, |_, window, cx| cx.new(|cx| CohereSettingsPane::new(defaults, window, cx))).unwrap();
+    let pane = window.update(cx, |_, window, cx| cx.new(|cx| OnDeviceSettingsPane::new(OnDeviceModelKind::Cohere, defaults, window, cx))).unwrap();
     let field = pane.read_with(cx, |pane, _| pane.languages().clone());
 
     // What is typed in one place is in the other, and stored.
@@ -2264,7 +2278,7 @@ fn settings_and_the_retranscribe_tab_share_the_languages_and_show_the_model(cx: 
 
     let status = download.read_with(cx, |d, _| d.status()).expect("a folder");
     assert_eq!((status.bytes, status.is_installed()), (4, false));
-    let of = |bytes| CohereSettingsPane::status_text(CohereModelStatus { bytes, total: 2_380_296_544 });
+    let of = |bytes| OnDeviceSettingsPane::status_text(OnDeviceModelStatus { bytes, total: 2_380_296_544 });
     assert_eq!(of(0), "Not downloaded (2.4 GB)");
     assert_eq!(of(1_200_000_000), "1.2 GB of 2.4 GB downloaded");
     assert_eq!(of(2_380_296_544), "Downloaded (2.4 GB)");
@@ -2273,8 +2287,9 @@ fn settings_and_the_retranscribe_tab_share_the_languages_and_show_the_model(cx: 
     download.update(cx, |d, cx| d.remove(cx));
     download.read_with(cx, |d, _| assert_eq!((d.error(), d.status().unwrap().bytes), (None, 0)));
     assert!(models.path().join("not-ours").exists());
-    assert!(CohereModel::languages_error(&["tr".to_string()]).unwrap().contains("does not know the language 'tr'"));
-    assert_eq!(CohereModel::languages_error(&["el-GR".to_string(), "en".to_string()]), None);
+    assert!(OnDeviceModel::languages_error(OnDeviceModelKind::Cohere, &["tr".to_string()]).unwrap().contains("does not know the language 'tr'"));
+    assert_eq!(OnDeviceModel::languages_error(OnDeviceModelKind::Cohere, &["el-GR".to_string(), "en".to_string()]), None);
+    assert_eq!(OnDeviceModel::languages_error(OnDeviceModelKind::Whisper, &["tr".to_string()]), None);
 }
 
 // MARK: - Files in iCloud (not in Swift)

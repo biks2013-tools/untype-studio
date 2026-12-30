@@ -632,8 +632,8 @@ fn kit2b_chunking_constants() {
     diff.eq(|| "frame samples".into(), Retranscriber::FRAME_SAMPLES, int(&k["frame_samples"]));
     diff.eq(
         || "batch provider ids".into(),
-        // The first is this app's own; it took the place of two of Swift's.
-        Retranscriber::BATCH_PROVIDER_IDS[1..].iter().map(|id| id.to_string()).collect::<Vec<_>>(),
+        // The first two are this app's own, in the place of two of Swift's.
+        Retranscriber::BATCH_PROVIDER_IDS[2..].iter().map(|id| id.to_string()).collect::<Vec<_>>(),
         strings(&k["batch_provider_ids"]).into_iter().filter(|id| !REPLACED.contains(&id.as_str())).collect(),
     );
     diff.eq(|| "cloud chunking".into(), policy_text(Retranscriber::CLOUD_CHUNKING), s(&k["cloud_chunking"]).to_string());
@@ -1018,7 +1018,7 @@ fn kit2b_make_provider() {
         let expected =
             json!({"provider": swift_provider, "options": c["options"], "error": swift_error_object(&c["error"])});
         // Swift does not have this app's own provider in the list.
-        let expected = serde_json::from_str(&expected.to_string().replace("Pick one of: parakeet, whisperkit", "Pick one of: cohere"))
+        let expected = serde_json::from_str(&expected.to_string().replace("Pick one of: parakeet, whisperkit", "Pick one of: cohere, whisper"))
             .expect("the same document");
         diff.eq_json(|| format!("make-provider {name}"), rust, expected);
     }

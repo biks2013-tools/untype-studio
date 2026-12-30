@@ -29,7 +29,6 @@ use std::collections::{BTreeSet, HashMap, HashSet};
 use std::path::PathBuf;
 use std::rc::Rc;
 
-use apple_av::files;
 use gpui::{App, AppContext, Context, Entity, Task};
 use jiff::Timestamp;
 use ntakker_core::config::shared_settings::keys;
@@ -723,7 +722,15 @@ impl RecordingWorkspace {
             self.last_error = self.metadata_error.clone();
             return;
         }
-        let mut m = self.metadata.clone();
+        // From the file as it is now: the command line may have changed it
+        // since the recording was opened.
+        let mut m = match StudioMetadata::load(&self.recording.metadata_url()) {
+            Ok(metadata) => metadata,
+            Err(error) => {
+                self.last_error = Some(Self::metadata_unread(&self.recording, &error.to_string()));
+                return;
+            }
+        };
         change(&mut m);
         match m.save(&self.recording.metadata_url()) {
             Ok(()) => {
@@ -1001,34 +1008,16 @@ impl RecordingWorkspace {
             let results = background_with_progress(
                 cx,
                 move |progress: &mut dyn FnMut(f64)| -> Result<Vec<CutExportResult>, AnyError> {
-                    let mut out: Vec<CutExportResult> = Vec::new();
-                    for (i, role) in [AudioTrackRole::Microphone, AudioTrackRole::System].into_iter().enumerate() {
-                        let result = RecordingCutExporter::extract(
-                            &rec,
-                            None,
-                            Some(role),
-                            length,
-                            &entries_by_file,
-                            start,
-                            &meta,
-                            &silence,
-                            nfdate::now(),
-                            &mut |p| progress((i as f64 + p) / 2.0),
-                        )?;
-                        // The channel's minutes describe exactly the copy.
-                        let scope =
-                            if role == AudioTrackRole::Microphone { MinutesScope::Microphone } else { MinutesScope::System };
-                        let from = scope.url(&rec);
-                        let to = fx::appending_path_component(
-                            &result.folder,
-                            &format!("{}.minutes.md", result.recording_stem),
-                        );
-                        if nf::file_exists(&from) && !nf::file_exists(&to) {
-                            let _ = files::copy_item(&from, &to);
-                        }
-                        out.push(result);
-                    }
-                    Ok(out)
+                    RecordingCutExporter::split_channels(
+                        &rec,
+                        length,
+                        &entries_by_file,
+                        start,
+                        &meta,
+                        &silence,
+                        nfdate::now(),
+                        progress,
+                    )
                 },
                 move |p, cx| {
                     progress_of.update(cx, |this, cx| {

@@ -98,7 +98,7 @@ pub struct StudioUpdateModel {
 }
 
 impl StudioUpdateModel {
-    const AUTOMATIC_KEY: &'static str = "studio.updates.automatic";
+    pub const AUTOMATIC_KEY: &'static str = "studio.updates.automatic";
     const SKIPPED_KEY: &'static str = "studio.updates.skipped";
     /// Between two ticks of the timer.
     pub const TICK_INTERVAL: Duration = Duration::from_secs(15 * 60);

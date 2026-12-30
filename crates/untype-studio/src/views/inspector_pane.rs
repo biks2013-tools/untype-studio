@@ -43,7 +43,7 @@ use untype_studio_kit::transcript::studio_metadata::LinkedMeeting;
 use crate::foundation_bridge as fb;
 use crate::model::library_store::LibraryStore;
 use crate::model::recording_workspace::{RecordingWorkspace, SpeakerSummary};
-use crate::views::cohere_settings::{RetranscribeLanguagesChanged, follow_languages, store_languages};
+use crate::views::on_device_settings::{RetranscribeLanguagesChanged, follow_languages, store_languages};
 use crate::views::markdown_text::MarkdownText;
 use crate::views::truncation_tooltip::{truncation_tooltip, truncation_tooltip_full};
 use crate::widgets::inspector_form::{InspectorForm, InspectorSection, form_row, labeled_row};
@@ -1707,7 +1707,7 @@ impl RetranscribePanel {
     pub const REPLACED_PROVIDERS: [&'static str; 2] = ["parakeet", "whisperkit"];
     pub const INTRODUCTION: &'static str = "Run the recording through a transcription provider again, for a better transcript or one from a different engine. The result is saved as a new transcript next to the recording, with exact timing; the existing ones stay.";
     pub const LANGUAGES_PROMPT: &'static str = "Languages, e.g. el, en (blank: provider decides)";
-    pub const SETTINGS_NOTE: &'static str = "Cohere Transcribe 2 runs on this Mac: no audio leaves it, and its model (2.4 GB) is downloaded the first time, or before that in Settings. Give it the languages spoken, the main one first. Keys and models of the others come from the settings file (~/.tool-agents/untype-studio/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
+    pub const SETTINGS_NOTE: &'static str = "Cohere Transcribe 2 and Whisper Large v3 Turbo run on this Mac: no audio leaves it, and their models (2.4 and 1.6 GB) are downloaded the first time, or before that in Settings. Give it the languages spoken, the main one first. Keys and models of the others come from the settings file (~/.tool-agents/untype-studio/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
 
     pub fn new(
         workspace: Entity<RecordingWorkspace>,
@@ -1727,7 +1727,7 @@ impl RetranscribePanel {
             }
         })
         .detach();
-        // Settings ▸ Cohere Transcribe 2 has the same field.
+        // The panes of the models in Settings have the same field.
         cx.observe_global_in::<RetranscribeLanguagesChanged>(window, |this, window, cx| {
             follow_languages(&this.languages, &this.defaults, window, cx);
         })
@@ -1740,6 +1740,7 @@ impl RetranscribePanel {
     pub fn provider_name(id: &str) -> &str {
         match id {
             "cohere" => "Cohere Transcribe 2 (on this Mac)",
+            "whisper" => "Whisper Large v3 Turbo (on this Mac)",
             "gemini" => "Google Gemini",
             "azure" => "Azure OpenAI",
             "elevenlabs" => "ElevenLabs",

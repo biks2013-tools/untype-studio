@@ -1,13 +1,13 @@
 //! Port of `Sources/NtakkerCore/Transcription/Providers` — the batch
 //! providers and the factory — and of `NoOpTranscriptionProvider.swift`.
 //!
-//! [`cohere`] is not in ntakker: a provider of this app only.
+//! [`on_device`] is not in ntakker: a provider of this app only.
 //!
 //! Two more modules have no Swift file behind them: [`json_decoding`]
 //! (`JSONDecoder`) and [`swift_strings`] (standard-library string behaviour).
 
 pub mod azure;
-pub mod cohere;
+pub mod on_device;
 pub mod eleven_labs;
 pub mod gemini_rest_schema;
 pub mod gemini_rest_transcription_provider;

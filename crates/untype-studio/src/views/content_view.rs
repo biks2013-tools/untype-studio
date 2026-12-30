@@ -9,6 +9,7 @@ use gpui::{
 use native_look::prelude::*;
 use native_look::shell::content_root;
 use ntakker_settings_ui::{SettingsPane, SettingsWindow, SharedSettingsView, UserDefaults};
+use untype_studio_kit::retranscribe::OnDeviceModelKind;
 
 use crate::widgets::sidebar_look::SidebarLook;
 use crate::model::library_store::LibraryStore;
@@ -17,7 +18,7 @@ use crate::model::studio_update_model::{StudioUpdateModel, StudioUpdateSettingsS
 use crate::model::player_controller::PlayerKeys;
 use crate::untype_studio_app::{PlaybackKeyTarget, PlaybackKeys, ToggleSidebar};
 use crate::foundation_bridge as fb;
-use crate::views::cohere_settings::CohereSettingsPane;
+use crate::views::on_device_settings::OnDeviceSettingsPane;
 use crate::views::join_view::JoinView;
 use crate::views::library_sidebar::LibrarySidebar;
 use crate::views::recording_detail_view::RecordingDetailView;
@@ -360,8 +361,11 @@ impl StudioSettingsView {
     pub fn window() -> SettingsWindow {
         SettingsWindow::new("untype studio Settings", Self::SELECTION_KEY).leading(vec![
             SettingsPane::new("general", "General", "gearshape", |_, cx| cx.new(StudioGeneralSettingsPane::new)),
-            SettingsPane::new(CohereSettingsPane::ID, CohereSettingsPane::TITLE, "cpu", |window, cx| {
-                cx.new(|cx| CohereSettingsPane::new(UserDefaults::standard(), window, cx))
+            SettingsPane::new(OnDeviceModelKind::Cohere.id(), OnDeviceModelKind::Cohere.display_name(), "cpu", |window, cx| {
+                cx.new(|cx| OnDeviceSettingsPane::new(OnDeviceModelKind::Cohere, UserDefaults::standard(), window, cx))
+            }),
+            SettingsPane::new(OnDeviceModelKind::Whisper.id(), OnDeviceModelKind::Whisper.display_name(), "cpu", |window, cx| {
+                cx.new(|cx| OnDeviceSettingsPane::new(OnDeviceModelKind::Whisper, UserDefaults::standard(), window, cx))
             }),
         ])
     }

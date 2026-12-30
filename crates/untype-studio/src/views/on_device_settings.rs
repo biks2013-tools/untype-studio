@@ -1,7 +1,9 @@
-//! Settings ▸ Cohere Transcribe 2: the app's own model for re-transcription
-//! on this Mac. Not in Swift. The pane belongs to the app, not to the
-//! settings shared with ntakker, which does not have the model.
+//! Settings ▸ Cohere Transcribe 2 and Settings ▸ Whisper Large v3 Turbo: the
+//! app's own models for re-transcription on this Mac, one pane each. Not in
+//! Swift. The panes belong to the app, not to the settings shared with
+//! ntakker, which does not have the models.
 
+use std::collections::HashMap;
 use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex};
 use std::time::Duration;
@@ -13,7 +15,7 @@ use native_look::dialogs;
 use native_look::prelude::*;
 use ntakker_core::CancelFlag;
 use ntakker_settings_ui::UserDefaults;
-use untype_studio_kit::retranscribe::{CohereModel, CohereModelStatus};
+use untype_studio_kit::retranscribe::{OnDeviceModel, OnDeviceModelKind, OnDeviceModelStatus};
 
 use crate::views::content_view::StudioGeneralSettingsPane;
 use crate::views::inspector_pane::RetranscribePanel;
@@ -41,36 +43,37 @@ pub fn store_languages(field: &Entity<InputState>, defaults: &UserDefaults, cx: 
     }
 }
 
-struct SharedDownload(Entity<CohereModelDownload>);
+#[derive(Default)]
+struct SharedDownloads(HashMap<OnDeviceModelKind, Entity<OnDeviceModelDownload>>);
 
-impl Global for SharedDownload {}
+impl Global for SharedDownloads {}
 
 /// The model's files and their download, which goes on while another pane
 /// is shown or the window is closed.
-pub struct CohereModelDownload {
-    model: Result<CohereModel, String>,
+pub struct OnDeviceModelDownload {
+    model: Result<OnDeviceModel, String>,
     /// The running download: what stops it and what it says.
     running: Option<(CancelFlag, String)>,
     error: Option<String>,
 }
 
-impl CohereModelDownload {
-    pub fn shared(cx: &mut App) -> Entity<Self> {
-        if let Some(shared) = cx.try_global::<SharedDownload>() {
-            return shared.0.clone();
+impl OnDeviceModelDownload {
+    pub fn shared(kind: OnDeviceModelKind, cx: &mut App) -> Entity<Self> {
+        if let Some(shared) = cx.try_global::<SharedDownloads>().and_then(|downloads| downloads.0.get(&kind)) {
+            return shared.clone();
         }
-        Self::install(CohereModel::of_this_mac(), cx)
+        Self::install(kind, OnDeviceModel::of_this_mac(kind), cx)
     }
 
-    /// Makes the app's one over `model` (tests).
-    pub fn install(model: Result<CohereModel, String>, cx: &mut App) -> Entity<Self> {
-        let entity = cx.new(|_| CohereModelDownload { model, running: None, error: None });
-        cx.set_global(SharedDownload(entity.clone()));
+    /// Makes the app's one for `kind` over `model` (tests).
+    pub fn install(kind: OnDeviceModelKind, model: Result<OnDeviceModel, String>, cx: &mut App) -> Entity<Self> {
+        let entity = cx.new(|_| OnDeviceModelDownload { model, running: None, error: None });
+        cx.default_global::<SharedDownloads>().0.insert(kind, entity.clone());
         entity
     }
 
-    pub fn status(&self) -> Option<CohereModelStatus> {
-        self.model.as_ref().ok().map(CohereModel::status)
+    pub fn status(&self) -> Option<OnDeviceModelStatus> {
+        self.model.as_ref().ok().map(OnDeviceModel::status)
     }
 
     pub fn is_running(&self) -> bool {
@@ -146,22 +149,27 @@ impl CohereModelDownload {
     }
 }
 
-pub struct CohereSettingsPane {
-    download: Entity<CohereModelDownload>,
+pub struct OnDeviceSettingsPane {
+    kind: OnDeviceModelKind,
+    download: Entity<OnDeviceModelDownload>,
     defaults: UserDefaults,
     languages: Entity<InputState>,
 }
 
-impl CohereSettingsPane {
-    pub const ID: &'static str = "cohere";
-    pub const TITLE: &'static str = "Cohere Transcribe 2";
-    pub const ABOUT: &'static str = "Transcribes finished recordings on this Mac, in 14 languages, also mixed in one recording. No key is needed and no audio leaves the Mac. It is a provider of the Re-transcribe tab; live transcription does not have it.";
+impl OnDeviceSettingsPane {
     pub const MODEL_NOTE: &'static str = "Without it, the first re-transcription downloads it. An interrupted download goes on where it stopped.";
     pub const LANGUAGES_LABEL: &'static str = "Languages, e.g. el, en";
-    pub const LANGUAGES_NOTE: &'static str = "The languages spoken, the main one first; the same field as in the Re-transcribe tab. Blank: the languages of Transcription, or all 14 when none is there.";
+    pub const LANGUAGES_NOTE: &'static str = "The languages spoken, the main one first; the same field as in the Re-transcribe tab. Blank: the languages of Transcription, or all it knows when none is there.";
 
-    pub fn new(defaults: UserDefaults, window: &mut Window, cx: &mut Context<Self>) -> Self {
-        let download = CohereModelDownload::shared(cx);
+    pub fn about(kind: OnDeviceModelKind) -> &'static str {
+        match kind {
+            OnDeviceModelKind::Cohere => "Transcribes finished recordings on this Mac, in 14 languages, also mixed in one recording. No key is needed and no audio leaves the Mac. It is a provider of the Re-transcribe tab; live transcription does not have it.",
+            OnDeviceModelKind::Whisper => "Transcribes finished recordings on this Mac, in 100 languages, also mixed in one recording. No key is needed and no audio leaves the Mac. It is a provider of the Re-transcribe tab; live transcription does not have it. For Greek, Cohere Transcribe 2 makes far fewer mistakes. The file is the one whisper.cpp uses: when it is in ~/whisper-models, it is copied from there.",
+        }
+    }
+
+    pub fn new(kind: OnDeviceModelKind, defaults: UserDefaults, window: &mut Window, cx: &mut Context<Self>) -> Self {
+        let download = OnDeviceModelDownload::shared(kind, cx);
         cx.observe(&download, |_, _, cx| cx.notify()).detach();
         let stored = defaults.string(RetranscribePanel::LANGUAGES_KEY).unwrap_or_default();
         let languages = cx.new(|cx| InputState::new(window, cx).default_value(stored));
@@ -177,7 +185,7 @@ impl CohereSettingsPane {
             cx.notify();
         })
         .detach();
-        CohereSettingsPane { download, defaults, languages }
+        OnDeviceSettingsPane { kind, download, defaults, languages }
     }
 
     pub fn languages(&self) -> &Entity<InputState> {
@@ -189,7 +197,7 @@ impl CohereSettingsPane {
     }
 
     /// The line beside the buttons.
-    pub fn status_text(status: CohereModelStatus) -> String {
+    pub fn status_text(status: OnDeviceModelStatus) -> String {
         if status.is_installed() {
             format!("Downloaded ({})", Self::gigabytes(status.total))
         } else if status.bytes > 0 {
@@ -257,21 +265,21 @@ impl CohereSettingsPane {
                 .child(div().flex_none().child(Self::LANGUAGES_LABEL))
                 .child(div().flex_1().min_w_0().child(TextField::new(&self.languages))),
         ));
-        if let Some(error) = CohereModel::languages_error(&listed) {
+        if let Some(error) = OnDeviceModel::languages_error(self.kind, &listed) {
             section = section.row(Self::note(error, Fg::Orange));
         }
         section
             .row(Self::note(Self::LANGUAGES_NOTE, Fg::Secondary))
-            .row(Self::note(format!("It knows: {}.", CohereModel::LANGUAGES.join(", ")), Fg::Secondary))
+            .row(Self::note(format!("It knows: {}.", self.kind.languages().join(", ")), Fg::Secondary))
     }
 }
 
-impl Render for CohereSettingsPane {
+impl Render for OnDeviceSettingsPane {
     fn render(&mut self, _: &mut Window, cx: &mut Context<Self>) -> impl IntoElement {
-        StudioGeneralSettingsPane::form("cohere-settings", cx)
+        StudioGeneralSettingsPane::form(self.kind.id(), cx)
             .child(StudioGeneralSettingsPane::section(
-                Self::TITLE,
-                Section::new().row(Self::note(Self::ABOUT, Fg::Secondary)),
+                self.kind.display_name(),
+                Section::new().row(Self::note(Self::about(self.kind), Fg::Secondary)),
             ))
             .child(StudioGeneralSettingsPane::section("Model", self.model_section(cx)))
             .child(StudioGeneralSettingsPane::section("Languages", self.languages_section(cx)))

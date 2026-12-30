@@ -886,11 +886,16 @@ impl LibraryStore {
     /// microphone side, else of the system side), or the subject of the
     /// meeting saved in its `studio.json`. `None` when there is none.
     pub fn rename_title(&self, recording: &Recording, source: RenameSource) -> Option<String> {
+        Self::title_from(recording, source, &self.environment.cloud)
+    }
+
+    /// [`rename_title`](Self::rename_title) without a library.
+    pub(crate) fn title_from(recording: &Recording, source: RenameSource, cloud: &Cloud) -> Option<String> {
         match source {
             RenameSource::Minutes => {
                 for scope in MinutesScope::ALL_CASES {
                     // (Asked for each time a menu is built: nothing is waited for.)
-                    if !self.environment.cloud.is_missing(&scope.url(recording))
+                    if !cloud.is_missing(&scope.url(recording))
                         && let Ok(text) = nf::string_with_contents_of_file(&scope.url(recording))
                         && let Some(title) = RecordingNaming::minutes_title(&text)
                     {
@@ -900,7 +905,7 @@ impl LibraryStore {
                 None
             }
             RenameSource::Meeting => {
-                if self.environment.cloud.is_missing(&recording.metadata_url()) {
+                if cloud.is_missing(&recording.metadata_url()) {
                     return None;
                 }
                 let subject = StudioMetadata::load(&recording.metadata_url()).ok()?.meeting?.subject;

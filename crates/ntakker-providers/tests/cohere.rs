@@ -4,7 +4,7 @@
 use std::process::Command;
 
 use ntakker_core::{SourceTag, TranscriptionOptions, TranscriptionProvider};
-use ntakker_providers::CohereTranscribeProvider;
+use ntakker_providers::{OnDeviceModelKind, OnDeviceTranscribeProvider};
 
 const ENDS_WHILE_BUSY: &str = "UNTYPE_COHERE_TEST_ENDS_WHILE_BUSY";
 
@@ -22,11 +22,11 @@ fn speech(language: &str) -> Vec<f32> {
     bytes.chunks_exact(2).map(|b| f32::from(i16::from_le_bytes([b[0], b[1]])) / 32768.0).collect()
 }
 
-fn provider() -> CohereTranscribeProvider {
-    CohereTranscribeProvider::new(&["el-GR".to_string(), "en".to_string()], None).unwrap()
+fn provider() -> OnDeviceTranscribeProvider {
+    OnDeviceTranscribeProvider::new(OnDeviceModelKind::Cohere, &["el-GR".to_string(), "en".to_string()], None).unwrap()
 }
 
-fn transcribe(provider: &CohereTranscribeProvider, samples: &[f32]) -> String {
+fn transcribe(provider: &OnDeviceTranscribeProvider, samples: &[f32]) -> String {
     let options = TranscriptionOptions::new("cohere", None, None, Vec::new(), None, None);
     provider.transcribe(samples, SourceTag::Microphone, &options).unwrap()
 }

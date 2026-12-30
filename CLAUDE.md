@@ -68,8 +68,8 @@
 
 - **Rule overridden**: "a full and exact copy" (Exception 001), for re-transcription only.
 - **Approved**: 2026-12-30 (user request: a current local model that understands Greek and English together, in place of the old Whisper and Parakeet).
-- **Scope**: the provider `cohere` (Cohere Transcribe 2 through transcribe.cpp), first in the Re-transcribe tab and its default, with a pane of the app's own in Settings. The settings file and the meaning of its keys are not touched; `cohere` must never be written to `UNTYPE_STUDIO_TRANSCRIBE` (that key is for live transcription, which does not have it).
-- **How to apply**: `docs/plans/plan-001-cohere-transcribe.md`. WhisperKit, Parakeet and the Swift bridge were removed on 2026-12-30, after the user's trial. Their panes in Settings went too, at the user's request of the same day (0.12.0). The core still reads their keys and ids, because the settings file may hold them.
+- **Scope**: the providers `cohere` (Cohere Transcribe 2; first in the Re-transcribe tab and its default) and `whisper` (Whisper Large v3 Turbo, whisper.cpp's file), both through transcribe.cpp, each with a pane of the app's own in Settings. The settings file and the meaning of its keys are not touched; neither may be written to `UNTYPE_STUDIO_TRANSCRIBE` (that key is for live transcription, which does not have it).
+- **How to apply**: `docs/plans/plan-001-cohere-transcribe.md`, `docs/plans/plan-002-whisper.md`. WhisperKit, Parakeet and the Swift bridge were removed on 2026-12-30, after the user's trial. Their panes in Settings went too, at the user's request of the same day (0.12.0). The core still reads their keys and ids, because the settings file may hold them.
 
 ### Exception 004 — The settings file and its names are the studio's own
 
@@ -77,6 +77,13 @@
 - **Approved**: 2026-12-30 (user request: the path and the names of the settings without ntakker, the retired recorder).
 - **Scope**: `~/.tool-agents/untype-studio/.env` and `UNTYPE_STUDIO_*` in place of `~/.tool-agents/ntakker/.env` and `NTAKKER_*` (`NTAKKER_STUDIO_*` became `UNTYPE_STUDIO_*` too). Provider keys keep their vendors' names.
 - **How to apply**: the old file is copied once (`SharedSettings::adopt_recorders_file`), never changed and never a fallback for a missing value. The Swift fixtures were given the new names, so `SWIFTREF_BIN` and the comparison with the Swift app no longer agree where settings are named.
+
+### Exception 005 — Commands that the Swift app does not have
+
+- **Rule overridden**: "a full and exact copy" (Exception 001), for the command line only.
+- **Approved**: 2026-12-30 (user request: an outside agent must be able to set the studio up and use all its functions).
+- **Scope**: the commands of `crates/untype-studio/src/cli`, and `--help`, `-h`, `--version`, which print instead of opening the app. `match-meetings`, `join` and `clean-echo` stay as in Swift.
+- **How to apply**: a function or setting added to the window gets its command too, over the same code (`docs/tools/untype-studio-cli.md`, "What does what").
 
 ### What this project is
 
@@ -100,7 +107,7 @@ Rust is pinned to 1.100.1 (`rust-toolchain.toml`): GPUI 0.3.0 does not compile w
 
 The Rust + GPUI port of untype studio (bundle id `com.giorgosmarinos.untype-studio`, as the Swift app), the macOS Dock app for exploring finished recordings: library and full-text search, playback with the transcript followed line by line, cutting, joining, echo removal, Ask and meeting minutes, speaker renaming, transcript edits, re-transcription with batch providers (by default Cohere Transcribe 2, on this Mac) and mapping recordings to calendar meetings. Same functions, files and command line as the Swift app (`untype-studio match-meetings`, `join`, `clean-echo`, `<folder>`). The document also covers how the port is checked against the Swift app.
 
-Documentation: [docs/tools/untype-studio.md](docs/tools/untype-studio.md)
+Documentation: [docs/tools/untype-studio.md](docs/tools/untype-studio.md); the command line for scripts and agents, which covers the settings and every function that needs no window: [docs/tools/untype-studio-cli.md](docs/tools/untype-studio-cli.md)
 
 ### cohere-benchmark (test tool)
 

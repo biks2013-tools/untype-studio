@@ -1,5 +1,6 @@
-//! `TranscriptionProvider` over Cohere Transcribe 2 (2B parameters, 14
-//! languages), on this Mac. The first use downloads 2.4 GB.
+//! `TranscriptionProvider` over the models on this Mac: Cohere Transcribe 2
+//! (2B parameters, 14 languages) and Whisper Large v3 Turbo (100 languages).
+//! The first use downloads 2.4 or 1.6 GB.
 
 use std::collections::HashSet;
 use std::path::PathBuf;
@@ -10,15 +11,13 @@ use ntakker_core::{
     TranscriptionOptions, TranscriptionProvider,
 };
 
-use super::engine::CohereEngine;
+use super::engine::OnDeviceEngine;
+use super::model::OnDeviceModelKind;
 use super::{language_runs, model_files};
 use crate::providers::on_device_model_cache::{CachedInferenceEngine, OnDeviceModelCache};
 use crate::providers::swift_strings::strip_bcp47_region;
 
-/// The languages of the model.
-pub const LANGUAGES: [&str; 14] = ["el", "en", "de", "fr", "it", "es", "pt", "nl", "pl", "ar", "zh", "ja", "ko", "vi"];
-
-type Cache = OnDeviceModelCache<Mutex<CohereEngine>, String>;
+type Cache = OnDeviceModelCache<Mutex<OnDeviceEngine>, String>;
 
 /// One engine per process, dropped after ten minutes without use.
 fn cache() -> &'static Cache {
@@ -31,34 +30,32 @@ pub(super) fn unload() {
     cache().clear();
 }
 
-pub struct CohereTranscribeProvider {
+pub struct OnDeviceTranscribeProvider {
+    kind: OnDeviceModelKind,
     /// The languages expected, the main one first; empty when not said.
     languages: Vec<String>,
     folder: PathBuf,
     cancel: Option<CancelFlag>,
 }
 
-impl CohereTranscribeProvider {
-    pub const ID: &'static str = "cohere";
-    pub const DISPLAY_NAME: &'static str = "Cohere Transcribe 2";
-
-    /// Lines of about 12 s; the model hears at most 35 s at once.
+impl OnDeviceTranscribeProvider {
+    /// Lines of about 12 s; Cohere hears at most 35 s at once, Whisper 30 s.
     pub const CHUNKING: ChunkPolicy = ChunkPolicy::SilenceCut { target_seconds: 12.0, max_seconds: 28.0 };
 
     /// `languages`: `el`, `en-US`, …, the main one first. Fails for one the
     /// model does not know.
-    pub fn new(languages: &[String], cancel: Option<CancelFlag>) -> Result<Self, NtakkerError> {
-        let folder = model_files::folder().map_err(unavailable)?;
-        Ok(CohereTranscribeProvider { languages: Self::known_languages(languages)?, folder, cancel })
+    pub fn new(kind: OnDeviceModelKind, languages: &[String], cancel: Option<CancelFlag>) -> Result<Self, NtakkerError> {
+        let folder = model_files::folder().map_err(|why| unavailable(kind, why))?;
+        Ok(OnDeviceTranscribeProvider { kind, languages: Self::known_languages(kind, languages)?, folder, cancel })
     }
 
-    pub(super) fn known_languages(hints: &[String]) -> Result<Vec<String>, NtakkerError> {
+    pub(super) fn known_languages(kind: OnDeviceModelKind, hints: &[String]) -> Result<Vec<String>, NtakkerError> {
         let mut known: Vec<String> = Vec::new();
         for hint in hints {
             let Some(code) = strip_bcp47_region(hint) else { continue };
-            if !LANGUAGES.contains(&code.as_str()) {
+            if !kind.languages().contains(&code.as_str()) {
                 return Err(NtakkerError::TranscriptionConfigConflict {
-                    reason: format!("{} does not know the language '{hint}' (it knows: {})", Self::DISPLAY_NAME, LANGUAGES.join(", ")),
+                    reason: format!("{} does not know the language '{hint}' (it knows: {})", kind.display_name(), kind.languages().join(", ")),
                 });
             }
             if !known.contains(&code) {
@@ -68,24 +65,24 @@ impl CohereTranscribeProvider {
         Ok(known)
     }
 
-    fn engine(&self, report: &mut dyn FnMut(&str)) -> Result<Arc<CachedInferenceEngine<Mutex<CohereEngine>>>, NtakkerError> {
+    fn engine(&self, report: &mut dyn FnMut(&str)) -> Result<Arc<CachedInferenceEngine<Mutex<OnDeviceEngine>>>, NtakkerError> {
         cache()
-            .engine(Self::ID, || CohereEngine::load(&self.folder, self.cancel.as_ref(), report).map(Mutex::new))
-            .map_err(unavailable)
+            .engine(self.kind.id(), || OnDeviceEngine::load(self.kind, &self.folder, self.cancel.as_ref(), report).map(Mutex::new))
+            .map_err(|why| unavailable(self.kind, why))
     }
 }
 
-fn unavailable(why: String) -> NtakkerError {
-    NtakkerError::TranscriptionProviderUnavailable { reason: format!("{}: {why}", CohereTranscribeProvider::DISPLAY_NAME) }
+fn unavailable(kind: OnDeviceModelKind, why: String) -> NtakkerError {
+    NtakkerError::TranscriptionProviderUnavailable { reason: format!("{}: {why}", kind.display_name()) }
 }
 
-impl TranscriptionProvider for CohereTranscribeProvider {
+impl TranscriptionProvider for OnDeviceTranscribeProvider {
     fn id(&self) -> &str {
-        Self::ID
+        self.kind.id()
     }
 
     fn display_name(&self) -> &str {
-        Self::DISPLAY_NAME
+        self.kind.display_name()
     }
 
     fn supported_modes(&self) -> HashSet<TranscriptionMode> {
@@ -98,7 +95,7 @@ impl TranscriptionProvider for CohereTranscribeProvider {
         let loaded = self.engine(&mut |_| {})?;
         let _turn = loaded.gate.acquire();
         let mut engine = loaded.engine.lock().unwrap_or_else(PoisonError::into_inner);
-        Ok(language_runs::transcribe(&mut *engine, samples, &self.languages).map_err(unavailable)?)
+        Ok(language_runs::transcribe(&mut *engine, samples, &self.languages).map_err(|why| unavailable(self.kind, why))?)
     }
 
     fn open_streaming_session(
@@ -107,7 +104,7 @@ impl TranscriptionProvider for CohereTranscribeProvider {
         _options: &TranscriptionOptions,
     ) -> Result<Box<dyn StreamingTranscriptionSession>, AnyError> {
         Err(Box::new(NtakkerError::TranscriptionConfigConflict {
-            reason: format!("{} transcribes recordings only", Self::DISPLAY_NAME),
+            reason: format!("{} transcribes recordings only", self.kind.display_name()),
         }))
     }
 
@@ -132,11 +129,12 @@ mod tests {
     #[test]
     fn languages_lose_their_region_and_keep_their_order() {
         let known = |list: &[&str]| {
-            CohereTranscribeProvider::known_languages(&list.iter().map(|l| l.to_string()).collect::<Vec<_>>())
+            OnDeviceTranscribeProvider::known_languages(OnDeviceModelKind::Cohere, &list.iter().map(|l| l.to_string()).collect::<Vec<_>>())
         };
         assert_eq!(known(&["el-GR", " EN_us", "en", ""]).unwrap(), ["el", "en"]);
         assert!(known(&[]).unwrap().is_empty());
         let error = known(&["el", "tr"]).unwrap_err().to_string();
         assert!(error.contains("does not know the language 'tr' (it knows: el, en, "), "{error}");
+        assert_eq!(OnDeviceTranscribeProvider::known_languages(OnDeviceModelKind::Whisper, &["tr".to_string()]).unwrap(), ["tr"]);
     }
 }

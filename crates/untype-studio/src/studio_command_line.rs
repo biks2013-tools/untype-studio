@@ -27,6 +27,8 @@
 //! `join` and `clean-echo` (`JoinCommand`, `CleanEchoCommand` of the Swift
 //! file) are in `join_command.rs` and `clean_echo_command.rs`.
 //!
+//! The other commands, which the Swift app does not have, are in `cli`.
+//!
 //! Exit codes: 0 success, 64 usage, 78 missing configuration, 1 failure.
 
 use std::io::Write;
@@ -44,6 +46,7 @@ use untype_studio_kit::foundation_ext::Calendar;
 use untype_studio_kit::library::recording_library_scanner::RecordingLibraryScanner;
 
 use crate::clean_echo_command::CleanEchoCommand;
+use crate::cli;
 use crate::foundation_bridge::{self as fb, InternetDateTimeFormatter, JsonAny};
 use crate::join_command::JoinCommand;
 use crate::model::library_store::LibraryStore;
@@ -75,6 +78,7 @@ pub struct StudioMain;
 impl StudioMain {
     /// `static func main()`.
     pub fn main() {
+        Self::leave_the_symbolic_link();
         // A Swift process that never bootstraps swift-log writes its
         // loggers' lines (level info and up) to standard error: the app and
         // the commands alike (`clean-echo` shows the echo canceller's line).
@@ -111,9 +115,30 @@ impl StudioMain {
         }
     }
 
+    /// Started through a symbolic link (one in a folder of the PATH), the
+    /// process would not be the app for macOS: other preferences, no
+    /// version. It starts again as the file the link leads to.
+    fn leave_the_symbolic_link() {
+        use std::os::unix::process::CommandExt;
+        let Ok(this) = std::env::current_exe() else { return };
+        let Ok(real) = this.canonicalize() else { return };
+        let is_link = std::fs::symlink_metadata(&this).is_ok_and(|m| m.file_type().is_symlink());
+        if is_link {
+            let error = std::process::Command::new(&real).args(std::env::args_os().skip(1)).exec();
+            StudioCommandLine::fail(&format!("could not start {}: {error}", real.display()));
+            std::process::exit(1);
+        }
+    }
+
     /// The body of `main`, without the two things that end it (starting
     /// the app, `exit`).
     pub fn run(args: &[String]) -> Launch {
+        // Not in Swift, which opens the app on these.
+        match args.first().map(String::as_str) {
+            Some("--help" | "-h") => return Self::run(&["help".to_string()]),
+            Some("--version") => return Self::run(&["version".to_string()]),
+            _ => {}
+        }
         // Finder and `open` may pass -psn_… / -NSDocumentRevisionsDebugMode;
         // only a bare first word is a command.
         let Some(first) = args.first().filter(|first| !first.starts_with('-')) else {
@@ -147,8 +172,10 @@ impl StudioMain {
         let rest = &args[1..];
         let code = if let Some((_, run)) = COMMANDS.iter().find(|(name, _)| *name == first.as_str()) {
             run(rest)
-        } else if matches!(first.as_str(), "help" | "--help" | "-h") {
-            println!("{}", StudioCommandLine::USAGE);
+        } else if let Some(code) = cli::run(args) {
+            code
+        } else if first == "help" {
+            println!("{}", cli::full_help());
             0
         } else if first.contains('/') || first.starts_with('~') || first.starts_with('.') {
             StudioCommandLine::fail(&format!("{first} is not a folder"));
@@ -162,7 +189,7 @@ impl StudioMain {
 
     /// `commands.contains(first)`.
     fn is_command(first: &str) -> bool {
-        COMMANDS.iter().any(|(name, _)| *name == first) || matches!(first, "help" | "--help" | "-h")
+        COMMANDS.iter().any(|(name, _)| *name == first) || cli::is_command(first) || first == "help"
     }
 
     /// `FileManager.default.fileExists(atPath:isDirectory:)` with a true
@@ -201,7 +228,42 @@ The calendar comes from UNTYPE_STUDIO_CALENDAR_COMMAND in ~/.tool-agents/untype-
 a command line printing calendar JSON, with {from} and {to} replaced by days, e.g.
   /full/path/fixer calendar export --from {from} --to {to} --no-description
 Words of recording names that say nothing about the meeting (besides recording,
-meeting, call, …) go in UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS, comma-separated.";
+meeting, call, …) go in UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS, comma-separated.
+
+For scripts and agents (COMMAND --help explains one, --help all of them):
+  settings list       every setting, what it may hold, and its value
+  settings get        one setting
+  settings set        store a setting
+  settings unset      remove a setting
+  settings apply      store several settings, given as JSON
+  settings check      which functions have the settings they need
+  models list         the models that transcribe on this Mac
+  models download     download one
+  models remove       delete one
+  update check        whether there is a newer version
+  version             the version of this copy
+  list                the recordings of the library
+  info                all that is known about a recording
+  transcript          its lines
+  search              search every transcript
+  speakers            its speakers; give them names
+  line                correct a line
+  timing              the placing of lines and echo in time
+  meeting find        the calendar meetings it may be
+  meeting link        save one of them with it
+  meeting unlink      forget it
+  rename              rename a recording
+  trash               move it to the Trash
+  cut                 remove or silence ranges, in a copy or in place
+  join-recordings     join the recordings named into a new one
+  extract             a new recording from a range or a track
+  split-channels      a new recording from each track
+  remove-track        move one track to the Trash
+  ask                 ask a question about a recording
+  minutes write       write its minutes
+  minutes show        print them
+  minutes delete      move them to the Trash
+  retranscribe        transcribe it again";
 
     /// `static func fail(_ message: String)`.
     pub fn fail(message: &str) {
@@ -362,48 +424,51 @@ impl MatchMeetingsCommand {
 
     // MARK: - Output
 
+    /// A meeting of the report; `full` with who takes part and where.
+    pub(crate) fn meeting(m: &MeetingMatch, full: bool) -> JsonAny {
+        let iso = InternetDateTimeFormatter::new();
+        let minutes = |s: f64| (s / 60.0 * 10.0).round() / 10.0;
+        let percent = |x: f64| (x * 100.0).round() as i64;
+        let mut d: Vec<(String, JsonAny)> = vec![
+            ("subject".into(), JsonAny::string(&m.event.subject)),
+            ("start".into(), JsonAny::String(iso.string(m.event.start))),
+            ("end".into(), JsonAny::String(iso.string(m.event.end))),
+            ("overlapMinutes".into(), JsonAny::Double(minutes(m.overlap))),
+            ("recordingCoveragePercent".into(), JsonAny::Int(percent(m.recording_coverage))),
+            ("meetingCoveragePercent".into(), JsonAny::Int(percent(m.meeting_coverage))),
+            ("startOffsetMinutes".into(), JsonAny::Double(minutes(m.start_offset))),
+            ("fitPercent".into(), JsonAny::Int(percent(m.fit))),
+            ("nameMatches".into(), JsonAny::Bool(m.name_matches)),
+        ];
+        if full {
+            d.push(("id".into(), JsonAny::string(&m.event.id)));
+            if let Some(o) = &m.event.organizer {
+                d.push(("organizer".into(), JsonAny::String(o.display())));
+            }
+            d.push((
+                "attendees".into(),
+                JsonAny::Array(m.event.attendees.iter().map(|a| JsonAny::String(a.display())).collect()),
+            ));
+            if let Some(r) = &m.event.my_response {
+                d.push(("myResponse".into(), JsonAny::string(r)));
+            }
+            if let Some(l) = &m.event.location {
+                d.push(("location".into(), JsonAny::string(l)));
+            }
+            if let Some(w) = &m.event.web_link {
+                d.push(("webLink".into(), JsonAny::string(w)));
+            }
+        }
+        JsonAny::Object(d)
+    }
+
     /// `static func report(_ matched: [RecordingMeeting], library: URL) throws -> Data`.
     pub fn report(matched: &[RecordingMeeting], library: &Path) -> Result<Vec<u8>, String> {
         let iso = InternetDateTimeFormatter::new();
         fn minutes(s: f64) -> f64 {
             (s / 60.0 * 10.0).round() / 10.0
         }
-        fn percent(x: f64) -> i64 {
-            (x * 100.0).round() as i64
-        }
-        let meeting = |m: &MeetingMatch, full: bool| -> JsonAny {
-            let mut d: Vec<(String, JsonAny)> = vec![
-                ("subject".into(), JsonAny::string(&m.event.subject)),
-                ("start".into(), JsonAny::String(iso.string(m.event.start))),
-                ("end".into(), JsonAny::String(iso.string(m.event.end))),
-                ("overlapMinutes".into(), JsonAny::Double(minutes(m.overlap))),
-                ("recordingCoveragePercent".into(), JsonAny::Int(percent(m.recording_coverage))),
-                ("meetingCoveragePercent".into(), JsonAny::Int(percent(m.meeting_coverage))),
-                ("startOffsetMinutes".into(), JsonAny::Double(minutes(m.start_offset))),
-                ("fitPercent".into(), JsonAny::Int(percent(m.fit))),
-                ("nameMatches".into(), JsonAny::Bool(m.name_matches)),
-            ];
-            if full {
-                d.push(("id".into(), JsonAny::string(&m.event.id)));
-                if let Some(o) = &m.event.organizer {
-                    d.push(("organizer".into(), JsonAny::String(o.display())));
-                }
-                d.push((
-                    "attendees".into(),
-                    JsonAny::Array(m.event.attendees.iter().map(|a| JsonAny::String(a.display())).collect()),
-                ));
-                if let Some(r) = &m.event.my_response {
-                    d.push(("myResponse".into(), JsonAny::string(r)));
-                }
-                if let Some(l) = &m.event.location {
-                    d.push(("location".into(), JsonAny::string(l)));
-                }
-                if let Some(w) = &m.event.web_link {
-                    d.push(("webLink".into(), JsonAny::string(w)));
-                }
-            }
-            JsonAny::Object(d)
-        };
+        let meeting = Self::meeting;
         let confidence = |r: &RecordingMeeting| r.result.confidence.map(|c| c.raw_value()).unwrap_or("none");
         let rows: Vec<JsonAny> = matched
             .iter()
@@ -472,16 +537,15 @@ mod tests {
     fn no_arguments_or_a_dash_argument_open_the_app() {
         assert_eq!(StudioMain::run(&[]), Launch::App { folder: None });
         assert_eq!(StudioMain::run(&strings(&["-psn_0_12345"])), Launch::App { folder: None });
-        // `--help`, `-h` and `--version` start with a dash too: the Swift
-        // app opens on them (StudioCommandLine.swift:51); only `help` prints.
-        assert_eq!(StudioMain::run(&strings(&["--help"])), Launch::App { folder: None });
-        assert_eq!(StudioMain::run(&strings(&["-h"])), Launch::App { folder: None });
-        assert_eq!(StudioMain::run(&strings(&["--version"])), Launch::App { folder: None });
+        // The Swift app opens on these too (StudioCommandLine.swift:51).
+        for option in ["--help", "-h", "--version"] {
+            assert_eq!(StudioMain::run(&strings(&[option])), Launch::Exit(0), "{option}");
+        }
     }
 
     #[test]
-    fn commands_are_the_swift_set() {
-        for name in ["match-meetings", "join", "clean-echo", "help", "--help", "-h"] {
+    fn commands() {
+        for name in ["match-meetings", "join", "clean-echo", "help", "settings", "list"] {
             assert!(StudioMain::is_command(name), "{name}");
         }
         assert!(!StudioMain::is_command("open"));

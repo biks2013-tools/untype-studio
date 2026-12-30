@@ -1,6 +1,6 @@
 //! `Sources/untype-studio/Views`.
 
-pub mod cohere_settings;
+pub mod on_device_settings;
 pub mod content_view;
 pub mod inspector_pane;
 pub mod join_view;

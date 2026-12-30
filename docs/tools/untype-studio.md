@@ -39,8 +39,10 @@
 
         Without arguments the executable opens the app on the library; the
         commands are `match-meetings`, `join`, `clean-echo` and `<folder>` /
-        `open <folder>` (sections below). The app quits when its last window
-        is closed.
+        `open <folder>` (sections below), and those for scripts and agents,
+        which cover the settings and all other functions
+        (`docs/tools/untype-studio-cli.md`). The app quits when its last
+        window is closed.
 
         ## System requirements
 
@@ -138,6 +140,16 @@
         is in the settings file, and the live transcription settings do not offer it. How it works and what was
         measured: `docs/plans/plan-001-cohere-transcribe.md`. Checks with the
         real model: `UNTYPE_COHERE_RUN=1 cargo test -p ntakker-providers --test cohere`.
+
+        ## Whisper Large v3 Turbo
+
+        The second model on this Mac (id `whisper`; not in the Swift app), run
+        by the same engine, with a pane of its own in Settings and the same
+        languages field. It knows 100 languages; for Greek, Cohere makes far
+        fewer mistakes. Its file (1.6 GB) is whisper.cpp's
+        `ggml-large-v3-turbo.bin`: when it is in `~/whisper-models` it is copied
+        from there, else downloaded. How it works and what was measured:
+        `docs/plans/plan-002-whisper.md`.
 
         ## Checking against the Swift app
 
@@ -556,14 +568,15 @@
         ### Re-transcribe
 
         Produces a new transcript from the audio with `cohere` (Cohere
-        Transcribe 2, on this Mac; see its section) or one of the
+        Transcribe 2) or `whisper` (Whisper Large v3 Turbo), both on this Mac
+        (see their sections), or one of the
         cloud **batch** providers: `gemini`, `azure`, `elevenlabs`. The local
         `parakeet` and `whisperkit` were offered until 0.10. The settings
         of the cloud providers are resolved through
         `ConfigResolver` from the settings file, and the provider is built with
         `TranscriptionProviderFactory`. The audio is decoded to 16 kHz
         and chunked on silence: cloud providers get a 20 s target / 30 s
-        maximum chunk, Cohere 12 s / 28 s. Streaming-only providers (`apple`, `apple-cloud`,
+        maximum chunk, the models on this Mac 12 s / 28 s. Streaming-only providers (`apple`, `apple-cloud`,
         `soniox`, `azure-openai-realtime`, `gemini-live`) are refused.
         The result is written as
         `<stem>[.<track>].<provider>-<yyyyMMdd-HHmm>.transcript.jsonl`

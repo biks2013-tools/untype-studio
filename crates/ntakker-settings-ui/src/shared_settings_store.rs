@@ -175,6 +175,11 @@ impl SharedSettingsStore {
                 for (k, v) in &fresh {
                     foundation::set_environment_variable(k, v);
                 }
+                // One removed from the file is removed here too (Swift
+                // keeps it in the process until the next start).
+                for k in self.values.keys().filter(|k| !fresh.contains_key(*k)) {
+                    foundation::unset_environment_variable(k);
+                }
                 self.values = fresh;
                 true
             }

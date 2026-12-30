@@ -55,6 +55,11 @@ pub trait SpeechEngine {
     /// The most likely of `allowed` and its probability; `None` when the
     /// audio is too short to say.
     fn language(&mut self, samples: &[f32], allowed: &[String]) -> Result<Option<(String, f32)>, String>;
+    /// Whether the model writes words for a sound without speech: it is then
+    /// not given one.
+    fn makes_up_words(&self) -> bool {
+        false
+    }
     /// `language: None` lets the model find it.
     fn transcribe(&mut self, samples: &[f32], language: Option<&str>) -> Result<Heard, String>;
 }
@@ -64,6 +69,9 @@ pub trait SpeechEngine {
 pub fn transcribe(engine: &mut dyn SpeechEngine, samples: &[f32], expected: &[String]) -> Result<String, String> {
     let speech = engine.speech(&even_loudness(samples))?;
     let runs = language_runs(engine, samples, &speech, expected)?;
+    if runs.is_empty() && engine.makes_up_words() {
+        return Ok(String::new());
+    }
     if runs.is_empty() {
         let main = expected.first().map(String::as_str);
         return Ok(engine.transcribe(samples, main)?.text.trim().to_string());
@@ -86,7 +94,7 @@ pub fn transcribe(engine: &mut dyn SpeechEngine, samples: &[f32], expected: &[St
         }
     }
     log::debug!(
-        "Cohere Transcribe chunk: {} samples, runs {:?}, {lost} stretches heard again",
+        "on-device chunk: {} samples, runs {:?}, {lost} stretches heard again",
         samples.len(),
         runs.iter().map(|r| (r.span.0 / MS, r.span.1 / MS, r.language.as_deref())).collect::<Vec<_>>()
     );
@@ -218,6 +226,8 @@ mod tests {
         drops: bool,
         asked: Vec<(usize, Option<String>)>,
         languages_asked: usize,
+        /// As Whisper: words also for silence.
+        makes_up: bool,
     }
 
     fn stretches(samples: &[f32]) -> Vec<(Span, &'static str)> {
@@ -248,6 +258,9 @@ mod tests {
         fn language(&mut self, samples: &[f32], _: &[String]) -> Result<Option<(String, f32)>, String> {
             self.languages_asked += 1;
             Ok(stretches(samples).first().map(|s| (s.1.to_string(), self.sure)))
+        }
+        fn makes_up_words(&self) -> bool {
+            self.makes_up
         }
         fn transcribe(&mut self, samples: &[f32], language: Option<&str>) -> Result<Heard, String> {
             self.asked.push((samples.len(), language.map(str::to_string)));
@@ -334,5 +347,14 @@ mod tests {
         assert!((raised[S] - 0.1).abs() < 1e-4, "{}", raised[S]);
         assert!((raised[5 * S] - 0.01).abs() < 1e-4, "{}", raised[5 * S]);
         assert_eq!(even_loudness(&vec![0.5; S])[10], 0.5);
+    }
+
+    #[test]
+    fn silence_is_not_given_to_a_model_that_makes_up_words() {
+        for makes_up in [true, false] {
+            let mut fake = Fake { makes_up, ..Fake::default() };
+            assert_eq!(transcribe(&mut fake, &audio(&[(0.0, 3_000)]), &languages(&["el", "en"])).unwrap(), "");
+            assert_eq!(fake.asked.is_empty(), makes_up);
+        }
     }
 }

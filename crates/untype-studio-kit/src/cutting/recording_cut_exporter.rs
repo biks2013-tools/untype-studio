@@ -40,6 +40,7 @@ use jiff::Timestamp;
 use ntakker_core::CancelFlag;
 use ntakker_core::foundation::{self as nf, AnyError, date as nfdate};
 
+use crate::ask::minutes_scope::MinutesScope;
 use crate::audio::echo_cleaner::{EchoCleaner, EchoCleanerError};
 use crate::audio::echo_processor::EchoFilterSettings;
 use crate::cutting::channel_silence::{ChannelSilence, SilenceGain};
@@ -622,6 +623,47 @@ impl RecordingCutExporter {
             &CancelFlag::new(),
             progress,
         )
+    }
+
+    /// Two new recordings: the microphone track with its lines, then the
+    /// system track with its lines. Each takes that channel's minutes, when
+    /// they were written, as its own. The original is not changed.
+    #[allow(clippy::too_many_arguments)]
+    pub fn split_channels(
+        recording: &Recording,
+        duration: f64,
+        entries_by_transcript: &HashMap<TranscriptFile, Vec<TranscriptEntry>>,
+        audio_start: Timestamp,
+        metadata: &StudioMetadata,
+        silence: &ChannelSilence,
+        now: Timestamp,
+        progress: &mut dyn FnMut(f64),
+    ) -> Result<Vec<CutExportResult>, AnyError> {
+        let sides =
+            [(AudioTrackRole::Microphone, MinutesScope::Microphone), (AudioTrackRole::System, MinutesScope::System)];
+        let mut out = Vec::new();
+        for (i, (role, scope)) in sides.into_iter().enumerate() {
+            let result = Self::extract(
+                recording,
+                None,
+                Some(role),
+                duration,
+                entries_by_transcript,
+                audio_start,
+                metadata,
+                silence,
+                now,
+                &mut |p| progress((i as f64 + p) / 2.0),
+            )?;
+            // The channel's minutes describe exactly the copy.
+            let from = scope.url(recording);
+            let to = fx::appending_path_component(&result.folder, &format!("{}.minutes.md", result.recording_stem));
+            if nf::file_exists(&from) && !nf::file_exists(&to) {
+                let _ = files::copy_item(&from, &to);
+            }
+            out.push(result);
+        }
+        Ok(out)
     }
 
     /// Swift's default for `suffix` is `"cut"`.

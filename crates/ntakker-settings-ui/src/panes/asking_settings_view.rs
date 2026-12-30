@@ -89,6 +89,14 @@ impl AskingSettingsView {
         AskingSettingsView { file: file.clone(), provider: String::new(), pane, caption_id, model_row_id, fixed_len }
     }
 
+    /// The rows the pane has with `provider` chosen. Nothing is read or
+    /// written: they have not come on screen.
+    pub(crate) fn rows_with(file: &SettingsFile, provider: AskProvider) -> ScrollPane {
+        let mut view = Self::new(file);
+        view.credentials_section(provider);
+        view.pane
+    }
+
     pub fn provider(&self) -> &str {
         &self.provider
     }

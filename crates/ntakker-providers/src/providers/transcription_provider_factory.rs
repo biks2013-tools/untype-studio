@@ -154,7 +154,7 @@ impl TranscriptionProviderFactory {
 
     /// The message for ntakker's own on-device providers.
     pub fn replaced_reason(provider_id: &str) -> String {
-        format!("the '{provider_id}' provider is not part of untype studio; use Cohere Transcribe 2")
+        format!("the '{provider_id}' provider is not part of untype studio; use Cohere Transcribe 2 or Whisper Large v3 Turbo")
     }
 
     /// Build a concrete `TranscriptionProvider` from resolved options.

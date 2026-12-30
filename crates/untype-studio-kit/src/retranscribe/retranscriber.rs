@@ -20,7 +20,7 @@
 //! Streaming-only providers (apple, apple-cloud, soniox,
 //! azure-openai-realtime) are refused.
 //!
-//! Not in Swift: `cohere` (Cohere Transcribe 2, on this Mac), a provider of
+//! Not in Swift: `cohere` and `whisper` (models on this Mac), providers of
 //! this app that ntakker does not know, and what `prepare` says while it
 //! downloads a model.
 //!
@@ -49,7 +49,7 @@ use ntakker_core::{
     CancelFlag, ChunkPolicy, ConfigResolver, Logger, TranscriptSanitizer, TranscriptSegment, TranscriptionMode,
     TranscriptionOptions, TranscriptionProvider,
 };
-use ntakker_providers::{CohereTranscribeProvider, TranscriptionProviderFactory, TranscriptionProviderFactoryInput};
+use ntakker_providers::{OnDeviceModelKind, OnDeviceTranscribeProvider, TranscriptionProviderFactory, TranscriptionProviderFactoryInput};
 use objc2::rc::autoreleasepool;
 use objc2_foundation::{NSDateFormatter, NSLocale, NSTemporaryDirectory};
 
@@ -109,8 +109,9 @@ pub struct Retranscriber;
 impl Retranscriber {
     /// Provider ids that can transcribe a recorded file: this app's own, then
     /// Swift's cloud ones. Swift's `parakeet` and `whisperkit` are not here
-    /// any more: Cohere Transcribe 2 took their place.
-    pub const BATCH_PROVIDER_IDS: [&'static str; 4] = [CohereTranscribeProvider::ID, "gemini", "azure", "elevenlabs"];
+    /// any more: `cohere` and `whisper` (transcribe.cpp) took their place.
+    pub const BATCH_PROVIDER_IDS: [&'static str; 5] =
+        [OnDeviceModelKind::Cohere.id(), OnDeviceModelKind::Whisper.id(), "gemini", "azure", "elevenlabs"];
 
     /// Chunking for cloud providers (`ChunkPolicy.drainAll` live):
     /// aim for 20 s, cut at the first quiet frame, never past 30 s.
@@ -147,21 +148,21 @@ impl Retranscriber {
         }
         // ntakker's settings do not know the provider: only the languages are
         // read from there, when none are given.
-        let own = provider_id == CohereTranscribeProvider::ID;
+        let own = OnDeviceModelKind::from_id(provider_id);
         let mut overrides: HashMap<String, String> = HashMap::from([
             (
                 keys::OUTPUT.to_string(),
                 format!("{}untype-studio-retranscribe.m4a", autoreleasepool(|_| NSTemporaryDirectory().to_string())),
             ),
-            (keys::TRANSCRIBE.to_string(), if own { "none" } else { provider_id }.to_string()),
+            (keys::TRANSCRIBE.to_string(), if own.is_some() { "none" } else { provider_id }.to_string()),
         ]);
         if !languages.is_empty() {
             overrides.insert(keys::TRANSCRIBE_LANGUAGE.to_string(), languages.join(","));
         }
         let options = resolver.resolve(&overrides)?;
-        if own {
+        if let Some(model) = own {
             let hints = options.transcription_language_hints;
-            let provider = CohereTranscribeProvider::new(&hints, Some(cancel.clone()))?;
+            let provider = OnDeviceTranscribeProvider::new(model, &hints, Some(cancel.clone()))?;
             return Ok((Box::new(provider), TranscriptionOptions::new(provider_id, None, None, hints, None, None)));
         }
         let logger = Logger::new(Self::LOGGER_LABEL);

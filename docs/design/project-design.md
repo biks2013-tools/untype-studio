@@ -11,11 +11,11 @@ Started 2026-12-26 (user request: a full and exact copy, checked against the exi
 | `ntakker-core` | `Sources/NtakkerCore` (Errors, Config, Bootstrap, Logging, Devices, transcript types and persistence, sanitizer, PCM/WAV helpers, the provider protocol) | Settings file, errors, transcript formats, shared types. |
 | `ntakker-aec` | `Sources/NtakkerCore/Capture/SoftwareAECProcessor.swift` (sample-aligned path) | The NLMS echo canceller. |
 | `ntakker-asking` | `Sources/NtakkerCore/Asking` | Ask configuration and the streaming chat clients. |
-| `ntakker-providers` | `Sources/NtakkerCore/Transcription/Providers`, `Net` | Batch transcription providers and their factory; and `cohere`, which is not in Swift: Cohere Transcribe 2 through transcribe.cpp (plan 001). |
+| `ntakker-providers` | `Sources/NtakkerCore/Transcription/Providers`, `Net` | Batch transcription providers and their factory; and `cohere` and `whisper`, which are not in Swift: Cohere Transcribe 2 and Whisper Large v3 Turbo through transcribe.cpp (plans 001, 002). |
 | `ntakker-settings-ui` | `Sources/NtakkerSettingsUI` | Settings store and panes (GPUI). |
 | `untype-studio-kit` | `Sources/UntypeStudioKit` | All testable studio logic. |
 | `untype-studio-player` | `Sources/untype-studio/Model/PlayerController.swift` | Playback engine (`PlayerController`, `BlockReader`), without GPUI so it is testable with offline rendering. The echo settings are given to its constructor; it reads no settings file. |
-| `untype-studio` | `Sources/untype-studio` | The app (GPUI) and its command line: `model/` (the `@Observable` classes as GPUI entities), `views/` (one module per SwiftUI view file), `widgets/` (controls the views share that are not general enough for `native-look`), the three command modules. |
+| `untype-studio` | `Sources/untype-studio` | The app (GPUI) and its command line: `model/` (the `@Observable` classes as GPUI entities), `views/` (one module per SwiftUI view file), `widgets/` (controls the views share that are not general enough for `native-look`), the three command modules of the Swift app, and `cli/`: the commands for scripts and agents, over the kit (`docs/tools/untype-studio-cli.md`). |
 | `apple-av` | — | Wrappers over the AVFoundation / Accelerate / FileManager calls the Swift code makes. |
 | `native-look` | — | SwiftUI's names and layout rules over `gpui-lib`: builders (`Button`, `Picker`, …), text styles, forms, theme (AppKit's colours), window shell, menu bar. |
 | `gpui-lib` (`~/worktrail/gpui-lib`, another repository) | — | The user's shared library: every control, the menus, SF Symbols, alerts, open panel, toolbar, long lists, sidebar list, scroll areas. |
@@ -59,7 +59,7 @@ Only the parts of `NtakkerCore` the studio reaches are ported (54 of 123 files).
 
 ## 4. How the app is put together
 
-**Start.** `main.rs` gives the arguments to `StudioCommandLine::run` (`studio_command_line.rs`), which either runs a command and returns its exit code (`match-meetings`, `join`, `clean-echo`, usage errors) or asks for the app, optionally on one recording's folder. `UntypeStudioApp` (`untype_studio_app.rs`) then starts GPUI through `native_look::shell`: the AppKit menu bar, the key bindings, the main window (1180 × 732 pt, which is also its minimum; frame saved by AppKit under `main-AppWindow-1`, the name SwiftUI gives it), the Settings window, the update window, the Dock-reopen handler and the terminate hook (minutes still being written, a copy still being made).
+**Start.** `main.rs` gives the arguments to `StudioCommandLine::run` (`studio_command_line.rs`), which either runs a command and returns its exit code (`match-meetings`, `join`, `clean-echo`, those of `cli/`, usage errors) or asks for the app, optionally on one recording's folder. `UntypeStudioApp` (`untype_studio_app.rs`) then starts GPUI through `native_look::shell`: the AppKit menu bar, the key bindings, the main window (1180 × 732 pt, which is also its minimum; frame saved by AppKit under `main-AppWindow-1`, the name SwiftUI gives it), the Settings window, the update window, the Dock-reopen handler and the terminate hook (minutes still being written, a copy still being made).
 
 **Models are entities.** Each Swift `@Observable` class is a GPUI entity with the same properties and methods; a setter ends in `cx.notify()`, and views observe the entities they read.
 

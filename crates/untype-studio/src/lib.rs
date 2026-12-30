@@ -11,8 +11,11 @@
 //! studio_environment, main_signal}`, `join_command`,
 //! `clean_echo_command` — and its views: `views::{recording_detail_view,
 //! transcript_pane, inspector_pane, join_view}`.
+//!
+//! `cli`: the commands the Swift app does not have.
 
 pub mod clean_echo_command;
+pub mod cli;
 pub mod foundation_bridge;
 pub mod join_command;
 pub mod model;
