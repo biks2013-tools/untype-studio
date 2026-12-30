@@ -11,11 +11,9 @@ use ntakker_settings_ui::panes::azure_batch_settings_view::AzureBatchSettingsVie
 use ntakker_settings_ui::panes::azure_realtime_settings_view::AzureRealtimeSettingsView;
 use ntakker_settings_ui::panes::eleven_labs_settings_view::ElevenLabsSettingsView;
 use ntakker_settings_ui::panes::gemini_settings_view::GeminiSettingsView;
-use ntakker_settings_ui::panes::parakeet_settings_view::ParakeetSettingsView;
 use ntakker_settings_ui::panes::scroll_pane::ScrollPane;
 use ntakker_settings_ui::panes::shared_core_panes::StudioSettings;
 use ntakker_settings_ui::panes::soniox_settings_view::SonioxSettingsView;
-use ntakker_settings_ui::panes::whisper_kit_settings_view::WhisperKitSettingsView;
 use ntakker_settings_ui::{SettingsFile, SharedSettingsStore, SharedSettingsView};
 
 fn fixtures() -> PathBuf {
@@ -39,8 +37,6 @@ fn open(pane: &str, file: &SettingsFile) {
             let pending = asking.appear();
             asking.pane_mut().elapse_debounces(pending);
         }
-        "whisperkit" => rows(WhisperKitSettingsView::pane(file)),
-        "parakeet" => rows(ParakeetSettingsView::pane(file)),
         "gemini" => rows(GeminiSettingsView::pane(file)),
         "soniox" => rows(SonioxSettingsView::pane(file)),
         "azure" => rows(AzureBatchSettingsView::pane(file)),
@@ -55,7 +51,7 @@ fn open(pane: &str, file: &SettingsFile) {
 fn opening_a_pane_writes_what_the_swift_pane_writes() {
     let mut panes = vec!["general".to_string()];
     panes.extend(SharedSettingsView::shared_pane_ids());
-    assert_eq!(panes.len(), 12);
+    assert_eq!(panes.len(), 10);
     let mut checked = 0;
     let mut failures = Vec::new();
     for seed in ["missing", "values", "odd", "no-trailing-newline", "padded"] {
@@ -84,6 +80,6 @@ fn opening_a_pane_writes_what_the_swift_pane_writes() {
             checked += 1;
         }
     }
-    assert_eq!(checked, 60);
+    assert_eq!(checked, 50);
     assert!(failures.is_empty(), "{} of {checked} differ:\n{}", failures.len(), failures.join("\n\n"));
 }

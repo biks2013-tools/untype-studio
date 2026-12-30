@@ -127,13 +127,11 @@ impl TranscriptionSettings {
     pub const FOOTNOTE_KEYS: [&'static str; 4] =
         [keys::TRANSCRIBE, keys::TRANSCRIBE_SOURCE, keys::TRANSCRIBE_FORMAT, keys::TRANSCRIBE_LANGUAGE];
 
-    /// `TranscriptionSettingsPane.providers`.
-    pub const PROVIDERS: [(&'static str, &'static str); 10] = [
+    /// `TranscriptionSettingsPane.providers`, without [`Self::NTAKKER_ONLY`].
+    pub const PROVIDERS: [(&'static str, &'static str); 8] = [
         ("none", "Off — no transcription"),
         ("apple", "Apple (on this Mac)"),
         ("apple-cloud", "Apple Cloud"),
-        ("parakeet", "Parakeet (on this Mac)"),
-        ("whisperkit", "WhisperKit (on this Mac)"),
         ("soniox", "Soniox"),
         ("gemini", "Google Gemini"),
         ("azure", "Azure OpenAI"),
@@ -141,8 +139,14 @@ impl TranscriptionSettings {
         ("elevenlabs", "ElevenLabs"),
     ];
 
-    pub fn provider_choices() -> Vec<Choice> {
-        Self::PROVIDERS.iter().map(|(id, name)| Choice::new(*id, *name)).collect()
+    /// Providers ntakker still has and the studio does not offer: shown only
+    /// while the settings file names one.
+    pub const NTAKKER_ONLY: [(&'static str, &'static str); 2] =
+        [("parakeet", "Parakeet (set in ntakker)"), ("whisperkit", "WhisperKit (set in ntakker)")];
+
+    pub fn provider_choices(current: &str) -> Vec<Choice> {
+        let kept = Self::NTAKKER_ONLY.iter().filter(|(id, _)| *id == current);
+        Self::PROVIDERS.iter().chain(kept).map(|(id, name)| Choice::new(*id, *name)).collect()
     }
 
     pub fn source_choices() -> Vec<Choice> {
@@ -518,7 +522,7 @@ impl Render for TranscriptionSettingsPane {
                         .row(FormRow::new(TranscriptionSettings::PROVIDER_LABEL).control(setting_picker(
                             "provider",
                             TranscriptionSettings::PROVIDER,
-                            TranscriptionSettings::provider_choices(),
+                            TranscriptionSettings::provider_choices(&TranscriptionSettings::PROVIDER.get(store)),
                             &self.store,
                             cx,
                         )))

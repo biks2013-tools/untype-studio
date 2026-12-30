@@ -15,7 +15,7 @@ set -eu
 WHICH="$1"; SEED="$2"; OUT="$3"; shift 3
 SCRATCH="${SCRATCH:-/private/tmp/claude-501/s/359915584338/scratchpad/settings}"
 TARGET="$HOME/Library/Caches/untype-studio-2-target"
-PANES=(general recording transcription asking whisperkit parakeet gemini soniox azure azureRealtime elevenlabs studio)
+PANES=(general recording transcription asking gemini soniox azure azureRealtime elevenlabs studio)
 if [[ $# -gt 0 ]]; then PANES=("$@"); fi
 mkdir -p "$OUT"
 for pane in $PANES; do

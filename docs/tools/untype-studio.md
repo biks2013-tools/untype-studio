@@ -80,7 +80,7 @@
           bundle: `Contents/MacOS/untype-studio` (from `cargo build --release
           -p untype-studio`), `Contents/Info.plist` (copied verbatim from
           `crates/untype-studio/resources/UntypeStudio-Info.plist`, a copy of
-          the Swift project's; the same file, with the workspace version, is
+          the Swift project's; the same file is
           embedded into the executable by `crates/untype-studio/build.rs`),
           `Contents/Resources/AppIcon.icns` (from
           `crates/untype-studio/resources/StudioAppIcon.icns`, a copy of the
@@ -104,7 +104,9 @@
           `dist/release/` and the cask to `homebrew-tap/Casks/`. Required:
           `UNTYPE_STUDIO_SIGN_IDENTITY`, `NOTARY_PROFILE`,
           `CARGO_TARGET_DIR`. Publish on `biks2013-tools/untype-studio` with a version
-          above the released one (set it in `Cargo.toml` and in the Info.plist):
+          above the released one (set it in `Cargo.toml` and in the Info.plist)
+          and the build number (`CFBundleVersion` in the Info.plist, a whole
+          number) one higher than the last release's; the script checks both:
           installed copies, the Swift ones too, then update themselves. First
           run for 0.10.0 (2026-12-29).
         - Not ported: `redeploy-untype-studio.sh` (install to
@@ -131,7 +133,11 @@
         after that it needs no network. Languages: ar, de, el, en, es, fr, it,
         ja, ko, nl, pl, pt, vi, zh. Give those spoken, the main one first
         (`el, en`); left blank, `NTAKKER_TRANSCRIBE_LANGUAGE` is used, else all
-        14 are looked for. It has no other settings. How it works and what was
+        14 are looked for. **Settings ▸ Cohere Transcribe 2** (from 0.12.0) shows
+        whether the model is on the Mac, downloads it ahead of the first use
+        (Cancel keeps what came), removes it, and has the same languages field
+        as the Re-transcribe tab. The model itself has no options; nothing of it
+        is in ntakker's settings file, whose live transcription does not have it. How it works and what was
         measured: `docs/plans/plan-001-cohere-transcribe.md`. Checks with the
         real model: `UNTYPE_COHERE_RUN=1 cargo test -p ntakker-providers --test cohere`.
 
@@ -677,8 +683,8 @@
         ## Shared settings file
 
         The Settings window (⌘,) starts with the studio's own **General**
-        pane (Appearance, below), then the same shared settings view as
-        ntakker's: Recording, Transcription, Asking, each provider and Studio,
+        pane (version and build number, Appearance, Updates) and **Cohere
+        Transcribe 2** (above), then the shared settings view of ntakker: Recording, Transcription, Asking, each provider and Studio,
         all stored in `~/.tool-agents/ntakker/.env`. The library is the shared
         recordings folder `NTAKKER_RECORDINGS_DIR` (the one ntakker records
         into; a folder chosen in an earlier version is carried over once), and
@@ -686,6 +692,12 @@
         `NTAKKER_STUDIO_ECHO_*` there; the per-recording echo delay stays in
         `<stem>.studio.json`. Changes made in ntakker or in the file show up at
         once.
+
+        WhisperKit and Parakeet have no panes from 0.12.0, and are not offered
+        as live provider: the studio does not use them. ntakker still has both;
+        their `NTAKKER_WHISPERKIT_*` and `NTAKKER_PARAKEET_*` settings are left
+        as they are, and one that is ntakker's provider now is shown as
+        "set in ntakker".
 
         ## Appearance
 

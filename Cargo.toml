@@ -1,11 +1,11 @@
-# untype studio 2 — the Rust + GPUI port of untype studio
-# (source of truth for behaviour: ../untype-studio, Swift).
+# untype studio, in Rust and GPUI: a port of the Swift app, which is in
+# BikS2013-tools-history/untype-studio (0.9.2).
 [workspace]
 resolver = "3"
 members = ["crates/*"]
 
 [workspace.package]
-version = "0.11.0"
+version = "0.12.0"
 edition = "2024"
 license = "MIT"
 publish = false

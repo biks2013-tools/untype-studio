@@ -8,7 +8,7 @@ use gpui::{
 };
 use native_look::prelude::*;
 use native_look::shell::content_root;
-use ntakker_settings_ui::{SettingsPane, SettingsWindow, SharedSettingsView};
+use ntakker_settings_ui::{SettingsPane, SettingsWindow, SharedSettingsView, UserDefaults};
 
 use crate::widgets::sidebar_look::SidebarLook;
 use crate::model::library_store::LibraryStore;
@@ -16,6 +16,8 @@ use crate::model::studio_appearance::{AppearanceChanged, StudioAppearancePicker}
 use crate::model::studio_update_model::{StudioUpdateModel, StudioUpdateSettingsSection};
 use crate::model::player_controller::PlayerKeys;
 use crate::untype_studio_app::{PlaybackKeyTarget, PlaybackKeys, ToggleSidebar};
+use crate::foundation_bridge as fb;
+use crate::views::cohere_settings::CohereSettingsPane;
 use crate::views::join_view::JoinView;
 use crate::views::library_sidebar::LibrarySidebar;
 use crate::views::recording_detail_view::RecordingDetailView;
@@ -356,12 +358,12 @@ impl StudioSettingsView {
 
     /// What the window is made of.
     pub fn window() -> SettingsWindow {
-        SettingsWindow::new("untype studio Settings", Self::SELECTION_KEY).leading(vec![SettingsPane::new(
-            "general",
-            "General",
-            "gearshape",
-            |_, cx| cx.new(StudioGeneralSettingsPane::new),
-        )])
+        SettingsWindow::new("untype studio Settings", Self::SELECTION_KEY).leading(vec![
+            SettingsPane::new("general", "General", "gearshape", |_, cx| cx.new(StudioGeneralSettingsPane::new)),
+            SettingsPane::new(CohereSettingsPane::ID, CohereSettingsPane::TITLE, "cpu", |window, cx| {
+                cx.new(|cx| CohereSettingsPane::new(UserDefaults::standard(), window, cx))
+            }),
+        ])
     }
 
     /// Opens the Settings window, or brings it forward (`SettingsLink`,
@@ -381,6 +383,9 @@ impl StudioGeneralSettingsPane {
     pub const APPEARANCE_NOTE: &'static str =
         "Dark or light for every studio window. System follows your macOS appearance.";
 
+    /// Shown for the version of a program that is not the app (a test).
+    pub const NO_BUNDLE: &'static str = "development build";
+
     pub fn new(cx: &mut Context<Self>) -> Self {
         let updates = StudioUpdateModel::shared(cx);
         cx.observe(&updates, |_, _, cx| cx.notify()).detach();
@@ -390,7 +395,7 @@ impl StudioGeneralSettingsPane {
 }
 
 impl StudioGeneralSettingsPane {
-    fn section(header: &'static str, rows: Section) -> impl IntoElement {
+    pub(crate) fn section(header: &'static str, rows: Section) -> impl IntoElement {
         div()
             .flex()
             .flex_col()
@@ -398,32 +403,60 @@ impl StudioGeneralSettingsPane {
             .child(div().px(px(10.)).pb(px(10.)).native_font(Font::HEADLINE).child(header))
             .child(rows)
     }
+
+    /// `Form { … }.formStyle(.grouped)` with the measures of the Swift app's
+    /// General pane: 30 pt between sections and 10 pt under a header
+    /// (`native_look`'s `Form` has 20 and 9). Scrolls.
+    pub(crate) fn form(id: &'static str, cx: &App) -> SettingsForm {
+        SettingsForm {
+            id,
+            column: div().flex().flex_col().w_full().p(px(20.)).gap(px(30.)).native_font(Font::BODY).fg(Fg::Primary, cx),
+        }
+    }
+
+    /// The version and the build of this copy, to be selected and copied.
+    fn version_section() -> Section {
+        let value = |id: &'static str, value: Option<String>| {
+            text(value.unwrap_or_else(|| Self::NO_BUNDLE.to_string())).fg(Fg::Secondary).selectable(id)
+        };
+        Section::new()
+            .row(FormRow::new("Version").control(value("studio-version", fb::bundle_info("CFBundleShortVersionString"))))
+            .row(FormRow::new("Build").control(value("studio-build", fb::bundle_info("CFBundleVersion"))))
+    }
+}
+
+/// See [`StudioGeneralSettingsPane::form`].
+#[derive(IntoElement)]
+pub(crate) struct SettingsForm {
+    id: &'static str,
+    column: gpui::Div,
+}
+
+impl ParentElement for SettingsForm {
+    fn extend(&mut self, elements: impl IntoIterator<Item = gpui::AnyElement>) {
+        self.column.extend(elements);
+    }
+}
+
+impl gpui::RenderOnce for SettingsForm {
+    fn render(self, _: &mut Window, _: &mut App) -> impl IntoElement {
+        div().id(self.id).size_full().overflow_y_scroll().child(self.column)
+    }
 }
 
 impl Render for StudioGeneralSettingsPane {
     fn render(&mut self, _: &mut Window, cx: &mut Context<Self>) -> impl IntoElement {
-        div().id("studio-general-settings").size_full().overflow_y_scroll().child(
-            // `Form { … }.formStyle(.grouped)` with this pane's measures on
-            // the Swift app: 30 pt between sections and 10 pt under a
-            // header (`native_look`'s `Form` has 20 and 9).
-            div()
-                .flex()
-                .flex_col()
-                .w_full()
-                .p(px(20.))
-                .gap(px(30.))
-                .native_font(Font::BODY)
-                .fg(Fg::Primary, cx)
-                .child(Self::section(
-                    "Appearance",
-                    Section::new()
-                        .row(StudioAppearancePicker::segmented_row("Theme", cx))
-                        .row(FormRow::custom(text(Self::APPEARANCE_NOTE).font(Font::CAPTION).fg(Fg::Secondary))),
-                ))
-                .child(Self::section(
-                    StudioUpdateSettingsSection::HEADER,
-                    StudioUpdateSettingsSection::section(&self.updates, cx),
-                )),
-        )
+        Self::form("studio-general-settings", cx)
+            .child(Self::section("untype studio", Self::version_section()))
+            .child(Self::section(
+                "Appearance",
+                Section::new()
+                    .row(StudioAppearancePicker::segmented_row("Theme", cx))
+                    .row(FormRow::custom(text(Self::APPEARANCE_NOTE).font(Font::CAPTION).fg(Fg::Secondary))),
+            ))
+            .child(Self::section(
+                StudioUpdateSettingsSection::HEADER,
+                StudioUpdateSettingsSection::section(&self.updates, cx),
+            ))
     }
 }

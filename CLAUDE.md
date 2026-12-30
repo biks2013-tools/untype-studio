@@ -55,7 +55,7 @@
 
 - **Rule overridden**: "Tools created in the context of a project are always written in TypeScript."
 - **Approved**: 2026-12-26 (user request: "a full and exact copy of the application in Rust; the UI implemented with the GPUI framework").
-- **Scope**: this project (`untype-studio-2`).
+- **Scope**: this project (`untype-studio`; its folder is still `untype-studio-2`).
 
 ### Exception 002 — Controls are drawn by the shared `gpui-lib`, not copied from the Swift app's pixels
 
@@ -68,12 +68,12 @@
 
 - **Rule overridden**: "a full and exact copy" (Exception 001), for re-transcription only.
 - **Approved**: 2026-12-30 (user request: a current local model that understands Greek and English together, in place of the old Whisper and Parakeet).
-- **Scope**: the provider `cohere` (Cohere Transcribe 2 through transcribe.cpp), first in the Re-transcribe tab and its default. ntakker's settings, its list of providers and the Settings panes are not touched.
-- **How to apply**: `docs/plans/plan-001-cohere-transcribe.md`. WhisperKit, Parakeet and the Swift bridge were removed on 2026-12-30, after the user's trial. Their panes in Settings stay: they edit ntakker's settings, which its recorder uses.
+- **Scope**: the provider `cohere` (Cohere Transcribe 2 through transcribe.cpp), first in the Re-transcribe tab and its default, with a pane of the app's own in Settings. ntakker's settings file and the meaning of its keys are not touched; `cohere` must never be written to `NTAKKER_TRANSCRIBE` (it would stop ntakker's recorder).
+- **How to apply**: `docs/plans/plan-001-cohere-transcribe.md`. WhisperKit, Parakeet and the Swift bridge were removed on 2026-12-30, after the user's trial. Their panes in Settings went too, at the user's request of the same day (0.12.0). The core still reads their keys and ids, because ntakker's file may hold them.
 
 ### What this project is
 
-A port of `../untype-studio` (Swift). The Swift project is the specification; the porting rules are in `docs/design/project-design.md` §2. Like the Swift app it has no configuration folder of its own: it reads and edits ntakker's settings file `~/.tool-agents/ntakker/.env` (`NTAKKER_*`). A missing required setting is reported as an error; nothing is defaulted beyond what the Swift app defaults.
+untype studio in Rust, a port of the Swift app (now in `BikS2013-tools-history/untype-studio`; `../untype-studio` in the documents is a checkout of it). Public repository: `biks2013-tools/untype-studio`, one clean commit per release (local branch `public`); `origin` (`untype-studio-2`) is private and its history must not be published. The Swift project is the specification; the porting rules are in `docs/design/project-design.md` §2. Like the Swift app it has no configuration folder of its own: it reads and edits ntakker's settings file `~/.tool-agents/ntakker/.env` (`NTAKKER_*`). A missing required setting is reported as an error; nothing is defaulted beyond what the Swift app defaults.
 
 ### Building
 
@@ -83,7 +83,7 @@ The folder is on a shared (VirtioFS) volume. Build with the target directory on 
 CARGO_TARGET_DIR="$HOME/Library/Caches/untype-studio-2-target" cargo build
 ```
 
-The app bundle is made by `scripts/package-app.sh`, which requires `CARGO_TARGET_DIR` (no default) and CMake and writes `dist/untype-studio.app`, ad-hoc signed unless `CODESIGN_IDENTITY` is set. A public release is made by `scripts/release.sh` (Developer ID, notarization, cask).
+The app bundle is made by `scripts/package-app.sh`, which requires `CARGO_TARGET_DIR` (no default) and CMake and writes `dist/untype-studio.app`, ad-hoc signed unless `CODESIGN_IDENTITY` is set. A public release is made by `scripts/release.sh` (Developer ID, notarization, cask); raise the version (`Cargo.toml`, Info.plist) and the build number (`CFBundleVersion`, a whole number) first.
 
 Rust is pinned to 1.100.1 (`rust-toolchain.toml`): GPUI 0.3.0 does not compile with 1.98.1. The build needs `gpui-lib` at `../../../worktrail/gpui-lib` (relative to this folder).
 

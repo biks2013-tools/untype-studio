@@ -5,8 +5,8 @@
 //! domain — also when it is not inside an `.app`.
 //!
 //! The plist is `resources/UntypeStudio-Info.plist` (a copy of the Swift
-//! project's `Resources/UntypeStudio-Info.plist`) with both version strings
-//! replaced by the workspace version.
+//! project's `Resources/UntypeStudio-Info.plist`) with the version replaced by
+//! the workspace version. The build number (`CFBundleVersion`) is the plist's.
 
 use std::path::PathBuf;
 
@@ -24,8 +24,7 @@ fn main() {
         } else {
             out.push_str(line);
         }
-        version_follows =
-            line.contains("<key>CFBundleShortVersionString</key>") || line.contains("<key>CFBundleVersion</key>");
+        version_follows = line.contains("<key>CFBundleShortVersionString</key>");
     }
     let path = PathBuf::from(std::env::var("OUT_DIR").expect("OUT_DIR")).join("UntypeStudio-Info.plist");
     std::fs::write(&path, out).expect("the plist in OUT_DIR");

@@ -1,5 +1,5 @@
 // swift-tools-version:6.2
-// swift-reference — the Swift reference harness of untype studio 2.
+// swift-reference — the Swift reference harness of untype studio.
 //
 // Compiles the ORIGINAL Swift sources of untype studio, unchanged, and
 // exposes them through the `swiftref` command-line executable, so that

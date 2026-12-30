@@ -3,6 +3,8 @@
 use std::fs::{self, File, OpenOptions};
 use std::io::{Read, Seek, SeekFrom, Write};
 use std::path::{Path, PathBuf};
+use std::sync::{Mutex, MutexGuard, TryLockError};
+use std::time::Duration;
 
 use ntakker_core::CancelFlag;
 use sha2::{Digest, Sha256};
@@ -37,6 +39,38 @@ pub(crate) const LANGUAGE: ModelFile = ModelFile {
     sha256: "063e6cb0af3d53085fc7d68356dfde5ecee2ffa7bc79855f7e4ff930081bfe3a",
 };
 
+/// All of them, the large one last.
+pub(crate) const ALL: [&ModelFile; 3] = [&SPEECH, &LANGUAGE, &TRANSCRIBE];
+
+/// Held while a file is downloaded or removed: Settings and a
+/// re-transcription may ask for the same one at once.
+static CHANGING: Mutex<()> = Mutex::new(());
+
+/// The turn to change the files; `None` while somebody else has it.
+fn try_turn() -> Option<MutexGuard<'static, ()>> {
+    match CHANGING.try_lock() {
+        Ok(turn) => Some(turn),
+        Err(TryLockError::Poisoned(turn)) => Some(turn.into_inner()),
+        Err(TryLockError::WouldBlock) => None,
+    }
+}
+
+/// Removes `files`, whole and partial, from `folder`.
+pub(crate) fn remove(files: &[&ModelFile], folder: &Path) -> Result<(), String> {
+    let _turn = try_turn().ok_or("the model is being downloaded")?;
+    for file in files {
+        for path in [folder.join(file.name), file.partial(folder)] {
+            match fs::remove_file(&path) {
+                Err(e) if e.kind() != std::io::ErrorKind::NotFound => {
+                    return Err(format!("could not remove {}: {e}", file.name));
+                }
+                _ => {}
+            }
+        }
+    }
+    Ok(())
+}
+
 /// `~/Library/Application Support/untype-studio/Models`.
 pub(crate) fn folder() -> Result<PathBuf, String> {
     let home = std::env::var_os("HOME").ok_or("HOME is not set, so the folder of the models is unknown")?;
@@ -44,6 +78,22 @@ pub(crate) fn folder() -> Result<PathBuf, String> {
 }
 
 impl ModelFile {
+    pub(crate) fn is_in(&self, folder: &Path) -> bool {
+        fs::metadata(folder.join(self.name)).is_ok_and(|m| m.len() == self.size)
+    }
+
+    fn partial(&self, folder: &Path) -> PathBuf {
+        folder.join(format!("{}.partial", self.name))
+    }
+
+    /// The bytes that are on disk, of a whole file or of a partial one.
+    pub(crate) fn bytes_in(&self, folder: &Path) -> u64 {
+        if self.is_in(folder) {
+            return self.size;
+        }
+        fs::metadata(self.partial(folder)).map_or(0, |m| m.len().min(self.size))
+    }
+
     /// Where the file is, downloading it when it is not there. A download
     /// that was interrupted goes on from where it stopped. The name appears
     /// only once the content is checked, so a file with it is whole.
@@ -54,12 +104,26 @@ impl ModelFile {
         report: &mut dyn FnMut(&str),
     ) -> Result<PathBuf, String> {
         let path = folder.join(self.name);
-        if fs::metadata(&path).is_ok_and(|m| m.len() == self.size) {
+        if self.is_in(folder) {
             return Ok(path);
         }
         let cannot = |what: &str, why: &dyn std::fmt::Display| format!("could not {what} {}: {why}", self.name);
+        let _turn = loop {
+            if let Some(turn) = try_turn() {
+                break turn;
+            }
+            if cancel.is_some_and(CancelFlag::is_cancelled) {
+                return Err(cannot("download", &"cancelled"));
+            }
+            report("Waiting for the download that is running…");
+            std::thread::sleep(Duration::from_millis(200));
+        };
+        // Whoever had the turn may have brought it.
+        if self.is_in(folder) {
+            return Ok(path);
+        }
         fs::create_dir_all(folder).map_err(|e| cannot("make the folder of", &e))?;
-        let partial = folder.join(format!("{}.partial", self.name));
+        let partial = self.partial(folder);
         let mut file = OpenOptions::new()
             .create(true)
             .truncate(false)
@@ -186,6 +250,8 @@ mod tests {
         let path = file(url).ensure(dir.path(), None, &mut |s| said.push(s.to_string())).unwrap();
         assert_eq!(fs::read(&path).unwrap(), CONTENT);
         server.join().unwrap();
+        // (Another test may have the turn at first.)
+        said.retain(|s| !s.starts_with("Waiting"));
         assert!(said[0].starts_with("Downloading the model, once: 0%"), "{said:?}");
         // The server is gone.
         assert_eq!(file(url).ensure(dir.path(), None, &mut |_| panic!("nothing to say")).unwrap(), path);
@@ -199,6 +265,43 @@ mod tests {
         let path = file(url).ensure(dir.path(), None, &mut |_| {}).unwrap();
         assert_eq!(fs::read(path).unwrap(), CONTENT);
         assert!(server.join().unwrap().iter().any(|l| l.eq_ignore_ascii_case("range: bytes=2-")));
+    }
+
+    /// (Other tests may hold the turn for a moment.)
+    fn remove_soon(file: &ModelFile, folder: &Path) {
+        while let Err(why) = remove(&[file], folder) {
+            assert!(why.contains("being downloaded"), "{why}");
+            std::thread::sleep(Duration::from_millis(5));
+        }
+    }
+
+    #[test]
+    fn what_is_on_disk_is_counted_and_removed() {
+        let dir = tempfile::tempdir().unwrap();
+        let file = file("");
+        assert_eq!((file.is_in(dir.path()), file.bytes_in(dir.path())), (false, 0));
+        remove_soon(&file, dir.path());
+        fs::write(dir.path().join("m.gguf.partial"), b"he").unwrap();
+        assert_eq!((file.is_in(dir.path()), file.bytes_in(dir.path())), (false, 2));
+        fs::write(dir.path().join("m.gguf"), CONTENT).unwrap();
+        assert_eq!((file.is_in(dir.path()), file.bytes_in(dir.path())), (true, 5));
+        fs::write(dir.path().join("other"), b"x").unwrap();
+        remove_soon(&file, dir.path());
+        assert_eq!(fs::read_dir(dir.path()).unwrap().count(), 1, "only the model goes");
+    }
+
+    #[test]
+    fn two_downloads_of_one_file_take_turns() {
+        let dir = tempfile::tempdir().unwrap();
+        // The server answers once: the second one must find the first one's file.
+        let (url, server) = serve("200 OK", CONTENT);
+        std::thread::scope(|scope| {
+            for _ in 0..2 {
+                scope.spawn(|| file(url).ensure(dir.path(), None, &mut |_| {}).unwrap());
+            }
+        });
+        server.join().unwrap();
+        assert_eq!(fs::read_dir(dir.path()).unwrap().count(), 1);
     }
 
     #[test]

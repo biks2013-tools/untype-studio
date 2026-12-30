@@ -198,6 +198,14 @@ pub fn main_bundle_url() -> PathBuf {
     })
 }
 
+/// A text of the main bundle's Info.plist.
+pub fn bundle_info(key: &str) -> Option<String> {
+    autoreleasepool(|_| {
+        let value = NSBundle::mainBundle().objectForInfoDictionaryKey(&ns(key))?;
+        Some(value.downcast::<NSString>().ok()?.to_string())
+    })
+}
+
 /// `Bundle.main.bundleIdentifier`.
 pub fn main_bundle_identifier() -> Option<String> {
     autoreleasepool(|_| NSBundle::mainBundle().bundleIdentifier().map(|s| s.to_string()))

@@ -5,4 +5,5 @@
 pub mod cohere_transcribe_provider;
 pub(crate) mod engine;
 pub(crate) mod language_runs;
+pub mod model;
 pub(crate) mod model_files;

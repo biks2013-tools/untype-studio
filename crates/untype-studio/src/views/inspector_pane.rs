@@ -43,6 +43,7 @@ use untype_studio_kit::transcript::studio_metadata::LinkedMeeting;
 use crate::foundation_bridge as fb;
 use crate::model::library_store::LibraryStore;
 use crate::model::recording_workspace::{RecordingWorkspace, SpeakerSummary};
+use crate::views::cohere_settings::{RetranscribeLanguagesChanged, follow_languages, store_languages};
 use crate::views::markdown_text::MarkdownText;
 use crate::views::truncation_tooltip::{truncation_tooltip, truncation_tooltip_full};
 use crate::widgets::inspector_form::{InspectorForm, InspectorSection, form_row, labeled_row};
@@ -1706,7 +1707,7 @@ impl RetranscribePanel {
     pub const REPLACED_PROVIDERS: [&'static str; 2] = ["parakeet", "whisperkit"];
     pub const INTRODUCTION: &'static str = "Run the recording through a transcription provider again, for a better transcript or one from a different engine. The result is saved as a new transcript next to the recording, with exact timing; the existing ones stay.";
     pub const LANGUAGES_PROMPT: &'static str = "Languages, e.g. el, en (blank: provider decides)";
-    pub const SETTINGS_NOTE: &'static str = "Cohere Transcribe 2 runs on this Mac: no audio leaves it, and its model (2.4 GB) is downloaded the first time. Give it the languages spoken, the main one first. Keys and models of the others come from ntakker's settings (~/.tool-agents/ntakker/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
+    pub const SETTINGS_NOTE: &'static str = "Cohere Transcribe 2 runs on this Mac: no audio leaves it, and its model (2.4 GB) is downloaded the first time, or before that in Settings. Give it the languages spoken, the main one first. Keys and models of the others come from ntakker's settings (~/.tool-agents/ntakker/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
 
     pub fn new(
         workspace: Entity<RecordingWorkspace>,
@@ -1722,11 +1723,13 @@ impl RetranscribePanel {
         let languages = cx.new(|cx| InputState::new(window, cx).placeholder(Self::LANGUAGES_PROMPT).default_value(stored));
         cx.subscribe(&languages, |this, state, event: &InputEvent, cx| {
             if matches!(event, InputEvent::Change) {
-                let value = state.read(cx).value().to_string();
-                if this.defaults.string(Self::LANGUAGES_KEY).unwrap_or_default() != value {
-                    this.defaults.set_string(Self::LANGUAGES_KEY, &value);
-                }
+                store_languages(&state, &this.defaults, cx);
             }
+        })
+        .detach();
+        // Settings ▸ Cohere Transcribe 2 has the same field.
+        cx.observe_global_in::<RetranscribeLanguagesChanged>(window, |this, window, cx| {
+            follow_languages(&this.languages, &this.defaults, window, cx);
         })
         .detach();
         cx.observe(&workspace, |_, _, cx| cx.notify()).detach();

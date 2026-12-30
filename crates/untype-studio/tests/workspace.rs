@@ -2230,6 +2230,53 @@ fn the_minutes_language_and_the_retranscription_choices_are_stored(cx: &mut Test
     });
 }
 
+#[gpui::test]
+fn settings_and_the_retranscribe_tab_share_the_languages_and_show_the_model(cx: &mut TestAppContext) {
+    use untype_studio::views::cohere_settings::{CohereModelDownload, CohereSettingsPane};
+    use untype_studio_kit::retranscribe::{CohereModel, CohereModelStatus};
+    let mut f = Fixture::new();
+    let store = f.store(cx);
+    let ws = open(&store, cx, "recording-2026-12-18");
+    let suite = Suite::new("cohere-settings");
+    let models = tempfile::tempdir().unwrap();
+    // A part of the smallest file: an interrupted download.
+    std::fs::write(models.path().join("silero-vad-v6.2-F32.gguf.partial"), b"half").unwrap();
+    std::fs::write(models.path().join("not-ours"), b"x").unwrap();
+    let download = cx.update(|cx| CohereModelDownload::install(Ok(CohereModel::in_folder(models.path().to_path_buf())), cx));
+
+    let window = panel_window(cx);
+    let inspector = inspector(window, &ws, &suite.defaults, cx);
+    window.update(cx, |_, window, cx| inspector.update(cx, |pane, cx| pane.set_tab(Tab::Retranscribe, window, cx))).unwrap();
+    let tab = inspector.read_with(cx, |pane, _| pane.retranscribe_panel().cloned()).expect("the Re-transcribe panel");
+    let tab = tab.read_with(cx, |panel, _| panel.languages().clone());
+    let defaults = suite.defaults.clone();
+    let pane = window.update(cx, |_, window, cx| cx.new(|cx| CohereSettingsPane::new(defaults, window, cx))).unwrap();
+    let field = pane.read_with(cx, |pane, _| pane.languages().clone());
+
+    // What is typed in one place is in the other, and stored.
+    type_into(window, &field, "el, en", cx);
+    cx.run_until_parked();
+    assert_eq!(tab.read_with(cx, |state, _| state.value().to_string()), "el, en");
+    assert_eq!(suite.defaults.string(RetranscribePanel::LANGUAGES_KEY).as_deref(), Some("el, en"));
+    type_into(window, &tab, "de", cx);
+    cx.run_until_parked();
+    assert_eq!(field.read_with(cx, |state, _| state.value().to_string()), "de");
+
+    let status = download.read_with(cx, |d, _| d.status()).expect("a folder");
+    assert_eq!((status.bytes, status.is_installed()), (4, false));
+    let of = |bytes| CohereSettingsPane::status_text(CohereModelStatus { bytes, total: 2_380_296_544 });
+    assert_eq!(of(0), "Not downloaded (2.4 GB)");
+    assert_eq!(of(1_200_000_000), "1.2 GB of 2.4 GB downloaded");
+    assert_eq!(of(2_380_296_544), "Downloaded (2.4 GB)");
+
+    // Remove takes the model's files only.
+    download.update(cx, |d, cx| d.remove(cx));
+    download.read_with(cx, |d, _| assert_eq!((d.error(), d.status().unwrap().bytes), (None, 0)));
+    assert!(models.path().join("not-ours").exists());
+    assert!(CohereModel::languages_error(&["tr".to_string()]).unwrap().contains("does not know the language 'tr'"));
+    assert_eq!(CohereModel::languages_error(&["el-GR".to_string(), "en".to_string()]), None);
+}
+
 // MARK: - Files in iCloud (not in Swift)
 
 /// Stands in for iCloud: a file that is evicted keeps its name and loses its

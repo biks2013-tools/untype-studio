@@ -53,6 +53,8 @@ PLIST_BUNDLE_ID="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleIdentifier' "${PLI
 PLIST_EXECUTABLE="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleExecutable' "${PLIST_SRC}")"
 CRATE_VERSION="$(cargo pkgid -p "${APP_NAME}" | sed 's/.*[#@]//')"
 [[ "${PLIST_VERSION}" == "${CRATE_VERSION}" ]] || fail "Info.plist version ${PLIST_VERSION} is not the workspace version ${CRATE_VERSION}"
+PLIST_BUILD="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "${PLIST_SRC}")"
+[[ "${PLIST_BUILD}" =~ ^[1-9][0-9]*$ ]] || fail "the build number (CFBundleVersion) in Info.plist is not a whole number: ${PLIST_BUILD}"
 [[ "${PLIST_BUNDLE_ID}" == "${BUNDLE_ID}" ]] || fail "Info.plist bundle id is ${PLIST_BUNDLE_ID}, expected ${BUNDLE_ID}"
 [[ "${PLIST_EXECUTABLE}" == "${APP_NAME}" ]] || fail "Info.plist executable is ${PLIST_EXECUTABLE}, expected ${APP_NAME}"
 

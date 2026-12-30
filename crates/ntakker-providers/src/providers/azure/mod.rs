@@ -1,6 +1,6 @@
 //! Port of `Sources/NtakkerCore/Transcription/Providers/Azure` — the batch
 //! (REST) provider. The realtime WebSocket provider (`Azure/Realtime`) is
-//! not part of untype studio 2.
+//! not part of untype studio.
 
 pub mod azure_language_hints;
 pub mod azure_open_ai_config;

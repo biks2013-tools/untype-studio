@@ -11,7 +11,7 @@
 //! * [`TranscriptionProviderFactory`] and its input.
 //!
 //! The streaming providers of ntakker (Apple Speech, Apple cloud, Soniox,
-//! Azure realtime) are not part of untype studio 2; the factory refuses
+//! Azure realtime) are not part of untype studio; the factory refuses
 //! their ids, and those of WhisperKit and Parakeet, whose place on this Mac
 //! Cohere Transcribe 2 took on 2026-12-30.
 
@@ -25,6 +25,7 @@ pub use providers::azure::azure_language_hints::AzureLanguageHints;
 pub use providers::azure::azure_open_ai_config::AzureOpenAIConfig;
 pub use providers::azure::azure_open_ai_transcription_provider::AzureOpenAITranscriptionProvider;
 pub use providers::cohere::cohere_transcribe_provider::CohereTranscribeProvider;
+pub use providers::cohere::model::{CohereModel, CohereModelStatus};
 pub use providers::eleven_labs::eleven_labs_config::ElevenLabsConfig;
 pub use providers::eleven_labs::eleven_labs_transcription_provider::ElevenLabsTranscriptionProvider;
 pub use providers::gemini_rest_transcription_provider::GeminiRESTTranscriptionProvider;

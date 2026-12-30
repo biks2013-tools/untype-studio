@@ -15,7 +15,7 @@ set -eu
 BIN="${SETTINGSREF_BIN:-$HOME/Library/Caches/untype-studio-2-target/settings-ref-build/release/settingsref}"
 OUT="$1"
 SCRATCH="${SCRATCH:-/private/tmp/claude-501/s/359915584338/scratchpad/settings}"
-PANES=(general recording transcription asking whisperkit parakeet gemini soniox azure azureRealtime elevenlabs studio)
+PANES=(general recording transcription asking gemini soniox azure azureRealtime elevenlabs studio)
 for seed in missing "$OUT"/seeds/*.env; do
   name="${seed:t:r}"
   if [[ $# -ge 2 && "$name" != "$2" ]]; then continue; fi

@@ -23,12 +23,10 @@ use crate::panes::azure_batch_settings_view::AzureBatchSettingsView;
 use crate::panes::azure_realtime_settings_view::AzureRealtimeSettingsView;
 use crate::panes::eleven_labs_settings_view::ElevenLabsSettingsView;
 use crate::panes::gemini_settings_view::GeminiSettingsView;
-use crate::panes::parakeet_settings_view::ParakeetSettingsView;
 use crate::panes::scroll_pane::ScrollPane;
 use crate::panes::scroll_pane_view::{PaneModel, RowLayout, ScrollPaneView};
 use crate::panes::shared_core_panes::{RecordingSettingsPane, StudioSettingsPane, TranscriptionSettingsPane};
 use crate::panes::soniox_settings_view::SonioxSettingsView;
-use crate::panes::whisper_kit_settings_view::WhisperKitSettingsView;
 use crate::settings_file::SettingsFile;
 use crate::shared_settings_store::SharedSettingsStore;
 use crate::user_defaults::UserDefaults;
@@ -150,7 +148,7 @@ impl SharedSettingsView {
     pub const SHARED: &'static str = "Shared by ntakker, ntakker-cli and untype studio";
     pub const SHOW_FILE: &'static str = "Show File";
 
-    /// `SharedSettingsView.sharedPanes`.
+    /// `SharedSettingsView.sharedPanes`, without WhisperKit and Parakeet.
     pub fn shared_panes() -> Vec<SettingsPane> {
         vec![
             SettingsPane::new("recording", "Recording", "record.circle", |_, cx| {
@@ -167,8 +165,6 @@ impl SharedSettingsView {
                     ScrollPaneView::new(PaneModel::Asking(AskingSettingsView::new(&file)), RowLayout::Scroll, window, cx)
                 })
             }),
-            SettingsPane::rows("whisperkit", "WhisperKit (on-device)", "cpu", WhisperKitSettingsView::pane),
-            SettingsPane::rows("parakeet", "Parakeet (on-device)", "bird", ParakeetSettingsView::pane),
             SettingsPane::rows("gemini", "Gemini", "sparkles", GeminiSettingsView::pane),
             SettingsPane::rows("soniox", "Soniox", "waveform.path", SonioxSettingsView::pane),
             SettingsPane::rows("azure", "Azure OpenAI", "cloud", AzureBatchSettingsView::pane),

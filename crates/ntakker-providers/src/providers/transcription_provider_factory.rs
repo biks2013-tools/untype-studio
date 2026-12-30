@@ -2,7 +2,7 @@
 //!
 //! Deviation from Swift, on purpose: the streaming providers (`apple`,
 //! `apple-cloud`, `soniox`, `azure-openai-realtime`) are not part of
-//! untype studio 2 — the studio's `Retranscriber` refuses them before it
+//! untype studio — the studio's `Retranscriber` refuses them before it
 //! builds anything. Where the Swift factory would return one of them, this
 //! one fails with `NtakkerError::TranscriptionProviderUnavailable`. The
 //! checks the Swift factory makes before building them (API key, endpoint,
@@ -149,12 +149,12 @@ impl TranscriptionProviderFactory {
     /// The message of the error a streaming provider's id ends in (see the
     /// module's note).
     pub fn not_part_of_studio_reason(provider_id: &str) -> String {
-        format!("the '{provider_id}' provider transcribes live audio only and is not part of untype studio 2")
+        format!("the '{provider_id}' provider transcribes live audio only and is not part of untype studio")
     }
 
     /// The message for ntakker's own on-device providers.
     pub fn replaced_reason(provider_id: &str) -> String {
-        format!("the '{provider_id}' provider is not part of untype studio 2; use Cohere Transcribe 2")
+        format!("the '{provider_id}' provider is not part of untype studio; use Cohere Transcribe 2")
     }
 
     /// Build a concrete `TranscriptionProvider` from resolved options.

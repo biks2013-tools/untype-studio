@@ -150,7 +150,7 @@ fn build_matches_swift() {
                             "case {name}"
                         );
                         assert!(
-                            error.description().contains("is not part of untype studio 2"),
+                            error.description().contains("is not part of untype studio"),
                             "case {name}: {}",
                             error.description()
                         );

@@ -18,7 +18,6 @@ use ntakker_settings_ui::panes::shared_core_panes::{
     RecordingSettings, SharedFileFootnote, StudioSettings, TranscriptionSettings, selected_index,
 };
 use ntakker_settings_ui::panes::soniox_settings_view::SonioxSettingsView;
-use ntakker_settings_ui::panes::whisper_kit_settings_view::WhisperKitSettingsView;
 use ntakker_settings_ui::provider_key_field::ProviderKeyField;
 use ntakker_settings_ui::settings_row_helpers::{
     NumberBadge, PickerOption, RowEffects, SaveState, SettingsFloatRow, SettingsIntRow, SettingsPickerRow,
@@ -561,8 +560,6 @@ fn the_window_lists_the_shared_panes_in_swifts_order() {
         ("recording", "Recording", "record.circle"),
         ("transcription", "Transcription", "text.quote"),
         ("asking", "Asking (Q&A)", "bubble.left.and.text.bubble.right"),
-        ("whisperkit", "WhisperKit (on-device)", "cpu"),
-        ("parakeet", "Parakeet (on-device)", "bird"),
         ("gemini", "Gemini", "sparkles"),
         ("soniox", "Soniox", "waveform.path"),
         ("azure", "Azure OpenAI", "cloud"),
@@ -585,9 +582,6 @@ fn the_window_lists_the_shared_panes_in_swifts_order() {
 #[test]
 fn provider_panes_have_swifts_sections_and_rows() {
     let home = home();
-    let whisper = WhisperKitSettingsView::pane(&home.file);
-    assert_eq!(titles(&whisper), ["WhisperKit (on-device)", "Model", "Language", "Decoding task", "Decoding tunables"]);
-    assert_eq!(WhisperKitSettingsView::model_options().len(), 6);
     let soniox = SonioxSettingsView::pane(&home.file);
     assert_eq!(titles(&soniox), ["Soniox", "API key", "Model", "Diarization", "Endpoint (regional)", "Key expiry (optional)"]);
     let eleven = ElevenLabsSettingsView::pane(&home.file);
@@ -812,9 +806,14 @@ fn recording_pane_choices() {
 fn transcription_pane_languages() {
     let home = home();
     let mut store = SharedSettingsStore::new(home.file.clone());
-    assert_eq!(TranscriptionSettings::PROVIDERS.len(), 10);
+    assert_eq!(TranscriptionSettings::PROVIDERS.len(), 8);
     assert_eq!(TranscriptionSettings::PROVIDER.get(&store), "apple");
-    assert_eq!(selected_index(&TranscriptionSettings::provider_choices(), "apple"), Some(1));
+    assert_eq!(selected_index(&TranscriptionSettings::provider_choices("apple"), "apple"), Some(1));
+    // Only ntakker has these: one that is set stays shown, and is not offered otherwise.
+    assert_eq!(TranscriptionSettings::provider_choices("soniox").len(), 8);
+    let kept = TranscriptionSettings::provider_choices("parakeet");
+    assert_eq!(selected_index(&kept, "parakeet"), Some(8));
+    assert_eq!(kept[8].label, "Parakeet (set in ntakker)");
     assert_eq!(
         TranscriptionSettings::source_choices().iter().map(|c| c.tag.as_str()).collect::<Vec<_>>(),
         ["mixed", "mic", "system", "both"]

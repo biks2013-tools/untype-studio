@@ -52,7 +52,7 @@ impl CohereTranscribeProvider {
         Ok(CohereTranscribeProvider { languages: Self::known_languages(languages)?, folder, cancel })
     }
 
-    fn known_languages(hints: &[String]) -> Result<Vec<String>, NtakkerError> {
+    pub(super) fn known_languages(hints: &[String]) -> Result<Vec<String>, NtakkerError> {
         let mut known: Vec<String> = Vec::new();
         for hint in hints {
             let Some(code) = strip_bcp47_region(hint) else { continue };

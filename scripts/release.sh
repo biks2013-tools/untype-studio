@@ -39,10 +39,20 @@ ZIP="$OUT/$PRODUCT-$VERSION.zip"
 DMG="$OUT/$PRODUCT-$VERSION.dmg"
 CASK="$ROOT/homebrew-tap/Casks/$PRODUCT.rb"
 TAG="v$VERSION"
-echo "=== Releasing $PRODUCT $VERSION ($BUNDLE_ID) ==="
+BUILD="$(/usr/libexec/PlistBuddy -c 'Print :CFBundleVersion' "$PLIST")"
+echo "=== Releasing $PRODUCT $VERSION build $BUILD ($BUNDLE_ID) ==="
 
 CARGO_VERSION="$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -1)"
 [[ "$CARGO_VERSION" == "$VERSION" ]] || { echo "error: Cargo.toml says $CARGO_VERSION, $PLIST says $VERSION" >&2; exit 1; }
+
+# The build number goes up with every release: compared with the last one's
+# (tags of the public repository; before 0.12.0 it was the version itself).
+LAST="$(gh release view -R "$REPO" --json tagName -q .tagName)"
+LAST_BUILD="$(gh api -H 'Accept: application/vnd.github.raw' "repos/$REPO/contents/$PLIST?ref=$LAST" \
+  | plutil -extract CFBundleVersion raw -)"
+if [[ "$LAST_BUILD" =~ ^[0-9]+$ ]] && (( BUILD <= LAST_BUILD )); then
+  echo "error: build $BUILD is not above $LAST_BUILD, the build of $LAST" >&2; exit 1
+fi
 
 # 1. Tests. Any failure stops the release.
 cargo test --workspace --no-fail-fast
