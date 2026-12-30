@@ -3,10 +3,10 @@
 //
 // Compiles the ORIGINAL Swift sources of untype studio's NtakkerCore and
 // NtakkerSettingsUI, unchanged (`Sources/NtakkerCore` and
-// `Sources/NtakkerSettingsUI` are symbolic links into `../untype-studio`,
+// `Sources/NtakkerSettingsUI` are symbolic links into `../untype-studio-s`,
 // the technique of `test_scripts/swift-reference`), and shows the real
 // Settings panes in a window through the executable `settingsref`.
-// Dependencies and pins are those of `../untype-studio/Package.swift`.
+// Dependencies and pins are those of `../untype-studio-s/Package.swift`.
 import PackageDescription
 
 let package = Package(

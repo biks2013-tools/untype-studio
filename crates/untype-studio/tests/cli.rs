@@ -7,7 +7,7 @@
 //! (written by `UNTYPE_STUDIO_WRITE_FIXTURES=1` from the Swift app's
 //! binary, with the temporary home replaced by `<HOME>`). When the Swift
 //! binary is there (`UNTYPE_STUDIO_SWIFT_BIN`, or the app in
-//! `../untype-studio/dist`), the same runs are also compared with it live.
+//! `../untype-studio-s/dist`), the same runs are also compared with it live.
 //!
 //! Both binaries run with a clean environment and `CFFIXED_USER_HOME` set
 //! to a temporary home: no real setting or recording is read.
@@ -28,7 +28,7 @@ fn swift_bin() -> Option<PathBuf> {
         return Some(path);
     }
     let dist = Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../untype-studio/dist/untype-studio.app/Contents/MacOS/untype-studio");
+        .join("../../../untype-studio-s/dist/untype-studio.app/Contents/MacOS/untype-studio");
     dist.is_file().then_some(dist)
 }
 

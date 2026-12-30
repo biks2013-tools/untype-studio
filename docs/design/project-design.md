@@ -1,6 +1,6 @@
 # Project Design — untype studio (Rust + GPUI)
 
-untype studio is a port of **untype studio** (Swift / SwiftUI, `../untype-studio`, version 0.9.2 plus the uncommitted Trash work of 2026-12-16) to Rust, with the user interface written in GPUI. The Swift project is the specification: where this document and the Swift code disagree, the Swift code is right.
+untype studio is a port of **untype studio** (Swift / SwiftUI, `../untype-studio-s`, version 0.9.2 plus the uncommitted Trash work of 2026-12-16) to Rust, with the user interface written in GPUI. The Swift project is the specification: where this document and the Swift code disagree, the Swift code is right.
 
 Started 2026-12-26 (user request: a full and exact copy, checked against the existing implementation, with no deviation).
 

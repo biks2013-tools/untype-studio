@@ -2,7 +2,7 @@
 
 Read `docs/design/project-design.md` first (§2 porting rules and §3 conventions are binding). Then:
 
-- **Sources.** Swift specification (read-only, never modify, never run git in it): `/Volumes/My Shared Files/aiwork/tools/untype-studio`. Rust workspace: `/Volumes/My Shared Files/aiwork/tools/untype-studio-2`.
+- **Sources.** Swift specification (read-only, never modify, never run git in it): `/Volumes/My Shared Files/aiwork/tools/untype-studio-s`. Rust workspace: `/Volumes/My Shared Files/aiwork/tools/untype-studio`.
 - **Ownership.** Touch only the folders named in your task. Others work on other crates at the same time. If `cargo` cannot load the workspace because of someone else's half-written manifest, wait and retry. `Cargo.lock` is shared.
 - **Building.** Always `-p <your crate>` and your own target directory: `CARGO_TARGET_DIR="$HOME/Library/Caches/untype-studio-2-target/<your short name>"`.
 - **Dependencies.** Use `[workspace.dependencies]`. For a new one: latest stable version, check it for advisories (`cargo audit` after adding), add one line to the root `Cargo.toml` (re-read the file right before editing) and report it.

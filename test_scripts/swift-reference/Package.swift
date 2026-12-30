@@ -6,8 +6,8 @@
 // results of the Rust port can be compared with real Swift results.
 //
 // `Sources/NtakkerCore` and `Sources/UntypeStudioKit` are symbolic links to
-// `../untype-studio/Sources/…` (the specification, read-only). Nothing is
-// copied. Dependencies and pins are those of `../untype-studio/Package.swift`
+// `../untype-studio-s/Sources/…` (the specification, read-only). Nothing is
+// copied. Dependencies and pins are those of `../untype-studio-s/Package.swift`
 // (and its `Package.resolved`, copied next to this file).
 import PackageDescription
 

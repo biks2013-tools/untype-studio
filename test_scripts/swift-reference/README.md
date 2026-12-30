@@ -1,20 +1,20 @@
 # swift-reference — the Swift reference harness
 
-A SwiftPM package that compiles the **original Swift sources** of untype studio (`../../../untype-studio/Sources`), unchanged, and exposes them through one command-line executable, `swiftref`. The Rust port's differential tests give the same input to `swiftref` and to the Rust code and compare the outputs byte for byte (text) or sample for sample (audio).
+A SwiftPM package that compiles the **original Swift sources** of untype studio (`../../../untype-studio-s/Sources`), unchanged, and exposes them through one command-line executable, `swiftref`. The Rust port's differential tests give the same input to `swiftref` and to the Rust code and compare the outputs byte for byte (text) or sample for sample (audio).
 
 ## Layout
 
 ```
-Package.swift            same dependencies and pins as ../../../untype-studio/Package.swift
+Package.swift            same dependencies and pins as ../../../untype-studio-s/Package.swift
 Package.resolved         copy of untype studio's (same versions of every dependency)
 Sources/
-  NtakkerCore      ->    ../../../../untype-studio/Sources/NtakkerCore       (symbolic link)
-  UntypeStudioKit  ->    ../../../../untype-studio/Sources/UntypeStudioKit   (symbolic link)
+  NtakkerCore      ->    ../../../../untype-studio-s/Sources/NtakkerCore       (symbolic link)
+  UntypeStudioKit  ->    ../../../../untype-studio-s/Sources/UntypeStudioKit   (symbolic link)
   swiftref/
     main.swift           the table of subcommands
     Commands/            one file per subcommand
     Support/             Subcommand, the argument parser, raw audio files, block plans
-    App/PlayerController.swift -> ../../../../../../untype-studio/Sources/untype-studio/Model/PlayerController.swift
+    App/PlayerController.swift -> ../../../../../../untype-studio-s/Sources/untype-studio/Model/PlayerController.swift
                          (symbolic link: the app's player file, for `player-render`)
 ```
 
@@ -28,7 +28,7 @@ Build products stay off the shared volume:
 
 ```sh
 swift build -c release \
-  --package-path "/Volumes/My Shared Files/aiwork/tools/untype-studio-2/test_scripts/swift-reference" \
+  --package-path "/Volumes/My Shared Files/aiwork/tools/untype-studio/test_scripts/swift-reference" \
   --scratch-path "$HOME/Library/Caches/untype-studio-2-target/swiftref-build" \
   --product swiftref
 ```

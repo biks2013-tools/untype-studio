@@ -1,7 +1,7 @@
 # apple-av reference: the Swift side of the differential test
 
 `av_reference.swift` performs, with the framework calls of the Swift app
-(`../untype-studio`) and in the same way, the operations that `apple_av`
+(`../untype-studio-s`) and in the same way, the operations that `apple_av`
 wraps, and prints one `key=value` line per result. `tests/differential.rs`
 does the same through the wrappers and compares.
 

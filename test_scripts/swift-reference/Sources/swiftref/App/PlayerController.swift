@@ -1,1 +1,1 @@
-../../../../../../untype-studio/Sources/untype-studio/Model/PlayerController.swift
+../../../../../../untype-studio-s/Sources/untype-studio/Model/PlayerController.swift

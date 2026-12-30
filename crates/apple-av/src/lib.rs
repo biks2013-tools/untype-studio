@@ -1,5 +1,5 @@
 //! Safe, small wrappers over exactly the AVFoundation / Accelerate /
-//! Foundation calls the Swift app (`../untype-studio`) makes.
+//! Foundation calls the Swift app (`../untype-studio-s`) makes.
 //!
 //! Porting rule 3 of the project design: where Swift calls `AVAudioFile`,
 //! `AVAudioConverter`, `AVAudioEngine` or `vDSP_*`, Rust calls the same

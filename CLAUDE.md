@@ -55,7 +55,7 @@
 
 - **Rule overridden**: "Tools created in the context of a project are always written in TypeScript."
 - **Approved**: 2026-12-26 (user request: "a full and exact copy of the application in Rust; the UI implemented with the GPUI framework").
-- **Scope**: this project (`untype-studio`; its folder is still `untype-studio-2`).
+- **Scope**: this project (`untype-studio`; until 2026-12-30 its folder was `untype-studio-2`).
 
 ### Exception 002 — Controls are drawn by the shared `gpui-lib`, not copied from the Swift app's pixels
 
@@ -73,7 +73,7 @@
 
 ### What this project is
 
-untype studio in Rust, a port of the Swift app (now in `BikS2013-tools-history/untype-studio`; `../untype-studio` in the documents is a checkout of it). Public repository: `biks2013-tools/untype-studio`, one clean commit per release (local branch `public`); `origin` (`untype-studio-2`) is private and its history must not be published. The Swift project is the specification; the porting rules are in `docs/design/project-design.md` §2. Like the Swift app it has no configuration folder of its own: it reads and edits ntakker's settings file `~/.tool-agents/ntakker/.env` (`NTAKKER_*`). A missing required setting is reported as an error; nothing is defaulted beyond what the Swift app defaults.
+untype studio in Rust, a port of the Swift app (now in `BikS2013-tools-history/untype-studio`; `../untype-studio-s` in the documents is a checkout of it, which is needed only for the comparisons with it). Repository: `biks2013-tools/untype-studio` (`origin`, branch `main`), public: everything pushed is published at once, so look at new files and pictures for keys and private data before a commit. Commits carry the GitHub noreply address (set in this checkout's git configuration). The development history up to 0.12.0 is in the private `biks2013-tools/untype-studio-2`, which is no longer used; never merge it here. The Swift project is the specification; the porting rules are in `docs/design/project-design.md` §2. Like the Swift app it has no configuration folder of its own: it reads and edits ntakker's settings file `~/.tool-agents/ntakker/.env` (`NTAKKER_*`). A missing required setting is reported as an error; nothing is defaulted beyond what the Swift app defaults.
 
 ### Building
 

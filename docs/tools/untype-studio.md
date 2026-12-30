@@ -3,7 +3,7 @@
         `untype-studio` is a macOS-only Dock application for exploring and
         studying recordings made by `ntakker` / `ntakker-cli`. This project
         (`untype-studio-2`) is its port to Rust, with the user interface
-        written in GPUI; the Swift / SwiftUI project `../untype-studio`
+        written in GPUI; the Swift / SwiftUI project `../untype-studio-s`
         (version 0.9.2) is the specification, and this app has the same
         functions, the same command line, the same files on disk and the same
         bundle id (`com.giorgosmarinos.untype-studio`). It scans a library
@@ -908,7 +908,7 @@
         - [docs/design/project-design.md](../design/project-design.md) - the workspace, the porting rules and how the app is put together.
         - [docs/design/porting-brief.md](../design/porting-brief.md) - the rules every crate was written under.
         - [Issues - Pending Items.md](../../Issues%20-%20Pending%20Items.md) - state and every known difference from the Swift app.
-        - `../untype-studio/docs/tools/untype-studio.md` - the Swift app's own documentation (plans and refined requests are in that project).
+        - `../untype-studio-s/docs/tools/untype-studio.md` - the Swift app's own documentation (plans and refined requests are in that project).
         - [ntakker.md](https://github.com/biks2013-tools/ntakker/blob/master/docs/tools/ntakker.md) - the menu-bar app whose configuration and output folder the studio reuses.
         - [ntakker-cli.md](https://github.com/biks2013-tools/ntakker/blob/master/docs/tools/ntakker-cli.md) - the recording engine and transcript sidecar format.
     </info>

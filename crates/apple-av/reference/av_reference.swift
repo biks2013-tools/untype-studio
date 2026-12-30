@@ -2,7 +2,7 @@
 //
 // The Swift side of apple-av's differential test. It does, with the
 // same framework calls and in the same way as the Swift app
-// (../untype-studio), the operations the Rust wrappers expose, and
+// (../untype-studio-s), the operations the Rust wrappers expose, and
 // prints one `key=value` line per result: checksums (SHA-256) of the
 // samples read, of the files written, bit patterns of vDSP results.
 // `tests/differential.rs` does the same through `apple_av` and compares
