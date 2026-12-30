@@ -487,7 +487,7 @@ impl Gallery {
                 div().w(px(300.)).h(px(260.)).child(
                     ContentUnavailable::new("Choose your recordings folder")
                         .symbol("folder.badge.questionmark")
-                        .description("untype studio reads the recordings ntakker saved. Pick the folder that holds them.")
+                        .description("untype studio shows the recordings in one folder. Pick the folder that holds them.")
                         .action(Button::new("cuv-choose", "Choose Folder…").style(ButtonStyle::BorderedProminent)),
                 ),
             )

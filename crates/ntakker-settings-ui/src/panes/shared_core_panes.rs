@@ -2,8 +2,7 @@
 //!
 //! Recording, Transcription and Studio panes over the shared settings file.
 //! Values that are unset show the default the tools use for them; a change
-//! is written to ~/.tool-agents/ntakker/.env at once and seen by ntakker,
-//! ntakker-cli and untype studio.
+//! is written to ~/.tool-agents/untype-studio/.env at once.
 //!
 //! Each pane is a model (the `…Settings` types: what the controls show and
 //! what a change writes, no GPUI) and a view (`…SettingsPane`).
@@ -42,7 +41,7 @@ pub struct SharedFileFootnote;
 impl SharedFileFootnote {
     pub fn text(file: &SettingsFile, keys: &[&str]) -> String {
         format!(
-            "Saved in {} as {} — shared by ntakker, ntakker-cli and untype studio.",
+            "Saved in {} as {}.",
             file.display_path(),
             keys.join(", ")
         )
@@ -65,7 +64,7 @@ impl RecordingSettings {
     pub const CHOOSE: &'static str = "Choose…";
     pub const CHOOSE_PROMPT: &'static str = "Use This Folder";
     pub const SHOW_IN_FINDER: &'static str = "Show in Finder";
-    pub const FOLDER_NOTE: &'static str = "ntakker saves recordings here; untype studio shows the recordings in it.";
+    pub const FOLDER_NOTE: &'static str = "untype studio shows the recordings in this folder.";
     pub const AUDIO_HEADER: &'static str = "Audio";
     pub const FORMAT_LABEL: &'static str = "Format";
     pub const LAYOUT_LABEL: &'static str = "Layout";
@@ -74,7 +73,7 @@ impl RecordingSettings {
     pub const MICROPHONE_HEADER: &'static str = "Microphone";
     pub const DEVICE_LABEL: &'static str = "Device";
     pub const AEC_LABEL: &'static str = "Echo cancellation while recording";
-    pub const AEC_NOTE: &'static str = "Removes the speakers' sound from the microphone as it is recorded (ntakker's live echo canceller). Off by default.";
+    pub const AEC_NOTE: &'static str = "Removes the speakers' sound from the microphone as it is recorded. Off by default.";
     pub const FOOTNOTE_KEYS: [&'static str; 5] =
         [keys::RECORDINGS_DIR, keys::FORMAT, keys::LAYOUT, keys::MIC_DEVICE, keys::MIC_AEC];
 
@@ -127,7 +126,7 @@ impl TranscriptionSettings {
     pub const FOOTNOTE_KEYS: [&'static str; 4] =
         [keys::TRANSCRIBE, keys::TRANSCRIBE_SOURCE, keys::TRANSCRIBE_FORMAT, keys::TRANSCRIBE_LANGUAGE];
 
-    /// `TranscriptionSettingsPane.providers`, without [`Self::NTAKKER_ONLY`].
+    /// `TranscriptionSettingsPane.providers`, without [`Self::NOT_USED_HERE`].
     pub const PROVIDERS: [(&'static str, &'static str); 8] = [
         ("none", "Off — no transcription"),
         ("apple", "Apple (on this Mac)"),
@@ -141,11 +140,11 @@ impl TranscriptionSettings {
 
     /// Providers ntakker still has and the studio does not offer: shown only
     /// while the settings file names one.
-    pub const NTAKKER_ONLY: [(&'static str, &'static str); 2] =
-        [("parakeet", "Parakeet (set in ntakker)"), ("whisperkit", "WhisperKit (set in ntakker)")];
+    pub const NOT_USED_HERE: [(&'static str, &'static str); 2] =
+        [("parakeet", "Parakeet (not used by untype studio)"), ("whisperkit", "WhisperKit (not used by untype studio)")];
 
     pub fn provider_choices(current: &str) -> Vec<Choice> {
-        let kept = Self::NTAKKER_ONLY.iter().filter(|(id, _)| *id == current);
+        let kept = Self::NOT_USED_HERE.iter().filter(|(id, _)| *id == current);
         Self::PROVIDERS.iter().chain(kept).map(|(id, name)| Choice::new(*id, *name)).collect()
     }
 

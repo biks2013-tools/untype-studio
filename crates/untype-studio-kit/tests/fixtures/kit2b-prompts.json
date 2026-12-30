@@ -246,8 +246,8 @@
     "qa_system_prompt" : "You answer questions about one recorded conversation, using its transcript.\nEach transcript line starts with a timecode [hh:mm:ss] or [mm:ss], then the speaker.\nRules:\n- Base every statement on the transcript. If it does not contain the answer, say so plainly.\n- Cite the moments you rely on with their timecodes, copied exactly as they appear, e.g. [12:34].\n- The transcript comes from speech recognition and may contain misheard words; read through them.\n- Answer in the language of the question. Be concise; use Markdown lists when they help."
   },
   "env" : {
-    "NTAKKER_ASK_MODEL" : "test-model",
-    "NTAKKER_ASK_PROVIDER" : "ollama",
+    "UNTYPE_STUDIO_ASK_MODEL" : "test-model",
+    "UNTYPE_STUDIO_ASK_PROVIDER" : "ollama",
     "OLLAMA_HOST" : "http://127.0.0.1:9"
   },
   "headers" : [
@@ -955,10 +955,10 @@
   "missing_config" : {
     "case" : "missingRequiredConfig",
     "code" : 0,
-    "description" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "description" : "missing required config: UNTYPE_STUDIO_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/untype-studio/.env)",
     "domain" : "NtakkerCore.NtakkerError",
-    "localizedDescription" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
-    "shown" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "localizedDescription" : "missing required config: UNTYPE_STUDIO_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/untype-studio/.env)",
+    "shown" : "missing required config: UNTYPE_STUDIO_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/untype-studio/.env)",
     "type" : "NtakkerCore.NtakkerError"
   },
   "time_zone" : "Europe/Athens",

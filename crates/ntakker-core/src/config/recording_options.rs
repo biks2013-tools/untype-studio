@@ -91,7 +91,7 @@ raw_enum! {
 
 raw_enum! {
     /// Live-transcription provider identifier resolved from the
-    /// `NTAKKER_TRANSCRIBE` env-var or `--transcribe` CLI flag.
+    /// `UNTYPE_STUDIO_TRANSCRIBE` env-var or `--transcribe` CLI flag.
     ///
     /// `None` means transcription is disabled. `Apple` selects Apple's
     /// on-device `SpeechAnalyzer` streaming provider and is the default.

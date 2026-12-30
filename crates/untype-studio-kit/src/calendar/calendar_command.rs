@@ -1,7 +1,7 @@
 //! Port of `Sources/UntypeStudioKit/Calendar/CalendarCommand.swift`.
 //!
-//! Runs the configured calendar command (`NTAKKER_CALENDAR_COMMAND` in
-//! ~/.tool-agents/ntakker/.env) for a range of days and decodes the JSON
+//! Runs the configured calendar command (`UNTYPE_STUDIO_CALENDAR_COMMAND` in
+//! ~/.tool-agents/untype-studio/.env) for a range of days and decodes the JSON
 //! it prints. The command is a shell command line in which `{from}` and
 //! `{to}` are replaced by the first and last day (YYYY-MM-DD, local time,
 //! both included), e.g.
@@ -47,7 +47,7 @@ impl fmt::Display for CalendarCommandError {
         match self {
             Self::NotConfigured => write!(
                 f,
-                "No calendar command is configured. Set {key} in ~/.tool-agents/ntakker/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/fixer calendar export --from {{from}} --to {{to}} --no-description`."
+                "No calendar command is configured. Set {key} in ~/.tool-agents/untype-studio/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/fixer calendar export --from {{from}} --to {{to}} --no-description`."
             ),
             Self::MissingPlaceholders => write!(
                 f,

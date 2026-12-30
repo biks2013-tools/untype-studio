@@ -41,9 +41,9 @@ The programs are in `test_scripts/cohere-benchmark`.
 ## Decisions
 
 - **transcribe.cpp**, through its Rust crate `transcribe-cpp`: no Swift, and the two helper models run in it too.
-- **Provider id `cohere`, of this app only.** ntakker's enum of providers and its settings are not touched: an unknown `NTAKKER_TRANSCRIBE` would stop the recorder. The retranscriber makes the provider itself.
+- **Provider id `cohere`, of this app only.** The core's enum of providers and the settings file are not touched: `UNTYPE_STUDIO_TRANSCRIBE` is for live transcription. The retranscriber makes the provider itself.
 - **No options.** (From 0.12.0 Settings has a pane that shows, downloads and removes the model.) The model, its revision and its SHA-256 are fixed in `model_files.rs`. It is downloaded the first time to `~/Library/Application Support/untype-studio/Models` (2.4 GB), as WhisperKit and Parakeet do.
-- **Languages** come from the Re-transcribe tab, else from `NTAKKER_TRANSCRIBE_LANGUAGE`; the first is the main one. None: all 14 are looked for, a little less exact.
+- **Languages** come from the Re-transcribe tab, else from `UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE`; the first is the main one. None: all 14 are looked for, a little less exact.
 - **Unloading at the end of the process**: the library aborts when a model is still loaded then (`engine.rs`).
 
 ## After the trial (2026-12-30)

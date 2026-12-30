@@ -35,7 +35,7 @@ pub fn swiftref_bin() -> Option<PathBuf> {
 
 /// Whether the live run should write the fixtures instead of checking them.
 pub fn update_fixtures() -> bool {
-    std::env::var_os("NTAKKER_ASKING_UPDATE_FIXTURES").is_some()
+    std::env::var_os("ASKING_UPDATE_FIXTURES").is_some()
 }
 
 /// Run `swiftref <args>` and return its standard output's JSON lines.

@@ -3,8 +3,8 @@
 //!
 //!   cargo run -p untype-studio --example detail_library -- <home>
 //!
-//! Writes `<home>/Recordings` and `<home>/.tool-agents/ntakker/.env`
-//! (`NTAKKER_RECORDINGS_DIR` only). Refuses the account's real home. Run
+//! Writes `<home>/Recordings` and `<home>/.tool-agents/untype-studio/.env`
+//! (`UNTYPE_STUDIO_RECORDINGS_DIR` only). Refuses the account's real home. Run
 //! the apps with `CFFIXED_USER_HOME=<home>`.
 //!
 //!   * a split recording (mic + system files) of 200 s with two
@@ -225,11 +225,11 @@ fn main() {
     }
     transcript(&folder.join(format!("{stem}.transcript.jsonl")), at, "soniox", &long);
 
-    let settings = home.join(".tool-agents/ntakker");
+    let settings = home.join(".tool-agents/untype-studio");
     std::fs::create_dir_all(&settings).expect("the settings folder");
     std::fs::set_permissions(&settings, std::fs::Permissions::from_mode(0o700)).expect("the settings folder mode");
     let env = settings.join(".env");
-    std::fs::write(&env, format!("NTAKKER_RECORDINGS_DIR={}\n", nf::path_string(&library))).expect(".env");
+    std::fs::write(&env, format!("UNTYPE_STUDIO_RECORDINGS_DIR={}\n", nf::path_string(&library))).expect(".env");
     std::fs::set_permissions(&env, std::fs::Permissions::from_mode(0o600)).expect(".env mode");
     println!("{}", library.display());
 }

@@ -44,13 +44,36 @@ fn unescape(field: &str) -> String {
 }
 
 /// The rows of a fixture whose first field is `kind`, without that field.
+/// Swift's texts that differ on purpose: the studio does not name the
+/// recorder Swift's core came from, nor its commands. (Swift's, ours)
+const REWORDED: &[(&str, &str)] = &[
+    ("~/.tool-agents/ntakker-cli/.env", "~/.tool-agents/untype-studio/.env"),
+    ("See 'ntakker-cli start --help' for the accepted values.", "Correct it in Settings or in ~/.tool-agents/untype-studio/.env."),
+    ("before running ntakker-cli start.", "and try again."),
+    ("re-run ntakker-cli start.", "try again."),
+    ("enable ntakker-cli, then", "enable untype studio, then"),
+    ("Run 'ntakker-cli list-devices' to see the available UIDs and names.", "Choose another microphone in Settings ▸ Recording."),
+    ("(see 'ntakker-cli list-devices')", "(Settings ▸ Recording)"),
+    ("Start a recording with 'ntakker-cli start --detach' first.", "Start a recording first."),
+    ("You can start a new recording with 'ntakker-cli start --detach'.", "You can start a new recording."),
+    ("Run 'ntakker-cli stop' first or", "Stop it first or"),
+    ("No active ntakker-cli recording", "No active recording"),
+    ("Another ntakker-cli recording", "Another recording"),
+    ("ntakker-cli process 123", "recorder process 123"),
+    ("# ntakker-cli environment overrides", "# untype studio settings"),
+];
+
+fn reworded(swift: &str) -> String {
+    REWORDED.iter().fold(swift.to_string(), |text, (theirs, ours)| text.replace(theirs, ours))
+}
+
 fn rows(file: &str, kind: &str) -> Vec<Vec<String>> {
     let path = Path::new(env!("CARGO_MANIFEST_DIR")).join("tests/fixtures").join(file);
     let text = std::fs::read_to_string(&path).unwrap_or_else(|e| panic!("{}: {e}", path.display()));
     let found: Vec<Vec<String>> = text
         .split('\n')
         .filter(|line| !line.is_empty() && !line.starts_with('#'))
-        .map(|line| line.split('\t').map(unescape).collect::<Vec<String>>())
+        .map(|line| line.split('\t').map(|field| reworded(&unescape(field))).collect::<Vec<String>>())
         .filter(|fields| fields[0] == kind)
         .map(|fields| fields[1..].to_vec())
         .collect();
@@ -153,10 +176,10 @@ fn ntakker_error_cases() -> Vec<NtakkerError> {
     vec![
         MissingRequiredConfig {
             key: s("OUTPUT_PATH"),
-            sources_checked: vec![s("--output"), s("./.env"), s("~/.tool-agents/ntakker/.env"), s("shell")],
+            sources_checked: vec![s("--output"), s("./.env"), s("~/.tool-agents/untype-studio/.env"), s("shell")],
         },
         MissingRequiredConfig { key: s("K"), sources_checked: vec![] },
-        InvalidConfigValue { key: s("NTAKKER_FORMAT"), value: s("mp3"), expected: s("one of: m4a, wav, caf") },
+        InvalidConfigValue { key: s("UNTYPE_STUDIO_FORMAT"), value: s("mp3"), expected: s("one of: m4a, wav, caf") },
         DotEnvParseError { path: s("/p/.env"), line: 3, reason: s("missing '=' separator") },
         DotEnvParseError { path: s(""), line: 0, reason: s("r") },
         OutputParentMissing(path("/a/b/c.m4a")),
@@ -618,7 +641,7 @@ fn config_resolver_matches_swift() {
     assert!(cases.len() > 350);
     for row in cases {
         let name = &row[0];
-        let resolver = ConfigResolver::with_env("ntakker", source(&row[4]), source(&row[3]), source(&row[2]));
+        let resolver = ConfigResolver::with_env("untype-studio", source(&row[4]), source(&row[3]), source(&row[2]));
         let got = match resolver.resolve(&source(&row[1])) {
             Ok(options) => [vec!["OK".to_string()], dump(&options)].concat(),
             Err(error) => vec!["ERR".to_string(), error.exit_code().to_string(), error.description()],
@@ -719,7 +742,7 @@ fn file_operations_match_swift() {
             .split('\n')
             .filter(|l| !l.is_empty() && !l.starts_with('#'))
             .map(|l| {
-                let fields: Vec<String> = l.split('\t').map(unescape).collect();
+                let fields: Vec<String> = l.split('\t').map(|field| reworded(&unescape(field))).collect();
                 (fields[0].clone(), fields[1..].to_vec())
             })
             .collect()

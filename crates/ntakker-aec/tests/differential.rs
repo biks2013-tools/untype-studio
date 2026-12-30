@@ -17,7 +17,7 @@
 //!   checks that the committed fixtures are what `swiftref` produces now.
 //!
 //! To write the fixtures again:
-//! `SWIFTREF_BIN=… NTAKKER_AEC_UPDATE_FIXTURES=1 cargo test -p ntakker-aec --test differential`.
+//! `SWIFTREF_BIN=… AEC_UPDATE_FIXTURES=1 cargo test -p ntakker-aec --test differential`.
 //!
 //! The test signals are made with integer random numbers and plain `f32`
 //! arithmetic only (no library functions), so they are the same everywhere.
@@ -453,12 +453,12 @@ fn field(stats: &str, key: &str) -> u64 {
 
 #[test]
 fn golden_outputs_are_bit_identical() {
-    let update = std::env::var_os("NTAKKER_AEC_UPDATE_FIXTURES").is_some();
+    let update = std::env::var_os("AEC_UPDATE_FIXTURES").is_some();
     let swiftref = swiftref_bin();
     if update {
         assert!(
             swiftref.is_some(),
-            "NTAKKER_AEC_UPDATE_FIXTURES needs SWIFTREF_BIN"
+            "AEC_UPDATE_FIXTURES needs SWIFTREF_BIN"
         );
         std::fs::create_dir_all(fixtures_dir()).unwrap();
     }
@@ -564,7 +564,7 @@ fn swiftref_outputs_are_bit_identical() {
             ));
         }
         // The committed fixtures are what Swift produces now.
-        if index < golden_count && std::env::var_os("NTAKKER_AEC_UPDATE_FIXTURES").is_none() {
+        if index < golden_count && std::env::var_os("AEC_UPDATE_FIXTURES").is_none() {
             let fixture = std::fs::read(fixtures_dir().join(format!("{name}.out.f32")))
                 .unwrap_or_else(|e| panic!("{name}: fixture: {e}"));
             if let Some(what) = difference(&from_bytes(&fixture), &swift_out) {

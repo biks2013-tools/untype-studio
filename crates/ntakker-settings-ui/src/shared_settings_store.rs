@@ -1,7 +1,7 @@
 //! Port of `Sources/NtakkerSettingsUI/SharedSettingsStore.swift` — plan-025.
 //!
 //! The apps' live view of the shared settings file
-//! (`~/.tool-agents/ntakker/.env`, see `SharedSettings`). One instance per
+//! (`~/.tool-agents/untype-studio/.env`, see `SharedSettings`). One instance per
 //! app ([`SharedSettingsStore::shared`]). It watches the file's folder, so a
 //! change written by the other app, by the CLI's migration or by hand shows
 //! up at once; and every write goes to the file (atomic, mode 0600) and into

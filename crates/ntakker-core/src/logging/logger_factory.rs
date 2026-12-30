@@ -245,13 +245,13 @@ mod tests {
                 .level(log::Level::Info)
                 .target("untype-studio.app")
                 .module_path(Some("untype_studio::app"))
-                .args(format_args!("loaded 3 settings from ~/.tool-agents/ntakker/.env"))
+                .args(format_args!("loaded 3 settings from ~/.tool-agents/untype-studio/.env"))
                 .build(),
             "2026-12-26T20:29:45+0200",
         );
         assert_eq!(
             line,
-            "2026-12-26T20:29:45+0200 info untype-studio.app: [untype_studio] loaded 3 settings from ~/.tool-agents/ntakker/.env\n"
+            "2026-12-26T20:29:45+0200 info untype-studio.app: [untype_studio] loaded 3 settings from ~/.tool-agents/untype-studio/.env\n"
         );
     }
 

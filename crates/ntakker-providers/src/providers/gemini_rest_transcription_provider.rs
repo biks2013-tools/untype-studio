@@ -31,7 +31,7 @@ impl GeminiRESTTranscriptionProvider {
     /// PEND-LT-6 was closed on 2026-04-28 by switching the default to
     /// `gemini-3-flash-preview`, the documented Google REST audio model
     /// per <https://ai.google.dev/gemini-api/docs/audio>. Override via
-    /// `NTAKKER_TRANSCRIBE_MODEL` if a different model is needed.
+    /// `UNTYPE_STUDIO_TRANSCRIBE_MODEL` if a different model is needed.
     pub const DEFAULT_MODEL_ID: &'static str = "gemini-3-flash-preview";
 
     /// Same value as `DEFAULT_MODEL_ID` since we already moved to it; kept
@@ -78,7 +78,7 @@ impl GeminiRESTTranscriptionProvider {
             }
             Err(error) => Err(NtakkerError::TranscriptionProviderUnavailable {
                 reason: format!(
-                    "URLSession error: {error}. Try setting NTAKKER_TRANSCRIBE_MODEL={}.",
+                    "URLSession error: {error}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL={}.",
                     Self::KNOWN_GOOD_FALLBACK
                 ),
             }),
@@ -154,7 +154,7 @@ impl GeminiRESTTranscriptionProvider {
             let prefix: String = foundation::characters(&body_text).into_iter().take(200).collect();
             return Err(NtakkerError::TranscriptionProviderUnavailable {
                 reason: format!(
-                    "HTTP {}{google}. Body: {prefix}. Try setting NTAKKER_TRANSCRIBE_MODEL={} (per https://ai.google.dev/gemini-api/docs/audio).",
+                    "HTTP {}{google}. Body: {prefix}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL={} (per https://ai.google.dev/gemini-api/docs/audio).",
                     http.status_code,
                     Self::KNOWN_GOOD_FALLBACK
                 ),

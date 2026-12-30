@@ -66,7 +66,7 @@ fn openai_body(model: &str) -> Value {
 #[test]
 fn openai() {
     let (items, request) = ask(
-        &[("NTAKKER_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "sk-1"), ("OPENAI_BASE_URL", "{BASE}/v1")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "sk-1"), ("OPENAI_BASE_URL", "{BASE}/v1")],
         sse(OPENAI_STREAM),
     );
     assert_eq!(tokens(items), ["Hel", "lo"]);
@@ -83,7 +83,7 @@ fn openai() {
 #[test]
 fn azure_openai_v1_and_legacy() {
     let common = [
-        ("NTAKKER_ASK_PROVIDER", "azure-openai"),
+        ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai"),
         ("AZURE_OPENAI_API_KEY", "az-1"),
         ("AZURE_OPENAI_ENDPOINT", "{BASE}"),
         ("AZURE_OPENAI_DEPLOYMENT", "dep 1"),
@@ -109,10 +109,10 @@ fn azure_openai_v1_and_legacy() {
 fn azure_ai_inference() {
     let (items, request) = ask(
         &[
-            ("NTAKKER_ASK_PROVIDER", "azure-ai-inference"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-ai-inference"),
             ("AZURE_AI_INFERENCE_KEY", "f-1"),
             ("AZURE_AI_INFERENCE_ENDPOINT", "{BASE}/models"),
-            ("NTAKKER_ASK_MODEL", "phi-4"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "phi-4"),
         ],
         sse(OPENAI_STREAM),
     );
@@ -126,7 +126,7 @@ fn azure_ai_inference() {
 #[test]
 fn ollama_litellm_mlx() {
     let (items, request) = ask(
-        &[("NTAKKER_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "{BASE}"), ("NTAKKER_ASK_MODEL", "llama3.2")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "{BASE}"), ("UNTYPE_STUDIO_ASK_MODEL", "llama3.2")],
         sse(OPENAI_STREAM),
     );
     assert_eq!(tokens(items), ["Hel", "lo"]);
@@ -136,10 +136,10 @@ fn ollama_litellm_mlx() {
 
     let (items, request) = ask(
         &[
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_API_BASE", "{BASE}/proxy"),
             ("LITELLM_API_KEY", "ll-1"),
-            ("NTAKKER_ASK_MODEL", "any/model"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "any/model"),
         ],
         sse(OPENAI_STREAM),
     );
@@ -148,7 +148,7 @@ fn ollama_litellm_mlx() {
     assert_eq!(request.header("authorization"), Some("Bearer ll-1"));
 
     let (items, request) = ask(
-        &[("NTAKKER_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "{BASE}/v1"), ("NTAKKER_ASK_MODEL", "mlx-community/x")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "{BASE}/v1"), ("UNTYPE_STUDIO_ASK_MODEL", "mlx-community/x")],
         sse(OPENAI_STREAM),
     );
     assert_eq!(tokens(items), ["Hel", "lo"]);
@@ -166,7 +166,7 @@ data: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"tex
 data: {\"type\":\"message_stop\"}\n\n\
 data: {\"type\":\"content_block_delta\",\"delta\":{\"type\":\"text_delta\",\"text\":\"after stop\"}}\n\n";
     let (items, request) = ask(
-        &[("NTAKKER_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "ant-1"), ("ANTHROPIC_BASE_URL", "{BASE}/v1")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "ant-1"), ("ANTHROPIC_BASE_URL", "{BASE}/v1")],
         sse(stream),
     );
     assert_eq!(tokens(items), ["Hel", "lo"]);
@@ -194,7 +194,7 @@ fn google_gemini() {
 data: {\"candidates\":[{\"finishReason\":\"STOP\"}]}\n\n\
 data: {\"candidates\":[{\"content\":{\"parts\":[{\"text\":\" there\"}]}}]}\n\n";
     let (items, request) = ask(
-        &[("NTAKKER_ASK_PROVIDER", "google"), ("GEMINI_API_KEY", "g k&1"), ("GOOGLE_BASE_URL", "{BASE}/v1beta")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GEMINI_API_KEY", "g k&1"), ("GOOGLE_BASE_URL", "{BASE}/v1beta")],
         sse(stream),
     );
     assert_eq!(tokens(items), ["Hello", " there"]);
@@ -216,15 +216,15 @@ data: {\"candidates\":[{\"content\":{\"parts\":[{\"text\":\" there\"}]}}]}\n\n";
 fn an_http_error_is_a_provider_unavailable_error_with_the_body() {
     for (env, expected) in [
         (
-            vec![("NTAKKER_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "k"), ("OPENAI_BASE_URL", "{BASE}")],
+            vec![("UNTYPE_STUDIO_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "k"), ("OPENAI_BASE_URL", "{BASE}")],
             "HTTP 401 from OpenAI: {\"error\":\"bad key\"}",
         ),
         (
-            vec![("NTAKKER_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "k"), ("ANTHROPIC_BASE_URL", "{BASE}")],
+            vec![("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "k"), ("ANTHROPIC_BASE_URL", "{BASE}")],
             "HTTP 401 from Anthropic: {\"error\":\"bad key\"}",
         ),
         (
-            vec![("NTAKKER_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "k"), ("GOOGLE_BASE_URL", "{BASE}")],
+            vec![("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "k"), ("GOOGLE_BASE_URL", "{BASE}")],
             "HTTP 401 from Gemini: {\"error\":\"bad key\"}",
         ),
     ] {
@@ -256,7 +256,7 @@ fn held_stream() -> Script {
 
 fn held_client(server: &Server) -> Box<dyn ntakker_asking::AskClient> {
     let env: HashMap<String, String> = [
-        ("NTAKKER_ASK_PROVIDER", "openai".to_string()),
+        ("UNTYPE_STUDIO_ASK_PROVIDER", "openai".to_string()),
         ("OPENAI_API_KEY", "k".to_string()),
         ("OPENAI_BASE_URL", server.base()),
     ]

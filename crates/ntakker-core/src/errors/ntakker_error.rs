@@ -183,16 +183,16 @@ impl NtakkerError {
             IoError(msg) => format!("I/O error: {msg}"),
             Unknown(msg) => format!("unexpected error: {msg}"),
             NoActiveRecording { pid_file_path } => format!(
-                "No active ntakker-cli recording found (PID file at {pid_file_path} does not exist)."
+                "No active recording found (PID file at {pid_file_path} does not exist)."
             ),
             StaleRecording { pid, pid_file_path } => format!(
                 "Stale PID file at {pid_file_path} referenced PID {pid} which is no longer running. The file has been removed."
             ),
             StopTimeout { pid, seconds } => format!(
-                "ntakker-cli process {pid} did not exit within {seconds}s of SIGTERM. The process may still be finalizing or hung."
+                "recorder process {pid} did not exit within {seconds}s of SIGTERM. The process may still be finalizing or hung."
             ),
             AlreadyRecording { pid, pid_file_path } => format!(
-                "Another ntakker-cli recording is already running (PID {pid}, PID file {pid_file_path})."
+                "Another recording is already running (PID {pid}, PID file {pid_file_path})."
             ),
             PidFileWriteFailed { path, reason } => {
                 format!("Failed to write PID file at {path}: {reason}.")
@@ -224,30 +224,30 @@ impl NtakkerError {
         use NtakkerError::*;
         match self {
             MissingRequiredConfig { key, .. } => format!(
-                "Set --{} on the command line, or define {key} in ./.env, ~/.tool-agents/ntakker-cli/.env, or your shell environment.",
+                "Set --{} on the command line, or define {key} in ./.env, ~/.tool-agents/untype-studio/.env, or your shell environment.",
                 flag_name(key)
             ),
-            InvalidConfigValue { .. } => "See 'ntakker-cli start --help' for the accepted values.".to_string(),
+            InvalidConfigValue { .. } => "Correct it in Settings or in ~/.tool-agents/untype-studio/.env.".to_string(),
             DotEnvParseError { path, .. } => format!(
                 "Fix the syntax in {path} (KEY=VALUE per line; # for comments; quoted values supported)."
             ),
             OutputParentMissing(_) => {
-                "Create the parent directory (e.g. mkdir -p) before running ntakker-cli start.".to_string()
+                "Create the parent directory (e.g. mkdir -p) and try again.".to_string()
             }
             OutputAlreadyExists(_) => {
                 "Pass --overwrite to replace it, or choose a different --output path.".to_string()
             }
             ScreenRecordingPermissionDenied => {
-                "Open System Settings > Privacy & Security > Screen Recording and enable ntakker-cli, then re-run.".to_string()
+                "Open System Settings > Privacy & Security > Screen Recording and enable untype studio, then re-run.".to_string()
             }
             ScreenRecordingPermissionNotDetermined => {
-                "Approve the prompt that just appeared, then re-run ntakker-cli start. (Same-process state cannot be re-read; relaunch is required.)".to_string()
+                "Approve the prompt that just appeared, then try again. (Same-process state cannot be re-read; relaunch is required.)".to_string()
             }
             MicrophonePermissionDenied => {
-                "Open System Settings > Privacy & Security > Microphone and enable ntakker-cli, then re-run.".to_string()
+                "Open System Settings > Privacy & Security > Microphone and enable untype studio, then re-run.".to_string()
             }
             MicrophonePermissionNotDetermined => {
-                "Approve the prompt that just appeared, then re-run ntakker-cli start.".to_string()
+                "Approve the prompt that just appeared, then try again.".to_string()
             }
             MicrophonePermissionRestricted => {
                 "Contact your administrator; the tool cannot record audio under this restriction.".to_string()
@@ -256,7 +256,7 @@ impl NtakkerError {
                 "Connect a microphone or enable the built-in microphone in System Settings > Sound.".to_string()
             }
             MicDeviceNotFound(_) => {
-                "Run 'ntakker-cli list-devices' to see the available UIDs and names.".to_string()
+                "Choose another microphone in Settings ▸ Recording.".to_string()
             }
             ScStreamFailedToStart { .. } => {
                 "Confirm Screen Recording permission is granted; try 'tccutil reset ScreenCapture' and re-grant.".to_string()
@@ -265,7 +265,7 @@ impl NtakkerError {
                 "Restart the Mac, or rerun the recording. If the problem persists, please file an issue with the debug log.".to_string()
             }
             AvCaptureFailedToStart { .. } => {
-                "Confirm Microphone permission and that the selected device is available (see 'ntakker-cli list-devices').".to_string()
+                "Confirm Microphone permission and that the selected device is available (Settings ▸ Recording).".to_string()
             }
             MicAECUnavailable { .. } => {
                 "Re-run with --mic-aec off to use the raw mic source (no echo cancellation), or pick a different microphone with --mic-device.".to_string()
@@ -284,25 +284,25 @@ impl NtakkerError {
                 "Re-run with --log-level debug and report the log to the project maintainer.".to_string()
             }
             NoActiveRecording { .. } => {
-                "Start a recording with 'ntakker-cli start --detach' first.".to_string()
+                "Start a recording first.".to_string()
             }
             StaleRecording { .. } => {
-                "You can start a new recording with 'ntakker-cli start --detach'.".to_string()
+                "You can start a new recording.".to_string()
             }
             StopTimeout { pid, .. } => format!(
                 "Inspect 'ps -p {pid}'. If it is still finalizing, wait. If it is hung, escalate to 'kill -KILL {pid}' (will lose the recording)."
             ),
             AlreadyRecording { .. } => {
-                "Run 'ntakker-cli stop' first or pass '--pid-file <path>' to use a different file.".to_string()
+                "Stop it first or pass '--pid-file <path>' to use a different file.".to_string()
             }
             PidFileWriteFailed { .. } => {
                 "Check that the parent directory exists and is writable; try passing '--pid-file <path>' to a writable location.".to_string()
             }
             TranscriptionApiKeyMissing { .. } => {
-                "Set the provider's API key (e.g. GOOGLE_API_KEY for gemini-live) in your shell, ~/.tool-agents/ntakker-cli/.env, or ./.env, then re-run.".to_string()
+                "Set the provider's API key (e.g. GOOGLE_API_KEY for gemini-live) in your shell, ~/.tool-agents/untype-studio/.env, or ./.env, then re-run.".to_string()
             }
             TranscriptionPermissionDenied { .. } => {
-                "Open System Settings > Privacy & Security > Speech Recognition and enable ntakker-cli, then re-run.".to_string()
+                "Open System Settings > Privacy & Security > Speech Recognition and enable untype studio, then re-run.".to_string()
             }
             TranscriptionProviderUnavailable { .. } => {
                 "Verify the provider configuration (model id, endpoint) and try again, or pass '--transcribe none' to disable live transcription.".to_string()
@@ -311,7 +311,7 @@ impl NtakkerError {
                 "Adjust the conflicting flags (e.g. set --transcribe-source mixed when --mic none, or pass --transcribe none to disable transcription).".to_string()
             }
             TranscriptionKeyExpired { .. } => {
-                "Renew the API key with the provider, update the value in your shell, ~/.tool-agents/ntakker-cli/.env, or ./.env, then re-run. Update NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT to the new expiry date.".to_string()
+                "Renew the API key with the provider, update the value in your shell, ~/.tool-agents/untype-studio/.env, or ./.env, then re-run. Update UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT to the new expiry date.".to_string()
             }
         }
     }
@@ -342,25 +342,25 @@ impl NtakkerError {
     /// Writes the formatted error to stderr in the locked format:
     ///
     /// ```text
-    /// ntakker-cli: error: <description>\n
+    /// untype-studio: error: <description>\n
     ///   <remediation>\n
     /// ```
     pub fn print_to_stderr(&self) {
-        let line = format!("ntakker-cli: error: {}\n  {}\n", self.description(), self.remediation());
+        let line = format!("untype-studio: error: {}\n  {}\n", self.description(), self.remediation());
         let _ = std::io::stderr().write_all(line.as_bytes());
     }
 }
 
 /// Best-effort mapping from an env-var-style config key (e.g.
-/// `NTAKKER_OUTPUT`) to the corresponding CLI flag name (e.g. `output`)
-/// used in remediation messages. Strips a leading `NTAKKER_` prefix and
+/// `UNTYPE_STUDIO_OUTPUT`) to the corresponding CLI flag name (e.g. `output`)
+/// used in remediation messages. Strips a leading `UNTYPE_STUDIO_` prefix and
 /// lowercases-with-dashes the remainder. `OUTPUT_PATH` (the only env-var
-/// key that pre-dates the `NTAKKER_*` prefix convention) → `output`.
+/// key that pre-dates the `UNTYPE_STUDIO_*` prefix convention) → `output`.
 fn flag_name(key: &str) -> String {
     if key == "OUTPUT_PATH" {
         return "output".to_string();
     }
-    let stripped = key.strip_prefix("NTAKKER_").unwrap_or(key);
+    let stripped = key.strip_prefix("UNTYPE_STUDIO_").unwrap_or(key);
     stripped.to_lowercase().replace('_', "-")
 }
 

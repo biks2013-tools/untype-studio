@@ -1,8 +1,8 @@
 <untypeStudio>
     <objective>
         `untype-studio` is a macOS-only Dock application for exploring and
-        studying recordings made by `ntakker` / `ntakker-cli`. This project
-        (`untype-studio-2`) is its port to Rust, with the user interface
+        studying finished recordings (audio and `.transcript.jsonl` files). This
+        project is its port to Rust, with the user interface
         written in GPUI; the Swift / SwiftUI project `../untype-studio-s`
         (version 0.9.2) is the specification, and this app has the same
         functions, the same command line, the same files on disk and the same
@@ -14,7 +14,7 @@
         questions about the whole transcript, writes meeting minutes, renames
         speakers, edits transcript text, re-transcribes a recording with a
         batch provider, and searches the text of every recording in the
-        library. It does not record (that stays in `ntakker`). Rust rather
+        library. It does not record. Rust rather
         than TypeScript: the port was requested as such (2026-12-26).
     </objective>
     <command>
@@ -24,17 +24,15 @@
     <info>
         ## Overview
 
-        `untype-studio` is a normal (Dock, Cmd-Tab) app, a companion to
-        the menu-bar recorder `ntakker` and the `ntakker-cli` CLI, which
-        live in their own repository
-        ([ntakker.md](https://github.com/biks2013-tools/ntakker/blob/master/docs/tools/ntakker.md), [ntakker-cli.md](https://github.com/biks2013-tools/ntakker/blob/master/docs/tools/ntakker-cli.md)).
+        `untype-studio` is a normal (Dock, Cmd-Tab) app that opens
+        recordings made elsewhere.
         The workspace is described in `docs/design/project-design.md`: logic
         that can be tested without a window is in the crate
         `untype-studio-kit` (Swift: `UntypeStudioKit`) and the player in
         `untype-studio-player`; the crate `untype-studio` is the GPUI app and
         its command line; `ntakker-core`, `ntakker-aec`, `ntakker-asking`,
         `ntakker-providers` and `ntakker-settings-ui` are the ported parts of
-        ntakker's engine and Settings panes; `apple-av` and `native-look` wrap
+        the Swift app's core and Settings panes; `apple-av` and `native-look` wrap
         AVFoundation / Accelerate and give GPUI the look of the SwiftUI
         controls. What differs from the Swift app is listed in
         `Issues - Pending Items.md`.
@@ -114,7 +112,7 @@
         - **untype's video digests** (2026-11-27): untype writes them in
           iCloud Drive/untype/Videos, in the recording layout. To see them
           in the library, link that folder into it once:
-          `ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/untype/Videos "$NTAKKER_RECORDINGS_DIR/Videos"`.
+          `ln -s ~/Library/Mobile\ Documents/com~apple~CloudDocs/untype/Videos "$UNTYPE_STUDIO_RECORDINGS_DIR/Videos"`.
           The scanner follows a linked folder; the digest's HTML and Word
           files are listed with the recording's attachments.
         - Bundle id: `com.giorgosmarinos.untype-studio`, the Swift app's: the
@@ -132,12 +130,12 @@
         (an interrupted download goes on; the files are checked by SHA-256);
         after that it needs no network. Languages: ar, de, el, en, es, fr, it,
         ja, ko, nl, pl, pt, vi, zh. Give those spoken, the main one first
-        (`el, en`); left blank, `NTAKKER_TRANSCRIBE_LANGUAGE` is used, else all
+        (`el, en`); left blank, `UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE` is used, else all
         14 are looked for. **Settings ▸ Cohere Transcribe 2** (from 0.12.0) shows
         whether the model is on the Mac, downloads it ahead of the first use
         (Cancel keeps what came), removes it, and has the same languages field
         as the Re-transcribe tab. The model itself has no options; nothing of it
-        is in ntakker's settings file, whose live transcription does not have it. How it works and what was
+        is in the settings file, and the live transcription settings do not offer it. How it works and what was
         measured: `docs/plans/plan-001-cohere-transcribe.md`. Checks with the
         real model: `UNTYPE_COHERE_RUN=1 cargo test -p ntakker-providers --test cohere`.
 
@@ -157,7 +155,7 @@
             cargo test --workspace
           ```
           The tests use temporary folders, in-memory preferences and fixed
-          echo settings; none reads `~/.tool-agents/ntakker/.env` or writes to
+          echo settings; none reads `~/.tool-agents/untype-studio/.env` or writes to
           `~/Library/Preferences`. Tests of operations that move files to the
           Trash put uniquely named synthetic files there and remove them again.
         - **Command line**: the same invocation is given to both packaged
@@ -192,7 +190,7 @@
         - **Library folder.** The studio keeps its own setting in
           `UserDefaults` (suite `com.giorgosmarinos.untype-studio`) under
           `studio.libraryFolder`. On the very first launch, if that key
-          is unset, the studio adopts ntakker's output folder
+          is unset, the studio adopts the output folder of an earlier recorder
           (`com.ntakker-cli.ui.outputFolder` in the `com.giorgosmarinos.ntakker`
           suite). If neither is set the user must choose a folder
           (File > Choose Library Folder..., Cmd-Shift-O, or Settings);
@@ -316,7 +314,7 @@
             new name, and the sheet says so); a recording that shares its
             folder, or lies loose in the library folder, renames its
             **files** — every `<stem>.…` file (audio, transcripts and their
-            `.orig` backups, `studio.json`, minutes, Q&A, ntakker's
+            `.orig` backups, `studio.json`, minutes, Q&A, the recorder's
             `.questions.jsonl`), never another recording's longer stem
             (`x.part01.…` is not `x`'s). Names with `/` or `:`, or starting
             with a dot, and names already taken are refused; a failed file
@@ -326,8 +324,8 @@
             it, otherwise only the recording's files. Finder's Put Back
             restores it.
           - The library folder itself is never renamed or trashed, and a
-            recording whose audio was written in the last 10 s (ntakker is
-            still recording it) is refused. An open recording is closed
+            recording whose audio was written in the last 10 s (it is
+            still being recorded) is refused. An open recording is closed
             first and, after a rename, reopened under its new name.
 
         ### What counts as a recording
@@ -366,7 +364,7 @@
         - Speeds 0.75x to 2x.
         - **Remove echo** (split recordings only): subtracts the system
           audio that leaked into the microphone, while you listen. It is
-          ntakker's NLMS echo canceller (`SoftwareAECProcessor.processAligned`,
+          an NLMS echo canceller (`SoftwareAECProcessor.processAligned`,
           playback tuning) with the system track as the reference. When a
           recording opens, its echo delay is measured
           (`EchoDelayEstimator`, 1 ms envelopes over two minutes; 110–145 ms
@@ -395,7 +393,7 @@
           - *Echo delay by hand* 0–400 ms: replaces the measured delay for
             this recording; saved as `echoDelayMs` in `<stem>.studio.json`.
           Strength, suppression and adaptation are app-wide
-          (`NTAKKER_STUDIO_ECHO_*` in the shared settings file); unset
+          (`UNTYPE_STUDIO_ECHO_*` in the settings file); unset
           means full strength, high, fast. (Suppression was off when
           unset until 2026-11-21. Measured that day on four real
           recordings, whole file: canceller alone 14–17 dB, low 18–22 dB,
@@ -558,12 +556,11 @@
         ### Re-transcribe
 
         Produces a new transcript from the audio with `cohere` (Cohere
-        Transcribe 2, on this Mac; see its section) or one of ntakker's
-        cloud **batch** providers: `gemini`, `azure`, `elevenlabs`. ntakker's
+        Transcribe 2, on this Mac; see its section) or one of the
+        cloud **batch** providers: `gemini`, `azure`, `elevenlabs`. The local
         `parakeet` and `whisperkit` were offered until 0.10. The settings
         of the cloud providers are resolved through
-        `ConfigResolver(toolName: "ntakker")`, i.e. ntakker's
-        configuration, and the provider is built with
+        `ConfigResolver` from the settings file, and the provider is built with
         `TranscriptionProviderFactory`. The audio is decoded to 16 kHz
         and chunked on silence: cloud providers get a 20 s target / 30 s
         maximum chunk, Cohere 12 s / 28 s. Streaming-only providers (`apple`, `apple-cloud`,
@@ -572,7 +569,7 @@
         `<stem>[.<track>].<provider>-<yyyyMMdd-HHmm>.transcript.jsonl`
         with exact timestamps and attached to the recording. The
         language list typed in the panel is passed to the provider as
-        `NTAKKER_TRANSCRIBE_LANGUAGE` (process environment).
+        `UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE` (process environment).
 
         ## Timing model (`SegmentTiming`)
 
@@ -612,35 +609,39 @@
 
         ## Configuration
 
-        **`untype-studio` has no configuration folder of its own.** There
-        is no `~/.tool-agents/untype-studio/` and none must be created.
+        The settings are in `~/.tool-agents/untype-studio/.env` (folder mode
+        `0700`, file `0600`). Up to 0.12 the studio shared the file of a
+        recorder, `~/.tool-agents/ntakker/.env`, whose names began with
+        `NTAKKER_`. When the studio's own file has no setting yet, every start
+        of the app or of a command copies that file, comments included, under
+        the new names (`SharedSettings::adopt_recorders_file`); it is left as it
+        is, and is not read again once the studio has settings. Variables of the
+        shell need the new names.
         At launch (`applicationWillFinishLaunching`) the app loads
-        ntakker's file `~/.tool-agents/ntakker/.env` into its process
-        (`EnvFileStore.loadIntoProcess(toolName: "ntakker")`) and reuses
-        ntakker's settings; a load failure is logged and the app
+        the settings file `~/.tool-agents/untype-studio/.env` into its process
+        (`EnvFileStore::load_into_process`); a load failure is logged and the app
         continues, with Ask and re-transcription then failing on their
-        own missing-configuration errors. Edit those settings in either
-        app's Settings window (both write the file) or in the
-        file itself (mode `0600`). As in ntakker, missing required
+        own missing-configuration errors. Edit those settings in the
+        Settings window (which writes the file) or in the
+        file itself (mode `0600`). Missing required
         configuration raises an error - there are no fallback values.
 
         Variable names consumed (values are never documented here):
 
         | Variable | Used for |
         |---|---|
-        | `NTAKKER_ASK_PROVIDER` | Provider for Ask and Minutes, resolved by `AskConfigResolver` |
-        | `NTAKKER_ASK_MODEL` | Model for Ask and Minutes |
-        | `NTAKKER_ASK_CONTEXT_MINUTES` | Part of ntakker's Ask settings, but **not used** by the studio: it sends the whole transcript |
-        | Provider keys and endpoints (`OPENAI_*`, `ANTHROPIC_*`, `GOOGLE_API_KEY`, `AZURE_OPENAI_*`, `AZURE_AI_INFERENCE_*`, `OLLAMA_HOST`, `LITELLM_*`, `SONIOX_API_KEY`, `ELEVENLABS_*`, ... ) | Exactly as in ntakker: whatever the chosen Ask or re-transcription provider requires |
-        | `NTAKKER_TRANSCRIBE_LANGUAGE` | Set in the process from the Re-transcribe panel's languages field |
-        | `NTAKKER_RECORDINGS_DIR` | The library folder (shared with ntakker) |
-        | `NTAKKER_STUDIO_ECHO_STRENGTH` / `_SUPPRESSION` / `_ADAPTATION` | The echo filter |
-        | `NTAKKER_CALENDAR_COMMAND` | The calendar command for meeting matching (below); no default — unset means the feature reports "not configured" |
-        | `NTAKKER_CALENDAR_IGNORED_WORDS` | Comma-separated words of recording names that do not identify a meeting (below); unset or empty means none of the user's own |
+        | `UNTYPE_STUDIO_ASK_PROVIDER` | Provider for Ask and Minutes, resolved by `AskConfigResolver` |
+        | `UNTYPE_STUDIO_ASK_MODEL` | Model for Ask and Minutes |
+        | `UNTYPE_STUDIO_ASK_CONTEXT_MINUTES` | One of the Ask settings, but **not used** by the studio: it sends the whole transcript |
+        | Provider keys and endpoints (`OPENAI_*`, `ANTHROPIC_*`, `GOOGLE_API_KEY`, `AZURE_OPENAI_*`, `AZURE_AI_INFERENCE_*`, `OLLAMA_HOST`, `LITELLM_*`, `SONIOX_API_KEY`, `ELEVENLABS_*`, ... ) | Whatever the chosen Ask or re-transcription provider requires |
+        | `UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE` | Set in the process from the Re-transcribe panel's languages field |
+        | `UNTYPE_STUDIO_RECORDINGS_DIR` | The library folder |
+        | `UNTYPE_STUDIO_ECHO_STRENGTH` / `_SUPPRESSION` / `_ADAPTATION` | The echo filter |
+        | `UNTYPE_STUDIO_CALENDAR_COMMAND` | The calendar command for meeting matching (below); no default — unset means the feature reports "not configured" |
+        | `UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS` | Comma-separated words of recording names that do not identify a meeting (below); unset or empty means none of the user's own |
 
-        The resolution chain for these values is the one documented for
-        ntakker ([ntakker.md](https://github.com/biks2013-tools/ntakker/blob/master/docs/tools/ntakker.md) -> "Resolution chain"): shell
-        environment, then `~/.tool-agents/ntakker/.env`, then a local
+        The resolution chain for these values: shell
+        environment, then `~/.tool-agents/untype-studio/.env`, then a local
         `.env`. The studio's only command-line options are those of
         `untype-studio match-meetings` and `untype-studio join` (below).
 
@@ -664,8 +665,8 @@
           sync offset stepper to correct it per recording.
         - SRT, VTT and TXT sidecars are not read; only JSONL.
         - Ad-hoc-signed builds may be treated as a new app by macOS after
-          each rebuild (same caveat as ntakker, R-2 / R-23).
-        - No recording; use `ntakker` or `ntakker-cli`.
+          each rebuild.
+        - No recording.
         - The look is close to SwiftUI's, not pixel-identical, and a few
           behaviours differ (AppKit-supplied menu items, sheets and popovers
           without animation, selectable text); every known difference is in
@@ -677,27 +678,25 @@
 
         - **App:** `dist/untype-studio.app` (packaged).
         - **Preferences:** `~/Library/Preferences/com.giorgosmarinos.untype-studio.plist`.
-        - **Configuration:** none of its own; reads `~/.tool-agents/ntakker/.env`.
+        - **Configuration:** `~/.tool-agents/untype-studio/.env`.
         - **Sources:** `crates/untype-studio/` (app and command line), `crates/untype-studio-kit/` (kit), `crates/untype-studio-player/` (player), the other crates under `crates/`, `test_scripts/swift-reference/` (Swift reference harness).
 
-        ## Shared settings file
+        ## Settings file
 
         The Settings window (⌘,) starts with the studio's own **General**
         pane (version and build number, Appearance, Updates) and **Cohere
-        Transcribe 2** (above), then the shared settings view of ntakker: Recording, Transcription, Asking, each provider and Studio,
-        all stored in `~/.tool-agents/ntakker/.env`. The library is the shared
-        recordings folder `NTAKKER_RECORDINGS_DIR` (the one ntakker records
-        into; a folder chosen in an earlier version is carried over once), and
+        Transcribe 2** (above), then the panes of the settings file: Recording, Transcription, Asking, each provider and Studio,
+        all stored in `~/.tool-agents/untype-studio/.env`. The library is the
+        recordings folder `UNTYPE_STUDIO_RECORDINGS_DIR` (a folder chosen in an earlier version is carried over once), and
         the echo filter's strength, suppression and adaptation are
-        `NTAKKER_STUDIO_ECHO_*` there; the per-recording echo delay stays in
-        `<stem>.studio.json`. Changes made in ntakker or in the file show up at
+        `UNTYPE_STUDIO_ECHO_*` there; the per-recording echo delay stays in
+        `<stem>.studio.json`. Changes made in the file show up at
         once.
 
         WhisperKit and Parakeet have no panes from 0.12.0, and are not offered
-        as live provider: the studio does not use them. ntakker still has both;
-        their `NTAKKER_WHISPERKIT_*` and `NTAKKER_PARAKEET_*` settings are left
-        as they are, and one that is ntakker's provider now is shown as
-        "set in ntakker".
+        as live provider: the studio does not use them. Their `UNTYPE_STUDIO_WHISPERKIT_*` and `UNTYPE_STUDIO_PARAKEET_*` settings are left
+        as they are, and one that the file names as the live provider is
+        shown as "not used by untype studio".
 
         ## Appearance
 
@@ -716,8 +715,8 @@
         a configured command that prints the calendar as JSON and matches
         each recording's time span against the meetings in it.
 
-        **Configure** `NTAKKER_CALENDAR_COMMAND` in
-        `~/.tool-agents/ntakker/.env` (or Settings ▸ Studio ▸ Calendar):
+        **Configure** `UNTYPE_STUDIO_CALENDAR_COMMAND` in
+        `~/.tool-agents/untype-studio/.env` (or Settings ▸ Studio ▸ Calendar):
         a shell command line with `{from}` and `{to}`, which are replaced by
         the first and last day (`YYYY-MM-DD`, local time, both included).
         It runs through `/bin/sh -c` with the app's environment; apps
@@ -726,7 +725,7 @@
         (`fixer calendar export`, Microsoft 365 via Graph):
 
         ```sh
-        NTAKKER_CALENDAR_COMMAND="/Users/<you>/.local/bin/fixer calendar export --from {from} --to {to} --no-description"
+        UNTYPE_STUDIO_CALENDAR_COMMAND="/Users/<you>/.local/bin/fixer calendar export --from {from} --to {to} --no-description"
         ```
 
         `--no-description` keeps meeting bodies out (only a short preview
@@ -750,7 +749,7 @@
         letters, stems by the first five letters; the words untype puts
         in file names — recording, record, meeting, call, part, copy,
         clean, studio, video — and with/and/the are ignored, and so are
-        the user's own in `NTAKKER_CALENDAR_IGNORED_WORDS`, Settings ▸
+        the user's own in `UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS`, Settings ▸
         Studio ▸ Calendar ▸ *Words to ignore*, e.g. `acme, bank, prep`:
         a company's name that is in every subject would otherwise pull a
         recording to the wrong meeting); ties go to accepted or
@@ -909,7 +908,5 @@
         - [docs/design/porting-brief.md](../design/porting-brief.md) - the rules every crate was written under.
         - [Issues - Pending Items.md](../../Issues%20-%20Pending%20Items.md) - state and every known difference from the Swift app.
         - `../untype-studio-s/docs/tools/untype-studio.md` - the Swift app's own documentation (plans and refined requests are in that project).
-        - [ntakker.md](https://github.com/biks2013-tools/ntakker/blob/master/docs/tools/ntakker.md) - the menu-bar app whose configuration and output folder the studio reuses.
-        - [ntakker-cli.md](https://github.com/biks2013-tools/ntakker/blob/master/docs/tools/ntakker-cli.md) - the recording engine and transcript sidecar format.
     </info>
 </untypeStudio>

@@ -1,7 +1,7 @@
 //! Port of `Sources/NtakkerSettingsUI/SettingsRowHelpers.swift` —
 //! reusable rows used by every per-provider settings section.
 //!
-//! All rows persist their value to `~/.tool-agents/ntakker/.env`
+//! All rows persist their value to `~/.tool-agents/untype-studio/.env`
 //! (mode 0600) via `EnvFileStore.upsert(...)`, AND `setenv` the new
 //! value into the running process so the next Start picks it up
 //! without an app restart. This mirrors `ProviderKeyField` and

@@ -1,10 +1,10 @@
 //! Port of `Sources/NtakkerSettingsUI/TranscriptionSettingWrappers.swift` — plan-025.
 //!
 //! ntakker's popover keeps "transcription on/off", "which provider" and
-//! three language slots; the shared file has one `NTAKKER_TRANSCRIBE`
+//! three language slots; the shared file has one `UNTYPE_STUDIO_TRANSCRIBE`
 //! (provider id, or `none` = off) and one comma-separated
-//! `NTAKKER_TRANSCRIBE_LANGUAGE`, the names the CLI reads. These wrappers
-//! present the file in the popover's shape. Unset `NTAKKER_TRANSCRIBE`
+//! `UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE`, the names the CLI reads. These wrappers
+//! present the file in the popover's shape. Unset `UNTYPE_STUDIO_TRANSCRIBE`
 //! means Apple on-device, as in the CLI.
 //!
 //! The Swift property wrappers read `SharedSettingsStore.shared` and
@@ -69,7 +69,7 @@ impl TranscriptionChoice {
     }
 }
 
-/// `@SharedTranscriptionEnabled`: transcription on/off (`NTAKKER_TRANSCRIBE`
+/// `@SharedTranscriptionEnabled`: transcription on/off (`UNTYPE_STUDIO_TRANSCRIBE`
 /// is not `none`).
 pub struct SharedTranscriptionEnabled;
 

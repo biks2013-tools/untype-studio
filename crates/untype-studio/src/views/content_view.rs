@@ -337,7 +337,7 @@ pub struct ChooseLibraryView;
 impl ChooseLibraryView {
     pub const TITLE: &'static str = "Choose your recordings folder";
     pub const DESCRIPTION: &'static str =
-        "untype studio reads the recordings ntakker saved. Pick the folder that holds them (usually ~/Recordings).";
+        "untype studio shows the recordings in one folder. Pick the folder that holds them (usually ~/Recordings).";
 
     pub fn element(library: &Entity<LibraryStore>) -> ContentUnavailable {
         let library = library.clone();

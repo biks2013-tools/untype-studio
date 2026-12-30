@@ -67,6 +67,14 @@ fn opening_a_pane_writes_what_the_swift_pane_writes() {
             }
             open(pane, &file);
             let expected = std::fs::read(fixtures().join(seed).join(format!("{pane}.env"))).expect("fixture");
+            // The first line of a new file names this app; one that is there stays.
+            let expected = match seed {
+                "missing" => String::from_utf8(expected)
+                    .expect("UTF-8")
+                    .replace("# ntakker-cli environment overrides", "# untype studio settings")
+                    .into_bytes(),
+                _ => expected,
+            };
             let actual = std::fs::read(file.path()).expect("settings file");
             if actual != expected {
                 failures.push(format!(

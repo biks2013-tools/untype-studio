@@ -168,7 +168,7 @@ Form::new()                                                              // .for
 content_unavailable("waveform", "No recording selected", "Pick a recording on the left.")
 ContentUnavailable::search(&query)                                       // ContentUnavailableView.search(text:)
 ContentUnavailable::new("Choose your recordings folder").symbol("folder.badge.questionmark")
-    .description("untype studio reads the recordings ntakker saved.")
+    .description("untype studio shows the recordings in one folder.")
     .action(Button::new("choose", "Choose Folder…").style(ButtonStyle::BorderedProminent))
 // ScrollView: div().id("scroll").overflow_y_scroll()
 // decoration fills: div().rounded(px(8.)).bg(theme.orange.opacity(0.12));

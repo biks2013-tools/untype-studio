@@ -20,7 +20,7 @@
 //! To write the fixtures again:
 //!
 //! ```sh
-//! SWIFTREF_BIN=… NTAKKER_ASKING_UPDATE_FIXTURES=1 \
+//! SWIFTREF_BIN=… ASKING_UPDATE_FIXTURES=1 \
 //!   cargo test -p ntakker-asking --test differential swiftref_
 //! ```
 //!
@@ -330,7 +330,7 @@ fn scenarios_cover_every_provider() {
         let covered = scenarios.iter().any(|s| match &s.setup {
             Setup::Env(pairs) => pairs
                 .iter()
-                .any(|(k, v)| *k == "NTAKKER_ASK_PROVIDER" && AskProvider::from_env_value(v) == Some(*provider)),
+                .any(|(k, v)| *k == "UNTYPE_STUDIO_ASK_PROVIDER" && AskProvider::from_env_value(v) == Some(*provider)),
             Setup::Config { provider: raw, .. } => *raw == provider.raw_value(),
         });
         assert!(covered, "no streaming scenario for {}", provider.raw_value());

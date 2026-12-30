@@ -31,4 +31,4 @@ migrate-bad-old-file	failed to parse .env at $TMP/legacy/.env:2: missing '=' sep
 writer-missing-folder	The file \u{201c}x.jsonl\u{201d} doesn\u{2019}t exist.
 writer-on-a-directory	The file \u{201c}adir.env\u{201d} couldn\u{2019}t be saved in the folder \u{201c}$TMPNAME\u{201d}.
 writer-read-only-file	You don\u{2019}t have permission to save the file \u{201c}ro.jsonl\u{201d} in the folder \u{201c}$TMPNAME\u{201d}.	
-paths	$HOME/.tool-agents/ntakker/.env	$HOME/.tool-agents/ntakker-cli/ntakker-cli.pid	$HOME/.tool-agents/ntakker-cli/ntakker-cli.log	$HOME/.tool-agents/x y/.env	$CWD/.env	ntakker	ntakker-cli	35.0
+paths	$HOME/.tool-agents/untype-studio/.env	$HOME/.tool-agents/ntakker-cli/ntakker-cli.pid	$HOME/.tool-agents/ntakker-cli/ntakker-cli.log	$HOME/.tool-agents/x y/.env	$CWD/.env	untype-studio	ntakker-cli	35.0

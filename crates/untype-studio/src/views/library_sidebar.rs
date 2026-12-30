@@ -303,7 +303,7 @@ impl Render for LibrarySidebar {
                     .or(library.root())
                     .map(fx::last_path_component)
                     .unwrap_or_default();
-                content_unavailable("tray", "No recordings", format!("Nothing ntakker recorded was found in {folder}."))
+                content_unavailable("tray", "No recordings", format!("No recording was found in {folder}."))
             })
         } else {
             None

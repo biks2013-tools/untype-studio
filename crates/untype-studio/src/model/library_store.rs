@@ -4,7 +4,7 @@
 //! search, and which recording is selected.
 //!
 //! Library folder. The library is the shared recordings folder
-//! (`NTAKKER_RECORDINGS_DIR` in `~/.tool-agents/ntakker/.env`), followed
+//! (`UNTYPE_STUDIO_RECORDINGS_DIR` in `~/.tool-agents/untype-studio/.env`), followed
 //! live. On first launch a folder chosen before is carried over once: the
 //! studio's own old setting (`studio.libraryFolder`), else ntakker's
 //! recording folder (`com.ntakker-cli.ui.outputFolder` in the
@@ -120,8 +120,8 @@ impl LibraryDefaults {
         LibraryDefaults {
             standard: UserDefaults::standard(),
             ntakker_suites: vec![
-                UserDefaults::suite(LibraryStore::NTAKKER_DEFAULTS_SUITE),
-                UserDefaults::suite(LibraryStore::LEGACY_NTAKKER_DEFAULTS_SUITE),
+                UserDefaults::suite(LibraryStore::RECORDER_DEFAULTS_SUITE),
+                UserDefaults::suite(LibraryStore::LEGACY_RECORDER_DEFAULTS_SUITE),
             ],
         }
     }
@@ -200,11 +200,11 @@ pub struct PendingSeek {
 
 impl LibraryStore {
     pub const FOLDER_KEY: &'static str = "studio.libraryFolder";
-    pub const NTAKKER_DEFAULTS_SUITE: &'static str = "com.giorgosmarinos.ntakker";
+    pub const RECORDER_DEFAULTS_SUITE: &'static str = "com.giorgosmarinos.ntakker";
     /// ntakker's bundle id before the public release; its preferences
     /// still hold the folder until ntakker has run once under the new id.
-    pub const LEGACY_NTAKKER_DEFAULTS_SUITE: &'static str = "com.local.ntakker";
-    pub const NTAKKER_FOLDER_KEY: &'static str = "com.ntakker-cli.ui.outputFolder";
+    pub const LEGACY_RECORDER_DEFAULTS_SUITE: &'static str = "com.local.ntakker";
+    pub const RECORDER_FOLDER_KEY: &'static str = "com.ntakker-cli.ui.outputFolder";
     /// `"library.shownKind"`.
     pub const SHOWN_KIND_KEY: &'static str = "library.shownKind";
     /// The pause after the last keystroke before the transcripts are searched.
@@ -336,12 +336,12 @@ impl LibraryStore {
             return store;
         }
         // plan-025: the library is the shared recordings folder
-        // (NTAKKER_RECORDINGS_DIR in ~/.tool-agents/ntakker/.env), the one
+        // (UNTYPE_STUDIO_RECORDINGS_DIR in ~/.tool-agents/untype-studio/.env), the one
         // ntakker records into. Carry over a folder chosen before, once.
         if store.settings.read(cx).string(keys::RECORDINGS_DIR).is_none() {
             let mut previous: Vec<Option<String>> = vec![store.defaults.standard.string(Self::FOLDER_KEY)];
             previous.extend(
-                store.defaults.ntakker_suites.iter().map(|d| d.as_ref().and_then(|d| d.string(Self::NTAKKER_FOLDER_KEY))),
+                store.defaults.ntakker_suites.iter().map(|d| d.as_ref().and_then(|d| d.string(Self::RECORDER_FOLDER_KEY))),
             );
             if let Some(folder) = previous.into_iter().flatten().find(|f| !f.is_empty()) {
                 let settings = store.settings.clone();
@@ -572,7 +572,7 @@ impl LibraryStore {
     pub fn choose_folder(&mut self, window: &mut Window, cx: &mut Context<Self>) {
         let mut panel = OpenPanel::folders()
             .prompt("Use as library")
-            .message("Choose the folder that holds your ntakker recordings.");
+            .message("Choose the folder that holds your recordings.");
         if let Some(root) = &self.root {
             panel = panel.directory(root.clone());
         }

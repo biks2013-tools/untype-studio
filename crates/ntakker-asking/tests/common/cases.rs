@@ -24,39 +24,39 @@ pub fn config_cases() -> Vec<(String, Env)> {
 
     // ---- provider selection -------------------------------------------
     add("empty-environment", &[]);
-    add("provider-empty", &[("NTAKKER_ASK_PROVIDER", "")]);
-    add("provider-blank", &[("NTAKKER_ASK_PROVIDER", " \t\n")]);
-    add("provider-unknown", &[("NTAKKER_ASK_PROVIDER", "gpt")]);
-    add("provider-unknown-padded", &[("NTAKKER_ASK_PROVIDER", "  Open AI \n"), ("OPENAI_API_KEY", "k")]);
-    add("provider-unknown-with-quote", &[("NTAKKER_ASK_PROVIDER", "it's")]);
+    add("provider-empty", &[("UNTYPE_STUDIO_ASK_PROVIDER", "")]);
+    add("provider-blank", &[("UNTYPE_STUDIO_ASK_PROVIDER", " \t\n")]);
+    add("provider-unknown", &[("UNTYPE_STUDIO_ASK_PROVIDER", "gpt")]);
+    add("provider-unknown-padded", &[("UNTYPE_STUDIO_ASK_PROVIDER", "  Open AI \n"), ("OPENAI_API_KEY", "k")]);
+    add("provider-unknown-with-quote", &[("UNTYPE_STUDIO_ASK_PROVIDER", "it's")]);
 
     // ---- openai ---------------------------------------------------------
-    add("openai-defaults", &[("NTAKKER_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "sk-1")]);
-    add("openai-no-key", &[("NTAKKER_ASK_PROVIDER", "openai")]);
-    add("openai-blank-key", &[("NTAKKER_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "  ")]);
+    add("openai-defaults", &[("UNTYPE_STUDIO_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "sk-1")]);
+    add("openai-no-key", &[("UNTYPE_STUDIO_ASK_PROVIDER", "openai")]);
+    add("openai-blank-key", &[("UNTYPE_STUDIO_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "  ")]);
     add(
         "openai-everything",
         &[
-            ("NTAKKER_ASK_PROVIDER", " OpenAI\n"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", " OpenAI\n"),
             ("OPENAI_API_KEY", "\tsk-padded "),
             ("OPENAI_BASE_URL", " https://proxy.example.com:8443/openai/v1/ "),
-            ("NTAKKER_ASK_MODEL", " gpt-5 "),
-            ("NTAKKER_ASK_CONTEXT_MINUTES", "12"),
+            ("UNTYPE_STUDIO_ASK_MODEL", " gpt-5 "),
+            ("UNTYPE_STUDIO_ASK_CONTEXT_MINUTES", "12"),
         ],
     );
     add(
         "openai-blank-model-and-base",
         &[
-            ("NTAKKER_ASK_PROVIDER", "openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "openai"),
             ("OPENAI_API_KEY", "k"),
             ("OPENAI_BASE_URL", " "),
-            ("NTAKKER_ASK_MODEL", ""),
+            ("UNTYPE_STUDIO_ASK_MODEL", ""),
         ],
     );
     add(
         "openai-other-providers-keys-ignored",
         &[
-            ("NTAKKER_ASK_PROVIDER", "openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "openai"),
             ("OPENAI_API_KEY", "k"),
             ("ANTHROPIC_API_KEY", "a"),
             ("AZURE_OPENAI_API_VERSION", "v"),
@@ -73,75 +73,75 @@ pub fn config_cases() -> Vec<(String, Env)> {
         let name: &'static str = Box::leak(format!("openai-context-minutes-{index:02}").into_boxed_str());
         add(
             name,
-            &[("NTAKKER_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "k"), ("NTAKKER_ASK_CONTEXT_MINUTES", minutes)],
+            &[("UNTYPE_STUDIO_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "k"), ("UNTYPE_STUDIO_ASK_CONTEXT_MINUTES", minutes)],
         );
     }
     for (index, url) in base_urls().into_iter().enumerate() {
         let name: &'static str = Box::leak(format!("openai-base-url-{index:02}").into_boxed_str());
-        add(name, &[("NTAKKER_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "k"), ("OPENAI_BASE_URL", url)]);
+        add(name, &[("UNTYPE_STUDIO_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "k"), ("OPENAI_BASE_URL", url)]);
     }
 
     // ---- anthropic ------------------------------------------------------
-    add("anthropic-defaults", &[("NTAKKER_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "sk-ant")]);
-    add("anthropic-alias-claude", &[("NTAKKER_ASK_PROVIDER", "Claude"), ("ANTHROPIC_API_KEY", "sk-ant")]);
-    add("anthropic-no-key", &[("NTAKKER_ASK_PROVIDER", "anthropic"), ("OPENAI_API_KEY", "k")]);
+    add("anthropic-defaults", &[("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "sk-ant")]);
+    add("anthropic-alias-claude", &[("UNTYPE_STUDIO_ASK_PROVIDER", "Claude"), ("ANTHROPIC_API_KEY", "sk-ant")]);
+    add("anthropic-no-key", &[("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"), ("OPENAI_API_KEY", "k")]);
     add(
         "anthropic-everything",
         &[
-            ("NTAKKER_ASK_PROVIDER", "anthropic"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"),
             ("ANTHROPIC_API_KEY", "sk-ant"),
             ("ANTHROPIC_BASE_URL", "http://localhost:9000/anthropic/v1"),
-            ("NTAKKER_ASK_MODEL", "claude-opus-4-5"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "claude-opus-4-5"),
             ("ANTHROPIC_VERSION", "2099-01-01"),
         ],
     );
     add(
         "anthropic-bad-base",
-        &[("NTAKKER_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "k"), ("ANTHROPIC_BASE_URL", "api.anthropic.com/v1")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "k"), ("ANTHROPIC_BASE_URL", "api.anthropic.com/v1")],
     );
     add(
         "anthropic-foundry-keys-are-not-anthropic-keys",
         &[
-            ("NTAKKER_ASK_PROVIDER", "anthropic"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"),
             ("ANTHROPIC_FOUNDRY_API_KEY", "k"),
             ("ANTHROPIC_FOUNDRY_ENDPOINT", "https://f.example"),
         ],
     );
 
     // ---- google ---------------------------------------------------------
-    add("google-defaults", &[("NTAKKER_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "g")]);
-    add("google-alias-gemini-key-alias", &[("NTAKKER_ASK_PROVIDER", "gemini"), ("GEMINI_API_KEY", "gem")]);
+    add("google-defaults", &[("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "g")]);
+    add("google-alias-gemini-key-alias", &[("UNTYPE_STUDIO_ASK_PROVIDER", "gemini"), ("GEMINI_API_KEY", "gem")]);
     add(
         "google-both-keys",
-        &[("NTAKKER_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "g"), ("GEMINI_API_KEY", "gem")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "g"), ("GEMINI_API_KEY", "gem")],
     );
     add(
         "google-blank-google-key-falls-to-gemini",
-        &[("NTAKKER_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", " "), ("GEMINI_API_KEY", " gem ")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", " "), ("GEMINI_API_KEY", " gem ")],
     );
-    add("google-no-key", &[("NTAKKER_ASK_PROVIDER", "google")]);
+    add("google-no-key", &[("UNTYPE_STUDIO_ASK_PROVIDER", "google")]);
     add(
         "google-blank-keys",
-        &[("NTAKKER_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", ""), ("GEMINI_API_KEY", "\n")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", ""), ("GEMINI_API_KEY", "\n")],
     );
     add(
         "google-everything",
         &[
-            ("NTAKKER_ASK_PROVIDER", "google"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "google"),
             ("GOOGLE_API_KEY", "g"),
             ("GOOGLE_BASE_URL", "https://eu.googleapis.example/v1"),
-            ("NTAKKER_ASK_MODEL", "gemini-3-pro"),
-            ("NTAKKER_ASK_CONTEXT_MINUTES", "30"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "gemini-3-pro"),
+            ("UNTYPE_STUDIO_ASK_CONTEXT_MINUTES", "30"),
         ],
     );
     add(
         "google-bad-base",
-        &[("NTAKKER_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "g"), ("GOOGLE_BASE_URL", "not a url")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "g"), ("GOOGLE_BASE_URL", "not a url")],
     );
 
     // ---- azure-openai -----------------------------------------------------
     let azure: Env = vec![
-        ("NTAKKER_ASK_PROVIDER", "azure-openai"),
+        ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai"),
         ("AZURE_OPENAI_API_KEY", "az"),
         ("AZURE_OPENAI_ENDPOINT", "https://res.openai.azure.com"),
         ("AZURE_OPENAI_DEPLOYMENT", "dep-1"),
@@ -158,16 +158,16 @@ pub fn config_cases() -> Vec<(String, Env)> {
         let name: &'static str = Box::leak(format!("azure-openai-missing-{missing}").into_boxed_str());
         add(name, &env);
     }
-    add("azure-openai-nothing", &[("NTAKKER_ASK_PROVIDER", "azure-openai")]);
+    add("azure-openai-nothing", &[("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai")]);
     {
         let mut env = azure.clone();
         env.push(("AZURE_OPENAI_API_VERSION", " 2024-06-01 "));
         add("azure-openai-legacy", &env);
-        env.push(("NTAKKER_ASK_MODEL", "gpt-4o"));
+        env.push(("UNTYPE_STUDIO_ASK_MODEL", "gpt-4o"));
         add("azure-openai-legacy-model-override", &env);
         let mut env = azure.clone();
         env.push(("AZURE_OPENAI_API_VERSION", "  "));
-        env.push(("NTAKKER_ASK_MODEL", "  "));
+        env.push(("UNTYPE_STUDIO_ASK_MODEL", "  "));
         add("azure-openai-blank-version-and-model", &env);
     }
     for (index, endpoint) in ["abc", "a b", "::", "http://[bad", "/relative/path", "https://res.openai.azure.com/base/?x=1", "res.openai.azure.com", "https://", "%zz", "http://ex ample.com", "#", "?"]
@@ -188,10 +188,10 @@ pub fn config_cases() -> Vec<(String, Env)> {
 
     // ---- azure-ai-inference -------------------------------------------------
     let foundry: Env = vec![
-        ("NTAKKER_ASK_PROVIDER", "azure-ai-inference"),
+        ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-ai-inference"),
         ("AZURE_AI_INFERENCE_KEY", "fk"),
         ("AZURE_AI_INFERENCE_ENDPOINT", "https://res.services.ai.azure.com/models"),
-        ("NTAKKER_ASK_MODEL", "Phi-4"),
+        ("UNTYPE_STUDIO_ASK_MODEL", "Phi-4"),
     ];
     add("foundry-defaults", &foundry);
     for alias in ["foundry", "azure_ai_inference", "Azure-AI-Inference"] {
@@ -200,42 +200,42 @@ pub fn config_cases() -> Vec<(String, Env)> {
         let name: &'static str = Box::leak(format!("foundry-alias-{alias}").into_boxed_str());
         add(name, &env);
     }
-    for missing in ["AZURE_AI_INFERENCE_KEY", "AZURE_AI_INFERENCE_ENDPOINT", "NTAKKER_ASK_MODEL"] {
+    for missing in ["AZURE_AI_INFERENCE_KEY", "AZURE_AI_INFERENCE_ENDPOINT", "UNTYPE_STUDIO_ASK_MODEL"] {
         let env: Env = foundry.iter().copied().filter(|(k, _)| *k != missing).collect();
         let name: &'static str = Box::leak(format!("foundry-missing-{missing}").into_boxed_str());
         add(name, &env);
     }
-    add("foundry-nothing", &[("NTAKKER_ASK_PROVIDER", "foundry")]);
+    add("foundry-nothing", &[("UNTYPE_STUDIO_ASK_PROVIDER", "foundry")]);
     add(
         "foundry-anthropic-foundry-aliases",
         &[
-            ("NTAKKER_ASK_PROVIDER", "foundry"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "foundry"),
             ("ANTHROPIC_FOUNDRY_API_KEY", "afk"),
             ("ANTHROPIC_FOUNDRY_ENDPOINT", "https://res.services.ai.azure.com/anthropic"),
-            ("NTAKKER_ASK_MODEL", "claude-sonnet-4-5"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "claude-sonnet-4-5"),
         ],
     );
     add(
         "foundry-canonical-names-win-over-aliases",
         &[
-            ("NTAKKER_ASK_PROVIDER", "foundry"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "foundry"),
             ("AZURE_AI_INFERENCE_KEY", "fk"),
             ("ANTHROPIC_FOUNDRY_API_KEY", "afk"),
             ("AZURE_AI_INFERENCE_ENDPOINT", "https://canonical.example"),
             ("ANTHROPIC_FOUNDRY_ENDPOINT", "https://alias.example"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
             ("AZURE_AI_INFERENCE_API_VERSION", " 2025-04-01 "),
         ],
     );
     add(
         "foundry-blank-canonical-falls-to-alias",
         &[
-            ("NTAKKER_ASK_PROVIDER", "foundry"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "foundry"),
             ("AZURE_AI_INFERENCE_KEY", " "),
             ("ANTHROPIC_FOUNDRY_API_KEY", "afk"),
             ("AZURE_AI_INFERENCE_ENDPOINT", ""),
             ("ANTHROPIC_FOUNDRY_ENDPOINT", "https://alias.example"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
             ("AZURE_AI_INFERENCE_API_VERSION", " "),
         ],
     );
@@ -253,99 +253,99 @@ pub fn config_cases() -> Vec<(String, Env)> {
     }
 
     // ---- ollama ---------------------------------------------------------------
-    add("ollama-defaults", &[("NTAKKER_ASK_PROVIDER", "ollama"), ("NTAKKER_ASK_MODEL", "llama3.2")]);
-    add("ollama-no-model", &[("NTAKKER_ASK_PROVIDER", "ollama")]);
+    add("ollama-defaults", &[("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"), ("UNTYPE_STUDIO_ASK_MODEL", "llama3.2")]);
+    add("ollama-no-model", &[("UNTYPE_STUDIO_ASK_PROVIDER", "ollama")]);
     add(
         "ollama-host",
-        &[("NTAKKER_ASK_PROVIDER", "Ollama"), ("OLLAMA_HOST", "http://gpu-box.local:11434/"), ("NTAKKER_ASK_MODEL", "qwen3:8b")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "Ollama"), ("OLLAMA_HOST", "http://gpu-box.local:11434/"), ("UNTYPE_STUDIO_ASK_MODEL", "qwen3:8b")],
     );
     add(
         "ollama-host-without-scheme",
-        &[("NTAKKER_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "127.0.0.1:11434"), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "127.0.0.1:11434"), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
     add(
         "ollama-host-name-only",
-        &[("NTAKKER_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "localhost"), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "localhost"), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
     add(
         "ollama-bad-host-and-no-model",
-        &[("NTAKKER_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "0.0.0.0")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"), ("OLLAMA_HOST", "0.0.0.0")],
     );
     add(
         "ollama-keys-are-not-used",
-        &[("NTAKKER_ASK_PROVIDER", "ollama"), ("NTAKKER_ASK_MODEL", "m"), ("OPENAI_API_KEY", "k"), ("OLLAMA_API_KEY", "o")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"), ("UNTYPE_STUDIO_ASK_MODEL", "m"), ("OPENAI_API_KEY", "k"), ("OLLAMA_API_KEY", "o")],
     );
 
     // ---- litellm ----------------------------------------------------------------
     add(
         "litellm-proxy-url",
-        &[("NTAKKER_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "http://localhost:4000"), ("NTAKKER_ASK_MODEL", "gpt-4o")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "http://localhost:4000"), ("UNTYPE_STUDIO_ASK_MODEL", "gpt-4o")],
     );
     add(
         "litellm-api-base-alias-and-key",
         &[
-            ("NTAKKER_ASK_PROVIDER", "LiteLLM"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "LiteLLM"),
             ("LITELLM_API_BASE", " https://llm.example.com/v1 "),
             ("LITELLM_API_KEY", " sk-lite "),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ],
     );
     add(
         "litellm-both-urls",
         &[
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_PROXY_URL", "http://proxy.example"),
             ("LITELLM_API_BASE", "http://base.example"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ],
     );
     add(
         "litellm-blank-proxy-falls-to-base",
         &[
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_PROXY_URL", " "),
             ("LITELLM_API_BASE", "http://base.example"),
             ("LITELLM_API_KEY", " "),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ],
     );
-    add("litellm-no-url", &[("NTAKKER_ASK_PROVIDER", "litellm"), ("NTAKKER_ASK_MODEL", "m")]);
+    add("litellm-no-url", &[("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"), ("UNTYPE_STUDIO_ASK_MODEL", "m")]);
     add(
         "litellm-no-model",
-        &[("NTAKKER_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "http://localhost:4000")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "http://localhost:4000")],
     );
     add(
         "litellm-url-refused",
-        &[("NTAKKER_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "http://[bad"), ("LITELLM_API_BASE", "http://base.example"), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "http://[bad"), ("LITELLM_API_BASE", "http://base.example"), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
     add(
         "litellm-url-without-scheme",
-        &[("NTAKKER_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "localhost:4000"), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"), ("LITELLM_PROXY_URL", "localhost:4000"), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
 
     // ---- mlx ----------------------------------------------------------------------
-    add("mlx-defaults", &[("NTAKKER_ASK_PROVIDER", "mlx"), ("NTAKKER_ASK_MODEL", "mlx-community/Qwen3")]);
-    add("mlx-alias", &[("NTAKKER_ASK_PROVIDER", "MLX-LM"), ("NTAKKER_ASK_MODEL", "m")]);
-    add("mlx-no-model", &[("NTAKKER_ASK_PROVIDER", "mlx")]);
+    add("mlx-defaults", &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("UNTYPE_STUDIO_ASK_MODEL", "mlx-community/Qwen3")]);
+    add("mlx-alias", &[("UNTYPE_STUDIO_ASK_PROVIDER", "MLX-LM"), ("UNTYPE_STUDIO_ASK_MODEL", "m")]);
+    add("mlx-no-model", &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx")]);
     add(
         "mlx-base",
-        &[("NTAKKER_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "http://127.0.0.1:9090/v1/"), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "http://127.0.0.1:9090/v1/"), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
     add(
         "mlx-base-refused",
-        &[("NTAKKER_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "http://[bad"), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "http://[bad"), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
     add(
         "mlx-base-refused-and-no-model",
-        &[("NTAKKER_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "a b:c")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "a b:c")],
     );
     add(
         "mlx-base-relative",
-        &[("NTAKKER_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "localhost"), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "localhost"), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
     add(
         "mlx-blank-base",
-        &[("NTAKKER_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "  "), ("NTAKKER_ASK_MODEL", "m")],
+        &[("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("MLX_BASE_URL", "  "), ("UNTYPE_STUDIO_ASK_MODEL", "m")],
     );
 
     cases
@@ -423,13 +423,13 @@ pub fn request_cases() -> Vec<RequestCase> {
     };
 
     // ---- defaults of every provider ---------------------------------------
-    add("openai-defaults", Setup::Env(vec![("NTAKKER_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "sk-1")]));
-    add("anthropic-defaults", Setup::Env(vec![("NTAKKER_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "sk-ant")]));
-    add("google-defaults", Setup::Env(vec![("NTAKKER_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "AIza")]));
+    add("openai-defaults", Setup::Env(vec![("UNTYPE_STUDIO_ASK_PROVIDER", "openai"), ("OPENAI_API_KEY", "sk-1")]));
+    add("anthropic-defaults", Setup::Env(vec![("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"), ("ANTHROPIC_API_KEY", "sk-ant")]));
+    add("google-defaults", Setup::Env(vec![("UNTYPE_STUDIO_ASK_PROVIDER", "google"), ("GOOGLE_API_KEY", "AIza")]));
     add(
         "azure-openai-v1",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure-openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai"),
             ("AZURE_OPENAI_API_KEY", "az"),
             ("AZURE_OPENAI_ENDPOINT", "https://res.openai.azure.com"),
             ("AZURE_OPENAI_DEPLOYMENT", "dep-1"),
@@ -438,7 +438,7 @@ pub fn request_cases() -> Vec<RequestCase> {
     add(
         "azure-openai-legacy",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure-openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai"),
             ("AZURE_OPENAI_API_KEY", "az"),
             ("AZURE_OPENAI_ENDPOINT", "https://res.openai.azure.com/"),
             ("AZURE_OPENAI_DEPLOYMENT", "dep-1"),
@@ -448,31 +448,31 @@ pub fn request_cases() -> Vec<RequestCase> {
     add(
         "foundry-defaults",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure-ai-inference"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-ai-inference"),
             ("AZURE_AI_INFERENCE_KEY", "fk"),
             ("AZURE_AI_INFERENCE_ENDPOINT", "https://res.services.ai.azure.com/models"),
-            ("NTAKKER_ASK_MODEL", "Phi-4"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "Phi-4"),
         ]),
     );
-    add("ollama-defaults", Setup::Env(vec![("NTAKKER_ASK_PROVIDER", "ollama"), ("NTAKKER_ASK_MODEL", "llama3.2")]));
+    add("ollama-defaults", Setup::Env(vec![("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"), ("UNTYPE_STUDIO_ASK_MODEL", "llama3.2")]));
     add(
         "litellm-with-key",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_PROXY_URL", "http://localhost:4000"),
             ("LITELLM_API_KEY", "sk-lite"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ]),
     );
     add(
         "litellm-without-key",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_API_BASE", "http://localhost:4000/"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ]),
     );
-    add("mlx-defaults", Setup::Env(vec![("NTAKKER_ASK_PROVIDER", "mlx"), ("NTAKKER_ASK_MODEL", "mlx-community/Qwen3")]));
+    add("mlx-defaults", Setup::Env(vec![("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"), ("UNTYPE_STUDIO_ASK_MODEL", "mlx-community/Qwen3")]));
 
     // ---- how the path is joined: appendingPathComponent ---------------------
     for (index, endpoint) in [

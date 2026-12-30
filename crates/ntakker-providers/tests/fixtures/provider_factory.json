@@ -99,9 +99,9 @@
   },
   "env-bogus": {
     "case": "invalidConfigValue",
-    "description": "invalid value for NTAKKER_TRANSCRIBE: 'bogus' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "description": "invalid value for UNTYPE_STUDIO_TRANSCRIBE: 'bogus' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
     "errorType": "NtakkerCore.NtakkerError",
-    "localizedDescription": "invalid value for NTAKKER_TRANSCRIBE: 'bogus' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "localizedDescription": "invalid value for UNTYPE_STUDIO_TRANSCRIBE: 'bogus' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
     "stage": "resolve",
     "result": "error"
   },
@@ -285,9 +285,9 @@
   },
   "env-uppercase": {
     "case": "invalidConfigValue",
-    "description": "invalid value for NTAKKER_TRANSCRIBE: 'Gemini' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "description": "invalid value for UNTYPE_STUDIO_TRANSCRIBE: 'Gemini' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
     "errorType": "NtakkerCore.NtakkerError",
-    "localizedDescription": "invalid value for NTAKKER_TRANSCRIBE: 'Gemini' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
+    "localizedDescription": "invalid value for UNTYPE_STUDIO_TRANSCRIBE: 'Gemini' (expected: one of: none, apple, gemini, gemini-live, whisperkit, soniox, azure, azure-openai-realtime, elevenlabs, parakeet, apple-cloud)",
     "stage": "resolve",
     "result": "error"
   },

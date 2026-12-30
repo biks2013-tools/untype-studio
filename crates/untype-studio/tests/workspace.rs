@@ -78,10 +78,10 @@ impl Fixture {
     /// Ask and the minutes go to `server` as an OpenAI-compatible provider.
     fn asking(mut self, server: &AskServer) -> Fixture {
         self.ask = HashMap::from([
-            ("NTAKKER_ASK_PROVIDER".to_string(), "openai".to_string()),
+            ("UNTYPE_STUDIO_ASK_PROVIDER".to_string(), "openai".to_string()),
             ("OPENAI_API_KEY".to_string(), "sk-test".to_string()),
             ("OPENAI_BASE_URL".to_string(), format!("{}/v1", server.base)),
-            ("NTAKKER_ASK_MODEL".to_string(), "test-model".to_string()),
+            ("UNTYPE_STUDIO_ASK_MODEL".to_string(), "test-model".to_string()),
         ]);
         self
     }
@@ -923,25 +923,25 @@ fn the_meeting_is_found_with_the_calendar_command(cx: &mut TestAppContext) {
 
     // The words to ignore come from the shared settings, read at each lookup.
     let settings = f.settings.clone().expect("the settings");
-    cx.update(|cx| SharedSettingsStore::set_in(&settings, "NTAKKER_CALENDAR_IGNORED_WORDS", Some("weekly, sync"), cx));
+    cx.update(|cx| SharedSettingsStore::set_in(&settings, "UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS", Some("weekly, sync"), cx));
     ws.update(cx, |ws, cx| ws.find_meeting(cx));
     cx.run_until_parked();
     let with_ignored = ws.read_with(cx, |ws, _| ws.meeting_result().cloned()).expect("a result");
-    cx.update(|cx| SharedSettingsStore::set_in(&settings, "NTAKKER_CALENDAR_IGNORED_WORDS", None, cx));
+    cx.update(|cx| SharedSettingsStore::set_in(&settings, "UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS", None, cx));
     ws.update(cx, |ws, cx| ws.find_meeting(cx));
     cx.run_until_parked();
     let without = ws.read_with(cx, |ws, _| ws.meeting_result().cloned()).expect("a result");
     assert_ne!(with_ignored, without, "ignoring the title's words changes the match");
 
     // No calendar command: the error is the kit's, and the result is cleared.
-    cx.update(|cx| SharedSettingsStore::set_in(&settings, "NTAKKER_CALENDAR_COMMAND", None, cx));
+    cx.update(|cx| SharedSettingsStore::set_in(&settings, "UNTYPE_STUDIO_CALENDAR_COMMAND", None, cx));
     ws.update(cx, |ws, cx| ws.find_meeting(cx));
     cx.run_until_parked();
     ws.read_with(cx, |ws, _| {
         assert!(!ws.finding_meeting());
         assert_eq!(ws.meeting_result(), None);
         let error = ws.meeting_error().expect("an error");
-        assert!(error.contains("NTAKKER_CALENDAR_COMMAND"), "{error}");
+        assert!(error.contains("UNTYPE_STUDIO_CALENDAR_COMMAND"), "{error}");
     });
 }
 
@@ -1516,8 +1516,8 @@ fn the_player_plays_follows_preferences_and_lets_go_of_the_files(cx: &mut TestAp
     // The echo settings follow the shared settings file, live.
     let settings = f.settings.clone().expect("the settings");
     cx.update(|cx| {
-        SharedSettingsStore::set_in(&settings, "NTAKKER_STUDIO_ECHO_STRENGTH", Some("0.4"), cx);
-        SharedSettingsStore::set_in(&settings, "NTAKKER_STUDIO_ECHO_SUPPRESSION", Some("low"), cx);
+        SharedSettingsStore::set_in(&settings, "UNTYPE_STUDIO_ECHO_STRENGTH", Some("0.4"), cx);
+        SharedSettingsStore::set_in(&settings, "UNTYPE_STUDIO_ECHO_SUPPRESSION", Some("low"), cx);
     });
     cx.run_until_parked();
     p.read_with(cx, |p, _| {
@@ -1531,10 +1531,10 @@ fn the_player_plays_follows_preferences_and_lets_go_of_the_files(cx: &mut TestAp
     p.update(cx, |p, cx| p.set_echo_settings_and_save(new, cx));
     cx.run_until_parked();
     p.read_with(cx, |p, _| assert_eq!(p.echo_settings(), new));
-    let file = std::fs::read_to_string(f.home.join(".tool-agents/ntakker/.env")).expect(".env");
-    assert!(file.contains("NTAKKER_STUDIO_ECHO_SUPPRESSION=off"), "{file}");
-    assert!(file.contains("NTAKKER_STUDIO_ECHO_ADAPTATION=stable"), "{file}");
-    assert!(file.contains("NTAKKER_STUDIO_ECHO_STRENGTH=0.8"), "{file}");
+    let file = std::fs::read_to_string(f.home.join(".tool-agents/untype-studio/.env")).expect(".env");
+    assert!(file.contains("UNTYPE_STUDIO_ECHO_SUPPRESSION=off"), "{file}");
+    assert!(file.contains("UNTYPE_STUDIO_ECHO_ADAPTATION=stable"), "{file}");
+    assert!(file.contains("UNTYPE_STUDIO_ECHO_STRENGTH=0.8"), "{file}");
 
     // Space and the Playback menu act on this player.
     let keys = PlayerKeys(p.clone());
@@ -1698,7 +1698,7 @@ fn ask_can_be_stopped_and_needs_a_provider(cx: &mut TestAppContext) {
         assert!(!ws.is_asking());
         let error = ws.last_error.clone().expect("an error");
         assert!(!error.starts_with("Ask failed"), "{error}");
-        assert!(error.contains("NTAKKER_ASK_PROVIDER"), "{error}");
+        assert!(error.contains("UNTYPE_STUDIO_ASK_PROVIDER"), "{error}");
     });
     ws.update(cx, |ws, cx| {
         ws.last_error = None;
@@ -1706,7 +1706,7 @@ fn ask_can_be_stopped_and_needs_a_provider(cx: &mut TestAppContext) {
     });
     ws.read_with(cx, |ws, cx| {
         assert!(!ws.minutes_generating(cx));
-        assert!(ws.last_error.as_deref().is_some_and(|e| e.contains("NTAKKER_ASK_PROVIDER")));
+        assert!(ws.last_error.as_deref().is_some_and(|e| e.contains("UNTYPE_STUDIO_ASK_PROVIDER")));
     });
 }
 

@@ -155,10 +155,10 @@ pub struct CohereSettingsPane {
 impl CohereSettingsPane {
     pub const ID: &'static str = "cohere";
     pub const TITLE: &'static str = "Cohere Transcribe 2";
-    pub const ABOUT: &'static str = "Transcribes finished recordings on this Mac, in 14 languages, also mixed in one recording. No key is needed and no audio leaves the Mac. It is a provider of the Re-transcribe tab; ntakker's live transcription does not have it.";
+    pub const ABOUT: &'static str = "Transcribes finished recordings on this Mac, in 14 languages, also mixed in one recording. No key is needed and no audio leaves the Mac. It is a provider of the Re-transcribe tab; live transcription does not have it.";
     pub const MODEL_NOTE: &'static str = "Without it, the first re-transcription downloads it. An interrupted download goes on where it stopped.";
     pub const LANGUAGES_LABEL: &'static str = "Languages, e.g. el, en";
-    pub const LANGUAGES_NOTE: &'static str = "The languages spoken, the main one first; the same field as in the Re-transcribe tab. Blank: the languages of Transcription, in the shared settings, or all 14 when none is there.";
+    pub const LANGUAGES_NOTE: &'static str = "The languages spoken, the main one first; the same field as in the Re-transcribe tab. Blank: the languages of Transcription, or all 14 when none is there.";
 
     pub fn new(defaults: UserDefaults, window: &mut Window, cx: &mut Context<Self>) -> Self {
         let download = CohereModelDownload::shared(cx);

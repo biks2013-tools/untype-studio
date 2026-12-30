@@ -3,7 +3,7 @@
 //!
 //!   cargo run -p ntakker-settings-ui --example settings -- [--light|--dark] [--pane <id>] [--home <folder>] [--seed <file>]
 //!
-//! The settings file is `<home>/.tool-agents/ntakker/.env`; without `--home`
+//! The settings file is `<home>/.tool-agents/untype-studio/.env`; without `--home`
 //! a fresh temporary folder is made. `--seed` copies a file there first.
 //! The user's real `~/.tool-agents` is never used: the program refuses a
 //! home that is the account's. The selected pane is kept in a throwaway

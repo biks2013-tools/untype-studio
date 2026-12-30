@@ -21,7 +21,7 @@ impl GeminiSettingsView {
             "Google API key",
             Some("https://aistudio.google.com/app/apikey"),
         )));
-        pane.push(PaneItem::HelperText("Stored at ~/.tool-agents/ntakker/.env (mode 0600). Used for both Gemini batch and Gemini Live (deprecated alias).".into()));
+        pane.push(PaneItem::HelperText("Stored at ~/.tool-agents/untype-studio/.env (mode 0600). Used for both Gemini batch and Gemini Live (deprecated alias).".into()));
 
         pane.push(PaneItem::Divider);
 
@@ -29,7 +29,7 @@ impl GeminiSettingsView {
         pane.push(PaneItem::TextRow(SettingsTextRow::new(
             file,
             "Model id",
-            "NTAKKER_TRANSCRIBE_MODEL",
+            "UNTYPE_STUDIO_TRANSCRIBE_MODEL",
             "gemini-3-flash-preview",
             Some("Optional override. Default: gemini-3-flash-preview. Allowed: gemini-3.1-flash-live-preview, gemini-3-flash-preview, gemini-2.5-flash, gemini-2.5-pro, gemini-2.0-flash."),
             Some("gemini-3-flash-preview"),
@@ -41,7 +41,7 @@ impl GeminiSettingsView {
         pane.push(PaneItem::TextRow(SettingsTextRow::new(
             file,
             "Expires at",
-            "NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT",
+            "UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT",
             "2026-12-31",
             Some("ISO-8601 date. A warning is logged 7 days before expiry; recording is NOT blocked. Shared across providers; per-provider overrides exist for Soniox / Azure / ElevenLabs."),
             None,

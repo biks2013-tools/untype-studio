@@ -188,7 +188,7 @@ impl TranscriptionProviderFactory {
         let normalized: &str = match input.provider_id.as_str() {
             "gemini-live" => {
                 // Swift logs this at `notice`.
-                log::info!(target: label, "NTAKKER_TRANSCRIBE=gemini-live is deprecated; use 'gemini'. Resolving to 'gemini'.");
+                log::info!(target: label, "UNTYPE_STUDIO_TRANSCRIBE=gemini-live is deprecated; use 'gemini'. Resolving to 'gemini'.");
                 "gemini"
             }
             other => other,
@@ -211,7 +211,7 @@ impl TranscriptionProviderFactory {
                 if !GeminiRESTTranscriptionProvider::ALLOWED_MODEL_IDS.contains(&model) {
                     log::warn!(
                         target: label,
-                        "NTAKKER_TRANSCRIBE_MODEL='{model}' is not in the allowed list; sending it through as-is. If you see HTTP 4xx errors, fall back to '{}'.",
+                        "UNTYPE_STUDIO_TRANSCRIBE_MODEL='{model}' is not in the allowed list; sending it through as-is. If you see HTTP 4xx errors, fall back to '{}'.",
                         GeminiRESTTranscriptionProvider::KNOWN_GOOD_FALLBACK
                     );
                 }

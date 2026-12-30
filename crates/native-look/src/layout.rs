@@ -328,7 +328,7 @@ pub fn glass_background(fill: Hsla, radius: Pixels, cx: &App) -> impl IntoElemen
 /// ContentUnavailable::search("budget")                       // ContentUnavailableView.search(text:)
 /// ContentUnavailable::new("Choose your recordings folder")
 ///     .symbol("folder.badge.questionmark")
-///     .description("untype studio reads the recordings ntakker saved.")
+///     .description("untype studio shows the recordings in one folder.")
 ///     .action(Button::new("choose", "Choose Folder…").style(ButtonStyle::BorderedProminent))
 /// ```
 pub fn content_unavailable(

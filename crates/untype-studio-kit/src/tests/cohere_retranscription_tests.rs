@@ -11,7 +11,7 @@ use crate::retranscribe::retranscriber::Retranscriber;
 
 fn make(env: &[(&str, &str)], languages: &[&str]) -> Result<Vec<String>, String> {
     let env: HashMap<String, String> = env.iter().map(|(k, v)| (k.to_string(), v.to_string())).collect();
-    let resolver = ConfigResolver::with_env("ntakker", HashMap::new(), env, HashMap::new());
+    let resolver = ConfigResolver::with_env("untype-studio", HashMap::new(), env, HashMap::new());
     let languages: Vec<String> = languages.iter().map(|l| l.to_string()).collect();
     let (provider, options) =
         Retranscriber::make_provider_with(&resolver, "cohere", &languages, &CancelFlag::new()).map_err(|e| e.to_string())?;
@@ -24,8 +24,8 @@ fn make(env: &[(&str, &str)], languages: &[&str]) -> Result<Vec<String>, String>
 #[test]
 fn cohere_needs_nothing_from_the_settings() {
     assert_eq!(make(&[], &[]).unwrap(), Vec::<String>::new());
-    assert_eq!(make(&[("NTAKKER_TRANSCRIBE", "gemini")], &["el", "en"]).unwrap(), ["el", "en"]);
-    assert_eq!(make(&[("NTAKKER_TRANSCRIBE_LANGUAGE", "el-GR,en-US")], &[]).unwrap(), ["el-GR", "en-US"]);
+    assert_eq!(make(&[("UNTYPE_STUDIO_TRANSCRIBE", "gemini")], &["el", "en"]).unwrap(), ["el", "en"]);
+    assert_eq!(make(&[("UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE", "el-GR,en-US")], &[]).unwrap(), ["el-GR", "en-US"]);
     assert!(make(&[], &["tr"]).unwrap_err().contains("does not know the language 'tr'"));
 }
 
@@ -40,7 +40,7 @@ fn cohere_on_a_folder() {
     let folder = std::env::var("UNTYPE_COHERE_FOLDER").expect("UNTYPE_COHERE_FOLDER names a folder with recordings");
     let languages = std::env::var("UNTYPE_COHERE_LANGUAGES").unwrap_or_else(|_| "el,en".to_string());
     let languages: Vec<String> = languages.split(',').map(str::to_string).collect();
-    let resolver = ConfigResolver::with_env("ntakker", HashMap::new(), HashMap::new(), HashMap::new());
+    let resolver = ConfigResolver::with_env("untype-studio", HashMap::new(), HashMap::new(), HashMap::new());
     let cancel = CancelFlag::new();
     let (provider, options) = Retranscriber::make_provider_with(&resolver, "cohere", &languages, &cancel).unwrap();
     let recordings = RecordingLibraryScanner::scan(Path::new(&folder));

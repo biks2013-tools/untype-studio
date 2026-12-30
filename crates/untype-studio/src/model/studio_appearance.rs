@@ -6,7 +6,7 @@
 //! the open/save panels — and "System" really goes back to following macOS.
 //!
 //! A per-app preference (UserDefaults), like the other UI state; it is not
-//! one of the shared settings in ~/.tool-agents/ntakker/.env.
+//! one of the shared settings in ~/.tool-agents/untype-studio/.env.
 
 use gpui::{App, Global, IntoElement, ParentElement, Styled};
 use native_look::prelude::*;

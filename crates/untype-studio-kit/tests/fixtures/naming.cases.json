@@ -21,5 +21,5 @@
     {"title": "x-", "current": "a", "zone": "Asia/Kolkata", "start": 1794582179.999}
   ],
   "templates": ["  ", "", "cal --from {from}", "cal --to {to}", "  cal export --from {from} --to {to}\n", "{from}{to}", "{FROM} {TO}", "{to} {from} {from}", "{ from } {to}", "\u00a0{from} {to}\u2028"],
-  "configured": [{}, {"NTAKKER_CALENDAR_COMMAND": ""}, {"NTAKKER_CALENDAR_COMMAND": "  "}, {"NTAKKER_CALENDAR_COMMAND": "x {from}"}, {"NTAKKER_CALENDAR_COMMAND": " x {from} {to} "}, {"OTHER": "x {from} {to}"}]
+  "configured": [{}, {"UNTYPE_STUDIO_CALENDAR_COMMAND": ""}, {"UNTYPE_STUDIO_CALENDAR_COMMAND": "  "}, {"UNTYPE_STUDIO_CALENDAR_COMMAND": "x {from}"}, {"UNTYPE_STUDIO_CALENDAR_COMMAND": " x {from} {to} "}, {"OTHER": "x {from} {to}"}]
 }

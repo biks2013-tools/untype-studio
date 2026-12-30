@@ -24772,7 +24772,7 @@
   ],
   "runs" : [
     {
-      "error" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
+      "error" : "UNTYPE_STUDIO_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
       "template" : "echo '[]'"
     },
     {
@@ -24890,23 +24890,23 @@
       "template" : "echo \"$TZ|$HOME\" >/dev/null; echo '{\"events\":[]}' # {from} {to}"
     },
     {
-      "error" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
+      "error" : "UNTYPE_STUDIO_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
       "template" : "echo '[]' # {from}"
     },
     {
-      "error" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
+      "error" : "UNTYPE_STUDIO_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
       "template" : "echo '[]' # {to}"
     },
     {
-      "error" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
+      "error" : "UNTYPE_STUDIO_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
       "template" : "echo '[]'"
     },
     {
-      "error" : "No calendar command is configured. Set NTAKKER_CALENDAR_COMMAND in ~/.tool-agents/ntakker/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`.",
+      "error" : "No calendar command is configured. Set UNTYPE_STUDIO_CALENDAR_COMMAND in ~/.tool-agents/untype-studio/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`.",
       "template" : ""
     },
     {
-      "error" : "No calendar command is configured. Set NTAKKER_CALENDAR_COMMAND in ~/.tool-agents/ntakker/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`.",
+      "error" : "No calendar command is configured. Set UNTYPE_STUDIO_CALENDAR_COMMAND in ~/.tool-agents/untype-studio/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`.",
       "template" : "   "
     },
     {

@@ -4,8 +4,8 @@
 //! transcription providers and writes a new transcript next to it.
 //!
 //!   * Provider settings come from the same place as ntakker's:
-//!     `ConfigResolver::new("ntakker")` reads the shell env and
-//!     `~/.tool-agents/ntakker/.env`; the provider id (and optionally
+//!     `ConfigResolver::new("untype-studio")` reads the shell env and
+//!     `~/.tool-agents/untype-studio/.env`; the provider id (and optionally
 //!     the languages) are passed as overrides.
 //!   * Audio is decoded to 16 kHz mono and cut into chunks at quiet
 //!     moments, the way the live batch pipeline does, but with longer
@@ -131,7 +131,7 @@ impl Retranscriber {
         languages: &[String],
         cancel: &CancelFlag,
     ) -> Result<(Box<dyn TranscriptionProvider>, TranscriptionOptions), AnyError> {
-        Self::make_provider_with(&ConfigResolver::new("ntakker"), provider_id, languages, cancel)
+        Self::make_provider_with(&ConfigResolver::new("untype-studio"), provider_id, languages, cancel)
     }
 
     /// `make_provider` with the resolver given (tests inject the three

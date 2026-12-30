@@ -468,7 +468,7 @@ impl AskPanel {
     pub fn footer(provider_line: Option<&str>, qa_file_name: &str) -> String {
         let who = match provider_line {
             Some(line) => format!("Using {line}"),
-            None => "Uses ntakker's Ask settings".to_string(),
+            None => "Uses the Ask settings".to_string(),
         };
         format!("{who} · the whole transcript is sent · answers are saved to {qa_file_name}")
     }
@@ -1707,7 +1707,7 @@ impl RetranscribePanel {
     pub const REPLACED_PROVIDERS: [&'static str; 2] = ["parakeet", "whisperkit"];
     pub const INTRODUCTION: &'static str = "Run the recording through a transcription provider again, for a better transcript or one from a different engine. The result is saved as a new transcript next to the recording, with exact timing; the existing ones stay.";
     pub const LANGUAGES_PROMPT: &'static str = "Languages, e.g. el, en (blank: provider decides)";
-    pub const SETTINGS_NOTE: &'static str = "Cohere Transcribe 2 runs on this Mac: no audio leaves it, and its model (2.4 GB) is downloaded the first time, or before that in Settings. Give it the languages spoken, the main one first. Keys and models of the others come from ntakker's settings (~/.tool-agents/ntakker/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
+    pub const SETTINGS_NOTE: &'static str = "Cohere Transcribe 2 runs on this Mac: no audio leaves it, and its model (2.4 GB) is downloaded the first time, or before that in Settings. Give it the languages spoken, the main one first. Keys and models of the others come from the settings file (~/.tool-agents/untype-studio/.env). Soniox, Apple and Azure Realtime only work live, so they are not offered here.";
 
     pub fn new(
         workspace: Entity<RecordingWorkspace>,
@@ -2258,7 +2258,7 @@ mod tests {
         assert!(!AskPanel::ask_enabled("why?", true));
         assert_eq!(
             AskPanel::footer(None, "r.studio-qa.md"),
-            "Uses ntakker's Ask settings · the whole transcript is sent · answers are saved to r.studio-qa.md"
+            "Uses the Ask settings · the whole transcript is sent · answers are saved to r.studio-qa.md"
         );
         assert_eq!(
             AskPanel::footer(Some("OpenAI · gpt"), "r.studio-qa.md"),

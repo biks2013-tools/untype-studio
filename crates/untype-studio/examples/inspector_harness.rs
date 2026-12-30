@@ -181,10 +181,10 @@ fn build_home(home: &Path, port: &str) {
     std::fs::write(home.join("calendar.json"), calendar).expect("calendar.json");
 
     // Ask and minutes: a scripted local server.
-    let env = home.join(".tool-agents/ntakker/.env");
+    let env = home.join(".tool-agents/untype-studio/.env");
     let mut settings = std::fs::read_to_string(&env).expect(".env");
     settings.push_str(&format!(
-        "NTAKKER_ASK_PROVIDER=openai\nOPENAI_API_KEY=sk-test\nOPENAI_BASE_URL=http://127.0.0.1:{port}/v1\nNTAKKER_ASK_MODEL=test-model\n"
+        "UNTYPE_STUDIO_ASK_PROVIDER=openai\nOPENAI_API_KEY=sk-test\nOPENAI_BASE_URL=http://127.0.0.1:{port}/v1\nUNTYPE_STUDIO_ASK_MODEL=test-model\n"
     ));
     std::fs::write(&env, settings).expect(".env");
     println!("{}", library.display());

@@ -68,47 +68,47 @@ fn store_creates_the_folder_and_seed_file() {
     let store = SharedSettingsStore::new(home.file.clone());
     assert!(store.values().is_empty());
     assert_eq!(store.load_error(), None);
-    assert_eq!(content(&home.file), "# ntakker-cli environment overrides\n# Format: KEY=value");
+    assert_eq!(content(&home.file), "# untype studio settings\n# Format: KEY=value");
     assert_eq!(std::fs::metadata(home.file.path()).unwrap().permissions().mode() & 0o777, 0o600);
     assert_eq!(std::fs::metadata(home.file.folder()).unwrap().permissions().mode() & 0o777, 0o700);
-    assert!(home.file.path().ends_with(".tool-agents/ntakker/.env"));
-    assert_eq!(home.file.display_path(), "~/.tool-agents/ntakker/.env");
+    assert!(home.file.path().ends_with(".tool-agents/untype-studio/.env"));
+    assert_eq!(home.file.display_path(), "~/.tool-agents/untype-studio/.env");
 }
 
 #[test]
 fn store_reads_writes_and_removes() {
-    let home = seeded("# mine\nNTAKKER_FORMAT=wav\nNTAKKER_MIC_AEC=YES\nEMPTY=\n");
+    let home = seeded("# mine\nUNTYPE_STUDIO_FORMAT=wav\nUNTYPE_STUDIO_MIC_AEC=YES\nEMPTY=\n");
     let mut store = SharedSettingsStore::new(home.file.clone());
-    assert_eq!(store.string("NTAKKER_FORMAT").as_deref(), Some("wav"));
+    assert_eq!(store.string("UNTYPE_STUDIO_FORMAT").as_deref(), Some("wav"));
     assert_eq!(store.string("EMPTY"), None);
     assert_eq!(store.string("MISSING"), None);
-    assert_eq!(store.bool("NTAKKER_MIC_AEC"), Some(true));
-    assert_eq!(store.bool("NTAKKER_FORMAT"), None);
+    assert_eq!(store.bool("UNTYPE_STUDIO_MIC_AEC"), Some(true));
+    assert_eq!(store.bool("UNTYPE_STUDIO_FORMAT"), None);
 
     // The same value: nothing is written, nothing changes.
-    assert!(!store.set("NTAKKER_FORMAT", Some("wav")));
-    assert!(!store.set("NTAKKER_FORMAT", Some("  wav \n")));
-    assert_eq!(content(&home.file), "# mine\nNTAKKER_FORMAT=wav\nNTAKKER_MIC_AEC=YES\nEMPTY=\n");
+    assert!(!store.set("UNTYPE_STUDIO_FORMAT", Some("wav")));
+    assert!(!store.set("UNTYPE_STUDIO_FORMAT", Some("  wav \n")));
+    assert_eq!(content(&home.file), "# mine\nUNTYPE_STUDIO_FORMAT=wav\nUNTYPE_STUDIO_MIC_AEC=YES\nEMPTY=\n");
 
     // A new value replaces the line in place; the value is trimmed.
-    assert!(store.set("NTAKKER_FORMAT", Some(" m4a ")));
-    assert_eq!(store.string("NTAKKER_FORMAT").as_deref(), Some("m4a"));
-    assert_eq!(std::env::var("NTAKKER_FORMAT").as_deref(), Ok("m4a"));
-    assert!(content(&home.file).contains("NTAKKER_FORMAT=m4a\n"));
+    assert!(store.set("UNTYPE_STUDIO_FORMAT", Some(" m4a ")));
+    assert_eq!(store.string("UNTYPE_STUDIO_FORMAT").as_deref(), Some("m4a"));
+    assert_eq!(std::env::var("UNTYPE_STUDIO_FORMAT").as_deref(), Ok("m4a"));
+    assert!(content(&home.file).contains("UNTYPE_STUDIO_FORMAT=m4a\n"));
     assert_eq!(std::fs::metadata(home.file.path()).unwrap().permissions().mode() & 0o777, 0o600);
 
     // Empty and nil remove the key from the file and the environment.
-    assert!(store.set("NTAKKER_FORMAT", Some("")));
-    assert_eq!(store.string("NTAKKER_FORMAT"), None);
-    assert!(std::env::var("NTAKKER_FORMAT").is_err());
-    assert!(!content(&home.file).contains("NTAKKER_FORMAT"));
-    assert!(store.set("NTAKKER_MIC_AEC", None));
-    assert!(!content(&home.file).contains("NTAKKER_MIC_AEC"));
+    assert!(store.set("UNTYPE_STUDIO_FORMAT", Some("")));
+    assert_eq!(store.string("UNTYPE_STUDIO_FORMAT"), None);
+    assert!(std::env::var("UNTYPE_STUDIO_FORMAT").is_err());
+    assert!(!content(&home.file).contains("UNTYPE_STUDIO_FORMAT"));
+    assert!(store.set("UNTYPE_STUDIO_MIC_AEC", None));
+    assert!(!content(&home.file).contains("UNTYPE_STUDIO_MIC_AEC"));
     assert!(content(&home.file).starts_with("# mine\n"));
 
-    assert!(store.set_bool("NTAKKER_MIC_AEC", true));
-    assert!(content(&home.file).contains("NTAKKER_MIC_AEC=true"));
-    assert_eq!(store.bool("NTAKKER_MIC_AEC"), Some(true));
+    assert!(store.set_bool("UNTYPE_STUDIO_MIC_AEC", true));
+    assert!(content(&home.file).contains("UNTYPE_STUDIO_MIC_AEC=true"));
+    assert_eq!(store.bool("UNTYPE_STUDIO_MIC_AEC"), Some(true));
     for (text, value) in [("1", true), ("On", true), ("yes", true), ("0", false), ("OFF", false), ("no", false), ("false", false)] {
         store.set("FLAG_FOR_TEST", Some(text));
         assert_eq!(store.bool("FLAG_FOR_TEST"), Some(value), "{text}");
@@ -130,8 +130,8 @@ fn store_setting_wrappers_use_the_default_without_writing_it() {
     assert!(aec.set(&mut store, true));
     assert_eq!(format.get(&store), "caf");
     assert!(aec.get(&store));
-    assert!(content(&home.file).contains("NTAKKER_FORMAT=caf"));
-    assert!(content(&home.file).contains("NTAKKER_MIC_AEC=true"));
+    assert!(content(&home.file).contains("UNTYPE_STUDIO_FORMAT=caf"));
+    assert!(content(&home.file).contains("UNTYPE_STUDIO_MIC_AEC=true"));
     store.set(keys::FORMAT, None);
     store.set(keys::MIC_AEC, None);
 }
@@ -165,16 +165,16 @@ fn settle(store: &mut SharedSettingsStore) -> Vec<WatchSource> {
 
 #[test]
 fn store_follows_an_atomic_replace_and_an_edit_in_place() {
-    let home = seeded("NTAKKER_LAYOUT=mixed\n");
+    let home = seeded("UNTYPE_STUDIO_LAYOUT=mixed\n");
     let mut store = SharedSettingsStore::new(home.file.clone());
-    assert_eq!(store.string("NTAKKER_LAYOUT").as_deref(), Some("mixed"));
+    assert_eq!(store.string("UNTYPE_STUDIO_LAYOUT").as_deref(), Some("mixed"));
 
     // The other app: writes a temporary file and renames it over the file.
     let temporary = home.file.folder().join(".env.tmp");
-    std::fs::write(&temporary, "NTAKKER_LAYOUT=split\n").unwrap();
+    std::fs::write(&temporary, "UNTYPE_STUDIO_LAYOUT=split\n").unwrap();
     std::fs::rename(&temporary, home.file.path()).unwrap();
-    let seen = follow(&mut store, |s| s.string("NTAKKER_LAYOUT").as_deref() == Some("split"));
-    assert_eq!(store.string("NTAKKER_LAYOUT").as_deref(), Some("split"), "events: {seen:?}");
+    let seen = follow(&mut store, |s| s.string("UNTYPE_STUDIO_LAYOUT").as_deref() == Some("split"));
+    assert_eq!(store.string("UNTYPE_STUDIO_LAYOUT").as_deref(), Some("split"), "events: {seen:?}");
     assert!(seen.contains(&WatchSource::Folder), "events: {seen:?}");
     settle(&mut store);
 
@@ -183,26 +183,26 @@ fn store_follows_an_atomic_replace_and_an_edit_in_place() {
     {
         use std::io::Write;
         let mut file = std::fs::OpenOptions::new().append(true).open(home.file.path()).unwrap();
-        file.write_all(b"NTAKKER_TRANSCRIBE_FORMAT=srt\n").unwrap();
+        file.write_all(b"UNTYPE_STUDIO_TRANSCRIBE_FORMAT=srt\n").unwrap();
     }
-    let seen = follow(&mut store, |s| s.string("NTAKKER_TRANSCRIBE_FORMAT").as_deref() == Some("srt"));
-    assert_eq!(store.string("NTAKKER_TRANSCRIBE_FORMAT").as_deref(), Some("srt"), "events: {seen:?}");
+    let seen = follow(&mut store, |s| s.string("UNTYPE_STUDIO_TRANSCRIBE_FORMAT").as_deref() == Some("srt"));
+    assert_eq!(store.string("UNTYPE_STUDIO_TRANSCRIBE_FORMAT").as_deref(), Some("srt"), "events: {seen:?}");
     // The folder does not change when a file in it is written to.
     assert_eq!(seen, [WatchSource::File], "events: {seen:?}");
     settle(&mut store);
 
     // And once more in place, after an in-place edit.
-    std::fs::write(home.file.path(), "NTAKKER_LAYOUT=stereo-split\n").unwrap();
-    follow(&mut store, |s| s.string("NTAKKER_LAYOUT").as_deref() == Some("stereo-split"));
-    assert_eq!(store.string("NTAKKER_LAYOUT").as_deref(), Some("stereo-split"));
-    assert_eq!(store.string("NTAKKER_TRANSCRIBE_FORMAT"), None);
+    std::fs::write(home.file.path(), "UNTYPE_STUDIO_LAYOUT=stereo-split\n").unwrap();
+    follow(&mut store, |s| s.string("UNTYPE_STUDIO_LAYOUT").as_deref() == Some("stereo-split"));
+    assert_eq!(store.string("UNTYPE_STUDIO_LAYOUT").as_deref(), Some("stereo-split"));
+    assert_eq!(store.string("UNTYPE_STUDIO_TRANSCRIBE_FORMAT"), None);
 
     // The store's own write is an atomic replace too.
-    assert!(store.set("NTAKKER_LAYOUT", Some("mixed")));
-    std::fs::write(home.file.path(), "NTAKKER_LAYOUT=split\n").unwrap();
-    follow(&mut store, |s| s.string("NTAKKER_LAYOUT").as_deref() == Some("split"));
-    assert_eq!(store.string("NTAKKER_LAYOUT").as_deref(), Some("split"));
-    store.set("NTAKKER_LAYOUT", None);
+    assert!(store.set("UNTYPE_STUDIO_LAYOUT", Some("mixed")));
+    std::fs::write(home.file.path(), "UNTYPE_STUDIO_LAYOUT=split\n").unwrap();
+    follow(&mut store, |s| s.string("UNTYPE_STUDIO_LAYOUT").as_deref() == Some("split"));
+    assert_eq!(store.string("UNTYPE_STUDIO_LAYOUT").as_deref(), Some("split"));
+    store.set("UNTYPE_STUDIO_LAYOUT", None);
 }
 
 // MARK: - Wrappers
@@ -243,7 +243,7 @@ fn transcription_choice_remembers_the_provider_while_off() {
 
 #[test]
 fn language_slots_trim_drop_empties_and_duplicates() {
-    let home = seeded("NTAKKER_TRANSCRIBE_LANGUAGE=\"el-GR, en-US,,de-DE,fr-FR\"\n");
+    let home = seeded("UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE=\"el-GR, en-US,,de-DE,fr-FR\"\n");
     let mut store = SharedSettingsStore::new(home.file.clone());
     assert_eq!(SharedLanguageSlot::slots(&store), ["el-GR".to_string(), "en-US".to_string(), "de-DE".to_string()]);
     assert_eq!(SharedLanguageSlot::new(1).get(&store), "en-US");
@@ -261,7 +261,7 @@ fn language_slots_trim_drop_empties_and_duplicates() {
     // All empty removes the key.
     assert!(SharedLanguageSlot::new(0).set(&mut store, " "));
     assert_eq!(store.string(keys::TRANSCRIBE_LANGUAGE), None);
-    assert!(!content(&home.file).contains("NTAKKER_TRANSCRIBE_LANGUAGE"));
+    assert!(!content(&home.file).contains("UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE"));
 }
 
 // MARK: - Rows
@@ -668,7 +668,7 @@ fn a_pane_appears_bottom_up_and_user_changes_go_to_the_right_row() {
 
 #[test]
 fn asking_pane_follows_its_provider() {
-    let home = seeded("NTAKKER_ASK_PROVIDER=Gemini\n");
+    let home = seeded("UNTYPE_STUDIO_ASK_PROVIDER=Gemini\n");
     let mut asking = AskingSettingsView::new(&home.file);
     assert_eq!(asking.provider(), "");
     assert_eq!(titles(asking.pane()), ["Asking — in-recording Q&A", "Provider"]);
@@ -681,7 +681,7 @@ fn asking_pane_follows_its_provider() {
     asking.appear();
     assert_eq!(asking.provider(), "google");
     assert_eq!(asking.selected_index(), Some(4));
-    assert_eq!(content(&home.file), "NTAKKER_ASK_PROVIDER=google\n");
+    assert_eq!(content(&home.file), "UNTYPE_STUDIO_ASK_PROVIDER=google\n");
     assert_eq!(titles(asking.pane()), ["Asking — in-recording Q&A", "Provider", "Credentials"]);
     let captions = |asking: &AskingSettingsView| -> Vec<String> {
         asking.pane().entries().iter().filter_map(|e| if let PaneItem::Caption(c) = &e.item { Some(c.clone()) } else { None }).collect()
@@ -693,7 +693,7 @@ fn asking_pane_follows_its_provider() {
             .entries()
             .iter()
             .find_map(|e| match &e.item {
-                PaneItem::TextRow(r) if r.env_var_name == "NTAKKER_ASK_MODEL" => Some((r.placeholder.clone(), r.help_text.clone().unwrap())),
+                PaneItem::TextRow(r) if r.env_var_name == "UNTYPE_STUDIO_ASK_MODEL" => Some((r.placeholder.clone(), r.help_text.clone().unwrap())),
                 _ => None,
             })
             .unwrap()
@@ -702,11 +702,11 @@ fn asking_pane_follows_its_provider() {
 
     // A local provider: other credentials, caption, placeholder; saved at once.
     asking.select(6);
-    assert_eq!(content(&home.file), "NTAKKER_ASK_PROVIDER=ollama\n");
+    assert_eq!(content(&home.file), "UNTYPE_STUDIO_ASK_PROVIDER=ollama\n");
     assert_eq!(captions(&asking), ["Local provider — no data leaves your machine."]);
     assert_eq!(model_row(&asking), ("llama3.1:8b".to_string(), "Required. No fallback — without an explicit model the Asking pane raises a configuration error.".to_string()));
     let rows: Vec<&str> = asking.pane().entries().iter().filter_map(|e| if let PaneItem::TextRow(r) = &e.item { Some(r.env_var_name.as_str()) } else { None }).collect();
-    assert_eq!(rows, ["NTAKKER_ASK_MODEL", "OLLAMA_HOST"]);
+    assert_eq!(rows, ["UNTYPE_STUDIO_ASK_MODEL", "OLLAMA_HOST"]);
 
     // Azure OpenAI shows whether the transcription pane's values are set.
     home.file.upsert("AZURE_OPENAI_ENDPOINT", "https://example.invalid").unwrap();
@@ -736,7 +736,7 @@ fn asking_pane_follows_its_provider() {
     assert_eq!(model_row(&asking).0, "(default)");
     // The same option again does nothing.
     assert!(asking.select(0).is_empty());
-    ntakker_core::foundation::unset_environment_variable("NTAKKER_ASK_PROVIDER");
+    ntakker_core::foundation::unset_environment_variable("UNTYPE_STUDIO_ASK_PROVIDER");
 
     // Every provider has its credentials section.
     for index in 1..options.len() {
@@ -794,10 +794,10 @@ fn recording_pane_choices() {
     assert_eq!(RecordingSettings::LAYOUT.get(&store), "mixed");
     assert!(!RecordingSettings::MIC_AEC.get(&store));
     RecordingSettings::FOLDER.set(&mut store, "/tmp/some folder");
-    assert!(content(&home.file).contains("NTAKKER_RECORDINGS_DIR=/tmp/some folder"));
+    assert!(content(&home.file).contains("UNTYPE_STUDIO_RECORDINGS_DIR=/tmp/some folder"));
     assert_eq!(
         SharedFileFootnote::text(&home.file, &RecordingSettings::FOOTNOTE_KEYS),
-        "Saved in ~/.tool-agents/ntakker/.env as NTAKKER_RECORDINGS_DIR, NTAKKER_FORMAT, NTAKKER_LAYOUT, NTAKKER_MIC_DEVICE, NTAKKER_MIC_AEC — shared by ntakker, ntakker-cli and untype studio."
+        "Saved in ~/.tool-agents/untype-studio/.env as UNTYPE_STUDIO_RECORDINGS_DIR, UNTYPE_STUDIO_FORMAT, UNTYPE_STUDIO_LAYOUT, UNTYPE_STUDIO_MIC_DEVICE, UNTYPE_STUDIO_MIC_AEC."
     );
     store.set(keys::RECORDINGS_DIR, None);
 }
@@ -809,11 +809,11 @@ fn transcription_pane_languages() {
     assert_eq!(TranscriptionSettings::PROVIDERS.len(), 8);
     assert_eq!(TranscriptionSettings::PROVIDER.get(&store), "apple");
     assert_eq!(selected_index(&TranscriptionSettings::provider_choices("apple"), "apple"), Some(1));
-    // Only ntakker has these: one that is set stays shown, and is not offered otherwise.
+    // The studio does not use these: one that is set stays shown, and is not offered otherwise.
     assert_eq!(TranscriptionSettings::provider_choices("soniox").len(), 8);
     let kept = TranscriptionSettings::provider_choices("parakeet");
     assert_eq!(selected_index(&kept, "parakeet"), Some(8));
-    assert_eq!(kept[8].label, "Parakeet (set in ntakker)");
+    assert_eq!(kept[8].label, "Parakeet (not used by untype studio)");
     assert_eq!(
         TranscriptionSettings::source_choices().iter().map(|c| c.tag.as_str()).collect::<Vec<_>>(),
         ["mixed", "mic", "system", "both"]
@@ -864,5 +864,5 @@ fn studio_pane_strength_and_calendar_rows() {
     assert_eq!(StudioSettings::adaptation_choices().iter().map(|c| c.tag.as_str()).collect::<Vec<_>>(), ["stable", "fast"]);
     let rows = StudioSettings::calendar_rows(&home.file);
     let keys_of: Vec<&str> = rows.entries().iter().filter_map(|e| if let PaneItem::TextRow(r) = &e.item { Some(r.env_var_name.as_str()) } else { None }).collect();
-    assert_eq!(keys_of, ["NTAKKER_CALENDAR_COMMAND", "NTAKKER_CALENDAR_IGNORED_WORDS"]);
+    assert_eq!(keys_of, ["UNTYPE_STUDIO_CALENDAR_COMMAND", "UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS"]);
 }

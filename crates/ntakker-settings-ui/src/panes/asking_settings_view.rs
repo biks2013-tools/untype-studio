@@ -3,7 +3,7 @@
 //! (Asking) feature — provider selection, model override, transcript
 //! context window, and per-provider credentials.
 //!
-//! All values persist to `~/.tool-agents/ntakker/.env` (mode 0600)
+//! All values persist to `~/.tool-agents/untype-studio/.env` (mode 0600)
 //! via `EnvFileStore` so the next app launch reads them through the
 //! standard four-tier resolution chain. The view re-renders its
 //! credentials region whenever the provider picker changes so the
@@ -23,12 +23,12 @@ use crate::provider_key_field::ProviderKeyField;
 use crate::settings_file::SettingsFile;
 use crate::settings_row_helpers::{SettingsIntRow, SettingsTextRow};
 
-const PROVIDER_KEY: &str = "NTAKKER_ASK_PROVIDER";
+const PROVIDER_KEY: &str = "UNTYPE_STUDIO_ASK_PROVIDER";
 
 #[derive(Clone, Debug)]
 pub struct AskingSettingsView {
     file: SettingsFile,
-    /// Mirrors `NTAKKER_ASK_PROVIDER` so the conditional credential
+    /// Mirrors `UNTYPE_STUDIO_ASK_PROVIDER` so the conditional credential
     /// sub-section can re-render when the user changes the picker.
     provider: String,
     pane: ScrollPane,
@@ -61,7 +61,7 @@ impl AskingSettingsView {
         // ------------------------------------------------------
         pane.push(PaneItem::Title("Asking — in-recording Q&A".into()));
         pane.push(PaneItem::HelperText(
-            "Configures the Asking pane in the popover. Each question you submit, together with the last N minutes of your live transcript, is sent to the selected LLM provider over HTTPS. ntakker-cli stores no chat history server-side — answers are streamed locally and persisted only in the Q&A sidecar next to the audio file.".into(),
+            "Configures the Asking pane in the popover. Each question you submit, together with the last N minutes of your live transcript, is sent to the selected LLM provider over HTTPS. untype studio stores no chat history server-side — answers are streamed locally and persisted only in the Q&A sidecar next to the audio file.".into(),
         ));
         // ------------------------------------------------------
         // Provider + tuning
@@ -72,7 +72,7 @@ impl AskingSettingsView {
         let model_row_id = pane.push(PaneItem::TextRow(SettingsTextRow::new(
             file,
             "Model override",
-            "NTAKKER_ASK_MODEL",
+            "UNTYPE_STUDIO_ASK_MODEL",
             Self::model_placeholder(""),
             Some(Self::model_help_text("")),
             None,
@@ -80,7 +80,7 @@ impl AskingSettingsView {
         pane.push(PaneItem::IntRow(SettingsIntRow::new(
             file,
             "Context window (min)",
-            "NTAKKER_ASK_CONTEXT_MINUTES",
+            "UNTYPE_STUDIO_ASK_CONTEXT_MINUTES",
             1..=30,
             Some("How many minutes of the recent transcript to include with every question. Larger windows give better answers but cost more tokens and slow first-token latency."),
             Some(5),

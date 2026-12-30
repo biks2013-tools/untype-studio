@@ -1,7 +1,7 @@
 //! Port of `Sources/UntypeStudioKit/Audio/EchoFilterSettings+Defaults.swift`.
 //!
 //! The echo filter's strength, suppression and adaptation live in the
-//! shared ~/.tool-agents/ntakker/.env (`NTAKKER_STUDIO_ECHO_*`), so they
+//! shared ~/.tool-agents/untype-studio/.env (`UNTYPE_STUDIO_ECHO_*`), so they
 //! show in both apps' Settings windows. The echo delay override is per
 //! recording, in `<stem>.studio.json`. Unset keys mean
 //! `EchoFilterSettings.standard` (full strength, high suppression, fast).

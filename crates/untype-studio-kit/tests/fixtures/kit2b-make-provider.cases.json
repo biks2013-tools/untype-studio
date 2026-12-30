@@ -39,8 +39,8 @@
   "provider_id": "gemini",
   "env": {
    "GOOGLE_API_KEY": "K",
-   "NTAKKER_TRANSCRIBE_LANGUAGE": "fr-FR,de-DE",
-   "NTAKKER_TRANSCRIBE_MODEL": "gemini-2.5-flash"
+   "UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "fr-FR,de-DE",
+   "UNTYPE_STUDIO_TRANSCRIBE_MODEL": "gemini-2.5-flash"
   },
   "languages": []
  },
@@ -49,7 +49,7 @@
   "provider_id": "gemini",
   "env": {
    "GOOGLE_API_KEY": "K",
-   "NTAKKER_TRANSCRIBE_LANGUAGE": "fr-FR"
+   "UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "fr-FR"
   },
   "languages": [
    "el-GR"
@@ -80,7 +80,7 @@
   "provider_id": "gemini",
   "env": {
    "GOOGLE_API_KEY": "K",
-   "NTAKKER_TRANSCRIBE": "soniox",
+   "UNTYPE_STUDIO_TRANSCRIBE": "soniox",
    "OUTPUT_PATH": "/nowhere/else.m4a"
   },
   "languages": []
@@ -90,7 +90,7 @@
   "provider_id": "gemini",
   "env": {},
   "languages": [],
-  "user_file": "GOOGLE_API_KEY=FROM_USER_FILE\nNTAKKER_TRANSCRIBE_KEY_EXPIRES_AT=2027-06-30\n"
+  "user_file": "GOOGLE_API_KEY=FROM_USER_FILE\nUNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT=2027-06-30\n"
  },
  {
   "name": "gemini-key-in-local-file",
@@ -107,7 +107,7 @@
   "provider_id": "gemini",
   "env": {
    "GOOGLE_API_KEY": "FROM_SHELL",
-   "NTAKKER_TRANSCRIBE_MODEL": "gemini-2.5-pro"
+   "UNTYPE_STUDIO_TRANSCRIBE_MODEL": "gemini-2.5-pro"
   },
   "languages": [],
   "user_file": "GOOGLE_API_KEY=FROM_USER_FILE\n"
@@ -126,7 +126,7 @@
   "provider_id": "gemini",
   "env": {
    "GOOGLE_API_KEY": "K",
-   "NTAKKER_SAMPLE_RATE": "12345"
+   "UNTYPE_STUDIO_SAMPLE_RATE": "12345"
   },
   "languages": []
  },
@@ -166,7 +166,7 @@
    "AZURE_OPENAI_ENDPOINT": "https://my-resource.openai.azure.com",
    "AZURE_OPENAI_DEPLOYMENT": "dep",
    "AZURE_OPENAI_API_KEY_EXPIRES_AT": "2027-03-01",
-   "NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT": "2027-02-01"
+   "UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT": "2027-02-01"
   },
   "languages": [
    "el"
@@ -208,8 +208,8 @@
   "name": "whisperkit-tuned",
   "provider_id": "whisperkit",
   "env": {
-   "NTAKKER_WHISPERKIT_MODEL": "openai_whisper-small",
-   "NTAKKER_WHISPERKIT_LANGUAGE": "el"
+   "UNTYPE_STUDIO_WHISPERKIT_MODEL": "openai_whisper-small",
+   "UNTYPE_STUDIO_WHISPERKIT_LANGUAGE": "el"
   },
   "languages": [
    "el"
@@ -225,7 +225,7 @@
   "name": "parakeet-model",
   "provider_id": "parakeet",
   "env": {
-   "NTAKKER_TRANSCRIBE_MODEL": "shared-model"
+   "UNTYPE_STUDIO_TRANSCRIBE_MODEL": "shared-model"
   },
   "languages": []
  },

@@ -2,7 +2,7 @@
 //!
 //! A calendar item as the studio needs it to map recordings to meetings,
 //! decoded from the JSON a configured calendar command prints
-//! (`NTAKKER_CALENDAR_COMMAND`). Accepted documents:
+//! (`UNTYPE_STUDIO_CALENDAR_COMMAND`). Accepted documents:
 //!
 //!   { "events": [ {…}, … ], … }      — e.g. `fixer calendar export`
 //!   [ {…}, … ]                       — a bare list

@@ -13,7 +13,7 @@ pub struct ToolAgentsBootstrap;
 
 /// Default content of the seed `.env` file. Intentionally minimal so the
 /// user notices it is meant to be edited.
-const SEED_ENV_CONTENTS: &str = "# ntakker-cli environment overrides\n# Format: KEY=value";
+const SEED_ENV_CONTENTS: &str = "# untype studio settings\n# Format: KEY=value";
 
 impl ToolAgentsBootstrap {
     /// Ensures `~/.tool-agents/<toolName>/` exists at mode `0700` and
@@ -102,7 +102,7 @@ mod tests {
         assert_eq!(mode(&dir.join(".env")), 0o600);
         assert_eq!(
             std::fs::read_to_string(dir.join(".env")).unwrap(),
-            "# ntakker-cli environment overrides\n# Format: KEY=value"
+            "# untype studio settings\n# Format: KEY=value"
         );
     }
 
@@ -136,7 +136,7 @@ mod tests {
 
     #[test]
     fn paths() {
-        assert!(ToolAgentsBootstrap::user_env_path("ntakker").ends_with(".tool-agents/ntakker/.env"));
+        assert!(ToolAgentsBootstrap::user_env_path("untype-studio").ends_with(".tool-agents/untype-studio/.env"));
         assert!(ToolAgentsBootstrap::local_env_path().ends_with(".env"));
     }
 }

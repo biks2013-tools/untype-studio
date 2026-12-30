@@ -124,8 +124,8 @@
   {
     "env" : {
       "GOOGLE_API_KEY" : "K",
-      "NTAKKER_TRANSCRIBE_LANGUAGE" : "fr-FR,de-DE",
-      "NTAKKER_TRANSCRIBE_MODEL" : "gemini-2.5-flash"
+      "UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE" : "fr-FR,de-DE",
+      "UNTYPE_STUDIO_TRANSCRIBE_MODEL" : "gemini-2.5-flash"
     },
     "error" : null,
     "languages" : [
@@ -159,7 +159,7 @@
   {
     "env" : {
       "GOOGLE_API_KEY" : "K",
-      "NTAKKER_TRANSCRIBE_LANGUAGE" : "fr-FR"
+      "UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE" : "fr-FR"
     },
     "error" : null,
     "languages" : [
@@ -256,7 +256,7 @@
   {
     "env" : {
       "GOOGLE_API_KEY" : "K",
-      "NTAKKER_TRANSCRIBE" : "soniox",
+      "UNTYPE_STUDIO_TRANSCRIBE" : "soniox",
       "OUTPUT_PATH" : "/nowhere/else.m4a"
     },
     "error" : null,
@@ -317,7 +317,7 @@
       "swift_type" : "GeminiRESTTranscriptionProvider"
     },
     "provider_id" : "gemini",
-    "user_file" : "GOOGLE_API_KEY=FROM_USER_FILE\nNTAKKER_TRANSCRIBE_KEY_EXPIRES_AT=2027-06-30\n"
+    "user_file" : "GOOGLE_API_KEY=FROM_USER_FILE\nUNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT=2027-06-30\n"
   },
   {
     "env" : {
@@ -354,7 +354,7 @@
   {
     "env" : {
       "GOOGLE_API_KEY" : "FROM_SHELL",
-      "NTAKKER_TRANSCRIBE_MODEL" : "gemini-2.5-pro"
+      "UNTYPE_STUDIO_TRANSCRIBE_MODEL" : "gemini-2.5-pro"
     },
     "error" : null,
     "languages" : [
@@ -391,11 +391,11 @@
     "error" : {
       "case" : "dotEnvParseError",
       "code" : 2,
-      "description" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
+      "description" : "failed to parse .env at <home>/.tool-agents/untype-studio/.env:1: missing '=' separator",
       "domain" : "NtakkerCore.NtakkerError",
-      "errorDescription" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
-      "localizedDescription" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
-      "shown" : "failed to parse .env at <home>/.tool-agents/ntakker/.env:1: missing '=' separator",
+      "errorDescription" : "failed to parse .env at <home>/.tool-agents/untype-studio/.env:1: missing '=' separator",
+      "localizedDescription" : "failed to parse .env at <home>/.tool-agents/untype-studio/.env:1: missing '=' separator",
+      "shown" : "failed to parse .env at <home>/.tool-agents/untype-studio/.env:1: missing '=' separator",
       "type" : "NtakkerCore.NtakkerError"
     },
     "languages" : [
@@ -411,16 +411,16 @@
   {
     "env" : {
       "GOOGLE_API_KEY" : "K",
-      "NTAKKER_SAMPLE_RATE" : "12345"
+      "UNTYPE_STUDIO_SAMPLE_RATE" : "12345"
     },
     "error" : {
       "case" : "invalidConfigValue",
       "code" : 1,
-      "description" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "description" : "invalid value for UNTYPE_STUDIO_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
       "domain" : "NtakkerCore.NtakkerError",
-      "errorDescription" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
-      "localizedDescription" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
-      "shown" : "invalid value for NTAKKER_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "errorDescription" : "invalid value for UNTYPE_STUDIO_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "localizedDescription" : "invalid value for UNTYPE_STUDIO_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
+      "shown" : "invalid value for UNTYPE_STUDIO_SAMPLE_RATE: '12345' (expected: one of: 44100, 48000)",
       "type" : "NtakkerCore.NtakkerError"
     },
     "languages" : [
@@ -523,7 +523,7 @@
       "AZURE_OPENAI_API_KEY_EXPIRES_AT" : "2027-03-01",
       "AZURE_OPENAI_DEPLOYMENT" : "dep",
       "AZURE_OPENAI_ENDPOINT" : "https://my-resource.openai.azure.com",
-      "NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT" : "2027-02-01"
+      "UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT" : "2027-02-01"
     },
     "error" : null,
     "languages" : [
@@ -678,8 +678,8 @@
   },
   {
     "env" : {
-      "NTAKKER_WHISPERKIT_LANGUAGE" : "el",
-      "NTAKKER_WHISPERKIT_MODEL" : "openai_whisper-small"
+      "UNTYPE_STUDIO_WHISPERKIT_LANGUAGE" : "el",
+      "UNTYPE_STUDIO_WHISPERKIT_MODEL" : "openai_whisper-small"
     },
     "error" : null,
     "languages" : [
@@ -743,7 +743,7 @@
   },
   {
     "env" : {
-      "NTAKKER_TRANSCRIBE_MODEL" : "shared-model"
+      "UNTYPE_STUDIO_TRANSCRIBE_MODEL" : "shared-model"
     },
     "error" : null,
     "languages" : [

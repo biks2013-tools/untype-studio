@@ -2,14 +2,14 @@
 //!
 //! Single source of truth for the Q&A feature's LLM configuration.
 //!
-//! Resolution chain (the `~/.tool-agents/ntakker/.env` file is already
+//! Resolution chain (the `~/.tool-agents/untype-studio/.env` file is already
 //! loaded into the process environment at app startup by
 //! `EnvFileStore.loadIntoProcess(toolName:)`, so the environment reflects
 //! the merged view):
 //!
-//! 1. `NTAKKER_ASK_PROVIDER` — REQUIRED. One of the eight standard provider
+//! 1. `UNTYPE_STUDIO_ASK_PROVIDER` — REQUIRED. One of the eight standard provider
 //!    ids. No fallback.
-//! 2. `NTAKKER_ASK_MODEL` — Optional. When unset, the provider's
+//! 2. `UNTYPE_STUDIO_ASK_MODEL` — Optional. When unset, the provider's
 //!    conventional default is used; provider families that have NO sane
 //!    default (azure-ai-inference / ollama / litellm / mlx) raise
 //!    `NtakkerError::MissingRequiredConfig`.
@@ -54,7 +54,7 @@ pub struct AskConfig {
     /// Azure OpenAI URLs).
     pub azure_api_version: Option<String>,
     /// Maximum number of transcript minutes to include in the prompt
-    /// window. Sourced from `NTAKKER_ASK_CONTEXT_MINUTES`, default 5
+    /// window. Sourced from `UNTYPE_STUDIO_ASK_CONTEXT_MINUTES`, default 5
     /// (FR-IRQ-6, FR-IRQ-17). Clamped to 1...30.
     pub context_minutes: i64,
 }
@@ -74,7 +74,7 @@ impl AskConfig {
 
 /// Pure resolver for `AskConfig`. Reads from an environment map (the
 /// process environment includes the values loaded out of
-/// `~/.tool-agents/ntakker/.env` at app startup — see
+/// `~/.tool-agents/untype-studio/.env` at app startup — see
 /// `EnvFileStore::load_into_process`).
 pub struct AskConfigResolver;
 
@@ -82,7 +82,7 @@ impl AskConfigResolver {
     /// The conventional sources we report in
     /// `NtakkerError::MissingRequiredConfig.sources_checked` so the inline
     /// error surface can point the user at where to set the missing key.
-    pub const CANONICAL_SOURCES: [&'static str; 2] = ["shell environment", "~/.tool-agents/ntakker/.env"];
+    pub const CANONICAL_SOURCES: [&'static str; 2] = ["shell environment", "~/.tool-agents/untype-studio/.env"];
 
     /// `canonicalSources`, as owned strings.
     pub fn canonical_sources() -> Vec<String> {
@@ -102,19 +102,19 @@ impl AskConfigResolver {
         let get = |key: &str| Self::non_empty(env.get(key).map(String::as_str));
 
         // 1. Provider — required.
-        let Some(provider_raw) = get("NTAKKER_ASK_PROVIDER") else {
-            return Err(Self::missing("NTAKKER_ASK_PROVIDER"));
+        let Some(provider_raw) = get("UNTYPE_STUDIO_ASK_PROVIDER") else {
+            return Err(Self::missing("UNTYPE_STUDIO_ASK_PROVIDER"));
         };
         let Some(provider) = AskProvider::from_env_value(&provider_raw) else {
             return Err(NtakkerError::InvalidConfigValue {
-                key: "NTAKKER_ASK_PROVIDER".to_string(),
+                key: "UNTYPE_STUDIO_ASK_PROVIDER".to_string(),
                 value: provider_raw,
                 expected: AskProvider::ALL_CASES.iter().map(|p| p.raw_value()).collect::<Vec<_>>().join(" | "),
             });
         };
 
         // 2. Context-minutes (optional, default 5, clamp 1...30).
-        let context_minutes: i64 = match get("NTAKKER_ASK_CONTEXT_MINUTES").and_then(|raw| foundation::parse_int(&raw)) {
+        let context_minutes: i64 = match get("UNTYPE_STUDIO_ASK_CONTEXT_MINUTES").and_then(|raw| foundation::parse_int(&raw)) {
             Some(n) => n.clamp(1, 30),
             None => 5,
         };
@@ -124,14 +124,14 @@ impl AskConfigResolver {
             AskProvider::Openai => {
                 let key = Self::required(env, "OPENAI_API_KEY")?;
                 let base = Self::url(env, "OPENAI_BASE_URL", "https://api.openai.com/v1")?;
-                let model = get("NTAKKER_ASK_MODEL").unwrap_or_else(|| "gpt-4o-mini".to_string());
+                let model = get("UNTYPE_STUDIO_ASK_MODEL").unwrap_or_else(|| "gpt-4o-mini".to_string());
                 Ok(AskConfig::new(provider, model, base, Some(key), None, context_minutes))
             }
 
             AskProvider::Anthropic => {
                 let key = Self::required(env, "ANTHROPIC_API_KEY")?;
                 let base = Self::url(env, "ANTHROPIC_BASE_URL", "https://api.anthropic.com/v1")?;
-                let model = get("NTAKKER_ASK_MODEL").unwrap_or_else(|| "claude-haiku-4-5-20251001".to_string());
+                let model = get("UNTYPE_STUDIO_ASK_MODEL").unwrap_or_else(|| "claude-haiku-4-5-20251001".to_string());
                 Ok(AskConfig::new(provider, model, base, Some(key), None, context_minutes))
             }
 
@@ -140,7 +140,7 @@ impl AskConfigResolver {
                     return Err(Self::missing("GOOGLE_API_KEY (or GEMINI_API_KEY)"));
                 };
                 let base = Self::url(env, "GOOGLE_BASE_URL", "https://generativelanguage.googleapis.com/v1beta")?;
-                let model = get("NTAKKER_ASK_MODEL").unwrap_or_else(|| "gemini-2.5-flash".to_string());
+                let model = get("UNTYPE_STUDIO_ASK_MODEL").unwrap_or_else(|| "gemini-2.5-flash".to_string());
                 Ok(AskConfig::new(provider, model, base, Some(resolved), None, context_minutes))
             }
 
@@ -160,7 +160,7 @@ impl AskConfigResolver {
                 let api_version = get("AZURE_OPENAI_API_VERSION");
                 // For Azure, model id == deployment name (the SDK passes it
                 // through as the `model` field even in deployment-based URLs).
-                let model = get("NTAKKER_ASK_MODEL").unwrap_or(deployment);
+                let model = get("UNTYPE_STUDIO_ASK_MODEL").unwrap_or(deployment);
                 Ok(AskConfig::new(provider, model, base, Some(key), api_version, context_minutes))
             }
 
@@ -172,8 +172,8 @@ impl AskConfigResolver {
                 let Some(base) = endpoint_raw.as_deref().and_then(Url::from_string) else {
                     return Err(Self::missing("AZURE_AI_INFERENCE_ENDPOINT (or ANTHROPIC_FOUNDRY_ENDPOINT)"));
                 };
-                let Some(model) = get("NTAKKER_ASK_MODEL") else {
-                    return Err(Self::missing("NTAKKER_ASK_MODEL"));
+                let Some(model) = get("UNTYPE_STUDIO_ASK_MODEL") else {
+                    return Err(Self::missing("UNTYPE_STUDIO_ASK_MODEL"));
                 };
                 // Foundry exposes a fixed api-version param on its inference
                 // endpoint. Use the documented default but allow override.
@@ -184,8 +184,8 @@ impl AskConfigResolver {
 
             AskProvider::Ollama => {
                 let base = Self::url(env, "OLLAMA_HOST", "http://127.0.0.1:11434")?;
-                let Some(model) = get("NTAKKER_ASK_MODEL") else {
-                    return Err(Self::missing("NTAKKER_ASK_MODEL"));
+                let Some(model) = get("UNTYPE_STUDIO_ASK_MODEL") else {
+                    return Err(Self::missing("UNTYPE_STUDIO_ASK_MODEL"));
                 };
                 Ok(AskConfig::new(provider, model, base, None, None, context_minutes))
             }
@@ -195,8 +195,8 @@ impl AskConfigResolver {
                 let Some(base) = base_raw.as_deref().and_then(Url::from_string) else {
                     return Err(Self::missing("LITELLM_PROXY_URL (or LITELLM_API_BASE)"));
                 };
-                let Some(model) = get("NTAKKER_ASK_MODEL") else {
-                    return Err(Self::missing("NTAKKER_ASK_MODEL"));
+                let Some(model) = get("UNTYPE_STUDIO_ASK_MODEL") else {
+                    return Err(Self::missing("UNTYPE_STUDIO_ASK_MODEL"));
                 };
                 Ok(AskConfig::new(provider, model, base, get("LITELLM_API_KEY"), None, context_minutes))
             }
@@ -210,8 +210,8 @@ impl AskConfigResolver {
                         expected: "absolute URL of the local MLX-LM server".to_string(),
                     });
                 };
-                let Some(model) = get("NTAKKER_ASK_MODEL") else {
-                    return Err(Self::missing("NTAKKER_ASK_MODEL"));
+                let Some(model) = get("UNTYPE_STUDIO_ASK_MODEL") else {
+                    return Err(Self::missing("UNTYPE_STUDIO_ASK_MODEL"));
                 };
                 Ok(AskConfig::new(provider, model, base, None, None, context_minutes))
             }

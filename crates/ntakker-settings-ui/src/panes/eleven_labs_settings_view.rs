@@ -121,7 +121,7 @@ impl ElevenLabsSettingsView {
             "Expires at",
             "ELEVENLABS_API_KEY_EXPIRES_AT",
             "2026-12-31",
-            Some("ISO-8601 date. Per-provider override; falls back to NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT when unset."),
+            Some("ISO-8601 date. Per-provider override; falls back to UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT when unset."),
             None,
         )));
         pane

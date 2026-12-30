@@ -1,5 +1,5 @@
 //! Port of `Sources/NtakkerSettingsUI/`: the live store over the shared
-//! settings file `~/.tool-agents/ntakker/.env` and the Settings window both
+//! settings file `~/.tool-agents/untype-studio/.env` and the Settings window both
 //! apps embed (GPUI, drawn with `native-look`).
 //!
 //! One module per Swift file. Each pane is a model (pure logic: what the

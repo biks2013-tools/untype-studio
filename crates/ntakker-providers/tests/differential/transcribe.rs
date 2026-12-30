@@ -33,14 +33,14 @@ fn case(name: &'static str, case: Value, script: Vec<Reply>) -> Case {
 const NOW: &str = "0";
 
 fn gemini(extra_env: Value, options: Value) -> Value {
-    let mut env = json!({"NTAKKER_TRANSCRIBE": "gemini", "GOOGLE_API_KEY": "test-key-gemini"});
+    let mut env = json!({"UNTYPE_STUDIO_TRANSCRIBE": "gemini", "GOOGLE_API_KEY": "test-key-gemini"});
     merge(&mut env, extra_env);
     with_options(json!({"env": env}), options)
 }
 
 fn azure(extra_env: Value, options: Value) -> Value {
     let mut env = json!({
-        "NTAKKER_TRANSCRIBE": "azure",
+        "UNTYPE_STUDIO_TRANSCRIBE": "azure",
         "AZURE_OPENAI_API_KEY": "test-key-azure",
         "AZURE_OPENAI_ENDPOINT": "https://my-resource.openai.azure.com",
         "AZURE_OPENAI_DEPLOYMENT": "gpt-4o-mini-transcribe",
@@ -50,7 +50,7 @@ fn azure(extra_env: Value, options: Value) -> Value {
 }
 
 fn eleven(extra_env: Value, options: Value) -> Value {
-    let mut env = json!({"NTAKKER_TRANSCRIBE": "elevenlabs", "ELEVENLABS_API_KEY": "test-key-eleven"});
+    let mut env = json!({"UNTYPE_STUDIO_TRANSCRIBE": "elevenlabs", "ELEVENLABS_API_KEY": "test-key-eleven"});
     merge(&mut env, extra_env);
     with_options(json!({"env": env}), options)
 }
@@ -95,12 +95,12 @@ fn cases() -> Vec<Case> {
         case("gemini-ok", gemini(json!({}), Value::Null), vec![Reply::json(200, gemini_ok)]),
         case(
             "gemini-hints-and-model",
-            gemini(json!({"NTAKKER_TRANSCRIBE_MODEL": "gemini-2.5-flash", "NTAKKER_TRANSCRIBE_LANGUAGE": "el-GR,en-US"}), Value::Null),
+            gemini(json!({"UNTYPE_STUDIO_TRANSCRIBE_MODEL": "gemini-2.5-flash", "UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "el-GR,en-US"}), Value::Null),
             vec![Reply::json(200, gemini_ok)],
         ),
         case(
             "gemini-one-hint",
-            gemini(json!({"NTAKKER_TRANSCRIBE_LANGUAGE": "el-GR"}), Value::Null),
+            gemini(json!({"UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "el-GR"}), Value::Null),
             vec![Reply::json(200, gemini_ok)],
         ),
         case(
@@ -115,7 +115,7 @@ fn cases() -> Vec<Case> {
         ),
         case(
             "gemini-unknown-model",
-            gemini(json!({"NTAKKER_TRANSCRIBE_MODEL": "my model/α?x=1#f"}), Value::Null),
+            gemini(json!({"UNTYPE_STUDIO_TRANSCRIBE_MODEL": "my model/α?x=1#f"}), Value::Null),
             vec![Reply::json(200, gemini_ok)],
         ),
         case("gemini-live-alias", json!({"input": {"providerId": "gemini-live", "apiKey": "k2", "languageHints": ["fr"]}}), vec![Reply::json(200, gemini_ok)]),
@@ -178,12 +178,12 @@ fn cases() -> Vec<Case> {
         case("azure-ok", azure(json!({}), Value::Null), vec![Reply::json(200, azure_ok)]),
         case(
             "azure-one-hint",
-            azure(json!({"NTAKKER_TRANSCRIBE_LANGUAGE": "el-GR", "AZURE_OPENAI_API_VERSION": "2024-06-01"}), Value::Null),
+            azure(json!({"UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "el-GR", "AZURE_OPENAI_API_VERSION": "2024-06-01"}), Value::Null),
             vec![Reply::json(200, azure_ok)],
         ),
         case(
             "azure-two-hints",
-            azure(json!({"NTAKKER_TRANSCRIBE_LANGUAGE": "el-GR,en-US"}), Value::Null),
+            azure(json!({"UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "el-GR,en-US"}), Value::Null),
             vec![Reply::json(200, azure_ok)],
         ),
         case(
@@ -288,16 +288,16 @@ fn cases() -> Vec<Case> {
                     "ELEVENLABS_FILE_FORMAT": "other",
                     "ELEVENLABS_ENTITY_DETECTION": "pii",
                     "ELEVENLABS_KEYTERMS": "Πειραιώς, KYC ,\"q\"; x",
-                    "NTAKKER_TRANSCRIBE_LANGUAGE": "en-US",
+                    "UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "en-US",
                 }),
                 Value::Null,
             ),
             vec![Reply::json(200, eleven_plain)],
         ),
-        case("eleven-one-hint", eleven(json!({"NTAKKER_TRANSCRIBE_LANGUAGE": "el-GR"}), Value::Null), vec![Reply::json(200, eleven_plain)]),
+        case("eleven-one-hint", eleven(json!({"UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "el-GR"}), Value::Null), vec![Reply::json(200, eleven_plain)]),
         case(
             "eleven-two-hints",
-            eleven(json!({"NTAKKER_TRANSCRIBE_LANGUAGE": "el-GR,en-US"}), Value::Null),
+            eleven(json!({"UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE": "el-GR,en-US"}), Value::Null),
             vec![Reply::json(200, eleven_plain)],
         ),
         case("eleven-blank-hint", eleven(json!({}), json!({"languageHints": [""]})), vec![Reply::json(200, eleven_plain)]),
@@ -344,7 +344,7 @@ fn cases() -> Vec<Case> {
         Case { script: None, ..case("eleven-connection-refused", eleven(json!({}), Value::Null), Vec::new()) },
         // ---------------- none ----------------
         case("none", json!({"input": {"providerId": "none"}}), vec![Reply::json(200, "{}")]),
-        case("none-through-settings", json!({"env": {"NTAKKER_TRANSCRIBE": "none"}}), vec![Reply::json(200, "{}")]),
+        case("none-through-settings", json!({"env": {"UNTYPE_STUDIO_TRANSCRIBE": "none"}}), vec![Reply::json(200, "{}")]),
     ]
 }
 

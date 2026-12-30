@@ -1,7 +1,7 @@
 //! Port of `Sources/NtakkerSettingsUI/Panes/AzureBatchSettingsView.swift` —
 //! settings panel for the Azure OpenAI batch (REST) provider — plan-007 Phase A1.
 //!
-//! All fields persist to ~/.tool-agents/ntakker/.env (mode 0600) via
+//! All fields persist to ~/.tool-agents/untype-studio/.env (mode 0600) via
 //! EnvFileStore so the next Start (CLI or UI) picks them up through the
 //! standard four-tier resolution chain.
 

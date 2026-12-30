@@ -620,9 +620,9 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
 
@@ -633,14 +633,14 @@
     {
       "adaptation" : "stable",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.75",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.75",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.75",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.75",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "strength" : "3fe8000000000000",
       "suppression" : "high"
@@ -648,12 +648,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "loud"
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "loud"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -661,12 +661,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "2"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "2"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -674,12 +674,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "-1"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "-1"
       },
       "strength" : "0",
       "suppression" : "high"
@@ -687,12 +687,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "abc"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "abc"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -700,12 +700,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : " 0.5"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : " 0.5"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -713,12 +713,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.5 "
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.5 "
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -726,12 +726,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "nan"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "nan"
       },
       "strength" : "0",
       "suppression" : "high"
@@ -739,12 +739,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "inf"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "inf"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -752,12 +752,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.50",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.50",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0x1p-1"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0x1p-1"
       },
       "strength" : "3fe0000000000000",
       "suppression" : "high"
@@ -765,12 +765,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.10",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.10",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1e-1"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1e-1"
       },
       "strength" : "3fb999999999999a",
       "suppression" : "high"
@@ -778,12 +778,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : ""
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : ""
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -791,12 +791,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0,5"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0,5"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -804,13 +804,13 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "Fast",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "OFF"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "Fast",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "OFF"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "high"
@@ -818,13 +818,13 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "off"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "off"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "off"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "off"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "off"
@@ -832,13 +832,13 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "strength" : "3ff0000000000000",
       "suppression" : "low"
@@ -846,12 +846,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.01",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.01",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.005"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.005"
       },
       "strength" : "3f747ae147ae147b",
       "suppression" : "high"
@@ -859,12 +859,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.12",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.12",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.125"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.125"
       },
       "strength" : "3fc0000000000000",
       "suppression" : "high"
@@ -872,12 +872,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.99",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.99",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.995"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.995"
       },
       "strength" : "3fefd70a3d70a3d7",
       "suppression" : "high"
@@ -885,12 +885,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.38",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.38",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.375"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.375"
       },
       "strength" : "3fd8000000000000",
       "suppression" : "high"
@@ -898,12 +898,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "-0.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "-0.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "-0.0"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "-0.0"
       },
       "strength" : "8000000000000000",
       "suppression" : "high"
@@ -911,12 +911,12 @@
     {
       "adaptation" : "fast",
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "fast",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.50",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "high"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "fast",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.50",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "high"
       },
       "in" : {
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "+.5"
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "+.5"
       },
       "strength" : "3fe0000000000000",
       "suppression" : "high"
@@ -925,198 +925,198 @@
   "echo_init" : [
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "0",
       "strength" : "0"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3ff0000000000000",
       "strength" : "3ff0000000000000"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.50",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.50",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fe0000000000000",
       "strength" : "3fe0000000000000"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.12",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.12",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fc0000000000000",
       "strength" : "3fc0000000000000"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.38",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.38",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fd8000000000000",
       "strength" : "3fd8000000000000"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.62",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.62",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fe4000000000000",
       "strength" : "3fe4000000000000"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.88",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.88",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fec000000000000",
       "strength" : "3fec000000000000"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.01",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.01",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3f747ae147ae147b",
       "strength" : "3f747ae147ae147b"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.01",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.01",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3f8eb851eb851eb8",
       "strength" : "3f8eb851eb851eb8"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.03",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.03",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3f9999999999999a",
       "strength" : "3f9999999999999a"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.04",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.04",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fa1eb851eb851ec",
       "strength" : "3fa1eb851eb851ec"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.04",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.04",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fa70a3d70a3d70a",
       "strength" : "3fa70a3d70a3d70a"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.99",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.99",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fefd70a3d70a3d7",
       "strength" : "3fefd70a3d70a3d7"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.99",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.99",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fefd7082491afc0",
       "strength" : "3fefd7082491afc0"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.33",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.33",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fd5555555555555",
       "strength" : "3fd5555555555555"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.67",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.67",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fe5555555555555",
       "strength" : "3fe5555555555555"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "1.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "1.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "4000000000000000",
       "strength" : "3ff0000000000000"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "c008000000000000",
       "strength" : "0"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.00",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.00",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3e112e0be826d695",
       "strength" : "3e112e0be826d695"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.12",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.12",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fbd70a3d70a3d71",
       "strength" : "3fbd70a3d70a3d71"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.28",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.28",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fd23d70a3d70a3d",
       "strength" : "3fd23d70a3d70a3d"
     },
     {
       "file_values" : {
-        "NTAKKER_STUDIO_ECHO_ADAPTATION" : "stable",
-        "NTAKKER_STUDIO_ECHO_STRENGTH" : "0.56",
-        "NTAKKER_STUDIO_ECHO_SUPPRESSION" : "low"
+        "UNTYPE_STUDIO_ECHO_ADAPTATION" : "stable",
+        "UNTYPE_STUDIO_ECHO_STRENGTH" : "0.56",
+        "UNTYPE_STUDIO_ECHO_SUPPRESSION" : "low"
       },
       "in" : "3fe2147ae147ae14",
       "strength" : "3fe2147ae147ae14"
@@ -1145,12 +1145,12 @@
       "localized" : "The calendar command could not be started: NAME"
     },
     "CalendarCommandError.missingPlaceholders" : {
-      "description" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
-      "localized" : "NTAKKER_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD)."
+      "description" : "UNTYPE_STUDIO_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD).",
+      "localized" : "UNTYPE_STUDIO_CALENDAR_COMMAND must contain {from} and {to}; they are replaced by the first and last day (YYYY-MM-DD)."
     },
     "CalendarCommandError.notConfigured" : {
-      "description" : "No calendar command is configured. Set NTAKKER_CALENDAR_COMMAND in ~/.tool-agents/ntakker/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`.",
-      "localized" : "No calendar command is configured. Set NTAKKER_CALENDAR_COMMAND in ~/.tool-agents/ntakker/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`."
+      "description" : "No calendar command is configured. Set UNTYPE_STUDIO_CALENDAR_COMMAND in ~/.tool-agents/untype-studio/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`.",
+      "localized" : "No calendar command is configured. Set UNTYPE_STUDIO_CALENDAR_COMMAND in ~/.tool-agents/untype-studio/.env (Settings ▸ Studio ▸ Calendar), e.g. `/full/path/m365mail calendar export --from {from} --to {to} --no-description`."
     },
     "CalendarCommandError.timedOut" : {
       "description" : "The calendar command did not finish within 120 s.",

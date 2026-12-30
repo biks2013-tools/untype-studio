@@ -393,7 +393,7 @@ pub fn resolve_case(case: &Value) -> Result<Resolved, NtakkerError> {
         overrides.entry(keys::OUTPUT.to_string()).or_insert_with(|| {
             std::env::temp_dir().join("untype-studio-retranscribe.m4a").to_string_lossy().into_owned()
         });
-        let options = ConfigResolver::with_env("ntakker", env, HashMap::new(), HashMap::new()).resolve(&overrides)?;
+        let options = ConfigResolver::with_env("untype-studio", env, HashMap::new(), HashMap::new()).resolve(&overrides)?;
         return Ok(Resolved {
             input: TranscriptionProviderFactoryInput::from_options(&options, logger),
             api_key: options.transcription_api_key.clone(),

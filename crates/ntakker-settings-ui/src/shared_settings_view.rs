@@ -145,7 +145,7 @@ pub const SIDEBAR_WIDTH: f32 = 230.;
 
 impl SharedSettingsView {
     pub const THIS_APP: &'static str = "This app";
-    pub const SHARED: &'static str = "Shared by ntakker, ntakker-cli and untype studio";
+    pub const SHARED: &'static str = "Settings file";
     pub const SHOW_FILE: &'static str = "Show File";
 
     /// `SharedSettingsView.sharedPanes`, without WhisperKit and Parakeet.

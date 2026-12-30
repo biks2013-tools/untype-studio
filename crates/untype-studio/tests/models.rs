@@ -150,14 +150,14 @@ fn the_library_is_the_shared_recordings_folder(cx: &mut TestAppContext) {
 fn a_folder_chosen_before_is_carried_over_once(cx: &mut TestAppContext) {
     let f = Fixture::new();
     // No recordings folder in the settings; ntakker's panel had one.
-    let env = f.home.join(".tool-agents/ntakker/.env");
+    let env = f.home.join(".tool-agents/untype-studio/.env");
     std::fs::write(&env, "").expect(".env");
-    f.legacy.defaults.set_string(LibraryStore::NTAKKER_FOLDER_KEY, "/legacy/folder");
-    f.ntakker.defaults.set_string(LibraryStore::NTAKKER_FOLDER_KEY, &f.library.to_string_lossy());
+    f.legacy.defaults.set_string(LibraryStore::RECORDER_FOLDER_KEY, "/legacy/folder");
+    f.ntakker.defaults.set_string(LibraryStore::RECORDER_FOLDER_KEY, &f.library.to_string_lossy());
     let store = f.store(cx);
     store.read_with(cx, |store, _| assert_eq!(store.root(), Some(f.library.as_path())));
     let text = std::fs::read_to_string(&env).expect(".env");
-    assert!(text.contains(&format!("NTAKKER_RECORDINGS_DIR={}", f.library.display())), "{text}");
+    assert!(text.contains(&format!("UNTYPE_STUDIO_RECORDINGS_DIR={}", f.library.display())), "{text}");
 
     // The studio's own earlier choice wins over ntakker's.
     std::fs::write(&env, "").expect(".env");
@@ -169,7 +169,7 @@ fn a_folder_chosen_before_is_carried_over_once(cx: &mut TestAppContext) {
 #[gpui::test]
 fn without_a_folder_there_is_no_library(cx: &mut TestAppContext) {
     let f = Fixture::new();
-    std::fs::write(f.home.join(".tool-agents/ntakker/.env"), "").expect(".env");
+    std::fs::write(f.home.join(".tool-agents/untype-studio/.env"), "").expect(".env");
     let store = f.scanned(cx);
     store.read_with(cx, |store, _| {
         assert_eq!(store.root(), None);
@@ -183,8 +183,8 @@ fn without_a_folder_there_is_no_library(cx: &mut TestAppContext) {
         assert_eq!(store.root(), Some(f.library.as_path()));
         assert_eq!(store.recordings().len(), 10);
     });
-    let text = std::fs::read_to_string(f.home.join(".tool-agents/ntakker/.env")).expect(".env");
-    assert!(text.contains("NTAKKER_RECORDINGS_DIR="), "{text}");
+    let text = std::fs::read_to_string(f.home.join(".tool-agents/untype-studio/.env")).expect(".env");
+    assert!(text.contains("UNTYPE_STUDIO_RECORDINGS_DIR="), "{text}");
 }
 
 #[gpui::test]

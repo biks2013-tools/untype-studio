@@ -215,12 +215,12 @@ impl MeetingMatcher {
 
     /// Words that never identify a meeting: the ones untype and the
     /// studio put in file names, and English filler. The user adds their
-    /// own in `NTAKKER_CALENDAR_IGNORED_WORDS` (FR-STU-33).
+    /// own in `UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS` (FR-STU-33).
     pub const BUILT_IN_IGNORED_WORDS: [&'static str; 12] = [
         "recording", "record", "meeting", "call", "part", "copy", "clean", "studio", "video", "with", "and", "the",
     ];
 
-    /// The words of the `NTAKKER_CALENDAR_IGNORED_WORDS` setting: split at
+    /// The words of the `UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS` setting: split at
     /// commas, spaces and anything else that is not a letter, lowercased
     /// (as the recording names are). An empty or missing setting is no
     /// words.

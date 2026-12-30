@@ -4,7 +4,7 @@
 //! study transcripts against the audio, cut, ask, write minutes,
 //! re-transcribe. A normal Dock app (bundle id com.giorgosmarinos.untype-studio).
 //!
-//! At launch it loads `~/.tool-agents/ntakker/.env` into the process, so
+//! At launch it loads `~/.tool-agents/untype-studio/.env` into the process, so
 //! Ask / minutes and re-transcription use the same settings as ntakker.
 //!
 //! How the SwiftUI scene maps:
@@ -471,11 +471,11 @@ impl StudioAppDelegate {
         // Before any window opens, so a dark choice never flashes light.
         StudioAppearance::install_defaults(UserDefaults::standard(), cx);
         StudioAppearance::apply(StudioAppearance::current(cx).raw_value(), cx);
-        match EnvFileStore::load_into_process("ntakker") {
+        match EnvFileStore::load_into_process("untype-studio") {
             Ok(loaded) => {
-                log::info!(target: logger.label(), "loaded {} settings from ~/.tool-agents/ntakker/.env", loaded.len())
+                log::info!(target: logger.label(), "loaded {} settings from ~/.tool-agents/untype-studio/.env", loaded.len())
             }
-            Err(error) => log::error!(target: logger.label(), "could not load ~/.tool-agents/ntakker/.env: {error:?}"),
+            Err(error) => log::error!(target: logger.label(), "could not load ~/.tool-agents/untype-studio/.env: {error:?}"),
         }
     }
 

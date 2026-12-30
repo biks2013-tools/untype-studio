@@ -124,10 +124,10 @@
   "missing_config" : {
     "case" : "missingRequiredConfig",
     "code" : 0,
-    "description" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "description" : "missing required config: UNTYPE_STUDIO_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/untype-studio/.env)",
     "domain" : "NtakkerCore.NtakkerError",
-    "localizedDescription" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
-    "shown" : "missing required config: NTAKKER_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/ntakker/.env)",
+    "localizedDescription" : "missing required config: UNTYPE_STUDIO_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/untype-studio/.env)",
+    "shown" : "missing required config: UNTYPE_STUDIO_ASK_PROVIDER (checked: shell environment, ~/.tool-agents/untype-studio/.env)",
     "type" : "NtakkerCore.NtakkerError"
   },
   "time_zone" : "Asia/Riyadh",

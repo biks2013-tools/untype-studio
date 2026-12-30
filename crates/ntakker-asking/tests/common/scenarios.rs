@@ -58,7 +58,7 @@ impl Scenario {
 
 fn openai() -> Setup {
     Setup::Env(vec![
-        ("NTAKKER_ASK_PROVIDER", "openai"),
+        ("UNTYPE_STUDIO_ASK_PROVIDER", "openai"),
         ("OPENAI_API_KEY", "sk-test-123"),
         ("OPENAI_BASE_URL", "{BASE}/v1"),
     ])
@@ -66,7 +66,7 @@ fn openai() -> Setup {
 
 fn anthropic() -> Setup {
     Setup::Env(vec![
-        ("NTAKKER_ASK_PROVIDER", "anthropic"),
+        ("UNTYPE_STUDIO_ASK_PROVIDER", "anthropic"),
         ("ANTHROPIC_API_KEY", "sk-ant-test"),
         ("ANTHROPIC_BASE_URL", "{BASE}/v1"),
     ])
@@ -74,7 +74,7 @@ fn anthropic() -> Setup {
 
 fn gemini() -> Setup {
     Setup::Env(vec![
-        ("NTAKKER_ASK_PROVIDER", "google"),
+        ("UNTYPE_STUDIO_ASK_PROVIDER", "google"),
         ("GOOGLE_API_KEY", "AIza-test"),
         ("GOOGLE_BASE_URL", "{BASE}/v1beta"),
     ])
@@ -498,7 +498,7 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "openai-connection-refused",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "openai"),
             ("OPENAI_API_KEY", "k"),
             ("OPENAI_BASE_URL", "http://127.0.0.1:1/v1"),
         ]),
@@ -508,7 +508,7 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "openai-host-not-found",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "openai"),
             ("OPENAI_API_KEY", "k"),
             ("OPENAI_BASE_URL", "http://no-such-host.invalid/v1"),
         ]),
@@ -582,17 +582,17 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "openai-default-model-and-custom-model",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", " OpenAI "),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", " OpenAI "),
             ("OPENAI_API_KEY", " sk-padded \n"),
             ("OPENAI_BASE_URL", "{BASE}/custom/v1/"),
-            ("NTAKKER_ASK_MODEL", "gpt-5.1/preview x"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "gpt-5.1/preview x"),
         ]),
         vec![simple()],
     ));
     list.push(Scenario::new(
         "azure-openai-v1",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure-openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai"),
             ("AZURE_OPENAI_API_KEY", "azure-key"),
             ("AZURE_OPENAI_ENDPOINT", "{BASE}/"),
             ("AZURE_OPENAI_DEPLOYMENT", "my-deployment"),
@@ -602,7 +602,7 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "azure-openai-legacy-api-version",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure"),
             ("AZURE_OPENAI_API_KEY", "azure-key"),
             ("AZURE_OPENAI_ENDPOINT", "{BASE}/base%20path/?ignored=1"),
             ("AZURE_OPENAI_DEPLOYMENT", "my deployment"),
@@ -613,19 +613,19 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "azure-openai-legacy-model-override",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure_openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure_openai"),
             ("AZURE_OPENAI_API_KEY", "azure-key"),
             ("AZURE_OPENAI_ENDPOINT", "{BASE}"),
             ("AZURE_OPENAI_DEPLOYMENT", "dep"),
             ("AZURE_OPENAI_API_VERSION", "2025-01-01-preview&x=y z"),
-            ("NTAKKER_ASK_MODEL", "gpt-4o%20x/\u{3b3}?#"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "gpt-4o%20x/\u{3b3}?#"),
         ]),
         vec![simple()],
     ));
     list.push(Scenario::new(
         "azure-openai-error",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure-openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai"),
             ("AZURE_OPENAI_API_KEY", "azure-key"),
             ("AZURE_OPENAI_ENDPOINT", "{BASE}"),
             ("AZURE_OPENAI_DEPLOYMENT", "dep"),
@@ -635,40 +635,40 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "azure-ai-inference-default-version",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure-ai-inference"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-ai-inference"),
             ("AZURE_AI_INFERENCE_KEY", "foundry-key"),
             ("AZURE_AI_INFERENCE_ENDPOINT", "{BASE}/models/"),
-            ("NTAKKER_ASK_MODEL", "Phi-4"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "Phi-4"),
         ]),
         vec![simple()],
     ));
     list.push(Scenario::new(
         "azure-ai-inference-foundry-aliases",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "foundry"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "foundry"),
             ("ANTHROPIC_FOUNDRY_API_KEY", "foundry-alias-key"),
             ("ANTHROPIC_FOUNDRY_ENDPOINT", "{BASE}/anthropic?keep=no"),
             ("AZURE_AI_INFERENCE_API_VERSION", "2025-04-01"),
-            ("NTAKKER_ASK_MODEL", "claude-sonnet"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "claude-sonnet"),
         ]),
         vec![simple()],
     ));
     list.push(Scenario::new(
         "azure-ai-inference-error",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure_ai_inference"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure_ai_inference"),
             ("AZURE_AI_INFERENCE_KEY", "foundry-key"),
             ("AZURE_AI_INFERENCE_ENDPOINT", "{BASE}"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ]),
         vec![fail()],
     ));
     list.push(Scenario::new(
         "ollama",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "ollama"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"),
             ("OLLAMA_HOST", "{BASE}"),
-            ("NTAKKER_ASK_MODEL", "llama3.2:3b"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "llama3.2:3b"),
             ("OPENAI_API_KEY", "must-not-be-sent"),
         ]),
         vec![simple()],
@@ -676,9 +676,9 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "ollama-error",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "ollama"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "ollama"),
             ("OLLAMA_HOST", "{BASE}/"),
-            ("NTAKKER_ASK_MODEL", "missing-model"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "missing-model"),
         ]),
         vec![Script::pieces(&[&response(
             "404 Not Found",
@@ -689,28 +689,28 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "litellm-with-key",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_PROXY_URL", "{BASE}/v1"),
             ("LITELLM_API_KEY", "sk-litellm"),
-            ("NTAKKER_ASK_MODEL", "anthropic/claude"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "anthropic/claude"),
         ]),
         vec![simple()],
     ));
     list.push(Scenario::new(
         "litellm-api-base-alias-without-key",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_API_BASE", "{BASE}"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ]),
         vec![simple()],
     ));
     list.push(Scenario::new(
         "litellm-error",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_PROXY_URL", "{BASE}"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ]),
         vec![fail()],
     ));
@@ -718,27 +718,27 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "litellm-unsupported-url",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "litellm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "litellm"),
             ("LITELLM_PROXY_URL", "localhost:4000"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ]),
         vec![],
     ));
     list.push(Scenario::new(
         "mlx",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "mlx-lm"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "mlx-lm"),
             ("MLX_BASE_URL", "{BASE}/v1"),
-            ("NTAKKER_ASK_MODEL", "mlx-community/Qwen3-4B"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "mlx-community/Qwen3-4B"),
         ]),
         vec![simple()],
     ));
     list.push(Scenario::new(
         "mlx-error",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "mlx"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "mlx"),
             ("MLX_BASE_URL", "{BASE}/v1"),
-            ("NTAKKER_ASK_MODEL", "m"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "m"),
         ]),
         vec![fail()],
     ));
@@ -771,10 +771,10 @@ pub fn all() -> Vec<Scenario> {
     let mut s = Scenario::new(
         "anthropic-version-from-environment",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "claude"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "claude"),
             ("ANTHROPIC_API_KEY", "sk-ant-test"),
             ("ANTHROPIC_BASE_URL", "{BASE}"),
-            ("NTAKKER_ASK_MODEL", "claude-opus-4-5"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "claude-opus-4-5"),
             ("ANTHROPIC_VERSION", "ignored: only the process environment counts"),
         ]),
         vec![sse(&[b"data: {\"type\":\"message_stop\"}\n\n"])],
@@ -841,10 +841,10 @@ pub fn all() -> Vec<Scenario> {
     list.push(Scenario::new(
         "gemini-key-alias-model-and-query",
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "gemini"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "gemini"),
             ("GEMINI_API_KEY", "key with &=+%/? \u{3b3}"),
             ("GOOGLE_BASE_URL", "{BASE}/v1beta/?existing=1&b=two%20words"),
-            ("NTAKKER_ASK_MODEL", "tuned/my model%20x"),
+            ("UNTYPE_STUDIO_ASK_MODEL", "tuned/my model%20x"),
         ]),
         vec![sse(&[b"data: {\"candidates\":[{\"content\":{\"parts\":[{\"text\":\"ok\"}]}}]}\n\n"])],
     ));
@@ -1220,7 +1220,7 @@ fn more(list: &mut Vec<Scenario>) {
     // ---- Redirects: which headers go along, where they lead, how many ------
     let azure = || {
         Setup::Env(vec![
-            ("NTAKKER_ASK_PROVIDER", "azure-openai"),
+            ("UNTYPE_STUDIO_ASK_PROVIDER", "azure-openai"),
             ("AZURE_OPENAI_API_KEY", "azure-key"),
             ("AZURE_OPENAI_ENDPOINT", "{BASE}/"),
             ("AZURE_OPENAI_DEPLOYMENT", "my-deployment"),

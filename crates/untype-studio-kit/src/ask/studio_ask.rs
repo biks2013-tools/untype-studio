@@ -1,8 +1,8 @@
 //! Port of `Sources/UntypeStudioKit/Ask/StudioAsk.swift` — plan-024 T5.
 //!
 //! Questions and minutes over a whole recording. Uses ntakker's Ask
-//! configuration (`NTAKKER_ASK_PROVIDER` & co. in
-//! `~/.tool-agents/ntakker/.env`, loaded into the process at launch) and
+//! configuration (`UNTYPE_STUDIO_ASK_PROVIDER` & co. in
+//! `~/.tool-agents/untype-studio/.env`, loaded into the process at launch) and
 //! its provider clients; only the prompts are the studio's own.
 //!
 //! The transcript goes in as `[hh:mm:ss] Speaker: text` lines, and the

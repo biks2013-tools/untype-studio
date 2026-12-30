@@ -1,6 +1,6 @@
 # untype studio
 
-A macOS Dock app for studying finished recordings made with ntakker: the transcript follows playback, a click on a line jumps the audio there, and the whole library is searchable.
+A macOS Dock app for studying finished recordings of meetings and calls: the transcript follows playback, a click on a line jumps the audio there, and the whole library is searchable.
 
 - **Library:** every recording under your recordings folder, with full-text search across all transcripts; rename recordings or move them to the Trash from the sidebar. Recordings kept only in iCloud Drive are downloaded when opened.
 - **Listen and read:** playback at 0.75–2×, mic and system channels as separate lanes, optional echo removal.
@@ -19,7 +19,7 @@ brew install --cask biks2013-tools/untype/untype-studio
 
 or take the `.dmg` from the [latest release](https://github.com/biks2013-tools/untype-studio/releases/latest). Releases are signed and notarized, and the app updates itself (Settings ▸ General ▸ Updates).
 
-The app reads ntakker's settings file, `~/.tool-agents/ntakker/.env`: the AI provider and its key, the calendar command, the echo filter. No key is part of the app or of this repository.
+The app keeps its settings in `~/.tool-agents/untype-studio/.env`: the AI provider and its key, the calendar command, the echo filter. No key is part of the app or of this repository.
 
 ## Build
 

@@ -6,8 +6,8 @@
 //! Writes `<home>/Recordings` (meetings and videos over several months, a
 //! `.partNN` session, split and mixed recordings, a folder shared by two
 //! recordings, transcripts with searchable text, Greek included, minutes
-//! and a linked meeting) and `<home>/.tool-agents/ntakker/.env` with
-//! `NTAKKER_RECORDINGS_DIR` and a scripted `NTAKKER_CALENDAR_COMMAND`
+//! and a linked meeting) and `<home>/.tool-agents/untype-studio/.env` with
+//! `UNTYPE_STUDIO_RECORDINGS_DIR` and a scripted `UNTYPE_STUDIO_CALENDAR_COMMAND`
 //! (`<home>/calendar.sh`). Refuses the account's real home. Run the apps
 //! with `CFFIXED_USER_HOME=<home>`.
 //!

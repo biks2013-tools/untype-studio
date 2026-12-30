@@ -38,57 +38,57 @@ const ELEVEN_LABS_MAX_KEYTERM_LENGTH: usize = 20;
 /// Canonical env-var names (the mapping table). `ConfigResolver.Keys`.
 pub mod keys {
     pub const OUTPUT: &str = "OUTPUT_PATH";
-    pub const FORMAT: &str = "NTAKKER_FORMAT";
-    pub const LAYOUT: &str = "NTAKKER_LAYOUT";
-    pub const MIC_CHANNEL: &str = "NTAKKER_MIC_CHANNEL";
-    pub const SAMPLE_RATE: &str = "NTAKKER_SAMPLE_RATE";
-    pub const BIT_DEPTH: &str = "NTAKKER_BIT_DEPTH";
-    pub const BITRATE: &str = "NTAKKER_BITRATE";
-    pub const MIC_DEVICE: &str = "NTAKKER_MIC_DEVICE";
-    pub const LOG_LEVEL: &str = "NTAKKER_LOG_LEVEL";
-    pub const MAX_DURATION: &str = "NTAKKER_MAX_DURATION";
-    pub const OVERWRITE: &str = "NTAKKER_OVERWRITE";
-    pub const DETACH: &str = "NTAKKER_DETACH";
-    pub const PID_FILE: &str = "NTAKKER_PID_FILE";
-    pub const LOG_FILE: &str = "NTAKKER_LOG_FILE";
-    pub const STOP_TIMEOUT: &str = "NTAKKER_STOP_TIMEOUT";
+    pub const FORMAT: &str = "UNTYPE_STUDIO_FORMAT";
+    pub const LAYOUT: &str = "UNTYPE_STUDIO_LAYOUT";
+    pub const MIC_CHANNEL: &str = "UNTYPE_STUDIO_MIC_CHANNEL";
+    pub const SAMPLE_RATE: &str = "UNTYPE_STUDIO_SAMPLE_RATE";
+    pub const BIT_DEPTH: &str = "UNTYPE_STUDIO_BIT_DEPTH";
+    pub const BITRATE: &str = "UNTYPE_STUDIO_BITRATE";
+    pub const MIC_DEVICE: &str = "UNTYPE_STUDIO_MIC_DEVICE";
+    pub const LOG_LEVEL: &str = "UNTYPE_STUDIO_LOG_LEVEL";
+    pub const MAX_DURATION: &str = "UNTYPE_STUDIO_MAX_DURATION";
+    pub const OVERWRITE: &str = "UNTYPE_STUDIO_OVERWRITE";
+    pub const DETACH: &str = "UNTYPE_STUDIO_DETACH";
+    pub const PID_FILE: &str = "UNTYPE_STUDIO_PID_FILE";
+    pub const LOG_FILE: &str = "UNTYPE_STUDIO_LOG_FILE";
+    pub const STOP_TIMEOUT: &str = "UNTYPE_STUDIO_STOP_TIMEOUT";
 
     /// plan-013 — Microphone acoustic-echo-cancellation toggle. Accepts
     /// the standard boolean spellings (`true`/`false`, `1`/`0`, `yes`/`no`,
     /// `on`/`off`).
-    pub const MIC_AEC: &str = "NTAKKER_MIC_AEC";
+    pub const MIC_AEC: &str = "UNTYPE_STUDIO_MIC_AEC";
 
     // -- Live transcription (plan-003 Phase C; design §LT-5.2) --
-    pub const TRANSCRIBE: &str = "NTAKKER_TRANSCRIBE";
-    pub const TRANSCRIBE_SOURCE: &str = "NTAKKER_TRANSCRIBE_SOURCE";
-    pub const TRANSCRIBE_FORMAT: &str = "NTAKKER_TRANSCRIBE_FORMAT";
-    pub const TRANSCRIBE_MODEL: &str = "NTAKKER_TRANSCRIBE_MODEL";
-    pub const TRANSCRIBE_LANGUAGE: &str = "NTAKKER_TRANSCRIBE_LANGUAGE";
-    pub const TRANSCRIBE_KEY_EXPIRES_AT: &str = "NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT";
-    /// Vendor-canonical name. Used by the Gemini provider (no `NTAKKER_*`
+    pub const TRANSCRIBE: &str = "UNTYPE_STUDIO_TRANSCRIBE";
+    pub const TRANSCRIBE_SOURCE: &str = "UNTYPE_STUDIO_TRANSCRIBE_SOURCE";
+    pub const TRANSCRIBE_FORMAT: &str = "UNTYPE_STUDIO_TRANSCRIBE_FORMAT";
+    pub const TRANSCRIBE_MODEL: &str = "UNTYPE_STUDIO_TRANSCRIBE_MODEL";
+    pub const TRANSCRIBE_LANGUAGE: &str = "UNTYPE_STUDIO_TRANSCRIBE_LANGUAGE";
+    pub const TRANSCRIBE_KEY_EXPIRES_AT: &str = "UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT";
+    /// Vendor-canonical name. Used by the Gemini provider (no `UNTYPE_STUDIO_*`
     /// prefix because the value is shared with other Google SDK consumers).
     pub const GOOGLE_API_KEY: &str = "GOOGLE_API_KEY";
 
     // -- Soniox provider (plan-006 Phase B; design SX-5.1) --
-    /// Soniox API key (vendor-canonical). Required when `NTAKKER_TRANSCRIBE=soniox`.
+    /// Soniox API key (vendor-canonical). Required when `UNTYPE_STUDIO_TRANSCRIBE=soniox`.
     pub const SONIOX_API_KEY: &str = "SONIOX_API_KEY";
     /// Optional Soniox WebSocket endpoint override.
-    pub const SONIOX_ENDPOINT: &str = "NTAKKER_SONIOX_ENDPOINT";
+    pub const SONIOX_ENDPOINT: &str = "UNTYPE_STUDIO_SONIOX_ENDPOINT";
     /// Optional per-provider expiry override; wins over the shared
-    /// `NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT`.
-    pub const SONIOX_KEY_EXPIRES_AT: &str = "NTAKKER_SONIOX_KEY_EXPIRES_AT";
+    /// `UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT`.
+    pub const SONIOX_KEY_EXPIRES_AT: &str = "UNTYPE_STUDIO_SONIOX_KEY_EXPIRES_AT";
     /// Optional Soniox speaker-diarization toggle (plan-012 Phase A5).
-    pub const SONIOX_DIARIZE: &str = "NTAKKER_SONIOX_DIARIZE";
+    pub const SONIOX_DIARIZE: &str = "UNTYPE_STUDIO_SONIOX_DIARIZE";
 
     // -- Parakeet (on-device, multilingual; plan-012 Phase B) --
     /// Optional Parakeet model id override.
-    pub const PARAKEET_MODEL: &str = "NTAKKER_PARAKEET_MODEL";
+    pub const PARAKEET_MODEL: &str = "UNTYPE_STUDIO_PARAKEET_MODEL";
     /// Optional Parakeet language hint (bare ISO-639-1, e.g. `el`).
-    pub const PARAKEET_LANGUAGE: &str = "NTAKKER_PARAKEET_LANGUAGE";
+    pub const PARAKEET_LANGUAGE: &str = "UNTYPE_STUDIO_PARAKEET_LANGUAGE";
 
     // -- Azure OpenAI provider (plan-007 Phase A1 + A2; §5.2) --
     /// Azure OpenAI API key (vendor-canonical). Required when
-    /// `NTAKKER_TRANSCRIBE=azure` or `=azure-openai-realtime`.
+    /// `UNTYPE_STUDIO_TRANSCRIBE=azure` or `=azure-openai-realtime`.
     pub const AZURE_OPEN_AI_API_KEY: &str = "AZURE_OPENAI_API_KEY";
     /// Azure OpenAI resource endpoint: `https://{resource-name}.openai.azure.com`.
     pub const AZURE_OPEN_AI_ENDPOINT: &str = "AZURE_OPENAI_ENDPOINT";
@@ -118,7 +118,7 @@ pub mod keys {
 
     // -- ElevenLabs provider (plan-007 Phase B; §5.2) --
     /// ElevenLabs API key (vendor-canonical). Required when
-    /// `NTAKKER_TRANSCRIBE=elevenlabs`.
+    /// `UNTYPE_STUDIO_TRANSCRIBE=elevenlabs`.
     pub const ELEVEN_LABS_API_KEY: &str = "ELEVENLABS_API_KEY";
     /// ElevenLabs model id. Defaults to `scribe_v2`.
     pub const ELEVEN_LABS_MODEL_ID: &str = "ELEVENLABS_MODEL_ID";
@@ -142,15 +142,15 @@ pub mod keys {
 
     // -- WhisperKit (on-device) provider tunables --
     /// WhisperKit model id override.
-    pub const WHISPER_KIT_MODEL: &str = "NTAKKER_WHISPERKIT_MODEL";
+    pub const WHISPER_KIT_MODEL: &str = "UNTYPE_STUDIO_WHISPERKIT_MODEL";
     /// Whisper language code override — bare ISO-639-1.
-    pub const WHISPER_KIT_LANGUAGE: &str = "NTAKKER_WHISPERKIT_LANGUAGE";
+    pub const WHISPER_KIT_LANGUAGE: &str = "UNTYPE_STUDIO_WHISPERKIT_LANGUAGE";
     /// Decoding task: `transcribe` (default) or `translate`.
-    pub const WHISPER_KIT_TASK: &str = "NTAKKER_WHISPERKIT_TASK";
+    pub const WHISPER_KIT_TASK: &str = "UNTYPE_STUDIO_WHISPERKIT_TASK";
     /// Decoding temperature 0.0..1.0. Default 0.
-    pub const WHISPER_KIT_TEMPERATURE: &str = "NTAKKER_WHISPERKIT_TEMPERATURE";
+    pub const WHISPER_KIT_TEMPERATURE: &str = "UNTYPE_STUDIO_WHISPERKIT_TEMPERATURE";
     /// When true, request per-word timestamps. Default false.
-    pub const WHISPER_KIT_WORD_TIMESTAMPS: &str = "NTAKKER_WHISPERKIT_WORD_TIMESTAMPS";
+    pub const WHISPER_KIT_WORD_TIMESTAMPS: &str = "UNTYPE_STUDIO_WHISPERKIT_WORD_TIMESTAMPS";
 }
 
 type Env = HashMap<String, String>;
@@ -309,7 +309,7 @@ impl ConfigResolver {
         // Step 1: resolve the provider id. `none` ⇒ no transcription.
         // `gemini-live` is a deprecated alias for `gemini`: the resolver
         // lowers both to the canonical wire id `"gemini"` and emits a
-        // deprecation notice on stderr. When `NTAKKER_TRANSCRIBE` is unset
+        // deprecation notice on stderr. When `UNTYPE_STUDIO_TRANSCRIBE` is unset
         // across the entire four-tier chain, the resolver defaults to
         // `.apple` (plan-005 Phase G default flip).
         let transcribe_raw = value(keys::TRANSCRIBE);
@@ -323,7 +323,7 @@ impl ConfigResolver {
             TranscriptionProviderId::GeminiLive => {
                 // Deprecation warning to stderr (no Logger plumbed into
                 // ConfigResolver).
-                let msg = "ntakker-cli: notice: NTAKKER_TRANSCRIBE=gemini-live is deprecated; use 'gemini'. Resolving to 'gemini'.\n";
+                let msg = "untype-studio: notice: UNTYPE_STUDIO_TRANSCRIBE=gemini-live is deprecated; use 'gemini'. Resolving to 'gemini'.\n";
                 let _ = std::io::stderr().write_all(msg.as_bytes());
                 Some("gemini")
             }
@@ -346,7 +346,7 @@ impl ConfigResolver {
 
         // Step 3: resolve the sidecar format. Default `.jsonl`. Validated
         //         even when the provider is `.none` so a typo in
-        //         `NTAKKER_TRANSCRIBE_FORMAT` always raises a clear error.
+        //         `UNTYPE_STUDIO_TRANSCRIBE_FORMAT` always raises a clear error.
         let transcribe_format_enum: TranscriptFormat = parse_enum(
             keys::TRANSCRIBE_FORMAT,
             value(keys::TRANSCRIBE_FORMAT),

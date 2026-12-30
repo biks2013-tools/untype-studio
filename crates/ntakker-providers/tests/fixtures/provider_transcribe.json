@@ -4015,9 +4015,9 @@
   "gemini-400": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: Invalid audio.). Body: {\"error\":{\"code\":400,\"message\":\"Invalid audio.\",\"status\":\"INVALID_ARGUMENT\"}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: Invalid audio.). Body: {\"error\":{\"code\":400,\"message\":\"Invalid audio.\",\"status\":\"INVALID_ARGUMENT\"}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: Invalid audio.). Body: {\"error\":{\"code\":400,\"message\":\"Invalid audio.\",\"status\":\"INVALID_ARGUMENT\"}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: Invalid audio.). Body: {\"error\":{\"code\":400,\"message\":\"Invalid audio.\",\"status\":\"INVALID_ARGUMENT\"}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4061,9 +4061,9 @@
   "gemini-400-long-body": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος ). Body: {\"error\":{\"code\":400,\"message\":\"λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος . Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος ). Body: {\"error\":{\"code\":400,\"message\":\"λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος . Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος ). Body: {\"error\":{\"code\":400,\"message\":\"λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος . Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 400 (INVALID_ARGUMENT 400: λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος ). Body: {\"error\":{\"code\":400,\"message\":\"λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος λάθος . Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4199,9 +4199,9 @@
   "gemini-404-empty-error": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 404 (UNKNOWN -: no message). Body: {\"error\":{}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 404 (UNKNOWN -: no message). Body: {\"error\":{}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 404 (UNKNOWN -: no message). Body: {\"error\":{}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 404 (UNKNOWN -: no message). Body: {\"error\":{}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4245,9 +4245,9 @@
   "gemini-404-non-utf8": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 404. Body: (non-utf8 body). Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 404. Body: (non-utf8 body). Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 404. Body: (non-utf8 body). Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 404. Body: (non-utf8 body). Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4291,9 +4291,9 @@
   "gemini-404-partial-error": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 404 (UNKNOWN -: model not found). Body: {\"error\":{\"message\":\"model not found\"}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 404 (UNKNOWN -: model not found). Body: {\"error\":{\"message\":\"model not found\"}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 404 (UNKNOWN -: model not found). Body: {\"error\":{\"message\":\"model not found\"}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 404 (UNKNOWN -: model not found). Body: {\"error\":{\"message\":\"model not found\"}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4337,9 +4337,9 @@
   "gemini-418-text": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 418. Body: I am a teapot. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 418. Body: I am a teapot. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 418. Body: I am a teapot. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 418. Body: I am a teapot. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4383,9 +4383,9 @@
   "gemini-429-exhausted": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 429 (RESOURCE_EXHAUSTED 429: Quota exceeded). Body: {\"error\":{\"code\":429,\"message\":\"Quota exceeded\",\"status\":\"RESOURCE_EXHAUSTED\"}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 429 (RESOURCE_EXHAUSTED 429: Quota exceeded). Body: {\"error\":{\"code\":429,\"message\":\"Quota exceeded\",\"status\":\"RESOURCE_EXHAUSTED\"}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 429 (RESOURCE_EXHAUSTED 429: Quota exceeded). Body: {\"error\":{\"code\":429,\"message\":\"Quota exceeded\",\"status\":\"RESOURCE_EXHAUSTED\"}}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 429 (RESOURCE_EXHAUSTED 429: Quota exceeded). Body: {\"error\":{\"code\":429,\"message\":\"Quota exceeded\",\"status\":\"RESOURCE_EXHAUSTED\"}}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4499,9 +4499,9 @@
   "gemini-501-not-retried": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: HTTP 501. Body: {}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "description": "transcription provider unavailable: HTTP 501. Body: {}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: HTTP 501. Body: {}. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
+      "localizedDescription": "transcription provider unavailable: HTTP 501. Body: {}. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview (per https://ai.google.dev/gemini-api/docs/audio).",
       "result": "error"
     },
     "requests": [
@@ -4669,9 +4669,9 @@
   "gemini-connection-dropped": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: URLSession error: The network connection was lost.. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
+      "description": "transcription provider unavailable: URLSession error: The network connection was lost.. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: URLSession error: The network connection was lost.. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
+      "localizedDescription": "transcription provider unavailable: URLSession error: The network connection was lost.. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
       "result": "error"
     },
     "requests": [
@@ -4785,9 +4785,9 @@
   "gemini-connection-refused": {
     "result": {
       "case": "transcriptionProviderUnavailable",
-      "description": "transcription provider unavailable: URLSession error: Could not connect to the server.. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
+      "description": "transcription provider unavailable: URLSession error: Could not connect to the server.. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
       "errorType": "NtakkerCore.NtakkerError",
-      "localizedDescription": "transcription provider unavailable: URLSession error: Could not connect to the server.. Try setting NTAKKER_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
+      "localizedDescription": "transcription provider unavailable: URLSession error: Could not connect to the server.. Try setting UNTYPE_STUDIO_TRANSCRIBE_MODEL=gemini-3-flash-preview.",
       "result": "error"
     },
     "requests": []

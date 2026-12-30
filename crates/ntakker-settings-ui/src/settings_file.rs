@@ -2,8 +2,8 @@
 //!
 //! In Swift the location is fixed: `SharedSettings.fileURL`, that is
 //! `FileManager.default.homeDirectoryForCurrentUser` +
-//! `.tool-agents/ntakker/.env`, and the Settings rows call
-//! `EnvFileStore.read / upsert(toolName: "ntakker", …)` on it directly. The
+//! `.tool-agents/untype-studio/.env`, and the Settings rows call
+//! `EnvFileStore.read / upsert(toolName: "untype-studio", …)` on it directly. The
 //! port keeps that as [`SettingsFile::shared`] and adds one thing Swift does
 //! not have: the same file under another home folder
 //! ([`SettingsFile::in_home`]), so tests and the example window never touch
@@ -25,12 +25,12 @@ pub struct SettingsFile {
 }
 
 impl SettingsFile {
-    /// `~/.tool-agents/ntakker/.env` of the current user.
+    /// `~/.tool-agents/untype-studio/.env` of the current user.
     pub fn shared() -> Self {
         SettingsFile { home: None }
     }
 
-    /// `<home>/.tool-agents/ntakker/.env`, for tests and examples.
+    /// `<home>/.tool-agents/untype-studio/.env`, for tests and examples.
     pub fn in_home(home: impl Into<PathBuf>) -> Self {
         SettingsFile { home: Some(home.into()) }
     }

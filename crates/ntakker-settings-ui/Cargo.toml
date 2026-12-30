@@ -1,6 +1,6 @@
 [package]
 name = "ntakker-settings-ui"
-description = "Port of untype studio's vendored NtakkerSettingsUI: the live settings store over ~/.tool-agents/ntakker/.env and the shared Settings panes (GPUI)."
+description = "Port of untype studio's vendored NtakkerSettingsUI: the live settings store over ~/.tool-agents/untype-studio/.env and the shared Settings panes (GPUI)."
 version.workspace = true
 edition.workspace = true
 license.workspace = true

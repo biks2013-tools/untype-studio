@@ -2,11 +2,11 @@
 //!
 //! Vendor-canonical identifier surface for the LLM provider driving the
 //! Q&A feature. The eight supported providers use the vendors' own env-var
-//! names, so keys already in `~/.tool-agents/ntakker/.env` are reused
+//! names, so keys already in `~/.tool-agents/untype-studio/.env` are reused
 //! verbatim.
 //!
 //! The enum's raw value is the on-the-wire env-var value of
-//! `NTAKKER_ASK_PROVIDER`; the matching legacy aliases are accepted in
+//! `UNTYPE_STUDIO_ASK_PROVIDER`; the matching legacy aliases are accepted in
 //! [`AskProvider::from_env_value`] so users carrying older configs keep
 //! working.
 
@@ -74,7 +74,7 @@ impl AskProvider {
     }
 
     /// `init?(envValue:)`. Parse the user-facing string (typically the
-    /// `NTAKKER_ASK_PROVIDER` env value) into an `AskProvider`. Lowercases
+    /// `UNTYPE_STUDIO_ASK_PROVIDER` env value) into an `AskProvider`. Lowercases
     /// first and accepts a small set of legacy aliases.
     pub fn from_env_value(raw: &str) -> Option<AskProvider> {
         let trimmed = foundation::trimming_whitespaces_and_newlines(raw).to_lowercase();

@@ -195,7 +195,7 @@ impl EnvFileStore {
 
         // Always end with a newline. Without it a line appended later by
         // hand, or with `echo … >>`, is glued onto the last value
-        // (2026-10-18: `NTAKKER_RECORDINGS_DIR=…/RecordingsNTAKKER_STUDIO_…`).
+        // (2026-10-18: `UNTYPE_STUDIO_RECORDINGS_DIR=…/RecordingsUNTYPE_STUDIO_…`).
         let mut result = lines.join("\n");
         if !result.is_empty() && !ends_with_newline_character(&result) {
             result.push('\n');
@@ -267,7 +267,7 @@ mod tests {
     #[test]
     fn upsert_writes_mode_0600_and_sets_the_environment() {
         let dir = tempfile::tempdir().unwrap();
-        let key = "NTAKKER_CORE_TEST_UPSERT_KEY";
+        let key = "UNTYPE_STUDIO_CORE_TEST_UPSERT_KEY";
         EnvFileStore::upsert_in(dir.path(), key, "v 1").unwrap();
         let file = dir.path().join(".env");
         assert_eq!(std::fs::read_to_string(&file).unwrap(), format!("\n{key}=v 1\n"));

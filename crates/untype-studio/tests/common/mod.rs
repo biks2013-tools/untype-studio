@@ -5,8 +5,8 @@
 //! several months, a `.partNN` session, split and mixed recordings, a
 //! folder shared by two recordings, transcripts with searchable text, Greek
 //! included, minutes and a linked meeting) and
-//! `<home>/.tool-agents/ntakker/.env` with `NTAKKER_RECORDINGS_DIR` and a
-//! scripted `NTAKKER_CALENDAR_COMMAND` (`<home>/calendar.sh`). It refuses
+//! `<home>/.tool-agents/untype-studio/.env` with `UNTYPE_STUDIO_RECORDINGS_DIR` and a
+//! scripted `UNTYPE_STUDIO_CALENDAR_COMMAND` (`<home>/calendar.sh`). It refuses
 //! the account's real home. The dates are fixed (local time).
 
 #![allow(dead_code)]
@@ -207,14 +207,14 @@ pub fn build(home: &Path) -> PathBuf {
         .expect("calendar.sh");
     std::fs::set_permissions(&script, std::fs::Permissions::from_mode(0o755)).expect("calendar.sh mode");
 
-    let settings = home.join(".tool-agents/ntakker");
+    let settings = home.join(".tool-agents/untype-studio");
     std::fs::create_dir_all(&settings).expect("the settings folder");
     std::fs::set_permissions(&settings, std::fs::Permissions::from_mode(0o700)).expect("the settings folder mode");
     let env = settings.join(".env");
     std::fs::write(
         &env,
         format!(
-            "NTAKKER_RECORDINGS_DIR={}\nNTAKKER_CALENDAR_COMMAND={} {{from}} {{to}}\n",
+            "UNTYPE_STUDIO_RECORDINGS_DIR={}\nUNTYPE_STUDIO_CALENDAR_COMMAND={} {{from}} {{to}}\n",
             nf::path_string(&library),
             nf::path_string(&script)
         ),

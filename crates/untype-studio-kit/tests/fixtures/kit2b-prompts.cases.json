@@ -1,7 +1,7 @@
 {
  "env": {
-  "NTAKKER_ASK_PROVIDER": "ollama",
-  "NTAKKER_ASK_MODEL": "test-model",
+  "UNTYPE_STUDIO_ASK_PROVIDER": "ollama",
+  "UNTYPE_STUDIO_ASK_MODEL": "test-model",
   "OLLAMA_HOST": "http://127.0.0.1:9"
  },
  "timecodes": [

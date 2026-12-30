@@ -116,8 +116,8 @@ cask "untype-studio" do
   ]
 
   caveats <<~EOS
-    untype studio opens the recordings ntakker saved (NTAKKER_RECORDINGS_DIR).
-    It reads ntakker's settings file, ~/.tool-agents/ntakker/.env
+    untype studio opens the recordings in one folder (UNTYPE_STUDIO_RECORDINGS_DIR).
+    Its settings are in ~/.tool-agents/untype-studio/.env
     (Ask provider, keys, echo filter).
   EOS
 end

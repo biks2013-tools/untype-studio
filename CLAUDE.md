@@ -68,12 +68,19 @@
 
 - **Rule overridden**: "a full and exact copy" (Exception 001), for re-transcription only.
 - **Approved**: 2026-12-30 (user request: a current local model that understands Greek and English together, in place of the old Whisper and Parakeet).
-- **Scope**: the provider `cohere` (Cohere Transcribe 2 through transcribe.cpp), first in the Re-transcribe tab and its default, with a pane of the app's own in Settings. ntakker's settings file and the meaning of its keys are not touched; `cohere` must never be written to `NTAKKER_TRANSCRIBE` (it would stop ntakker's recorder).
-- **How to apply**: `docs/plans/plan-001-cohere-transcribe.md`. WhisperKit, Parakeet and the Swift bridge were removed on 2026-12-30, after the user's trial. Their panes in Settings went too, at the user's request of the same day (0.12.0). The core still reads their keys and ids, because ntakker's file may hold them.
+- **Scope**: the provider `cohere` (Cohere Transcribe 2 through transcribe.cpp), first in the Re-transcribe tab and its default, with a pane of the app's own in Settings. The settings file and the meaning of its keys are not touched; `cohere` must never be written to `UNTYPE_STUDIO_TRANSCRIBE` (that key is for live transcription, which does not have it).
+- **How to apply**: `docs/plans/plan-001-cohere-transcribe.md`. WhisperKit, Parakeet and the Swift bridge were removed on 2026-12-30, after the user's trial. Their panes in Settings went too, at the user's request of the same day (0.12.0). The core still reads their keys and ids, because the settings file may hold them.
+
+### Exception 004 — The settings file and its names are the studio's own
+
+- **Rule overridden**: "a full and exact copy" (Exception 001), for the settings file only.
+- **Approved**: 2026-12-30 (user request: the path and the names of the settings without ntakker, the retired recorder).
+- **Scope**: `~/.tool-agents/untype-studio/.env` and `UNTYPE_STUDIO_*` in place of `~/.tool-agents/ntakker/.env` and `NTAKKER_*` (`NTAKKER_STUDIO_*` became `UNTYPE_STUDIO_*` too). Provider keys keep their vendors' names.
+- **How to apply**: the old file is copied once (`SharedSettings::adopt_recorders_file`), never changed and never a fallback for a missing value. The Swift fixtures were given the new names, so `SWIFTREF_BIN` and the comparison with the Swift app no longer agree where settings are named.
 
 ### What this project is
 
-untype studio in Rust, a port of the Swift app (now in `BikS2013-tools-history/untype-studio`; `../untype-studio-s` in the documents is a checkout of it, which is needed only for the comparisons with it). Repository: `biks2013-tools/untype-studio` (`origin`, branch `main`), public: everything pushed is published at once, so look at new files and pictures for keys and private data before a commit. Commits carry the GitHub noreply address (set in this checkout's git configuration). The development history up to 0.12.0 is in the private `biks2013-tools/untype-studio-2`, which is no longer used; never merge it here. The Swift project is the specification; the porting rules are in `docs/design/project-design.md` §2. Like the Swift app it has no configuration folder of its own: it reads and edits ntakker's settings file `~/.tool-agents/ntakker/.env` (`NTAKKER_*`). A missing required setting is reported as an error; nothing is defaulted beyond what the Swift app defaults.
+untype studio in Rust, a port of the Swift app (now in `BikS2013-tools-history/untype-studio`; `../untype-studio-s` in the documents is a checkout of it, which is needed only for the comparisons with it). Repository: `biks2013-tools/untype-studio` (`origin`, branch `main`), public: everything pushed is published at once, so look at new files and pictures for keys and private data before a commit. Commits carry the GitHub noreply address (set in this checkout's git configuration). The development history up to 0.12.0 is in the private `BikS2013-tools-history/untype-studio-private`, which is no longer used; never merge it here. The Swift project is the specification; the porting rules are in `docs/design/project-design.md` §2. It reads and edits its settings file `~/.tool-agents/untype-studio/.env` (`UNTYPE_STUDIO_*`). A missing required setting is reported as an error; nothing is defaulted beyond what the Swift app defaults.
 
 ### Building
 
@@ -91,7 +98,7 @@ Rust is pinned to 1.100.1 (`rust-toolchain.toml`): GPUI 0.3.0 does not compile w
 
 ### untype-studio (Rust)
 
-The Rust + GPUI port of untype studio (bundle id `com.giorgosmarinos.untype-studio`, as the Swift app), the macOS Dock app for exploring finished ntakker recordings: library and full-text search, playback with the transcript followed line by line, cutting, joining, echo removal, Ask and meeting minutes, speaker renaming, transcript edits, re-transcription with batch providers (by default Cohere Transcribe 2, on this Mac) and mapping recordings to calendar meetings. Same functions, files and command line as the Swift app (`untype-studio match-meetings`, `join`, `clean-echo`, `<folder>`). The document also covers how the port is checked against the Swift app.
+The Rust + GPUI port of untype studio (bundle id `com.giorgosmarinos.untype-studio`, as the Swift app), the macOS Dock app for exploring finished recordings: library and full-text search, playback with the transcript followed line by line, cutting, joining, echo removal, Ask and meeting minutes, speaker renaming, transcript edits, re-transcription with batch providers (by default Cohere Transcribe 2, on this Mac) and mapping recordings to calendar meetings. Same functions, files and command line as the Swift app (`untype-studio match-meetings`, `join`, `clean-echo`, `<folder>`). The document also covers how the port is checked against the Swift app.
 
 Documentation: [docs/tools/untype-studio.md](docs/tools/untype-studio.md)
 

@@ -21,7 +21,7 @@ impl SonioxSettingsView {
             "Soniox API key",
             Some("https://console.soniox.com"),
         )));
-        pane.push(PaneItem::HelperText("Stored at ~/.tool-agents/ntakker/.env (mode 0600). Get a key at https://console.soniox.com.".into()));
+        pane.push(PaneItem::HelperText("Stored at ~/.tool-agents/untype-studio/.env (mode 0600). Get a key at https://console.soniox.com.".into()));
 
         pane.push(PaneItem::Divider);
 
@@ -29,7 +29,7 @@ impl SonioxSettingsView {
         pane.push(PaneItem::TextRow(SettingsTextRow::new(
             file,
             "Model id",
-            "NTAKKER_TRANSCRIBE_MODEL",
+            "UNTYPE_STUDIO_TRANSCRIBE_MODEL",
             "stt-rt-v4",
             Some("Optional override. Default: stt-rt-v4."),
             Some("stt-rt-v4"),
@@ -41,7 +41,7 @@ impl SonioxSettingsView {
         pane.push(PaneItem::ToggleRow(SettingsToggleRow::new(
             file,
             "Diarize speakers",
-            "NTAKKER_SONIOX_DIARIZE",
+            "UNTYPE_STUDIO_SONIOX_DIARIZE",
             Some("Tag each transcript segment with the Soniox-detected speaker (S1, S2, …). On by default; turn off for monologue recordings."),
             true,
         )));
@@ -53,7 +53,7 @@ impl SonioxSettingsView {
         pane.push(PaneItem::PickerRow(SettingsPickerRow::new(
             file,
             "WebSocket endpoint",
-            "NTAKKER_SONIOX_ENDPOINT",
+            "UNTYPE_STUDIO_SONIOX_ENDPOINT",
             vec![
                 PickerOption::new("", "Default (US)"),
                 PickerOption::new("wss://stt-rt.soniox.com/transcribe-websocket", "US — wss://stt-rt.soniox.com"),
@@ -70,9 +70,9 @@ impl SonioxSettingsView {
         pane.push(PaneItem::TextRow(SettingsTextRow::new(
             file,
             "Expires at",
-            "NTAKKER_SONIOX_KEY_EXPIRES_AT",
+            "UNTYPE_STUDIO_SONIOX_KEY_EXPIRES_AT",
             "2026-12-31",
-            Some("ISO-8601 date. Per-provider override; falls back to NTAKKER_TRANSCRIBE_KEY_EXPIRES_AT when unset."),
+            Some("ISO-8601 date. Per-provider override; falls back to UNTYPE_STUDIO_TRANSCRIBE_KEY_EXPIRES_AT when unset."),
             None,
         )));
         pane

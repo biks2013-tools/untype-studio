@@ -974,9 +974,9 @@ fn kit2b_make_provider() {
             }
         };
         let made = (|| -> Result<Value, AnyError> {
-            let user = file(&c["user_file"], "<home>/.tool-agents/ntakker/.env")?;
+            let user = file(&c["user_file"], "<home>/.tool-agents/untype-studio/.env")?;
             let local = file(&c["local_file"], "<cwd>/.env")?;
-            let resolver = ConfigResolver::with_env("ntakker", shell.clone(), user, local);
+            let resolver = ConfigResolver::with_env("untype-studio", shell.clone(), user, local);
             let (provider, options) = Retranscriber::make_provider_with(
                 &resolver,
                 s(&c["provider_id"]),

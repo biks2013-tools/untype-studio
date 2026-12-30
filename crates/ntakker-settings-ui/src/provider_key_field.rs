@@ -4,8 +4,8 @@
 //!
 //! Generic secure field + Save row for any provider's API key.
 //!
-//! Storage: `EnvFileStore.upsert(toolName: "ntakker", key: <envVarName>,
-//! value: <typed>)` — writes to `~/.tool-agents/ntakker/.env` at mode 0600
+//! Storage: `EnvFileStore.upsert(toolName: "untype-studio", key: <envVarName>,
+//! value: <typed>)` — writes to `~/.tool-agents/untype-studio/.env` at mode 0600
 //! AND `setenv`'s the new value into the running process. No app restart
 //! needed.
 //!

@@ -1,5 +1,5 @@
 {"allCases":[{"displayName":"OpenAI","id":"openai","isCloud":true,"rawValue":"openai"},{"displayName":"Anthropic","id":"anthropic","isCloud":true,"rawValue":"anthropic"},{"displayName":"Google Gemini","id":"google","isCloud":true,"rawValue":"google"},{"displayName":"Azure OpenAI","id":"azure-openai","isCloud":true,"rawValue":"azure-openai"},{"displayName":"Azure AI Foundry","id":"azure-ai-inference","isCloud":true,"rawValue":"azure-ai-inference"},{"displayName":"Ollama (local)","id":"ollama","isCloud":false,"rawValue":"ollama"},{"displayName":"LiteLLM proxy","id":"litellm","isCloud":true,"rawValue":"litellm"},{"displayName":"MLX (local)","id":"mlx","isCloud":false,"rawValue":"mlx"}]}
-{"canonicalSources":["shell environment","~/.tool-agents/ntakker/.env"]}
+{"canonicalSources":["shell environment","~/.tool-agents/untype-studio/.env"]}
 {"provider":"openai","value":"openai"}
 {"provider":"anthropic","value":"anthropic"}
 {"provider":"google","value":"google"}

@@ -84,12 +84,12 @@ fn cases() -> Vec<(&'static str, Vec<&'static str>)> {
 /// recordings folder.
 fn settings() -> Vec<(&'static str, Option<&'static str>)> {
     vec![
-        ("scripted", Some("NTAKKER_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\n")),
-        ("ignored words", Some("NTAKKER_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\nNTAKKER_CALENDAR_IGNORED_WORDS=weekly, Sync\n")),
+        ("scripted", Some("UNTYPE_STUDIO_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\n")),
+        ("ignored words", Some("UNTYPE_STUDIO_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\nUNTYPE_STUDIO_CALENDAR_IGNORED_WORDS=weekly, Sync\n")),
         ("no calendar command", Some("")),
-        ("no placeholders", Some("NTAKKER_CALENDAR_COMMAND=<HOME>/calendar.sh\n")),
-        ("failing command", Some("NTAKKER_CALENDAR_COMMAND=/bin/sh -c 'echo no calendar >&2; exit 3' {from} {to}\n")),
-        ("not json", Some("NTAKKER_CALENDAR_COMMAND=/bin/echo hello {from} {to}\n")),
+        ("no placeholders", Some("UNTYPE_STUDIO_CALENDAR_COMMAND=<HOME>/calendar.sh\n")),
+        ("failing command", Some("UNTYPE_STUDIO_CALENDAR_COMMAND=/bin/sh -c 'echo no calendar >&2; exit 3' {from} {to}\n")),
+        ("not json", Some("UNTYPE_STUDIO_CALENDAR_COMMAND=/bin/echo hello {from} {to}\n")),
         ("no settings file", None),
     ]
 }
@@ -98,7 +98,7 @@ fn settings() -> Vec<(&'static str, Option<&'static str>)> {
 const SETTINGS_CASES: &[&str] = &["match", "match library", "open folder without audio"];
 
 fn write_settings(home: &Path, lines: Option<&str>, with_library: bool) {
-    let env = home.join(".tool-agents/ntakker/.env");
+    let env = home.join(".tool-agents/untype-studio/.env");
     match lines {
         None => {
             let _ = std::fs::remove_file(&env);
@@ -107,7 +107,7 @@ fn write_settings(home: &Path, lines: Option<&str>, with_library: bool) {
             let home_text = home.to_string_lossy();
             let mut text = String::new();
             if with_library {
-                text.push_str(&format!("NTAKKER_RECORDINGS_DIR={home_text}/Recordings\n"));
+                text.push_str(&format!("UNTYPE_STUDIO_RECORDINGS_DIR={home_text}/Recordings\n"));
             }
             text.push_str(&lines.replace("<HOME>", &home_text));
             std::fs::write(&env, text).expect(".env");
@@ -146,15 +146,15 @@ fn run_all(bin: &Path, home: &Path) -> Value {
         }
     }
     // No recordings folder in the settings.
-    write_settings(home, Some("NTAKKER_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\n"), false);
+    write_settings(home, Some("UNTYPE_STUDIO_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\n"), false);
     results.insert("no recordings folder / match".to_string(), run(bin, home, &["match-meetings"]));
     // The settings file cannot be read (it is a folder).
-    let env = home.join(".tool-agents/ntakker/.env");
+    let env = home.join(".tool-agents/untype-studio/.env");
     std::fs::remove_file(&env).expect(".env removed");
     std::fs::create_dir(&env).expect(".env as a folder");
     results.insert("unreadable settings / match".to_string(), run(bin, home, &["match-meetings"]));
     std::fs::remove_dir(&env).expect(".env folder removed");
-    write_settings(home, Some("NTAKKER_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\n"), true);
+    write_settings(home, Some("UNTYPE_STUDIO_CALENDAR_COMMAND=<HOME>/calendar.sh {from} {to}\n"), true);
     Value::Object(results)
 }
 
@@ -249,8 +249,8 @@ fn op(name: &'static str, prepare: Prepare, args: &[&'static str]) -> OpCase {
 
 fn op_cases() -> Vec<OpCase> {
     use Prepare::*;
-    const ECHO: &str = "NTAKKER_STUDIO_ECHO_STRENGTH=0.5\nNTAKKER_STUDIO_ECHO_SUPPRESSION=low\nNTAKKER_STUDIO_ECHO_ADAPTATION=stable\n";
-    const ECHO_ODD: &str = "NTAKKER_STUDIO_ECHO_STRENGTH=much\nNTAKKER_STUDIO_ECHO_SUPPRESSION=loud\nNTAKKER_STUDIO_ECHO_ADAPTATION=\n";
+    const ECHO: &str = "UNTYPE_STUDIO_ECHO_STRENGTH=0.5\nUNTYPE_STUDIO_ECHO_SUPPRESSION=low\nUNTYPE_STUDIO_ECHO_ADAPTATION=stable\n";
+    const ECHO_ODD: &str = "UNTYPE_STUDIO_ECHO_STRENGTH=much\nUNTYPE_STUDIO_ECHO_SUPPRESSION=loud\nUNTYPE_STUDIO_ECHO_ADAPTATION=\n";
     vec![
         // join: usage
         op("join", Plain, &["join"]),
@@ -342,7 +342,7 @@ fn prepare(home: &Path, prepare: Prepare) {
         std::fs::remove_dir_all(home).expect("the old home removed");
     }
     let library = common::build(home);
-    let env = home.join(".tool-agents/ntakker/.env");
+    let env = home.join(".tool-agents/untype-studio/.env");
     match prepare {
         Prepare::Plain => {}
         Prepare::Settings(lines) => write_settings(home, Some(lines), true),

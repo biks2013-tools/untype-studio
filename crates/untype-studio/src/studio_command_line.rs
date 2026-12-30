@@ -18,11 +18,11 @@
 //! read or changed. Meant for cleaning up the audio, writing the minutes
 //! or linking the meeting of one recording.
 //!
-//! `match-meetings` runs the calendar command (NTAKKER_CALENDAR_COMMAND in
-//! ~/.tool-agents/ntakker/.env) and prints, as JSON, the meeting each
+//! `match-meetings` runs the calendar command (UNTYPE_STUDIO_CALENDAR_COMMAND in
+//! ~/.tool-agents/untype-studio/.env) and prints, as JSON, the meeting each
 //! recording of the library most likely is. Options narrow the recordings:
 //! by start day (both included), by a case-insensitive part of the name,
-//! and the library folder (default: NTAKKER_RECORDINGS_DIR).
+//! and the library folder (default: UNTYPE_STUDIO_RECORDINGS_DIR).
 //!
 //! `join` and `clean-echo` (`JoinCommand`, `CleanEchoCommand` of the Swift
 //! file) are in `join_command.rs` and `clean_echo_command.rs`.
@@ -79,6 +79,19 @@ impl StudioMain {
         // loggers' lines (level info and up) to standard error: the app and
         // the commands alike (`clean-echo` shows the echo canceller's line).
         ntakker_core::LoggerFactory::install_standard_error_handler();
+        // Before anything reads the settings, or makes an empty file of them.
+        match SharedSettings::adopt_recorders_file() {
+            Ok(true) => log::info!(
+                target: "untype-studio.settings",
+                "settings copied from ~/.tool-agents/ntakker/.env to ~/.tool-agents/untype-studio/.env"
+            ),
+            Ok(false) => {}
+            Err(error) => StudioCommandLine::fail(&format!(
+                "could not copy the settings of earlier versions to {}: {}",
+                StudioCommandLine::settings_file_path(),
+                error.localized_description()
+            )),
+        }
         // `CommandLine.arguments`: bytes that are not UTF-8 are repaired.
         let args: Vec<String> = std::env::args_os().skip(1).map(|a| a.to_string_lossy().into_owned()).collect();
         match Self::run(&args) {
@@ -172,23 +185,23 @@ usage: untype-studio [folder | command]
       --from DAY        only recordings that started on or after DAY (YYYY-MM-DD)
       --to DAY          only recordings that started on or before DAY
       --name TEXT       only recordings whose name contains TEXT (any case)
-      --library DIR     the library folder (default: NTAKKER_RECORDINGS_DIR)
+      --library DIR     the library folder (default: UNTYPE_STUDIO_RECORDINGS_DIR)
   join                join recordings into one, in the order they were recorded
       --name TEXT       the recordings whose name contains TEXT (any case); at least two
-      --library DIR     the library folder (default: NTAKKER_RECORDINGS_DIR)
+      --library DIR     the library folder (default: UNTYPE_STUDIO_RECORDINGS_DIR)
       --dry-run         print the plan, write nothing
   clean-echo          write a copy with the system audio removed from the microphone track
       --name TEXT       the recording whose name contains TEXT (any case)
       --all             clean every match (without it, several matches are refused)
       --suppression L   off, low or high (default: the echo filter setting; high when unset)
-      --library DIR     the library folder (default: NTAKKER_RECORDINGS_DIR)
+      --library DIR     the library folder (default: UNTYPE_STUDIO_RECORDINGS_DIR)
       --dry-run         print what would be cleaned, write nothing
 
-The calendar comes from NTAKKER_CALENDAR_COMMAND in ~/.tool-agents/ntakker/.env:
+The calendar comes from UNTYPE_STUDIO_CALENDAR_COMMAND in ~/.tool-agents/untype-studio/.env:
 a command line printing calendar JSON, with {from} and {to} replaced by days, e.g.
   /full/path/fixer calendar export --from {from} --to {to} --no-description
 Words of recording names that say nothing about the meeting (besides recording,
-meeting, call, …) go in NTAKKER_CALENDAR_IGNORED_WORDS, comma-separated.";
+meeting, call, …) go in UNTYPE_STUDIO_CALENDAR_IGNORED_WORDS, comma-separated.";
 
     /// `static func fail(_ message: String)`.
     pub fn fail(message: &str) {
